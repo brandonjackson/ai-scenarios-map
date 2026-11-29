@@ -1,6 +1,6 @@
 {
   "id": "standard-scenario",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "Draft for review",
   "purpose": "A standard scenario retells one published AI scenario so that it can be compared with every other one. It answers the same questions for each: how the economy works in that world, and what happens to households across the six promises of the social contract. Published scenarios say much more about AI than about the economy, and much more about the economy than about households, so most answers in the later sections will be inferred. That is expected: the aim is a complete, comparable account, with every answer marked as cited from the source or inferred by us.",
 
@@ -154,7 +154,7 @@
     {
       "id": "social_contract",
       "title": "The social contract",
-      "purpose": "What happens to households, promise by promise. This is the heart of the standard scenario and should be its richest section. For each promise: what happens, why (pointing to the economy section), when (on the scenario's own timeline), and for whom (checked against every household group).",
+      "purpose": "What happens to households, promise by promise. The related ideas listed under each promise are lenses for reading the scenario, not extra questions. This is the heart of the standard scenario and should be its richest section. For each promise: what happens, why (pointing to the economy section), when (on the scenario's own timeline), and for whom (checked against every household group).",
       "per_promise_questions": [
         { "id": "what", "ask": "What happens to this promise in this world? Describe it as households would experience it." },
         { "id": "why", "ask": "Which economic mechanisms drive it? Point to the economy passages it rests on." },
@@ -170,12 +170,48 @@
         { "id": "by_group", "type": "groups", "guidance": "a change value for each household group, or undetermined with a reason" }
       ],
       "promises": [
-        { "id": "work", "name": "Hard work pays", "vow": "Effort provides a pathway to a better life.", "covers": "Getting a first job, keeping one, being paid fairly for it, progressing; whether credentials and experience still pay off." },
-        { "id": "essentials", "name": "Affordable essentials", "vow": "Housing, food, energy and care stay within reach.", "covers": "The cost of housing, food, energy, transport, childcare and care against household incomes." },
-        { "id": "safety-net", "name": "Reliable safety net", "vow": "If you lose your job, you land safely.", "covers": "Unemployment support, retraining, pensions, health and disability support, and whether the state can fund them." },
-        { "id": "government", "name": "A say in your future", "vow": "Votes matter and collective problems are solved.", "covers": "Whether government responds to citizens rather than to concentrated power, keeps up with change, and solves shared problems; the health of the information ecosystem." },
-        { "id": "time", "name": "Time for what matters", "vow": "Room for family, community and meaning.", "covers": "Working hours, leisure, care, community life, attention, and sources of meaning beyond paid work." },
-        { "id": "progress", "name": "A fair share of progress", "vow": "Scientific progress benefits everyone.", "covers": "Who gets access to what AI makes possible: better health, education, advice, products, and the wealth it creates." }
+        {
+          "id": "effort",
+          "name": "Effort is rewarded",
+          "vow": "Effort provides a pathway to a better life.",
+          "covers": "Whether work stays an organising principle of society. Getting a first job, keeping one, being paid a fair return for it and progressing; whether skills, credentials and experience still pay off; social mobility; whether the playing field is level, or outcomes depend on where you were born and who your parents were (the 'postcode lottery').",
+          "related_ideas": ["Opportunity", "Hard work pays (the American Dream)", "Social mobility (Sorokin)", "A level playing field", "Ending the postcode lottery"]
+        },
+        {
+          "id": "essentials",
+          "name": "Affordable essentials",
+          "vow": "Housing, food, energy and care stay within reach.",
+          "covers": "The cost of living against household incomes: housing, food, energy, transport, childcare, care, health and education. Whether wages are living wages; whether essentials become abundant or scarce (for example, data centres pushing up power prices); whether labour-intensive services like care keep getting relatively dearer (cost disease); whether essentials are provided as universal basic services.",
+          "related_ideas": ["Cost of living", "Living wage", "Right to a decent standard of living (UDHR art. 25)", "Affordability", "Universal basic services (Coote)", "Abundance (Klein)", "Cost disease (Baumol)"]
+        },
+        {
+          "id": "safety-net",
+          "name": "Reliable safety net",
+          "vow": "If you fall on hard times, you'll be looked after.",
+          "covers": "Economic security from cradle to grave: unemployment support, retraining, pensions, health and disability support, social insurance; whether it is built for permanent as well as short job losses; whether the state can still fund it; any backsliding from what exists today.",
+          "related_ideas": ["Economic security (FDR)", "Freedom from want and fear (FDR)", "Cradle to grave (NHS)", "Social protection (ILO)", "Social safety net", "Social insurance (Beveridge)"]
+        },
+        {
+          "id": "time",
+          "name": "Time for what matters",
+          "vow": "Room for family, community and meaning.",
+          "covers": "Working hours and rest; whether work becomes always-on or precarious; leisure and play; time for family, care and community; social ties and social capital; sources of meaning beyond paid work.",
+          "related_ideas": ["The Sabbath", "Family first", "Right to rest and leisure (UDHR art. 24)", "Play (Nussbaum)", "Eight hours for what we will", "Social capital (Putnam)", "Leisure (Aristotle)"]
+        },
+        {
+          "id": "say",
+          "name": "A say in our future",
+          "vow": "Votes matter and collective problems are solved.",
+          "covers": "Whether people keep real influence over the decisions that shape their lives, or are gradually disempowered. Whether government responds to citizens rather than concentrated economic or AI power, keeps up with change and solves shared problems; whether institutions are inclusive and trusted; the health of the information ecosystem.",
+          "related_ideas": ["Self-determination (UN)", "Voice (Hirschman)", "Citizen participation (Arnstein)", "Responsive democracy (Dahl)", "Inclusive institutions (Acemoglu)", "Gradual disempowerment"]
+        },
+        {
+          "id": "progress",
+          "name": "A fair share of progress",
+          "vow": "Scientific progress benefits everyone.",
+          "covers": "Whether the gains from AI are widely shared: who gets access to what it makes possible (better health, education, advice, products), and who owns the wealth it creates. Whether a rising tide lifts all boats, or gains pool with a few; how far outcomes, not just opportunities, converge.",
+          "related_ideas": ["A rising tide lifts all boats (JFK)", "Right to share in scientific advancement and its benefits (UDHR art. 27)", "A piece of the pie", "Shared prosperity (World Bank)", "Equality of outcomes, alongside equality of opportunity"]
+        }
       ]
     },
 
