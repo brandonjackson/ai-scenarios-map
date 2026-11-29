@@ -65,7 +65,7 @@ One subagent per source, reading the full text once and writing every scenario f
 
 ## Status and next steps
 
-1. **Re-scrape** (in progress, separate session): fill in the 34 missing full texts and 2 related texts (`node ../ai-scenarios-map-data/scripts/check-sources.mjs --todo`), and find sources for the three Windfall Trust Radar scenarios (`wf-*`).
+1. **Re-scrape** — done: all 41 sources have their full text (`node ../ai-scenarios-map-data/scripts/check-sources.mjs`). Still to decide: the source for the three Windfall Trust Radar scenarios (`wf-*`), which have none.
 2. **Full standardise run**: `/standardise-scenarios` across all 89 scenarios once the texts are in. Review a sample of briefs before committing to the rest.
 3. **Move step 3 onto the overviews**: rewrite `/assess-scenarios` and its `analyses.md` to read `overview.json` instead of `extract.md`; derive map coordinates and goal inputs from overview values where possible; then retire the extracts and the extract template.
 4. **Update the social contract goal** (`goals/social-contract/`) from five promises to six, with the new names and ids (`effort`, `say`).
