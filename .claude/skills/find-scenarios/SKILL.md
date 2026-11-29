@@ -148,4 +148,4 @@ Then report:
 - **Skipped** — one-line reason each
 - **Re-captured** — for re-capture runs: which texts were filled in, and any whose hash changed
 
-The new scenarios then need step 2 (standard scenario overviews). Until the standardise skill exists, stop here and say so.
+Then hand the new (or re-captured) scenarios to step 2, **`/standardise-scenarios`**, unless the user asked only to scrape.

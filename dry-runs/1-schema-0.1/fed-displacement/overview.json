@@ -1,0 +1,3073 @@
+{
+  "id": "fed-displacement",
+  "schema_version": "0.2.0",
+  "written": "2026-11-29",
+  "methods": [
+    "reasoning-v1"
+  ],
+  "sources": [
+    {
+      "slug": "fed-warsh-si-scenarios-2026",
+      "file": "fulltext.txt",
+      "sha256": "b9ce3028162e9c7f97c2d9d8d24f27692dabbdfd8751d71af2f84b619c6e21db"
+    }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          {
+            "id": "source.reading.p1",
+            "text": "The source is the full text of Chairman Kevin Warsh's opening remarks at the Federal Reserve's Productivity and Jobs Task Force Conference on 16 November 2026, including its six footnotes. It was read in full. The scenario itself occupies a single paragraph of the speech; the rest is framing shared by all three scenarios.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 1",
+                "quote": "Opening remarks by Chairman Warsh at the Federal Reserve's Productivity and Jobs Task Force Conference"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 3",
+                "quote": "November 16, 2026"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "Other outcomes, however, could be less positive."
+              }
+            ]
+          }
+        ],
+        "values": {
+          "read": {
+            "value": "full",
+            "basis": "cited",
+            "rests_on": [
+              "source.reading.p1"
+            ]
+          }
+        }
+      },
+      "set": {
+        "passages": [
+          {
+            "id": "source.set.p1",
+            "text": "It is one of three illustrative scenarios the Board's staff generated with stylized, model-based frameworks: one in which SI's gains are shared broadly across labour and capital (fed-shared-gains); this one, an SI-driven expansion with labour market disruption; and one in which SI disappoints (fed-disappoint).",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 57",
+                "quote": "The Board's staff has begun to evaluate various contingencies, applying stylized, model-based frameworks to generate scenarios."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 61",
+                "quote": "At one end, SI leads to an increase in productivity and economic gains that are shared broadly across labor and the owners of capital."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "An SI-driven expansion could bring substantial labor market disruption as some jobs are displaced, rather than complemented, by technology."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 65",
+                "quote": "Or SI could disappoint."
+              }
+            ]
+          },
+          {
+            "id": "source.set.p2",
+            "text": "The source names no axes. Read together, the three scenarios differ on two things: whether SI delivers lasting productivity gains (yes in the first two, no in the third), and whether those gains complement labour or displace it (complement in the first, displace in this one).",
+            "basis": "inferred",
+            "reasoning": "The three paragraphs vary exactly these two features while keeping the arrival of SI fixed, and Warsh presents them as points on a range ('At one end'), which implies an ordering along these features.",
+            "rests_on": [
+              "source.set.p1"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "siblings": {
+            "value": "fed-shared-gains (gains shared broadly, near full employment); fed-disappoint (valuations fall, slowdown, recovery without productivity gains)",
+            "basis": "cited",
+            "rests_on": [
+              "source.set.p1"
+            ]
+          }
+        }
+      },
+      "framing": {
+        "passages": [
+          {
+            "id": "source.framing.p1",
+            "text": "Warsh presents the set as contingency planning, not prediction: illustrative, model-based scenarios meant as a starting point for discussion.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 59",
+                "quote": "These are illustrative scenarios, not forecasts."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 47",
+                "quote": "That means contingency planning, which becomes only more important when the world is changing this fast."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 45",
+                "quote": "And we're certainly not here to make predictions."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 59",
+                "quote": "Consider them a starting point for the very useful discussions we've got lined up for today."
+              }
+            ]
+          },
+          {
+            "id": "source.framing.p2",
+            "text": "Within the set, this scenario is introduced as one of the less positive outcomes.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "Other outcomes, however, could be less positive."
+              }
+            ]
+          }
+        ],
+        "values": {
+          "framing": {
+            "value": "planning-scenario",
+            "basis": "cited",
+            "rests_on": [
+              "source.framing.p1"
+            ]
+          }
+        }
+      },
+      "authors_likelihood": {
+        "passages": [
+          {
+            "id": "source.authors_likelihood.p1",
+            "text": "No likelihood is given. Warsh disclaims prediction and says many other outcomes could be drawn, probably including the one that proves most accurate.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 59",
+                "quote": "Moreover, many other outcomes—probably including one that will prove most accurate—could be drawn."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 67",
+                "quote": "I stress that while I'm not here to offer predictions"
+              }
+            ]
+          },
+          {
+            "id": "source.authors_likelihood.p2",
+            "text": "The only future he says he hopes for is a separate goal, quoted from his earlier work, of strong, durable growth with abundant economic opportunities; this scenario is not offered as that goal.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 69",
+                "quote": "America has a bright future with strong, durable economic growth, abundant economic opportunities, vibrant and secure communities, and a healthy environment."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 71",
+                "quote": "That is the goal, the ultimate scenario, that all of us here hope to see."
+              }
+            ]
+          }
+        ],
+        "values": {
+          "stated": {
+            "value": "not-stated",
+            "basis": "cited",
+            "rests_on": [
+              "source.authors_likelihood.p1"
+            ]
+          }
+        }
+      },
+      "geography": {
+        "passages": [
+          {
+            "id": "source.geography.p1",
+            "text": "The United States economy, seen from the Federal Reserve: full employment and the jobless rate are US measures, the set is framed around monetary policy, and the speech casts the US as the leader in SI.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 61",
+                "quote": "the U.S. stays close to full employment"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 51",
+                "quote": "with important implications for monetary policy down the road"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 29",
+                "quote": "It should be no surprise, then, that the United States is leading."
+              }
+            ]
+          }
+        ],
+        "values": {
+          "scope": {
+            "value": "country",
+            "basis": "cited",
+            "rests_on": [
+              "source.geography.p1"
+            ]
+          },
+          "place": {
+            "value": "United States",
+            "basis": "cited",
+            "rests_on": [
+              "source.geography.p1"
+            ]
+          }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          {
+            "id": "timeline.horizon.p1",
+            "text": "The set covers 'the next several years' from November 2026. It starts from the arrival of super intelligence, which Warsh describes as already happening.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 57",
+                "quote": "it's worth considering the range of economic outcomes we could see over the next several years, depending on how SI progresses."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 25",
+                "quote": "The current era may be the most transformational period in my adult lifetime, marked by the arrival of the general-purpose technology called \"super intelligence.\""
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 27",
+                "quote": "Today, with the advances of SI, it's happening."
+              }
+            ]
+          },
+          {
+            "id": "timeline.horizon.p2",
+            "text": "No end date or phase boundaries are given; when the surge starts and when it tapers is posed as an open question.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 53",
+                "quote": "When will the surge start, and when will it taper?"
+              }
+            ]
+          }
+        ],
+        "values": {
+          "start": {
+            "value": "November 2026, with SI already arriving",
+            "basis": "cited",
+            "rests_on": [
+              "timeline.horizon.p1"
+            ]
+          },
+          "end": {
+            "value": "'the next several years'; no end date",
+            "basis": "cited",
+            "rests_on": [
+              "timeline.horizon.p1",
+              "timeline.horizon.p2"
+            ]
+          },
+          "precision": {
+            "value": "approximate",
+            "basis": "cited",
+            "rests_on": [
+              "timeline.horizon.p1"
+            ]
+          }
+        }
+      },
+      "events": {
+        "passages": [
+          {
+            "id": "timeline.events.p1",
+            "text": "Starting point (late 2026): productivity growth has been reasonably strong in recent quarters but has not yet broken out structurally.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 33",
+                "quote": "Productivity growth has fluctuated, and in recent quarters, it's been reasonably strong."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 33",
+                "quote": "But it hasn't yet broken out definitively and structurally to the upside."
+              }
+            ]
+          },
+          {
+            "id": "timeline.events.p2",
+            "text": "SI is adopted widely and drives an expansion in which GDP growth rises above its long-term average.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 51",
+                "quote": "the widespread adoption of this technology will have significant impact on the economy"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "GDP growth would still rise above its long-term average."
+              }
+            ]
+          },
+          {
+            "id": "timeline.events.p3",
+            "text": "In the same expansion, some jobs are displaced rather than complemented, and widespread automation combined with labour market frictions pushes the jobless rate above full employment.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "An SI-driven expansion could bring substantial labor market disruption as some jobs are displaced, rather than complemented, by technology."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "But widespread automation, combined with labor market frictions, could push the jobless rate above levels consistent with full employment."
+              }
+            ]
+          },
+          {
+            "id": "timeline.events.p4",
+            "text": "By contrast, the disappointment sibling explicitly ends with recovery 'in time'; no such end point is stated for this scenario.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 65",
+                "quote": "In time, the economy would recover, but without the productivity gains."
+              }
+            ]
+          },
+          {
+            "id": "timeline.events.p5",
+            "text": "Ordering: displacement and rising joblessness build during the expansion, not after it, and no return to full employment is assumed within the window. A partial re-absorption of displaced workers beyond the window is plausible but not part of the scenario.",
+            "basis": "inferred",
+            "reasoning": "'Still' ties above-average growth and rising joblessness together in time. Unemployment stays elevated for as long as automation displaces workers faster than frictions (skills, location) let them be re-matched; frictional and mismatch unemployment tends to fade only slowly, and the source gives no recovery clause here where it does for a sibling.",
+            "rests_on": [
+              "timeline.events.p3",
+              "timeline.events.p4",
+              "timeline.horizon.p2"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "phases": {
+            "value": "None named: a single SI-driven expansion in which joblessness rises",
+            "basis": "cited",
+            "rests_on": [
+              "timeline.events.p2",
+              "timeline.events.p3"
+            ]
+          }
+        }
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          {
+            "id": "premise.summary.p1",
+            "text": "Super intelligence arrives as a general-purpose technology that could supercharge the generation of ideas, and it is widely adopted.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 39",
+                "quote": "What might set SI apart, as an economic influence, is that it could supercharge idea generation."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 51",
+                "quote": "the widespread adoption of this technology will have significant impact on the economy"
+              }
+            ]
+          },
+          {
+            "id": "premise.summary.p2",
+            "text": "The result is an SI-driven expansion with GDP growth above its long-term average, but some jobs are displaced rather than complemented, and automation combined with labour market frictions pushes unemployment above full employment.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "An SI-driven expansion could bring substantial labor market disruption as some jobs are displaced, rather than complemented, by technology."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "GDP growth would still rise above its long-term average."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "But widespread automation, combined with labor market frictions, could push the jobless rate above levels consistent with full employment."
+              }
+            ]
+          },
+          {
+            "id": "premise.summary.p3",
+            "text": "Output and productivity rise while a share of workers, concentrated in routine and entry-level cognitive roles, cannot quickly find new work. The gains tilt toward owners of SI and of adopting firms and toward the workers SI complements, and nothing in the story redistributes them.",
+            "basis": "inferred",
+            "reasoning": "Output rising while employment falls means output per worker rises faster than the workforce's total pay, so the extra income goes disproportionately to capital and to complemented workers. The sibling defined by gains 'shared broadly across labor and the owners of capital' marks distribution as what differs here.",
+            "rests_on": [
+              "premise.summary.p2",
+              "source.set.p1",
+              "premise.policy.p2"
+            ],
+            "method": "reasoning-v1"
+          }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          {
+            "id": "premise.capabilities.p1",
+            "text": "SI is described as instant, genius-level intelligence on almost any subject, with a marginal cost falling fast, perhaps towards zero.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 27",
+                "quote": "we could have, in our pockets, instant access to genius-level intelligence on almost any subject"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 27",
+                "quote": "The marginal cost of satisfying limitless curiosity—on questions large and small—is falling fast, perhaps even trending toward zero."
+              }
+            ]
+          },
+          {
+            "id": "premise.capabilities.p2",
+            "text": "Unlike past general-purpose technologies, it may automate the creation of ideas, and machines can amass or exceed human knowledge. Warsh holds that they do not replace human judgment, morality or responsibility, nor 'the hands of men and women'.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 39",
+                "quote": "Those inventions made for decades of follow-on innovation but did not themselves automate the creation of ideas."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 41",
+                "quote": "Machines that can amass or even exceed human knowledge are still machines."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 41",
+                "quote": "They do not take the place of human judgment, morality, or responsibility."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 41",
+                "quote": "There is no replacing the minds and the hands of men and women."
+              }
+            ]
+          },
+          {
+            "id": "premise.capabilities.p3",
+            "text": "In this scenario the technology does more than assist: it drives 'widespread automation' that displaces some jobs.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "An SI-driven expansion could bring substantial labor market disruption as some jobs are displaced, rather than complemented, by technology."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "But widespread automation, combined with labor market frictions, could push the jobless rate above levels consistent with full employment."
+              }
+            ]
+          },
+          {
+            "id": "premise.capabilities.p4",
+            "text": "Physical work: the source says nothing of robotics and stresses that human hands cannot be replaced. Automation is therefore taken to fall mainly on cognitive tasks, with physical work automated only in some tasks.",
+            "basis": "inferred",
+            "reasoning": "Every capability the source names is informational (answers, knowledge, ideas). Without robotics, SI reaches manual and in-person work mainly through scheduling, logistics and process software, not by substituting for the physical task itself.",
+            "rests_on": [
+              "premise.capabilities.p1",
+              "premise.capabilities.p2"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "premise.capabilities.p5",
+            "text": "Reliability is not discussed. Warsh's insistence that humans remain responsible suggests SI is used under human sign-off in consequential decisions rather than acting fully on its own.",
+            "basis": "inferred",
+            "reasoning": "If responsibility must stay with people, adopters keep humans in approval roles for decisions with legal or moral consequences, which caps how far autonomous agents replace whole jobs and preserves 'decider' roles.",
+            "rests_on": [
+              "premise.capabilities.p2"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "cognitive": {
+            "value": "beyond-human",
+            "basis": "cited",
+            "rests_on": [
+              "premise.capabilities.p1",
+              "premise.capabilities.p2"
+            ]
+          },
+          "physical": {
+            "value": "some-tasks",
+            "basis": "inferred",
+            "rests_on": [
+              "premise.capabilities.p4"
+            ]
+          }
+        }
+      },
+      "adoption": {
+        "passages": [
+          {
+            "id": "premise.adoption.p1",
+            "text": "Adoption is fast and widespread: Warsh speaks of the world changing 'this fast' and of the widespread adoption of SI, and the scenario turns on widespread automation.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 47",
+                "quote": "which becomes only more important when the world is changing this fast"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 51",
+                "quote": "the widespread adoption of this technology"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "But widespread automation, combined with labor market frictions, could push the jobless rate above levels consistent with full employment."
+              }
+            ]
+          },
+          {
+            "id": "premise.adoption.p2",
+            "text": "Whether the US adopts sooner and faster than other countries is left as an open question.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 53",
+                "quote": "Will it happen sooner and faster here than in other countries?"
+              }
+            ]
+          },
+          {
+            "id": "premise.adoption.p3",
+            "text": "The adopters that matter here are firms substituting SI for paid labour on cognitive tasks. Near-zero marginal cost speeds adoption; what lags is not adoption but the re-employment of displaced workers.",
+            "basis": "inferred",
+            "reasoning": "With the marginal cost of cognitive output near zero, firms gain most by replacing labour on tasks SI can do, so adoption runs ahead of workers' ability to retrain and move: the 'labor market frictions' the scenario names.",
+            "rests_on": [
+              "premise.capabilities.p1",
+              "premise.adoption.p1",
+              "premise.summary.p2"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "pace": {
+            "value": "fast",
+            "basis": "cited",
+            "rests_on": [
+              "premise.adoption.p1"
+            ]
+          }
+        }
+      },
+      "provision": {
+        "passages": [
+          {
+            "id": "premise.provision.p1",
+            "text": "The source says only that the US is leading, that SI 'empowers all, including bad actors', and that ideas are costly to discover but free to use, with value growing with the number of users.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 29",
+                "quote": "It should be no surprise, then, that the United States is leading."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 49",
+                "quote": "SI empowers all, including bad actors"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 31",
+                "quote": "While an idea can be costly to discover, it's free to use."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 31",
+                "quote": "its value grows with the number of people who use it."
+              }
+            ]
+          },
+          {
+            "id": "premise.provision.p2",
+            "text": "Provision is taken to sit with a few large, mainly US, providers. Openness and supply constraints (chips, energy, compute) are not addressed.",
+            "basis": "inferred",
+            "reasoning": "Frontier SI has the cost structure the speech describes for ideas, large fixed costs to create and near-zero cost to serve, which favours a few large providers that can spread the fixed cost; the US lead points to those providers being mainly American. That SI 'empowers all' implies wide access to use, not wide ownership.",
+            "rests_on": [
+              "premise.provision.p1",
+              "premise.capabilities.p1"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "concentration": {
+            "value": "few-providers",
+            "basis": "inferred",
+            "rests_on": [
+              "premise.provision.p2"
+            ]
+          }
+        }
+      },
+      "policy": {
+        "passages": [
+          {
+            "id": "premise.policy.p1",
+            "text": "The Fed takes no side on the technology: its role is 'neither advocacy nor opposition', and its job is to prepare through contingency planning.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 51",
+                "quote": "At the Fed, our role in all this is neither advocacy nor opposition."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 47",
+                "quote": "Our job is to prepare for whatever comes next."
+              }
+            ]
+          },
+          {
+            "id": "premise.policy.p2",
+            "text": "No government acts inside the story: the scenario names only technology, automation and labour market frictions as drivers, and the rise in joblessness meets no stated fiscal, labour market or monetary response. The outcome happens without new policy.",
+            "basis": "inferred",
+            "reasoning": "Stylized model-based scenarios hold policy at its usual reaction pattern unless told otherwise, and the scenario paragraph mentions no policy; so existing institutions (automatic stabilisers, the usual monetary reaction) are what operate.",
+            "rests_on": [
+              "premise.summary.p2",
+              "source.set.p1",
+              "premise.policy.p1"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "premise.policy.p3",
+            "text": "Warsh recommends nothing specific to this scenario. He notes implications for monetary policy 'down the road' and a focus on vulnerabilities in critical infrastructure.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 51",
+                "quote": "with important implications for monetary policy down the road"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 49",
+                "quote": "so we are thinking especially of critical infrastructures and their potential vulnerabilities"
+              }
+            ]
+          }
+        ],
+        "values": {
+          "stance": {
+            "value": "off",
+            "basis": "inferred",
+            "rests_on": [
+              "premise.policy.p2"
+            ]
+          }
+        }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          {
+            "id": "economy.growth.p1",
+            "text": "GDP growth rises above its long-term average despite the labour disruption.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "GDP growth would still rise above its long-term average."
+              }
+            ]
+          },
+          {
+            "id": "economy.growth.p2",
+            "text": "The mechanism is faster idea generation: SI appears to change the method and speed of innovation, and if idea generation broadens, growth could be sustained substantially above the long-run average.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 39",
+                "quote": "It appears to be changing the method—and the speed—of innovation."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 39",
+                "quote": "If idea generation broadens, growth could be sustained at a level substantially higher than the long-run average."
+              }
+            ]
+          },
+          {
+            "id": "economy.growth.p3",
+            "text": "The shared-gains sibling has real GDP growth 'persistently' above average with the US near full employment.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 61",
+                "quote": "In that event, real GDP growth rises persistently above its long-run average, and the U.S. stays close to full employment."
+              }
+            ]
+          },
+          {
+            "id": "economy.growth.p4",
+            "text": "Growth here is above average but probably weaker or less durable than in the shared-gains sibling.",
+            "basis": "inferred",
+            "reasoning": "Unemployment above full employment leaves labour idle, and slower income growth for displaced households damps consumer demand; the source's 'still' and the missing 'persistently' fit a smaller rise.",
+            "rests_on": [
+              "economy.growth.p1",
+              "economy.growth.p3",
+              "timeline.events.p3"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.growth.p5",
+            "text": "Labour productivity rises faster than GDP: output grows above trend while employment falls, so output per worker and per hour climbs strongly, the structural breakout the speech says has not yet happened. The gains show up first in SI-intensive cognitive sectors such as professional services, software, finance and research.",
+            "basis": "inferred",
+            "reasoning": "Labour productivity is output divided by hours worked; output growing above average while hours fall makes measured productivity growth exceed GDP growth. It rises most where SI substitutes for cognitive work, because that is where hours fall while output holds.",
+            "rests_on": [
+              "economy.growth.p1",
+              "timeline.events.p1",
+              "timeline.events.p3"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "gdp": {
+            "direction": "rises",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.growth.p1",
+              "economy.growth.p4"
+            ]
+          },
+          "productivity": {
+            "direction": "rises",
+            "size": "large",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.growth.p5"
+            ]
+          }
+        }
+      },
+      "labour": {
+        "passages": [
+          {
+            "id": "economy.labour.p1",
+            "text": "Some jobs are displaced rather than complemented, and widespread automation combined with labour market frictions pushes the jobless rate above full employment.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "An SI-driven expansion could bring substantial labor market disruption as some jobs are displaced, rather than complemented, by technology."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "But widespread automation, combined with labor market frictions, could push the jobless rate above levels consistent with full employment."
+              }
+            ]
+          },
+          {
+            "id": "economy.labour.p2",
+            "text": "The rise in unemployment is implicitly smaller than in the disappointment sibling, which brings 'a more notable rise in unemployment'.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 65",
+                "quote": "expected returns could turn down and equity valuations could fall, leading to an economic slowdown and a more notable rise in unemployment"
+              }
+            ]
+          },
+          {
+            "id": "economy.labour.p3",
+            "text": "Tasks replaced: routine cognitive work SI can do at near-zero marginal cost, such as drafting, analysis, customer support, coding and administrative processing, and above all the entry-level versions of these roles.",
+            "basis": "inferred",
+            "reasoning": "SI's named capabilities are informational, so it is a cheaper substitute for paid labour on cognitive tasks. Firms cut hiring into junior roles first, because reducing intake is cheaper than laying off experienced staff.",
+            "rests_on": [
+              "premise.capabilities.p1",
+              "premise.capabilities.p4",
+              "economy.labour.p1"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.labour.p4",
+            "text": "Tasks augmented: work built on judgment, accountability and decisions, including directing and checking SI, in line with Warsh's view that humans must remain 'the deciders'; and in-person and manual work that SI does not reach.",
+            "basis": "inferred",
+            "reasoning": "Where SI cannot carry responsibility or act physically, it makes the inputs those workers use cheaper and raises their output per hour, complementing rather than replacing them.",
+            "rests_on": [
+              "premise.capabilities.p2",
+              "premise.capabilities.p5"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.labour.p5",
+            "text": "New work appears in building and running SI systems, in research as idea generation broadens, and in services bought by higher-income households. It needs different skills and is in different places, so displaced workers are not re-matched quickly: these are the 'labor market frictions' the scenario names.",
+            "basis": "inferred",
+            "reasoning": "Mismatch in skills, location and wage expectations between disappearing and new jobs lengthens unemployment spells, which keeps the jobless rate above full employment even while output grows.",
+            "rests_on": [
+              "economy.labour.p1",
+              "economy.growth.p2"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.labour.p6",
+            "text": "Employment falls moderately below its starting path, hours per worker drift down as involuntary part-time work rises, and participation slips as some displaced older workers retire early and some young people stay longer in education.",
+            "basis": "inferred",
+            "reasoning": "In a slack labour market discouraged workers leave the labour force; early retirement is the cheapest exit for those near retirement, and more schooling for entrants when entry jobs are scarce.",
+            "rests_on": [
+              "economy.labour.p1",
+              "economy.labour.p2",
+              "economy.labour.p3"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "employment": {
+            "direction": "falls",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.labour.p6"
+            ]
+          },
+          "unemployment": {
+            "direction": "rises",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026; above full employment, but less than in the disappointment sibling",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.labour.p1",
+              "economy.labour.p2"
+            ]
+          },
+          "hours": {
+            "direction": "falls",
+            "size": "slight",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.labour.p6"
+            ]
+          },
+          "mode": {
+            "value": "mixed",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.labour.p1",
+              "economy.labour.p3",
+              "economy.labour.p4"
+            ]
+          }
+        }
+      },
+      "wages": {
+        "passages": [
+          {
+            "id": "economy.wages.p1",
+            "text": "Typical real wages are roughly flat. Pay rises for workers SI complements; unemployment above full employment holds back wage growth for everyone else; cheaper cognitive services lift purchasing power a little.",
+            "basis": "inferred",
+            "reasoning": "Wages follow workers' marginal product where SI complements them, but labour market slack weakens bargaining power across the board; the two pull in opposite directions for the median worker.",
+            "rests_on": [
+              "economy.labour.p1",
+              "economy.labour.p4",
+              "premise.capabilities.p1"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.wages.p2",
+            "text": "Wage inequality widens. Complemented workers in judgment-heavy roles and those who build SI earn premiums, while displaced cognitive workers who move into lower-paid work take large pay cuts and compete with in-person workers.",
+            "basis": "inferred",
+            "reasoning": "Displaced workers moving down the job ladder add to the supply of labour in lower-paid occupations, holding pay down there, while demand for scarce complementary skills rises.",
+            "rests_on": [
+              "economy.labour.p3",
+              "economy.labour.p4",
+              "economy.labour.p5"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.wages.p3",
+            "text": "The set defines its best outcome by gains shared broadly across labour and capital, and introduces this one as less positive.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 61",
+                "quote": "At one end, SI leads to an increase in productivity and economic gains that are shared broadly across labor and the owners of capital."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 63",
+                "quote": "Other outcomes, however, could be less positive."
+              }
+            ]
+          },
+          {
+            "id": "economy.wages.p4",
+            "text": "The labour share of income falls: output rises faster than total pay, because fewer people are employed and slack holds pay growth back, so the extra income goes to owners of SI and of adopting firms.",
+            "basis": "inferred",
+            "reasoning": "Labour share equals average pay divided by output per worker; when productivity rises strongly and wages lag because of slack, the share falls by construction.",
+            "rests_on": [
+              "economy.growth.p5",
+              "economy.wages.p1",
+              "economy.wages.p3"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "median_wage": {
+            "direction": "mixed",
+            "size": "slight",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.wages.p1"
+            ]
+          },
+          "wage_inequality": {
+            "direction": "rises",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.wages.p2"
+            ]
+          },
+          "labour_share": {
+            "direction": "falls",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.wages.p4"
+            ]
+          }
+        }
+      },
+      "gains": {
+        "passages": [
+          {
+            "id": "economy.gains.p1",
+            "text": "Income gains go mainly to owners of SI providers and of firms that adopt it, whose costs fall as labour is replaced; next to workers whom SI complements.",
+            "basis": "inferred",
+            "reasoning": "When a near-zero-marginal-cost input replaces labour, unit costs fall; where a few providers and early adopters have pricing power, much of the saving becomes profit rather than lower prices.",
+            "rests_on": [
+              "premise.provision.p2",
+              "economy.wages.p4",
+              "premise.capabilities.p1"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.gains.p2",
+            "text": "Consumers gain access: genius-level answers in everyone's pocket at a falling marginal cost.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 27",
+                "quote": "we could have, in our pockets, instant access to genius-level intelligence on almost any subject"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 27",
+                "quote": "The marginal cost of satisfying limitless curiosity—on questions large and small—is falling fast, perhaps even trending toward zero."
+              }
+            ]
+          },
+          {
+            "id": "economy.gains.p3",
+            "text": "Sectors: SI and compute providers and SI-intensive professional services gain profits, while sectors with many routine cognitive jobs (back offices, call centres, junior professional services) shed workers. Regions: places dense in clerical and back-office employment lose; SI hubs gain jobs, incomes and property values.",
+            "basis": "inferred",
+            "reasoning": "Job losses land where the replaced occupations are concentrated, and the new work and profits cluster where SI is built and owned.",
+            "rests_on": [
+              "economy.labour.p3",
+              "economy.gains.p1"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "distribution": {
+            "value": "concentrated",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.gains.p1",
+              "economy.gains.p3"
+            ]
+          },
+          "main_winners": {
+            "value": "Owners of SI providers and adopting firms; workers SI complements; consumers of cognitive services; SI hubs",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.gains.p1",
+              "economy.gains.p2",
+              "economy.gains.p3"
+            ]
+          }
+        }
+      },
+      "prices": {
+        "passages": [
+          {
+            "id": "economy.prices.p1",
+            "text": "Cognitive services become much cheaper: the marginal cost of answering questions is falling fast.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 27",
+                "quote": "The marginal cost of satisfying limitless curiosity—on questions large and small—is falling fast, perhaps even trending toward zero."
+              }
+            ]
+          },
+          {
+            "id": "economy.prices.p2",
+            "text": "Overall the scenario is disinflationary: cheaper cognitive services and labour market slack pull inflation down, partly offset by investment demand for compute and energy.",
+            "basis": "inferred",
+            "reasoning": "Productivity growth faster than wage growth lowers unit labour costs, and unemployment above full employment weakens wage-price pressure.",
+            "rests_on": [
+              "economy.prices.p1",
+              "economy.labour.p1",
+              "economy.wages.p1"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.prices.p3",
+            "text": "Scarce and dearer: electricity, chips and compute, and land and housing in SI hubs. Housing softens in places losing back-office jobs. Human judgment and accountability become relatively scarce. Labour-intensive in-person services such as care stay relatively dear (cost disease), though displaced workers entering care hold down its wages.",
+            "basis": "inferred",
+            "reasoning": "An investment-led expansion in a few providers raises demand for their inputs (power, chips, sites); local housing prices follow local incomes; services whose productivity SI barely raises get relatively dearer as everything else gets cheaper.",
+            "rests_on": [
+              "premise.provision.p2",
+              "economy.growth.p1",
+              "economy.labour.p4",
+              "economy.gains.p3"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.prices.p4",
+            "text": "In the disappointment sibling, expected returns turn down and equity valuations fall.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 65",
+                "quote": "expected returns could turn down and equity valuations could fall, leading to an economic slowdown and a more notable rise in unemployment"
+              }
+            ]
+          },
+          {
+            "id": "economy.prices.p5",
+            "text": "Here equity prices rise with the profit share: this is the path in which SI earns its expected returns.",
+            "basis": "inferred",
+            "reasoning": "Asset prices capitalise expected profits; a rising capital share and above-average growth support valuations, the opposite of the sibling's fall in returns.",
+            "rests_on": [
+              "economy.wages.p4",
+              "economy.growth.p1",
+              "economy.prices.p4"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "general_prices": {
+            "direction": "falls",
+            "size": "slight",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026; read as downward pressure on inflation relative to trend, not a falling price level",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.prices.p2"
+            ]
+          },
+          "scarce": {
+            "value": "Electricity, chips and compute; housing and land in SI hubs; human judgment and accountability; care labour",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.prices.p3"
+            ]
+          }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          {
+            "id": "economy.public_finances.p1",
+            "text": "Revenue grows with GDP but more slowly than output: income shifts from wages, taxed at source through income and payroll taxes, to profits and capital gains, taxed at lower rates and later; payroll receipts lag as employment falls.",
+            "basis": "inferred",
+            "reasoning": "The tax base follows the income mix, and a falling labour share moves income toward lightly taxed forms.",
+            "rests_on": [
+              "economy.wages.p4",
+              "economy.growth.p1",
+              "economy.labour.p6"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.public_finances.p2",
+            "text": "Spending pressure rises: unemployment insurance, Medicaid, SNAP, disability claims and early Social Security claims all increase with displacement.",
+            "basis": "inferred",
+            "reasoning": "Automatic stabilisers pay out more when unemployment rises, and displaced older workers draw retirement and disability benefits earlier.",
+            "rests_on": [
+              "economy.labour.p1",
+              "economy.labour.p6"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.public_finances.p3",
+            "text": "On balance the fiscal position is roughly unchanged: above-average growth offsets the costlier stabilisers. Payroll-funded programmes (Social Security, Medicare hospital insurance) come under more pressure because their base lags. The state can fund what it promises today but, with no new policy in the story, not a larger safety net.",
+            "basis": "inferred",
+            "reasoning": "Stronger nominal GDP raises revenue and shrinks debt ratios, roughly offsetting higher transfer spending; the payroll base is tied to employment and wages, which lag output.",
+            "rests_on": [
+              "economy.public_finances.p1",
+              "economy.public_finances.p2",
+              "premise.policy.p2"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "revenue": {
+            "direction": "rises",
+            "size": "slight",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.public_finances.p1"
+            ]
+          },
+          "spending_pressure": {
+            "direction": "rises",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.public_finances.p2"
+            ]
+          },
+          "fiscal_position": {
+            "value": "unchanged",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.public_finances.p3"
+            ]
+          }
+        }
+      },
+      "finance": {
+        "passages": [
+          {
+            "id": "economy.finance.p1",
+            "text": "The financial correction belongs to the disappointment sibling, in which expected returns turn down and valuations fall after significant capital investment and stock market gains.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 65",
+                "quote": "After significant capital investment and stock market gains"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 65",
+                "quote": "expected returns could turn down and equity valuations could fall, leading to an economic slowdown and a more notable rise in unemployment"
+              }
+            ]
+          },
+          {
+            "id": "economy.finance.p2",
+            "text": "Here markets are broadly stable: SI delivers productivity, profits rise and valuations are supported. Credit stress is confined to displaced households (missed mortgage, car and student-loan payments) and to places and firms built on routine office work, such as office property in back-office centres.",
+            "basis": "inferred",
+            "reasoning": "Valuations hold when expected returns are realised; defaults rise where incomes fall, which here means displaced households and the regions where they cluster.",
+            "rests_on": [
+              "economy.finance.p1",
+              "economy.prices.p5",
+              "economy.labour.p1",
+              "economy.gains.p3"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "economy.finance.p3",
+            "text": "Monetary policy faces an unusual mix: above-average growth with unemployment above full employment and subdued inflation. With inflation pressure low, the usual reaction would lean towards supporting employment, though monetary policy cannot fix mismatch between displaced workers and new jobs.",
+            "basis": "inferred",
+            "reasoning": "A central bank with a dual mandate eases when unemployment is above full employment and inflation is subdued, but demand stimulus does not remove skill and location mismatch.",
+            "rests_on": [
+              "premise.policy.p3",
+              "economy.prices.p2",
+              "economy.labour.p5"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "stability": {
+            "value": "stable",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.finance.p2"
+            ]
+          }
+        }
+      },
+      "international": {
+        "passages": [
+          {
+            "id": "economy.international.p1",
+            "text": "Internationally, the US is presented as the leader in SI and SI as a condition of superpower status; whether adoption is faster in the US than elsewhere, and whether adversaries race to deploy SI against the US economy, are open questions.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 29",
+                "quote": "It should be no surprise, then, that the United States is leading."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 43",
+                "quote": "And so we must ask, can you be a superpower without super intelligence?"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 53",
+                "quote": "Will it happen sooner and faster here than in other countries?"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 53",
+                "quote": "Will adversaries race to deploy SI, intending to do harm to our economy?"
+              }
+            ]
+          },
+          {
+            "id": "economy.international.p2",
+            "text": "As the leader, the US draws capital inflows into SI firms and exports SI services. Countries whose development rests on exporting routine cognitive services (offshored back offices, call centres, IT outsourcing) lose that work as SI does it more cheaply, widening gaps with countries that host SI. High-skill migration to US SI hubs continues; demand for routine office work from abroad falls.",
+            "basis": "inferred",
+            "reasoning": "Capital flows to where expected returns are highest; the tasks SI replaces in the US are the same tasks other countries export, so substitution hits them through trade as well as at home.",
+            "rests_on": [
+              "economy.international.p1",
+              "economy.labour.p3",
+              "economy.gains.p1"
+            ],
+            "method": "reasoning-v1"
+          }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          {
+            "id": "economy.to_households.p1",
+            "text": "In order of importance: jobs (displacement and slower hiring), wages (slack and a falling labour share), assets (equity gains for those who own them), prices (cheaper cognitive services, dearer energy and hub housing), and taxes and benefits (automatic stabilisers, no new policy). Jobs matter most, because the scenario's defining feature is unemployment above full employment while output grows.",
+            "basis": "inferred",
+            "reasoning": "Most household income comes from work, so a channel that removes or devalues jobs dominates; asset gains are large but reach only households with capital; price effects are broad but small relative to lost earnings.",
+            "rests_on": [
+              "economy.labour.p1",
+              "economy.wages.p4",
+              "economy.prices.p2",
+              "economy.prices.p5",
+              "economy.public_finances.p3"
+            ],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "main_channels": {
+            "value": "jobs; wages; asset ownership; prices of cognitive services, energy and housing; benefits",
+            "basis": "inferred",
+            "rests_on": [
+              "economy.to_households.p1"
+            ]
+          }
+        }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": {
+          "passages": [
+            {
+              "id": "social_contract.effort.what.p1",
+              "text": "Some people lose their jobs to automation rather than being helped by it, and the jobless rate rises above full employment.",
+              "basis": "cited",
+              "evidence": [
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 63",
+                  "quote": "An SI-driven expansion could bring substantial labor market disruption as some jobs are displaced, rather than complemented, by technology."
+                },
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 63",
+                  "quote": "But widespread automation, combined with labor market frictions, could push the jobless rate above levels consistent with full employment."
+                }
+              ]
+            },
+            {
+              "id": "social_contract.effort.what.p2",
+              "text": "Effort pays less reliably. A first job in office, analytical or technical work is harder to get as firms hire fewer juniors; mid-career workers in routine cognitive roles find their experience devalued when SI does their tasks; those whose work SI complements see their effort pay more.",
+              "basis": "inferred",
+              "reasoning": "Displacement concentrated in routine and entry-level cognitive tasks removes the bottom rungs of professional career ladders and lowers the return to skills SI substitutes for, while raising the return to skills it complements.",
+              "rests_on": [
+                "economy.labour.p3",
+                "economy.labour.p4",
+                "economy.wages.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.effort.what.p3",
+              "text": "Mobility depends more on where people start: those with capital, networks or skills that SI complements move ahead, while those whose credentials covered the automated tasks fall back. The playing field tilts.",
+              "basis": "inferred",
+              "reasoning": "When the return to credentials falls and the return to capital rises, outcomes depend more on inherited wealth and connections, which cushion unemployment spells and pay for retraining.",
+              "rests_on": [
+                "economy.wages.p4",
+                "economy.gains.p1"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "why": {
+          "passages": [
+            {
+              "id": "social_contract.effort.why.p1",
+              "text": "Four mechanisms drive it: task replacement in cognitive work, frictions that slow re-matching, slack that holds pay down, and a falling labour share.",
+              "basis": "inferred",
+              "reasoning": "Each lowers the expected return to an hour of work, or to an investment in skills, for workers on the displaced side of the technology, while complementarity raises it for the rest.",
+              "rests_on": [
+                "economy.labour.p3",
+                "economy.labour.p5",
+                "economy.wages.p1",
+                "economy.wages.p4"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "who": {
+          "passages": [
+            {
+              "id": "social_contract.effort.who.p1",
+              "text": "Entrants fare worst: entry-level cognitive roles are the first cut and the easiest to automate, slack labour markets always hit new entrants hardest, and early unemployment scars lifetime earnings.",
+              "basis": "inferred",
+              "reasoning": "Firms adjust headcount through hiring before layoffs, so a fall in labour demand lands first on those trying to get in.",
+              "rests_on": [
+                "economy.labour.p3",
+                "economy.labour.p6"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.effort.who.p2",
+              "text": "Mid-career professionals split: those whose work SI complements gain; those in routine analysis, drafting or processing are displaced and often re-employed at lower pay.",
+              "basis": "inferred",
+              "reasoning": "Whether SI substitutes for or complements a worker depends on the task mix of the job, which varies widely within professional occupations.",
+              "rests_on": [
+                "economy.labour.p3",
+                "economy.labour.p4",
+                "economy.wages.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.effort.who.p3",
+              "text": "In-person, trades and care workers are rarely displaced directly, but displaced office workers moving into their occupations hold down their pay; effort pays roughly as before, slightly less.",
+              "basis": "inferred",
+              "reasoning": "SI does not reach physical tasks, but extra labour supply in these occupations lowers wages at the margin.",
+              "rests_on": [
+                "premise.capabilities.p4",
+                "economy.wages.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.effort.who.p4",
+              "text": "Low-income households lose routes up as clerical, customer-service and administrative jobs, the usual stepping stones out of low pay, shrink.",
+              "basis": "inferred",
+              "reasoning": "Upward mobility from low-wage work typically runs through routine office jobs, the jobs SI replaces.",
+              "rests_on": [
+                "economy.labour.p3"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.effort.who.p5",
+              "text": "Older workers displaced late in their careers have little time to recoup retraining and often retire early; retirees are little affected by this promise.",
+              "basis": "inferred",
+              "reasoning": "The payoff from retraining shrinks as the remaining working life shortens, so displaced older workers leave the labour force rather than re-skill.",
+              "rests_on": [
+                "economy.labour.p6"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.effort.who.p6",
+              "text": "Owners do best: returns to capital rise, so wealth rather than work increasingly drives advancement.",
+              "basis": "inferred",
+              "reasoning": "A falling labour share and rising profits raise the return to owning relative to working.",
+              "rests_on": [
+                "economy.wages.p4",
+                "economy.gains.p1"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "when": {
+          "passages": [
+            {
+              "id": "social_contract.effort.when.p1",
+              "text": "The pressure builds through the expansion over the next several years and the source gives no end state. Because the frictions are about re-matching, some displaced workers find new work in time, but entrants who start careers in this window carry the scarring beyond it, so the promise is weaker at the end of the window than at the start.",
+              "basis": "inferred",
+              "reasoning": "Mismatch unemployment fades as workers retrain and move, but earnings losses from a bad start persist for a decade or more.",
+              "rests_on": [
+                "timeline.events.p5",
+                "economy.labour.p5"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "values": {
+          "typical": {
+            "direction": "falls",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.effort.what.p2",
+              "social_contract.effort.why.p1"
+            ]
+          },
+          "worst_off": {
+            "value": "entrants",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.effort.who.p1"
+            ]
+          },
+          "worst_off_change": {
+            "direction": "falls",
+            "size": "large",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026; scarring persists beyond it",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.effort.who.p1",
+              "social_contract.effort.when.p1"
+            ]
+          },
+          "best_off": {
+            "value": "owners",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.effort.who.p6"
+            ]
+          },
+          "gap": {
+            "value": "widens",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.effort.what.p3",
+              "social_contract.effort.who.p1",
+              "social_contract.effort.who.p6"
+            ]
+          },
+          "by_group": {
+            "entrants": {
+              "direction": "falls",
+              "size": "large",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.effort.who.p1"
+              ]
+            },
+            "professionals": {
+              "direction": "mixed",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.effort.who.p2"
+              ]
+            },
+            "in-person": {
+              "direction": "falls",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.effort.who.p3"
+              ]
+            },
+            "low-income": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.effort.who.p4"
+              ]
+            },
+            "older": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.effort.who.p5"
+              ]
+            },
+            "owners": {
+              "direction": "rises",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.effort.who.p6"
+              ]
+            }
+          }
+        }
+      },
+      "essentials": {
+        "what": {
+          "passages": [
+            {
+              "id": "social_contract.essentials.what.p1",
+              "text": "Expert answers become nearly free: the marginal cost of satisfying curiosity is falling fast.",
+              "basis": "cited",
+              "evidence": [
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 27",
+                  "quote": "we could have, in our pockets, instant access to genius-level intelligence on almost any subject"
+                },
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 27",
+                  "quote": "The marginal cost of satisfying limitless curiosity—on questions large and small—is falling fast, perhaps even trending toward zero."
+                }
+              ]
+            },
+            {
+              "id": "social_contract.essentials.what.p2",
+              "text": "Advice of every kind (medical, legal, financial, educational) gets cheaper, but the big budget items do not: housing, energy, food, childcare and care depend on labour, land or energy that SI barely cheapens. Electricity faces upward pressure from data-centre demand, and housing in SI hubs gets dearer.",
+              "basis": "inferred",
+              "reasoning": "SI lowers the price of what it produces, cognitive services, which are a small share of household budgets; the large shares are physical goods and in-person services whose costs SI does not cut and whose inputs the SI build-out competes for.",
+              "rests_on": [
+                "economy.prices.p1",
+                "economy.prices.p3"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.essentials.what.p3",
+              "text": "For households hit by job loss, essentials slip out of reach: unemployment benefits replace part of earnings for a limited time while rent, mortgage and health costs continue.",
+              "basis": "inferred",
+              "reasoning": "Affordability is prices against income; for displaced households income falls far more than any price falls.",
+              "rests_on": [
+                "economy.labour.p1",
+                "economy.public_finances.p2"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "why": {
+          "passages": [
+            {
+              "id": "social_contract.essentials.why.p1",
+              "text": "Three mechanisms drive it: cheaper cognitive services, dearer energy and hub housing from the investment boom, and lost or stagnant incomes from displacement and slack. Cost disease keeps care relatively dear.",
+              "basis": "inferred",
+              "reasoning": "Care productivity rises little with SI, so its relative price keeps rising as other goods get cheaper, slowed only by displaced workers entering care at low wages.",
+              "rests_on": [
+                "economy.prices.p2",
+                "economy.prices.p3",
+                "economy.wages.p1",
+                "economy.labour.p1"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "who": {
+          "passages": [
+            {
+              "id": "social_contract.essentials.who.p1",
+              "text": "Entrants face hub rents on entry-level pay that is scarcer than before; essentials become harder to afford.",
+              "basis": "inferred",
+              "reasoning": "Rents in SI hubs follow high earners' incomes while entry pay is held down by fewer junior openings.",
+              "rests_on": [
+                "economy.prices.p3",
+                "social_contract.effort.who.p1"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.essentials.who.p2",
+              "text": "Professionals split: complemented workers afford more; displaced ones lose income and often employer health insurance.",
+              "basis": "inferred",
+              "reasoning": "US health cover is largely employer-provided, so job loss raises a household's health costs at the same time as its income falls.",
+              "rests_on": [
+                "social_contract.effort.who.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.essentials.who.p3",
+              "text": "In-person workers see roughly flat pay against dearer energy and care; essentials slip slightly.",
+              "basis": "inferred",
+              "reasoning": "Their wages are held down by extra labour supply while energy prices rise.",
+              "rests_on": [
+                "social_contract.effort.who.p3",
+                "economy.prices.p3"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.essentials.who.p4",
+              "text": "Low-income households fare worst: energy and rent are the largest share of their budgets, the cheap goods SI makes are a small share, and fewer jobs are open to them.",
+              "basis": "inferred",
+              "reasoning": "Price changes hit households in proportion to budget shares; energy and housing weigh most for the poor.",
+              "rests_on": [
+                "economy.prices.p3",
+                "social_contract.effort.who.p4"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.essentials.who.p5",
+              "text": "Older households face dearer care and energy; retirees' Social Security is indexed to subdued inflation, so it keeps pace on average but not with care costs. Displaced older workers lose employer health cover before Medicare age.",
+              "basis": "inferred",
+              "reasoning": "Cost-of-living indexing tracks the general price level, not the care-heavy basket older people buy.",
+              "rests_on": [
+                "economy.prices.p2",
+                "economy.prices.p3",
+                "economy.labour.p6"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.essentials.who.p6",
+              "text": "Owners are barely touched: essentials are a small share of their spending, and rising asset values, including hub housing, add to their wealth.",
+              "basis": "inferred",
+              "reasoning": "Higher incomes and asset gains outrun any rise in essential prices.",
+              "rests_on": [
+                "economy.prices.p5",
+                "economy.prices.p3"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "when": {
+          "passages": [
+            {
+              "id": "social_contract.essentials.when.p1",
+              "text": "Cheaper cognitive services arrive early and broadly. Pressure on energy and hub housing builds with investment through the expansion. Loss of affordability for displaced households tracks unemployment, rising through the window with no stated end.",
+              "basis": "inferred",
+              "reasoning": "Software prices fall as soon as SI is adopted; physical capacity (power plants, housing) responds slowly to new demand.",
+              "rests_on": [
+                "timeline.events.p2",
+                "timeline.events.p5",
+                "economy.prices.p3"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "values": {
+          "typical": {
+            "direction": "mixed",
+            "size": "slight",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.essentials.what.p2"
+            ]
+          },
+          "worst_off": {
+            "value": "low-income",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.essentials.who.p4"
+            ]
+          },
+          "worst_off_change": {
+            "direction": "falls",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.essentials.who.p4"
+            ]
+          },
+          "best_off": {
+            "value": "owners",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.essentials.who.p6"
+            ]
+          },
+          "gap": {
+            "value": "widens",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.essentials.who.p4",
+              "social_contract.essentials.who.p6"
+            ]
+          },
+          "by_group": {
+            "entrants": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.essentials.who.p1"
+              ]
+            },
+            "professionals": {
+              "direction": "mixed",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.essentials.who.p2"
+              ]
+            },
+            "in-person": {
+              "direction": "falls",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.essentials.who.p3"
+              ]
+            },
+            "low-income": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.essentials.who.p4"
+              ]
+            },
+            "older": {
+              "direction": "falls",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.essentials.who.p5"
+              ]
+            },
+            "owners": {
+              "direction": "rises",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.essentials.who.p6"
+              ]
+            }
+          }
+        }
+      },
+      "safety-net": {
+        "what": {
+          "passages": [
+            {
+              "id": "social_contract.safety-net.what.p1",
+              "text": "The existing US safety net meets the rise in joblessness unchanged. Unemployment insurance, built for short cyclical spells, pays out more often, but many displaced workers exhaust benefits before they find work, and entrants with no work history qualify for little.",
+              "basis": "inferred",
+              "reasoning": "With no new policy in the story, automatic stabilisers are the only response, and they are calibrated for temporary job loss, not for displacement whose re-matching is slowed by frictions.",
+              "rests_on": [
+                "premise.policy.p2",
+                "economy.labour.p5",
+                "economy.public_finances.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.safety-net.what.p2",
+              "text": "Losing a job often means losing employer-provided health insurance, pushing households onto Medicaid or subsidised marketplace plans. Retraining support exists but is small relative to the scale of displacement.",
+              "basis": "inferred",
+              "reasoning": "US health cover is tied to employment, so displacement moves people from employer plans to public ones; retraining programmes are sized for normal turnover.",
+              "rests_on": [
+                "economy.labour.p1",
+                "premise.policy.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.safety-net.what.p3",
+              "text": "The state can afford the extra spending because growth holds up revenue, so the net does not backslide. The problem is design: it is built for temporary rather than permanent job loss.",
+              "basis": "inferred",
+              "reasoning": "A roughly unchanged fiscal position funds existing entitlements but, without new policy, does not extend them.",
+              "rests_on": [
+                "economy.public_finances.p3"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.safety-net.what.p4",
+              "text": "The Fed's own stance is neither advocacy nor opposition; the speech proposes no safety-net measures.",
+              "basis": "cited",
+              "evidence": [
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 51",
+                  "quote": "At the Fed, our role in all this is neither advocacy nor opposition."
+                }
+              ]
+            }
+          ]
+        },
+        "why": {
+          "passages": [
+            {
+              "id": "social_contract.safety-net.why.p1",
+              "text": "Two mechanisms drive it: displacement with slow re-matching (longer spells than the system is built for) and the absence of new policy, against a fiscal position that could fund more but is not asked to.",
+              "basis": "inferred",
+              "reasoning": "A safety net's adequacy depends on the match between its design (spell length, eligibility) and the kind of job loss; structural displacement mismatches a cyclical design.",
+              "rests_on": [
+                "economy.labour.p5",
+                "premise.policy.p2",
+                "economy.public_finances.p3"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "who": {
+          "passages": [
+            {
+              "id": "social_contract.safety-net.who.p1",
+              "text": "Entrants qualify for little unemployment insurance because they lack work history.",
+              "basis": "inferred",
+              "reasoning": "UI eligibility depends on past earnings.",
+              "rests_on": [
+                "economy.labour.p3"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.safety-net.who.p2",
+              "text": "Displaced professionals find unemployment insurance replaces a small share of their former pay, and they lose employer health cover.",
+              "basis": "inferred",
+              "reasoning": "Benefit caps make replacement rates low for higher earners.",
+              "rests_on": [
+                "social_contract.safety-net.what.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.safety-net.who.p3",
+              "text": "In-person workers are less often displaced, so their use of the net is little changed.",
+              "basis": "inferred",
+              "reasoning": "SI does not reach physical tasks directly.",
+              "rests_on": [
+                "premise.capabilities.p4"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.safety-net.who.p4",
+              "text": "Low-income households rely more on SNAP and Medicaid, which expand automatically; benefits per person are unchanged but stretched across more claimants.",
+              "basis": "inferred",
+              "reasoning": "Means-tested programmes scale with need in the US, unlike capped programmes.",
+              "rests_on": [
+                "economy.public_finances.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.safety-net.who.p5",
+              "text": "Older workers fare worst: displaced in their late fifties or early sixties, they lose employer health cover before Medicare at 65 and claim Social Security early at permanently reduced benefits.",
+              "basis": "inferred",
+              "reasoning": "Early claiming locks in a lower benefit for life, and the gap between job loss and Medicare eligibility is uninsured or costly.",
+              "rests_on": [
+                "economy.labour.p6"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.safety-net.who.p6",
+              "text": "Owners do not depend on the net and are unaffected.",
+              "basis": "inferred",
+              "reasoning": "Their income comes from assets that rise in this scenario.",
+              "rests_on": [
+                "economy.prices.p5"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "when": {
+          "passages": [
+            {
+              "id": "social_contract.safety-net.when.p1",
+              "text": "Strain grows with joblessness through the expansion. With no policy response in the story, the gap between a net built for short spells and longer displacement widens over the window.",
+              "basis": "inferred",
+              "reasoning": "Benefit exhaustion accumulates as spells lengthen.",
+              "rests_on": [
+                "timeline.events.p5",
+                "social_contract.safety-net.what.p1"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "values": {
+          "typical": {
+            "direction": "falls",
+            "size": "slight",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.safety-net.what.p1",
+              "social_contract.safety-net.what.p3"
+            ]
+          },
+          "worst_off": {
+            "value": "older",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.safety-net.who.p5"
+            ]
+          },
+          "worst_off_change": {
+            "direction": "falls",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.safety-net.who.p5"
+            ]
+          },
+          "best_off": {
+            "value": "owners",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.safety-net.who.p6"
+            ]
+          },
+          "gap": {
+            "value": "widens",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.safety-net.who.p5",
+              "social_contract.safety-net.who.p6"
+            ]
+          },
+          "by_group": {
+            "entrants": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.safety-net.who.p1"
+              ]
+            },
+            "professionals": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.safety-net.who.p2"
+              ]
+            },
+            "in-person": {
+              "direction": "unchanged",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.safety-net.who.p3"
+              ]
+            },
+            "low-income": {
+              "direction": "falls",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.safety-net.who.p4"
+              ]
+            },
+            "older": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.safety-net.who.p5"
+              ]
+            },
+            "owners": {
+              "direction": "unchanged",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.safety-net.who.p6"
+              ]
+            }
+          }
+        }
+      },
+      "time": {
+        "what": {
+          "passages": [
+            {
+              "id": "social_contract.time.what.p1",
+              "text": "Time does not become freer for most households. Hours fall mainly as involuntary idleness and part-time work for the displaced, not as shorter weeks chosen by workers; those who keep their jobs see the pace rise as they direct and check SI output and absorb departed colleagues' work.",
+              "basis": "inferred",
+              "reasoning": "Productivity gains become shorter hours only when workers have the bargaining power to take them as leisure; with unemployment above full employment and a falling labour share, the gains go to output and profits instead.",
+              "rests_on": [
+                "economy.labour.p6",
+                "economy.wages.p4",
+                "economy.labour.p4"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.time.what.p2",
+              "text": "Job loss erodes meaning and social ties: work is a main source of identity, routine and contact, so displacement brings isolation and stress rather than leisure.",
+              "basis": "inferred",
+              "reasoning": "Unemployment lowers wellbeing well beyond the income loss because it removes status, structure and workplace networks.",
+              "rests_on": [
+                "economy.labour.p1"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.time.what.p3",
+              "text": "Warsh frames SI as a way of satisfying 'limitless curiosity', a possible source of learning and meaning outside work.",
+              "basis": "cited",
+              "evidence": [
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 27",
+                  "quote": "The marginal cost of satisfying limitless curiosity—on questions large and small—is falling fast, perhaps even trending toward zero."
+                }
+              ]
+            }
+          ]
+        },
+        "why": {
+          "passages": [
+            {
+              "id": "social_contract.time.why.p1",
+              "text": "Mechanisms: weaker bargaining power from slack and a falling labour share, so gains are not taken as time; work intensification in complemented jobs; involuntary idleness for the displaced.",
+              "basis": "inferred",
+              "reasoning": "Who decides how productivity gains are used depends on who holds bargaining power; here it is owners.",
+              "rests_on": [
+                "economy.wages.p1",
+                "economy.wages.p4",
+                "economy.labour.p4",
+                "economy.labour.p6"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "who": {
+          "passages": [
+            {
+              "id": "social_contract.time.who.p1",
+              "text": "Entrants delay independence and family formation as first jobs come later and less securely.",
+              "basis": "inferred",
+              "reasoning": "Leaving home, partnering and having children track stable earnings.",
+              "rests_on": [
+                "social_contract.effort.who.p1"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.time.who.p2",
+              "text": "Professionals fare worst: the displaced lose identity and routine, and the employed face a faster, more always-on pace supervising SI.",
+              "basis": "inferred",
+              "reasoning": "They are on both sides of the change, idleness for some and intensification for others.",
+              "rests_on": [
+                "social_contract.time.what.p1",
+                "social_contract.time.what.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.time.who.p3",
+              "text": "In-person workers' time is largely unchanged; their work is not much reorganised by SI.",
+              "basis": "inferred",
+              "reasoning": "SI does not reach physical tasks directly.",
+              "rests_on": [
+                "premise.capabilities.p4"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.time.who.p4",
+              "text": "Low-income households face more precarious, part-time work and benefit conditions that consume time.",
+              "basis": "inferred",
+              "reasoning": "Slack pushes workers into involuntary part-time and gig work with irregular hours.",
+              "rests_on": [
+                "economy.labour.p6"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.time.who.p5",
+              "text": "Older workers gain time through early retirement, but it is forced and comes with less income.",
+              "basis": "inferred",
+              "reasoning": "Early exit raises leisure but lowers lifetime income.",
+              "rests_on": [
+                "economy.labour.p6",
+                "social_contract.safety-net.who.p5"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.time.who.p6",
+              "text": "Owners gain control over their time as income from assets rises.",
+              "basis": "inferred",
+              "reasoning": "Capital income does not require hours of work.",
+              "rests_on": [
+                "economy.wages.p4"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "when": {
+          "passages": [
+            {
+              "id": "social_contract.time.when.p1",
+              "text": "Intensification arrives with adoption; idleness grows with joblessness through the window. There is no point in the scenario where gains are converted into shorter standard hours.",
+              "basis": "inferred",
+              "reasoning": "Shorter standard hours historically followed tight labour markets and policy, neither of which is present.",
+              "rests_on": [
+                "timeline.events.p5",
+                "premise.policy.p2"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "values": {
+          "typical": {
+            "direction": "falls",
+            "size": "slight",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.time.what.p1"
+            ]
+          },
+          "worst_off": {
+            "value": "professionals",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.time.who.p2"
+            ]
+          },
+          "worst_off_change": {
+            "direction": "falls",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.time.who.p2"
+            ]
+          },
+          "best_off": {
+            "value": "owners",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.time.who.p6"
+            ]
+          },
+          "gap": {
+            "value": "widens",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.time.who.p2",
+              "social_contract.time.who.p6"
+            ]
+          },
+          "by_group": {
+            "entrants": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.time.who.p1"
+              ]
+            },
+            "professionals": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.time.who.p2"
+              ]
+            },
+            "in-person": {
+              "direction": "unchanged",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.time.who.p3"
+              ]
+            },
+            "low-income": {
+              "direction": "falls",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.time.who.p4"
+              ]
+            },
+            "older": {
+              "direction": "mixed",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.time.who.p5"
+              ]
+            },
+            "owners": {
+              "direction": "rises",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.time.who.p6"
+              ]
+            }
+          }
+        }
+      },
+      "say": {
+        "what": {
+          "passages": [
+            {
+              "id": "social_contract.say.what.p1",
+              "text": "Warsh insists that humans must remain the deciders and that machines do not take the place of human responsibility.",
+              "basis": "cited",
+              "evidence": [
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 41",
+                  "quote": "Humans are the designers and the builders, and humans must be the deciders."
+                },
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 41",
+                  "quote": "They do not take the place of human judgment, morality, or responsibility."
+                }
+              ]
+            },
+            {
+              "id": "social_contract.say.what.p2",
+              "text": "He warns that SI empowers bad actors and that adversaries may race to deploy it against the US economy.",
+              "basis": "cited",
+              "evidence": [
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 49",
+                  "quote": "SI empowers all, including bad actors"
+                },
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 53",
+                  "quote": "Will adversaries race to deploy SI, intending to do harm to our economy?"
+                }
+              ]
+            },
+            {
+              "id": "social_contract.say.what.p3",
+              "text": "Households' influence weakens somewhat. Workers' leverage at work and in politics falls when their labour is less needed and unemployment is high, while economic weight shifts to owners of SI and adopting firms, who gain resources to shape policy. With no policy response in the story, displaced households see their problem go unaddressed within the window, which tends to erode trust in institutions.",
+              "basis": "inferred",
+              "reasoning": "Bargaining power and political influence both rest partly on being economically needed and organised; displacement and a falling labour share reduce both, while concentrated profits fund lobbying.",
+              "rests_on": [
+                "economy.wages.p4",
+                "economy.gains.p1",
+                "premise.policy.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.say.what.p4",
+              "text": "The information environment gets noisier: the same near-free intelligence that spreads knowledge also lowers the cost of deception for bad actors.",
+              "basis": "inferred",
+              "reasoning": "A technology that cuts the cost of producing persuasive content cuts it for misuse too.",
+              "rests_on": [
+                "social_contract.say.what.p2",
+                "premise.capabilities.p1"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "why": {
+          "passages": [
+            {
+              "id": "social_contract.say.why.p1",
+              "text": "Mechanisms: a falling labour share and slack weaken labour's bargaining power; concentrated gains and few providers give owners more political weight; cheap SI raises the volume of manipulative content.",
+              "basis": "inferred",
+              "reasoning": "Political voice tracks economic resources and organisation.",
+              "rests_on": [
+                "economy.wages.p4",
+                "economy.gains.p1",
+                "premise.provision.p2",
+                "social_contract.say.what.p4"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "who": {
+          "passages": [
+            {
+              "id": "social_contract.say.who.p1",
+              "text": "Entrants, facing a hard start, have little organisational voice; their influence slips.",
+              "basis": "inferred",
+              "reasoning": "Young people have the lowest turnout and union membership.",
+              "rests_on": [
+                "social_contract.effort.who.p1"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.say.who.p2",
+              "text": "Professionals lose some workplace leverage as their tasks become automatable.",
+              "basis": "inferred",
+              "reasoning": "Workers who can be replaced have weaker bargaining positions.",
+              "rests_on": [
+                "economy.labour.p3"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.say.who.p3",
+              "text": "In-person workers' leverage slips slightly as displaced workers add to supply in their occupations.",
+              "basis": "inferred",
+              "reasoning": "Extra labour supply weakens bargaining.",
+              "rests_on": [
+                "economy.wages.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.say.who.p4",
+              "text": "Low-income households fare worst: they have the least political voice and depend more on benefits decided by others.",
+              "basis": "inferred",
+              "reasoning": "Dependence on transfers without organised representation lowers effective influence.",
+              "rests_on": [
+                "social_contract.safety-net.who.p4"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.say.who.p5",
+              "text": "Older people keep their influence: high turnout and established programmes protect their voice.",
+              "basis": "inferred",
+              "reasoning": "Older voters turn out most and their programmes are politically entrenched.",
+              "rests_on": [
+                "economy.public_finances.p3"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.say.who.p6",
+              "text": "Owners of SI and capital gain influence with their share of income.",
+              "basis": "inferred",
+              "reasoning": "Concentrated economic gains translate into lobbying capacity.",
+              "rests_on": [
+                "economy.gains.p1"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "when": {
+          "passages": [
+            {
+              "id": "social_contract.say.when.p1",
+              "text": "Erosion is gradual, building as displacement persists without a policy response; by the end of the window the gap in influence between owners and displaced workers is wider than at the start.",
+              "basis": "inferred",
+              "reasoning": "Political shifts lag economic ones, accumulating with the duration of unaddressed grievance.",
+              "rests_on": [
+                "timeline.events.p5",
+                "premise.policy.p2"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "values": {
+          "typical": {
+            "direction": "falls",
+            "size": "slight",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.say.what.p3"
+            ]
+          },
+          "worst_off": {
+            "value": "low-income",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.say.who.p4"
+            ]
+          },
+          "worst_off_change": {
+            "direction": "falls",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.say.who.p4"
+            ]
+          },
+          "best_off": {
+            "value": "owners",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.say.who.p6"
+            ]
+          },
+          "gap": {
+            "value": "widens",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.say.who.p4",
+              "social_contract.say.who.p6"
+            ]
+          },
+          "by_group": {
+            "entrants": {
+              "direction": "falls",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.say.who.p1"
+              ]
+            },
+            "professionals": {
+              "direction": "falls",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.say.who.p2"
+              ]
+            },
+            "in-person": {
+              "direction": "falls",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.say.who.p3"
+              ]
+            },
+            "low-income": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.say.who.p4"
+              ]
+            },
+            "older": {
+              "direction": "unchanged",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.say.who.p5"
+              ]
+            },
+            "owners": {
+              "direction": "rises",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.say.who.p6"
+              ]
+            }
+          }
+        }
+      },
+      "progress": {
+        "what": {
+          "passages": [
+            {
+              "id": "social_contract.progress.what.p1",
+              "text": "Access to SI is broad: genius-level intelligence in everyone's pocket at a falling marginal cost. Whether this democratisation of specialised knowledge raises living standards is posed as a question.",
+              "basis": "cited",
+              "evidence": [
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 27",
+                  "quote": "we could have, in our pockets, instant access to genius-level intelligence on almost any subject"
+                },
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 27",
+                  "quote": "The marginal cost of satisfying limitless curiosity—on questions large and small—is falling fast, perhaps even trending toward zero."
+                },
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 53",
+                  "quote": "Will the democratization of specialized knowledge significantly raise standards of living?"
+                }
+              ]
+            },
+            {
+              "id": "social_contract.progress.what.p2",
+              "text": "The set's best case is defined by gains shared broadly across labour and capital; this scenario is introduced as less positive.",
+              "basis": "cited",
+              "evidence": [
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 61",
+                  "quote": "At one end, SI leads to an increase in productivity and economic gains that are shared broadly across labor and the owners of capital."
+                },
+                {
+                  "source": "fed-warsh-si-scenarios-2026",
+                  "file": "fulltext.txt",
+                  "locator": "line 63",
+                  "quote": "Other outcomes, however, could be less positive."
+                }
+              ]
+            },
+            {
+              "id": "social_contract.progress.what.p3",
+              "text": "Access is broad, ownership narrow. Nearly everyone can use SI for advice, learning and health information, but the income it creates goes to owners of SI providers and adopting firms, and asset prices rise for those who hold equity. A rising tide lifts output, not all boats: displaced workers see incomes fall while the economy grows.",
+              "basis": "inferred",
+              "reasoning": "Use of a nonrival, near-free good spreads widely, but the rents from producing it and from replacing labour with it accrue to owners; with no redistribution, outcomes diverge.",
+              "rests_on": [
+                "social_contract.progress.what.p1",
+                "social_contract.progress.what.p2",
+                "economy.gains.p1",
+                "economy.wages.p4",
+                "economy.prices.p5"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "why": {
+          "passages": [
+            {
+              "id": "social_contract.progress.why.p1",
+              "text": "Mechanisms: the falling labour share and concentrated gains, rising equity prices that reward existing owners, and near-zero marginal cost that spreads access.",
+              "basis": "inferred",
+              "reasoning": "Who owns the capital that SI makes more productive determines who gets the income; access to the output is a separate, broader channel.",
+              "rests_on": [
+                "economy.wages.p4",
+                "economy.gains.p1",
+                "economy.prices.p5",
+                "economy.gains.p2"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "who": {
+          "passages": [
+            {
+              "id": "social_contract.progress.who.p1",
+              "text": "Entrants fare worst: no assets to gain from rising valuations and delayed earnings, so wealth accumulation starts later and from less.",
+              "basis": "inferred",
+              "reasoning": "Wealth compounds from early savings and asset ownership, both of which entrants lack here.",
+              "rests_on": [
+                "social_contract.effort.who.p1",
+                "economy.prices.p5"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.progress.who.p2",
+              "text": "Professionals split: complemented workers and those with retirement accounts share in gains; displaced ones do not.",
+              "basis": "inferred",
+              "reasoning": "Mid-career professionals often hold equities through pensions, partly offsetting labour losses.",
+              "rests_on": [
+                "social_contract.effort.who.p2",
+                "economy.prices.p5"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.progress.who.p3",
+              "text": "In-person workers gain access to cheap advice and services but little income from SI.",
+              "basis": "inferred",
+              "reasoning": "Their work is neither replaced nor much enhanced, and they hold few equities.",
+              "rests_on": [
+                "economy.gains.p2",
+                "premise.capabilities.p4"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.progress.who.p4",
+              "text": "Low-income households gain the most, relatively, from free advice they could not previously afford, but share nothing in ownership.",
+              "basis": "inferred",
+              "reasoning": "Near-free expertise substitutes for services the poor were priced out of.",
+              "rests_on": [
+                "economy.gains.p2"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.progress.who.p5",
+              "text": "Retirees with savings in equities gain from rising valuations; displaced older workers do not.",
+              "basis": "inferred",
+              "reasoning": "Retirement wealth is heavily invested in equities.",
+              "rests_on": [
+                "economy.prices.p5",
+                "economy.labour.p6"
+              ],
+              "method": "reasoning-v1"
+            },
+            {
+              "id": "social_contract.progress.who.p6",
+              "text": "Owners capture most of the gains through profits and asset prices.",
+              "basis": "inferred",
+              "reasoning": "Concentrated provision and a falling labour share route income to capital.",
+              "rests_on": [
+                "economy.gains.p1",
+                "economy.wages.p4"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "when": {
+          "passages": [
+            {
+              "id": "social_contract.progress.when.p1",
+              "text": "Access gains arrive early and keep spreading. The ownership gap compounds over the window as profits are reinvested and asset prices rise.",
+              "basis": "inferred",
+              "reasoning": "Wealth gaps grow multiplicatively, at the rate of return on capital.",
+              "rests_on": [
+                "timeline.events.p2",
+                "economy.prices.p5"
+              ],
+              "method": "reasoning-v1"
+            }
+          ]
+        },
+        "values": {
+          "typical": {
+            "direction": "mixed",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.progress.what.p3"
+            ]
+          },
+          "worst_off": {
+            "value": "entrants",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.progress.who.p1"
+            ]
+          },
+          "worst_off_change": {
+            "direction": "falls",
+            "size": "moderate",
+            "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.progress.who.p1"
+            ]
+          },
+          "best_off": {
+            "value": "owners",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.progress.who.p6"
+            ]
+          },
+          "gap": {
+            "value": "widens",
+            "basis": "inferred",
+            "rests_on": [
+              "social_contract.progress.what.p3",
+              "social_contract.progress.who.p6"
+            ]
+          },
+          "by_group": {
+            "entrants": {
+              "direction": "falls",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.progress.who.p1"
+              ]
+            },
+            "professionals": {
+              "direction": "mixed",
+              "size": "moderate",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.progress.who.p2"
+              ]
+            },
+            "in-person": {
+              "direction": "mixed",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.progress.who.p3"
+              ]
+            },
+            "low-income": {
+              "direction": "mixed",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.progress.who.p4"
+              ]
+            },
+            "older": {
+              "direction": "mixed",
+              "size": "slight",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.progress.who.p5"
+              ]
+            },
+            "owners": {
+              "direction": "rises",
+              "size": "large",
+              "when": "during the SI-driven expansion, over 'the next several years' from late 2026",
+              "basis": "inferred",
+              "rests_on": [
+                "social_contract.progress.who.p6"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          {
+            "id": "other.other.p1",
+            "text": "Security risks matter: SI empowers bad actors, the Fed is focused on vulnerabilities in critical infrastructure, and adversaries may race to deploy SI against the US economy. SI is framed as a condition of superpower status.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 49",
+                "quote": "SI empowers all, including bad actors, so we are thinking especially of critical infrastructures and their potential vulnerabilities."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 53",
+                "quote": "Will adversaries race to deploy SI, intending to do harm to our economy?"
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 43",
+                "quote": "And so we must ask, can you be a superpower without super intelligence?"
+              }
+            ]
+          },
+          {
+            "id": "other.other.p2",
+            "text": "Warsh holds that humans must remain the deciders.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 41",
+                "quote": "Humans are the designers and the builders, and humans must be the deciders."
+              }
+            ]
+          },
+          {
+            "id": "other.other.p3",
+            "text": "Risk is framed as misuse and rivalry, not loss of control. Treating SI leadership as a condition of superpower status gives government a reason to accept labour disruption rather than slow adoption, which fits the absence of any brake on automation in this scenario.",
+            "basis": "inferred",
+            "reasoning": "If falling behind rivals is seen as the larger cost, the incentive is to adopt fast and deal with displacement later.",
+            "rests_on": [
+              "other.other.p1",
+              "premise.policy.p2",
+              "premise.adoption.p1"
+            ],
+            "method": "reasoning-v1"
+          },
+          {
+            "id": "other.other.p4",
+            "text": "Health, environment and culture in this scenario are not addressed.",
+            "basis": "undetermined",
+            "reason": "The source mentions health and environment only in an aspirational quote about the goal ('extend lives', 'a healthy environment'), not in this scenario. The staff's underlying scenario documentation would be needed."
+          }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          {
+            "id": "figures.figures.p1",
+            "text": "The speech's only figures are in its general framing, not in the scenario: research effort in the US has increased more than 20 times since the 1930s, and a doubling of ideas and other key inputs can more than double output.",
+            "basis": "cited",
+            "evidence": [
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 33",
+                "quote": "By some estimates, research efforts have increased more than 20 times since the 1930s."
+              },
+              {
+                "source": "fed-warsh-si-scenarios-2026",
+                "file": "fulltext.txt",
+                "locator": "line 31",
+                "quote": "a doubling of ideas and other key inputs can more than double output, allowing increasing returns to scale."
+              }
+            ]
+          },
+          {
+            "id": "figures.figures.p2",
+            "text": "The scenario itself gives no figures for GDP growth, unemployment, wages, prices or timing.",
+            "basis": "undetermined",
+            "reason": "The Board staff's stylized model runs presumably carry numbers, but the speech does not publish them."
+          }
+        ],
+        "values": {
+          "figures": [
+            {
+              "value": ">20",
+              "unit": "times, increase in US research effort",
+              "year": "1930s to c. 2020",
+              "locator": "line 33",
+              "basis": "cited",
+              "rests_on": [
+                "figures.figures.p1"
+              ]
+            },
+            {
+              "value": ">2",
+              "unit": "multiple of output from doubling ideas and other key inputs (increasing returns)",
+              "year": null,
+              "locator": "line 31",
+              "basis": "cited",
+              "rests_on": [
+                "figures.figures.p1"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "dry_run_notes": [
+    "Balance: 137 passages, 45 cited, 90 inferred and 2 undetermined. The scenario itself is three sentences (line 63); every cited passage outside the source and timeline sections rests either on those three sentences, on the framing shared across the set (lines 25-57), or on contrasts with the sibling paragraphs (lines 61, 65). The social contract is 60 inferred to 8 cited, and every social-contract value is inferred.",
+    "Confidence: high for directions that follow almost mechanically from the cited core (unemployment up, productivity growing faster than GDP, labour share down, gap widens on every promise). Medium for sizes: the source gives no numbers, so 'moderate' versus 'large' is a judgment anchored on one comparative ('a more notable rise in unemployment' in the disappointment sibling implies a smaller rise here). Low for the group rankings: worst_off picks (entrants, low-income, older, professionals) rest on generic US labour-market and institutional knowledge, not on anything in the source, and a different reader could defensibly pick differently for safety-net and time. The fiscal_position ('unchanged') and finance stability ('stable') values are judgment calls where the offsetting mechanisms are close.",
+    "Schema: a value carries a single basis, but many values are part cited and part inferred (e.g. unemployment: 'rises' is cited, 'moderate' is inferred; pace 'fast'). I marked such values 'inferred' with rests_on pointing to the cited passage. Suggest a per-field basis or a rule such as 'a value is cited only if every field is cited'.",
+    "Schema: no id convention for values. rests_on is meant to take 'passage and value ids', but values have no global id. I referenced passages only. Suggest '<section>.<question>.<value id>' (social contract: 'social_contract.<promise>.values.<id>').",
+    "Schema: the social contract needs more structure for comparison. 'who' has no rule linking its passages to the by_group values, so I wrote one passage per group in fixed group order, which worked well; suggest making that the rule ('who.p1..p6 = groups in canonical order'). worst_off allows only one group, so ties (entrants, professionals and older all fall 'moderate' on safety-net) are forced into a single pick; allow a list, or a tie flag.",
+    "Schema: 'when' in a change value invites repetition. Almost every value here has the same window ('the next several years'), so the field adds nothing; a scenario-level default window, overridable per value, would cut noise. The change scale is also relative to 'the scenario's own starting point', which is ambiguous for growth rates versus levels: for general_prices I had to say that 'falls' means downward pressure on inflation relative to trend, not a falling price level. The schema should say whether gdp/general_prices describe levels, growth rates or deviation from trend.",
+    "Schema: the source section says 'nothing here is inferred', but source.set asks for 'the axes or drivers used to build the set', which this source never names. I had to add one inferred passage (source.set.p2). Either allow inference there or add an explicit 'axes stated: yes/no' value.",
+    "Fit: this is a speech, not a scenario document. Several questions are answered almost wholly from shared framing rather than from the scenario: capabilities, provision, international and other come from the general remarks about SI and US leadership, which apply equally to all three siblings. The 'frameworks' convention (repeat the shared framing in each overview) handles this, but the three sibling overviews will share most of their premise section and differ mainly in economy and social contract; that is fine, but comparison tooling should expect it.",
+    "Fit: using sibling paragraphs. The brief allows citing sibling descriptions where they define this scenario by contrast. I used them four times (gains not shared broadly; unemployment rise smaller than in the slowdown; no stated recovery; valuations do not fall). The schema has no basis for 'cited by contrast'; these are recorded as cited passages quoting the sibling, with an inferred passage drawing the contrast. A 'contrast' evidence type, or a rule, would make this explicit. I avoided borrowing the sibling's 'significant capital investment' as a premise for this scenario, though it probably applies to all three.",
+    "Fit: premise.policy.stance. 'off' is the right answer, but it rests on an absence (the scenario mentions no policy). The schema has no way to mark 'the source is silent, so the default is assumed'. Similarly the existing monetary reaction (economy.finance.p3) is policy, but not 'new' policy; the stance guidance could say that usual stabilisers and central-bank reactions do not count as 'on'.",
+    "Fit: figures. The scenario contains no numbers at all, so the figures section holds only two numbers from the speech's general framing (research effort up more than 20 times since the 1930s; doubling ideas more than doubles output) plus an undetermined passage saying the scenario gives none. The figures value format in the brief has no basis or rests_on; I added both per item for consistency. 'year' does not fit a theoretical claim (Romer), so it is null there.",
+    "Mechanics: line-numbered locators ('line 63') work well for an HTML speech captured with one paragraph per line, and the checker verified each quote both exists and sits on its stated line. Footnotes in the text are glued to words ('scale.1'), so quotes that end at a footnoted sentence must stop before the footnote digit.",
+    "Would change: (1) per-field basis on values; (2) value id convention; (3) canonical one-passage-per-group rule for 'who'; (4) scenario-level default window; (5) allow worst_off/best_off ties; (6) allow inference in source.set for unstated axes; (7) add a short 'confidence' field (low/medium/high) on inferred passages, since the inferred passages here vary widely in how far they reach beyond the text and the basis label alone does not show that."
+  ]
+}

@@ -11,7 +11,10 @@
     "goals:check": "node scripts/check-goals.mjs",
     "data:policy-atlas": "node data/policy-atlas/scrape.mjs && node data/policy-atlas/build-csv.mjs",
     "scenarios:folders": "node scripts/scenario-folders.mjs",
-    "scenarios:check-policies": "node scripts/check-scenario-policies.mjs"
+    "scenarios:check-policies": "node scripts/check-scenario-policies.mjs",
+    "overviews:check": "node scripts/check-overviews.mjs",
+    "overviews:todo": "node scripts/check-overviews.mjs --todo",
+    "overviews:render": "node scripts/render-overview.mjs"
   },
   "dependencies": {
     "marked": "^18.0.14",
