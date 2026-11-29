@@ -1,0 +1,522 @@
+{
+  "id": "fed-shared-gains",
+  "schema_version": "0.3.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "sha256": "b9ce3028162e9c7f97c2d9d8d24f27692dabbdfd8751d71af2f84b619c6e21db" }],
+  "baseline": "the U.S. economy at the time of the speech (November 2026), on its pre-SI trend",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "We read the full text of Chairman Kevin Warsh's opening remarks to the Federal Reserve's Productivity and Jobs Task Force Conference, 16 November 2026, including footnotes. The scenario is one paragraph of the speech (para. 26); there is only one version. Paragraphs are counted from 'Mary, thank you, and welcome.' as para. 1.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The Board staff's model-based work behind the scenarios is not published in the speech, so no model detail, numbers or assumptions could be read.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "Board staff have begun evaluating contingencies with stylized, model-based frameworks to generate scenarios.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 24", "quote": "The Board's staff has begun to evaluate various contingencies, applying stylized, model-based frameworks to generate scenarios.", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The speech gives three outcomes, ordered from best to worst: this one 'at one end', then an SI-driven expansion with labour disruption (fed-displacement), then SI disappointing (fed-disappoint).", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 27", "quote": "Other outcomes, however, could be less positive.", "kind": "sibling" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 28", "quote": "Or SI could disappoint.", "kind": "sibling" }] },
+          { "id": "source.set.p3", "text": "The authors say the set is not exhaustive: many other outcomes could be drawn, probably including the most accurate one.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 25", "quote": "many other outcomes—probably including one that will prove most accurate—could be drawn", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "fed-displacement (SI-driven expansion with labour disruption); fed-disappoint (SI disappoints, valuations fall, slowdown)", "basis": "cited", "rests_on": ["source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "Warsh presents the scenarios as illustrative, not forecasts, and as a starting point for discussion.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 25", "quote": "These are illustrative scenarios, not forecasts.", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "The purpose is contingency planning by a central bank, not prediction.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 19", "quote": "That means contingency planning, which becomes only more important when the world is changing this fast.", "kind": "framing" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 18", "quote": "And we're certainly not here to make predictions.", "kind": "framing" }] },
+          { "id": "source.framing.p3", "text": "Warsh says he is not impartial about American leadership, and closes with an aspirational 'ultimate scenario' of strong, durable growth and abundant opportunity.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 29", "quote": "I'm not exactly impartial about American leadership", "kind": "commentary" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 31", "quote": "That is the goal, the ultimate scenario, that all of us here hope to see.", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No likelihood is given for this or any scenario. Warsh says the Fed cannot know the future and suggests the most accurate outcome is probably not among the three.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 18", "quote": "We can't know the future and ought not to pretend otherwise.", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.set.p3"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario is about the United States: real GDP growth and full employment refer to 'the U.S.'.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "the U.S. stays close to full employment", "kind": "scenario" }] }
+        ],
+        "values": { "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] }, "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] } }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenarios cover the range of economic outcomes over the next several years, depending on how SI progresses.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 24", "quote": "the range of economic outcomes we could see over the next several years, depending on how SI progresses", "kind": "framing" }] },
+          { "id": "timeline.horizon.p2", "text": "This scenario is a short path: growth rises and then stays persistently above its long-run average. No dates are given.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "real GDP growth rises persistently above its long-run average", "kind": "scenario" }] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "over the next several years (from late 2026)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Starting point (late 2026): SI has arrived, and productivity growth has been reasonably strong in recent quarters but has not yet broken out structurally.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 12", "quote": "But it hasn't yet broken out definitively and structurally to the upside.", "kind": "framing" }] },
+          { "id": "timeline.events.p2", "text": "Warsh asks when the surge will start and when it will taper; the speech leaves the timing open.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 22", "quote": "When will the surge start, and when will it taper?", "kind": "framing" }] },
+          { "id": "timeline.events.p3", "text": "We read the path as a productivity surge that starts within a year or two and keeps growth above average for the rest of the window, with employment near full throughout. The speech gives no phases.", "basis": "inferred", "reasoning": "'Rises persistently' over 'the next several years' implies an early start and no reversal inside the window; the early-start timing is our assumption.", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Super intelligence raises productivity, and the gains are shared broadly between workers and the owners of capital.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "SI leads to an increase in productivity and economic gains that are shared broadly across labor and the owners of capital", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Real GDP growth rises and stays above its long-run average, and the U.S. stays close to full employment.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "real GDP growth rises persistently above its long-run average, and the U.S. stays close to full employment", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "It is the best of the three outcomes the Fed staff sketched; the speech gives it two sentences.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "At one end, SI leads to an increase in productivity", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "SI already gives people instant access to genius-level intelligence on almost any subject, and the marginal cost of answering questions is falling fast.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 9", "quote": "instant access to genius-level intelligence on almost any subject", "kind": "framing" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 9", "quote": "is falling fast, perhaps even trending toward zero", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "Unlike past general-purpose technologies, SI might automate the creation of ideas itself and speed up innovation.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 15", "quote": "What might set SI apart, as an economic influence, is that it could supercharge idea generation.", "kind": "framing" }] },
+          { "id": "premise.capabilities.p3", "text": "Warsh holds that machines that can exceed human knowledge still do not replace human judgment, morality or responsibility, nor the minds and hands of people.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 16", "quote": "There is no replacing the minds and the hands of men and women.", "kind": "framing" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 16", "quote": "They do not take the place of human judgment, morality, or responsibility.", "kind": "framing" }] },
+          { "id": "premise.capabilities.p4", "text": "Physical capability is not discussed. We read robotics as playing little part: the scenario's gains come through ideas and knowledge, and Warsh stresses human hands.", "basis": "inferred", "reasoning": "The mechanism the speech describes is idea generation and cheap expertise; we assume physical automation stays limited over several years.", "rests_on": ["premise.capabilities.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p3"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p4"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The Fed expects widespread adoption of SI to have a significant impact on the economy.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 21", "quote": "the widespread adoption of this technology will have significant impact on the economy", "kind": "framing" }] },
+          { "id": "premise.adoption.p2", "text": "In this scenario adoption is fast enough to lift productivity and growth within the window, and broad enough that workers share in the gains.", "basis": "inferred", "reasoning": "A persistent rise in growth over several years requires rapid economy-wide use; broad sharing implies use across firms rather than in a few.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The speech says the United States is leading in SI, and that SI empowers all, including bad actors.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 10", "quote": "It should be no surprise, then, that the United States is leading.", "kind": "framing" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 20", "quote": "SI empowers all, including bad actors", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "Who supplies SI is not stated. We assume a few mainly U.S. frontier providers, with access spread widely to users.", "basis": "inferred", "reasoning": "We add the fact that frontier models need heavy capital investment, which limits suppliers; 'empowers all' and pocket access imply wide use.", "rests_on": ["premise.provision.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The Fed's stance on SI is neither advocacy nor opposition; it expects implications for monetary policy later.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 21", "quote": "At the Fed, our role in all this is neither advocacy nor opposition.", "kind": "framing" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 21", "quote": "with important implications for monetary policy down the road", "kind": "framing" }] },
+          { "id": "premise.policy.p2", "text": "The scenario names no policy that produces the broad sharing; it is presented as an outcome of how SI progresses. The speech recommends no policy.", "basis": "inferred", "reasoning": "Scenarios are said to depend on how SI progresses, and none of the three mentions government action.", "rests_on": ["timeline.horizon.p1", "premise.summary.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Real GDP growth rises persistently above its long-run average.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "real GDP growth rises persistently above its long-run average", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "The mechanism the speech offers is idea generation: if it broadens, growth could stay substantially above the long-run average, reversing secular stagnation from harder-to-find ideas and slower population growth.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 15", "quote": "growth could be sustained at a level substantially higher than the long-run average", "kind": "framing" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 13", "quote": "returned to the theme of secular stagnation", "kind": "framing" }] },
+          { "id": "economy.growth.p3", "text": "Several years of growth well above average would leave real GDP clearly above its pre-SI trend by the end of the window, with productivity the main source since employment is roughly stable.", "basis": "inferred", "reasoning": "Output growth equals productivity growth plus employment growth; with employment near full, the extra growth is productivity. Size is our judgement.", "rests_on": ["economy.growth.p1", "premise.summary.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["premise.summary.p1", "economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "The U.S. stays close to full employment.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "the U.S. stays close to full employment", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "By contrast with the sibling scenario, where jobs are displaced rather than complemented, here SI mainly complements work.", "basis": "inferred", "reasoning": "The sibling's defining feature is displacement 'rather than complemented'; its absence here, with full employment, implies complementing.", "rests_on": ["economy.labour.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.labour.p3", "text": "The sibling scenario defines itself by jobs being displaced rather than complemented.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 27", "quote": "as some jobs are displaced, rather than complemented, by technology", "kind": "sibling" }] },
+          { "id": "economy.labour.p4", "text": "Tasks still shift: SI takes over much routine knowledge retrieval and analysis, while human judgment, decisions and responsibility remain human work. Hours are broadly unchanged.", "basis": "inferred", "reasoning": "We apply Warsh's view that humans must remain the deciders to the content of jobs; unchanged hours is our assumption, since the speech says nothing about hours.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p3", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "mode": { "value": "mostly-augmentation", "basis": "inferred", "rests_on": ["economy.labour.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Because gains are shared broadly across labour and capital, real wages rise with productivity, and labour's share of income holds roughly steady.", "basis": "inferred", "reasoning": "'Shared broadly across labor and the owners of capital' with full employment means pay keeps pace with output; we read 'broadly' as roughly proportional.", "rests_on": ["premise.summary.p1", "economy.labour.p1", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.wages.p2", "text": "The gap between high and low earners is not discussed. We assume it is roughly stable: cheap expertise may help less-skilled workers do skilled tasks, while skilled judgment stays valuable, and the two effects offset.", "basis": "inferred", "reasoning": "We add the assumption that SI's 'democratization of specialized knowledge' lifts lower earners as much as it lifts those who direct it.", "rests_on": ["economy.wages.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p3", "text": "Warsh asks whether the democratisation of specialised knowledge will significantly raise living standards.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 22", "quote": "Will the democratization of specialized knowledge significantly raise standards of living?", "kind": "framing" }] }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The scenario's defining feature is that gains are shared broadly across labour and the owners of capital.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "economic gains that are shared broadly across labor and the owners of capital", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Consumers also gain, because the marginal cost of expert answers falls toward zero. Sectors and regions are not discussed; we assume knowledge-intensive industries and SI providers gain most in output.", "basis": "inferred", "reasoning": "Falling cost of knowledge passes to users as cheaper advice; sector pattern is our assumption from where idea generation matters most.", "rests_on": ["premise.capabilities.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "workers and owners of capital alike; consumers through cheap expertise", "basis": "inferred", "rests_on": ["economy.gains.p1", "economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Warsh insists that humans, not machines, must be the deciders.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 16", "quote": "Humans are the designers and the builders, and humans must be the deciders.", "kind": "framing" }] },
+          { "id": "economy.power.p2", "text": "The speech says nothing about AI owners gaining political power. With gains broad and employment full, we see no channel for capture; existing institutions, including an independent Fed, keep their capacity to act.", "basis": "inferred", "reasoning": "Broad sharing limits the concentration of income that would fund capture; that institutions hold is our assumption.", "rests_on": ["economy.gains.p1", "economy.power.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The cost of expert knowledge and answers falls fast, perhaps toward zero.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 9", "quote": "The marginal cost of satisfying limitless curiosity—on questions large and small—is falling fast", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "Faster productivity growth lowers costs, so the household basket gets slightly cheaper relative to incomes; knowledge-based services fall most. Labour-intensive services such as care and trades get relatively dearer as wages rise. Housing, energy and compute are not discussed; we assume data-centre demand keeps energy tight.", "basis": "inferred", "reasoning": "Productivity gains lower unit costs where SI applies (derived); Baumol cost disease lifts relative prices where it doesn't; the energy point is an added assumption.", "rests_on": ["economy.prices.p1", "economy.growth.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "human judgment and in-person labour; energy and compute (assumed)", "basis": "inferred", "rests_on": ["economy.prices.p2", "premise.capabilities.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Public finances are not discussed. With growth above average, full employment and wages keeping pace, income and payroll tax receipts grow faster than usual, and unemployment spending stays low, so the fiscal position strengthens with no need for a response.", "basis": "inferred", "reasoning": "Tax bases track GDP and wages; automatic stabilisers stay quiet at full employment. We assume tax rules are unchanged.", "rests_on": ["economy.growth.p1", "economy.labour.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "In the sibling scenario where SI disappoints, expected returns turn down and equity valuations fall after heavy investment and stock market gains.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 28", "quote": "After significant capital investment and stock market gains, expected returns could turn down and equity valuations could fall", "kind": "sibling" }] },
+          { "id": "economy.finance.p2", "text": "Here the expected returns behind the investment boom are realised, so valuations are broadly validated and markets stay stable. Monetary policy has to adjust to a faster-growing economy.", "basis": "inferred", "reasoning": "This scenario is the opposite of the sibling's disappointment; higher growth raises the neutral rate, which is why Warsh flags monetary-policy implications.", "rests_on": ["economy.finance.p1", "economy.growth.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Warsh frames SI as a question of U.S. leadership and asks whether the surge will come sooner and faster in the U.S. than elsewhere, and whether adversaries will race to deploy SI to do harm.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 17", "quote": "can you be a superpower without super intelligence?", "kind": "framing" }, { "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 22", "quote": "Will it happen sooner and faster here than in other countries?", "kind": "framing" }] },
+          { "id": "economy.international.p2", "text": "Trade, capital flows and other countries are not described. We assume the U.S., as the leader, grows faster than most peers, drawing in capital, while ideas, being nonrival, spread abroad over time.", "basis": "inferred", "reasoning": "We add that the U.S. lead persists; nonrival ideas diffuse, per Warsh's endogenous-growth framing.", "rests_on": ["economy.international.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households gain mainly through jobs and rising real wages, with owners gaining through asset returns, and everyone through cheaper expert knowledge and advice. Public finances are strong, so taxes and benefits are not under strain.", "basis": "inferred", "reasoning": "Summarises the economy section's channels in order of their likely weight for a median household.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.gains.p1", "economy.prices.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs and real wages; asset returns; cheaper expertise", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work keeps paying. Jobs are available, pay rises with productivity, and access to genius-level help on any subject makes it easier for people to learn and to do more skilled work.", "basis": "inferred", "reasoning": "Full employment and broadly shared gains mean effort in work is rewarded; cheap expertise lowers the cost of building skills.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "SI mainly complements work, so demand for labour holds up and productivity gains pass into wages rather than only into profits.", "basis": "inferred", "reasoning": "Rests on the economy's augmentation mode and broad sharing of gains.", "rests_on": ["economy.labour.p2", "economy.gains.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Find jobs in a full-employment market; SI tutoring speeds learning, though some routine starter tasks are done by SI, so first roles shift toward judgment sooner.", "basis": "inferred", "reasoning": "Full employment plus task shift; the starter-task change is assumed.", "rests_on": ["economy.labour.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] SI multiplies their output; their judgment stays central, so pay rises with productivity.", "basis": "inferred", "reasoning": "Augmentation of knowledge work and broad sharing.", "rests_on": ["economy.labour.p2", "economy.labour.p4", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Their hands remain irreplaceable; a tight labour market and rising incomes elsewhere lift demand and pay for their services.", "basis": "inferred", "reasoning": "Warsh's 'hands of men and women' plus full employment and spillover demand.", "rests_on": ["premise.capabilities.p3", "economy.labour.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] A full-employment economy pulls people into work; cheap expertise lowers barriers to better-paid roles.", "basis": "inferred", "reasoning": "Tight labour markets raise employment at the bottom; democratised knowledge is assumed to help mobility.", "rests_on": ["economy.labour.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Keep their jobs; experience and judgment stay valued, though some must adapt to SI tools late in their careers.", "basis": "inferred", "reasoning": "Full employment and human judgment; the adaptation cost is assumed.", "rests_on": ["economy.labour.p1", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Earn rising returns on capital alongside workers; enterprise and risk-taking are rewarded by faster growth.", "basis": "inferred", "reasoning": "Owners of capital share broadly in the gains.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Little changes at first; as the productivity surge takes hold, pay growth picks up and stays strong across the window.", "basis": "inferred", "reasoning": "Wages follow productivity with a lag; timing follows our reading of the path.", "rests_on": ["timeline.events.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials become a little easier to afford: incomes rise and knowledge-based services such as advice get cheaper. Care, housing and energy do not get cheaper and may take a larger share of spending.", "basis": "inferred", "reasoning": "Rising real wages against a slightly falling basket; the speech says nothing on housing or energy, so their path is assumed.", "rests_on": ["economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Productivity lowers costs where SI applies, and shared gains raise purchasing power; cost disease and assumed energy demand hold up prices of in-person services and power.", "basis": "inferred", "reasoning": "Rests on the economy's price and wage passages.", "rests_on": ["economy.prices.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Rising starting pay helps, but housing costs, which the speech does not address, remain their main pressure.", "basis": "inferred", "reasoning": "Wages rise; housing is assumed unchanged.", "rests_on": ["economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Pay rises faster than prices; essentials take a smaller share of income.", "basis": "inferred", "reasoning": "Wages track productivity.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Their pay rises with demand for their services, keeping essentials in reach.", "basis": "inferred", "reasoning": "Cost disease raises their wages as well as their prices.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] More work and higher pay help, but they spend most on energy, housing and care, which get no cheaper.", "basis": "inferred", "reasoning": "Basket shares differ by income; their basket gains least from cheaper knowledge services.", "rests_on": ["economy.labour.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on fixed incomes see little gain; their main costs, care and health, are labour-intensive and get relatively dearer.", "basis": "inferred", "reasoning": "Cost disease bites hardest on care-heavy budgets; pensions do not rise with productivity.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Rising returns put essentials comfortably in reach.", "basis": "inferred", "reasoning": "Owners share in gains.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Cheaper expertise arrives early; wage gains build over the window, so affordability improves gradually.", "basis": "inferred", "reasoning": "Prices of knowledge are already falling at the start; wages follow the surge.", "rests_on": ["economy.prices.p1", "social_contract.effort.when.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2", "social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net is under little strain. Few people lose work for long, and rising revenue gives the state room to maintain or improve support. The speech says nothing about benefits or pensions.", "basis": "inferred", "reasoning": "Full employment keeps claims low; a stronger fiscal position supports programmes. No change in programme design is stated.", "rests_on": ["economy.labour.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Strong growth lifts the tax base while full employment keeps unemployment spending low.", "basis": "inferred", "reasoning": "Rests on public finances and labour passages.", "rests_on": ["economy.public_finances.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Rarely need support; a tight market offers quick re-entry after a lost job.", "basis": "inferred", "reasoning": "Full employment.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Job changes from SI task shifts are cushioned by fast re-employment.", "basis": "inferred", "reasoning": "Task shift with full employment.", "rests_on": ["economy.labour.p4", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Steady demand for their work keeps them off support.", "basis": "inferred", "reasoning": "Full employment and demand for in-person services.", "rests_on": ["economy.labour.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Benefit levels are not discussed; a stronger budget makes cuts unlikely, but nothing says support grows.", "basis": "inferred", "reasoning": "Fiscal room without stated policy change; we assume programmes continue as now.", "rests_on": ["economy.public_finances.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pension and health programmes are easier to fund as growth raises revenue.", "basis": "inferred", "reasoning": "Revenue rises with GDP; we assume no change in entitlements.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Rely little on the safety net; unaffected.", "basis": "inferred", "reasoning": "Owners have private buffers.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Fiscal room builds steadily as above-average growth accumulates through the window.", "basis": "inferred", "reasoning": "Revenue follows cumulative GDP gains.", "rests_on": ["economy.public_finances.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Time changes little. The speech does not discuss hours, leisure or community. With employment full and pay rising, most people keep working similar hours, though higher incomes give some the option to work less.", "basis": "inferred", "reasoning": "Unchanged hours is our assumption; rising real wages allow, but do not require, more leisure.", "rests_on": ["economy.labour.p4", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Augmentation keeps people in work at similar hours; productivity gains are taken mainly as income rather than time.", "basis": "inferred", "reasoning": "Rests on the labour and wage passages; the income-over-leisure split is assumed, following recent U.S. history.", "rests_on": ["economy.labour.p4", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Similar hours; SI help may cut time spent on routine learning.", "basis": "inferred", "reasoning": "Cheap expertise speeds learning.", "rests_on": ["premise.capabilities.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Faster work, but a fast-moving economy may keep them always on.", "basis": "inferred", "reasoning": "Productivity rises; intensity assumed.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Strong demand means steady, perhaps longer, hours.", "basis": "inferred", "reasoning": "Demand for in-person services rises.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] More work available; time pressure from jobs rises slightly as incomes rise.", "basis": "inferred", "reasoning": "Full employment draws in more hours at the bottom.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Can retire on schedule; some may work longer as demand for experience holds.", "basis": "inferred", "reasoning": "Full employment and funded pensions.", "rests_on": ["economy.labour.p1", "social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Rising wealth buys more free time.", "basis": "inferred", "reasoning": "Returns rise.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "No clear change over the window.", "basis": "inferred", "reasoning": "Nothing in the scenario moves hours over time.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Democratic voice is broadly unchanged. The speech insists humans must be the deciders, and with gains shared there is no new pressure on institutions. It flags SI in the hands of bad actors and adversaries as a risk to critical infrastructure.", "basis": "inferred", "reasoning": "Broad sharing avoids the concentration that would erode voice; security risks are cited but not tied to democracy.", "rests_on": ["economy.power.p1", "economy.power.p2", "other.other.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "No group's income or power pulls away, so existing institutions keep their capacity to act.", "basis": "inferred", "reasoning": "Rests on broad gains and no capture.", "rests_on": ["economy.gains.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Unchanged voice; cheap expertise may help them understand public issues.", "basis": "inferred", "reasoning": "Democratised knowledge assumed to inform citizens.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Unchanged.", "basis": "inferred", "reasoning": "No mechanism shifts their influence.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No mechanism shifts their influence.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Unchanged; full employment may modestly strengthen workers' bargaining voice.", "basis": "inferred", "reasoning": "Tight labour markets raise worker leverage.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No mechanism shifts their influence.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain wealth but no more than workers, so no new outsized influence.", "basis": "inferred", "reasoning": "Broad sharing.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "No change over the window.", "basis": "inferred", "reasoning": "No mechanism acts over time.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "This is the promise the scenario most directly keeps: gains from SI are shared broadly across workers and owners.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "economic gains that are shared broadly across labor and the owners of capital", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Access widens too: expert answers on almost any subject become nearly free, so advice, learning and information reach everyone with a device.", "basis": "inferred", "reasoning": "The falling marginal cost of knowledge passes to all users; device access is assumed near-universal.", "rests_on": ["premise.capabilities.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Broad sharing of income gains plus near-zero marginal cost of nonrival ideas spread progress widely.", "basis": "inferred", "reasoning": "Rests on gains and prices passages; nonrivalry is Warsh's framing.", "rests_on": ["economy.gains.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain from free expertise and rising pay.", "basis": "inferred", "reasoning": "Access and wages.", "rests_on": ["social_contract.progress.what.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain most among workers: productivity and pay rise together.", "basis": "inferred", "reasoning": "Augmentation of knowledge work.", "rests_on": ["economy.labour.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Share through rising pay and cheaper advice, though SI touches their own work less.", "basis": "inferred", "reasoning": "Spillover demand and access.", "rests_on": ["economy.prices.p2", "social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain from jobs and free expertise; own little capital, so miss asset gains.", "basis": "inferred", "reasoning": "Labour share holds but asset returns go to owners.", "rests_on": ["economy.labour.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain from expert health and advice access; those with retirement savings share in asset returns.", "basis": "inferred", "reasoning": "Access plus asset ownership through pensions, assumed.", "rests_on": ["social_contract.progress.what.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Share in the gains through rising returns.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "shared broadly across labor and the owners of capital", "kind": "scenario" }] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Access gains come first; income gains build as the surge persists.", "basis": "inferred", "reasoning": "Prices of knowledge already fall at the start; wages follow.", "rests_on": ["social_contract.essentials.when.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The outcome depends on how SI progresses, and on magnitude, scope and timing: whether it lifts total factor productivity and whether democratised knowledge raises living standards.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 22", "quote": "Will this new technology deliver a rise in total factor productivity?", "kind": "framing" }] },
+        { "id": "conditions.conditions.p2", "text": "It tips into fed-displacement if SI displaces jobs rather than complementing them and labour market frictions slow re-employment.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 27", "quote": "widespread automation, combined with labor market frictions, could push the jobless rate above levels consistent with full employment", "kind": "sibling" }] },
+        { "id": "conditions.conditions.p3", "text": "It tips into fed-disappoint if expected returns on the heavy SI investment turn down and equity valuations fall.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 28", "quote": "expected returns could turn down and equity valuations could fall", "kind": "sibling" }] },
+        { "id": "conditions.conditions.p4", "text": "Broad sharing also needs workers to keep bargaining power, which full employment provides; the speech names no policy to secure it, so it rests on SI staying complementary.", "basis": "inferred", "reasoning": "Without policy, labour's share holds only if labour stays scarce relative to SI.", "rests_on": ["economy.labour.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "SI empowers bad actors too; the Fed is thinking especially about critical infrastructure and its vulnerabilities.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 20", "quote": "SI empowers all, including bad actors, so we are thinking especially of critical infrastructures and their potential vulnerabilities.", "kind": "framing" }] },
+        { "id": "other.other.p2", "text": "Geopolitics frames the speech: adversaries may race to deploy SI to harm the U.S. economy.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 22", "quote": "Will adversaries race to deploy SI, intending to do harm to our economy?", "kind": "framing" }] },
+        { "id": "other.other.p3", "text": "The hoped-for 'ultimate scenario' includes technologies that extend lives and a healthy environment.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 30", "quote": "capable of delivering technological advancements that will extend lives and promote human flourishing", "kind": "commentary" }] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The scenario itself gives no numbers. The framing cites research effort rising more than 20 times since the 1930s while research productivity fell by more.", "basis": "cited", "evidence": [{ "source": "fed-warsh-si-scenarios-2026", "file": "fulltext.txt", "locator": "para. 12", "quote": "research efforts have increased more than 20 times since the 1930s", "kind": "framing" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Increase in U.S. research effort since the 1930s (framing)", "value": "more than 20", "unit": "times", "year": "1930s to present", "locator": "para. 12", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In the best of three outcomes sketched by Federal Reserve Board staff, super intelligence raises productivity and the gains are shared broadly between workers and owners of capital.", "refs": ["premise.summary.p1", "premise.summary.p3"] },
+      { "text": "Real GDP growth rises persistently above its long-run average over the next several years, and the U.S. stays close to full employment.", "refs": ["premise.summary.p2", "timeline.horizon.p1"] },
+      { "text": "Chairman Warsh presents it as an illustrative contingency, not a forecast, and gives it two sentences.", "refs": ["source.framing.p1", "source.framing.p2"] },
+      { "text": "We read it as a world where SI complements work, real wages rise with productivity, public finances strengthen and the social contract mostly holds or improves.", "refs": ["economy.labour.p2", "economy.wages.p1", "economy.public_finances.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Real GDP growth rises persistently above its long-run average.", "refs": ["economy.growth.p1"] },
+        { "text": "Warsh's mechanism is idea generation: SI may supercharge the creation of ideas and so break the secular stagnation caused by harder-to-find ideas and slower population growth.", "refs": ["economy.growth.p2", "premise.capabilities.p2"] },
+        { "text": "With employment roughly stable, the extra growth is productivity, and by the end of the window output sits clearly above its pre-SI trend.", "refs": ["economy.growth.p3", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "The U.S. stays close to full employment.", "refs": ["economy.labour.p1"] },
+        { "text": "Set against its sibling, where jobs are displaced rather than complemented, this scenario implies SI mostly complements work.", "refs": ["economy.labour.p2", "economy.labour.p3"] },
+        { "text": "We assume tasks shift toward judgment and responsibility, which Warsh says remain human, while hours stay broadly unchanged.", "refs": ["economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "Because gains are shared broadly and labour stays fully employed, we infer real wages rise with productivity and labour's share holds.", "refs": ["economy.wages.p1"] },
+        { "text": "The speech says nothing on pay gaps; we assume cheap expertise helps lower earners about as much as skilled judgment rewards higher earners, leaving inequality roughly stable.", "refs": ["economy.wages.p2", "economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Gains are shared broadly across labour and owners of capital.", "refs": ["economy.gains.p1"] },
+        { "text": "Consumers also gain as the cost of expert answers falls toward zero; we assume knowledge-intensive sectors and SI providers gain most in output.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "Warsh insists humans must remain the deciders.", "refs": ["economy.power.p1"] },
+        { "text": "The speech is silent on political power; with gains broad, we see no channel for owners of SI to capture the state.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "The marginal cost of expert knowledge is falling fast.", "refs": ["economy.prices.p1"] },
+        { "text": "We infer the household basket gets slightly cheaper relative to incomes, while care and other in-person services get relatively dearer and energy, by assumption, stays tight.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Public finances are not discussed; with faster growth and full employment, we infer revenue rises, unemployment spending stays low and the fiscal position strengthens without any response needed.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "Warsh frames SI as a test of U.S. superpower status and asks whether the surge comes sooner here than abroad and whether adversaries will deploy SI to do harm.", "refs": ["economy.international.p1"] },
+        { "text": "We assume the U.S. lead persists and draws capital, while nonrival ideas spread abroad over time.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households gain mainly through jobs and rising real wages, owners through asset returns, and everyone through cheaper expertise, with public finances under no strain.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work keeps paying: jobs are there, pay rises with productivity, and genius-level help makes skills easier to build.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.why.p1"] },
+        { "text": "Professionals see their output multiplied, and in-person workers benefit from a tight market and spillover demand.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p3"] },
+        { "text": "Entrants fare least well only in relative terms, as some starter tasks move to SI, by our assumption.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.worst_off"] }
+      ],
+      "essentials": [
+        { "text": "Essentials become slightly easier to afford as incomes rise and advice gets cheaper.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Care, housing and energy do not get cheaper, so low-income households and retirees on fixed incomes, whose budgets lean on them, gain least.", "refs": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "The safety net faces little strain: few people are out of work for long, and rising revenue gives room to sustain support.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] },
+        { "text": "Nothing in the speech says benefits grow, so low-income households who rely on them see little change.", "refs": ["social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "Time changes little; the speech is silent and we assume gains are taken as income, not leisure.", "refs": ["social_contract.time.what.p1", "social_contract.time.why.p1"] },
+        { "text": "In-person workers may work longer under strong demand, while owners can buy more free time.", "refs": ["social_contract.time.who.p3", "social_contract.time.who.p6"] }
+      ],
+      "say": [
+        { "text": "Democratic voice is broadly unchanged: gains are not concentrated, and Warsh insists humans remain the deciders.", "refs": ["social_contract.say.what.p1", "social_contract.say.why.p1"] },
+        { "text": "The main threat he names is SI in the hands of bad actors and adversaries targeting critical infrastructure.", "refs": ["other.other.p1", "other.other.p2"] }
+      ],
+      "progress": [
+        { "text": "This is the promise the scenario most directly keeps: gains are shared broadly across workers and owners.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Near-free expert answers widen access to advice and learning for anyone with a device.", "refs": ["social_contract.progress.what.p2"] },
+        { "text": "Low-income households gain through jobs and access but own little capital, so they miss the asset returns.", "refs": ["social_contract.progress.who.p4"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise holds or improves, with the clearest gains in effort and a fair share of progress; gaps between groups stay roughly where they were rather than narrowing.", "refs": ["social_contract.effort.typical", "social_contract.progress.typical", "social_contract.progress.gap"] }
+    ],
+    "inference_notes": [
+      { "text": "Cited: productivity gains, growth persistently above average, full employment and broad sharing between labour and capital.", "refs": ["premise.summary.p1", "premise.summary.p2"] },
+      { "text": "Almost everything about households is ours, built from those two sentences and Warsh's general remarks on SI; wages, prices, public finances, time and voice are inferred.", "refs": ["economy.wages.p1", "economy.prices.p2", "economy.public_finances.p1"] },
+      { "text": "Assumptions we added include limited physical automation, few SI providers, unchanged hours, and tight energy markets.", "refs": ["premise.capabilities.p4", "premise.provision.p2", "economy.labour.p4", "economy.prices.p2"] },
+      { "text": "The staff model behind the scenario is not published, and the speech gives no dates or magnitudes.", "refs": ["source.reading.p2", "timeline.horizon.p2"] }
+    ]
+  }
+}
