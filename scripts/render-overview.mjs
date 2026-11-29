@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Renders overview.json → overview.md (the workings) and brief.md beside it. Never edit either by hand.
 //
-//   node scripts/render-overview.mjs <overview.json ...>
+//   node scripts/render-overview.mjs [overview.json ...]   (default: every scenarios/*/overview.json)
 //
 // Plain text is cited; italic text is inferred (in the brief: any sentence resting on an inference).
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 
 const root = resolve(new URL("..", import.meta.url).pathname);
@@ -20,7 +20,14 @@ const catalogue = Object.fromEntries(
 );
 const cell = (s) => String(s ?? "").replace(/\|/g, "\\|").replace(/\n/g, " ");
 
-for (const arg of process.argv.slice(2)) {
+const argv = process.argv.slice(2);
+const inputs = argv.length
+  ? argv
+  : readdirSync(join(root, "scenarios"))
+      .map((d) => join(root, "scenarios", d, "overview.json"))
+      .filter((f) => existsSync(f));
+if (!inputs.length) console.log("No overviews to render.");
+for (const arg of inputs) {
   const file = resolve(arg);
   const o = JSON.parse(readFileSync(file, "utf8"));
   const groupNames = Object.fromEntries(

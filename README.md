@@ -44,18 +44,21 @@ To add your own goal, copy `goals/social-contract/`, edit it, and see [`goals/RE
 
 ## Pipeline
 
-1. **Scrape** (once per source) — `/find-scenarios` captures each publication's manifest, original file and full text into the private `ai-scenarios-map-data` repo, and adds catalogue rows here.
-2. **Standardise** (whenever the definition changes) — a standard scenario for each scenario, `scenarios/<id>/overview.json`, written from the full text against a standard schema (`schema/scenario.json`): how the economy works and how households fare across the six promises of the social contract, every answer cited or inferred. *In design; existing `extract.md` files are used until it lands.*
-3. **Assess / meta-analyse** — `/assess-scenarios` rates scenarios, scores goals and writes summaries and analyses.
+Scenarios reach the site in three steps. The full plan, the standard scenario's design and the next steps are in [`docs/pipeline.md`](docs/pipeline.md).
+
+1. **Scrape** (once per source) — `/find-scenarios` captures each publication's manifest, original file and full text into the private [`ai-scenarios-map-data`](https://github.com/brandonjackson/ai-scenarios-map-data) repo, cloned beside this one, and adds catalogue rows here.
+2. **Standardise** (whenever the schema or inference method changes) — `/standardise-scenarios` writes a standard scenario for each scenario, `scenarios/<id>/overview.json`, from the full text against [`schema/scenario.json`](schema/scenario.json): how the economy works and how households fare across the six promises of the social contract, every answer cited (with a verbatim quote) or inferred (with its reasoning), plus a brief written from those workings. `npm run overviews:check` verifies every quote against the full texts; `npm run overviews:todo` lists what is missing or stale. *Not yet run across the map; see [`dry-runs/`](dry-runs/README.md).*
+3. **Assess / meta-analyse** — `/assess-scenarios` rates scenarios, scores goals and writes summaries and analyses. It still reads the older `extract.md` files until it moves onto the overviews.
 
 ## Scenario folders
 
-Every scenario has a folder in `scenarios/<id>/` for context about it: a generated `README.md` (metadata, map position, draft scores), an `extract.md` recording everything the source says in a fixed, framework-neutral structure, a `summary.md` reading the scenario through the five promises of the social contract, an `analysis.md` of its big assumptions (policy on or off, what must be true), and any notes you add. The publications themselves — manifests and full texts — are kept in the private [`ai-scenarios-map-data`](https://github.com/brandonjackson/ai-scenarios-map-data) repo, cloned beside this one. See [`scenarios/README.md`](scenarios/README.md) for the index.
+Every scenario has a folder in `scenarios/<id>/` for context about it: a generated `README.md` (metadata, map position, draft scores), the standard scenario once written (`overview.json`, rendered to `overview.md` and `brief.md`), an older `extract.md` recording everything the source says in a fixed, framework-neutral structure, a `summary.md` reading the scenario through the five promises of the social contract, an `analysis.md` of its big assumptions (policy on or off, what must be true), and any notes you add. The publications themselves — manifests and full texts — are kept in the private [`ai-scenarios-map-data`](https://github.com/brandonjackson/ai-scenarios-map-data) repo, cloned beside this one. See [`scenarios/README.md`](scenarios/README.md) for the index.
 
-Two Claude Code skills maintain them:
+Three Claude Code skills maintain them:
 
 - **`/find-scenarios`** (`.claude/skills/find-scenarios/`) — step 1: finds new scenarios (or re-captures missing texts), saves each source into the data repo, logs every candidate and adds the catalogue rows.
-- **`/assess-scenarios`** (`.claude/skills/assess-scenarios/`) — rates scenarios from their extracts: `data/assessments.csv`, policy links, goal scores, `summary.md` and `analysis.md`. Re-run it whenever a framework, axis or goal changes; the extracts stay put.
+- **`/standardise-scenarios`** (`.claude/skills/standardise-scenarios/`) — step 2: writes each scenario's standard scenario from its full text, one subagent per source.
+- **`/assess-scenarios`** (`.claude/skills/assess-scenarios/`) — step 3: rates scenarios from their extracts: `data/assessments.csv`, policy links, goal scores, `summary.md` and `analysis.md`. Re-run it whenever a framework, axis or goal changes; the extracts stay put.
 
 `node scripts/assessment-status.mjs --todo` lists scenarios with missing or stale assessments (stale = the extract was committed after the assessment).
 
@@ -94,12 +97,17 @@ data/
   axes.json              ← axis pair definitions
   ai_scenario_literature.xlsx  ← spreadsheet for editing
 goals/                   ← goal functions (see goals/README.md)
+schema/scenario.json     ← the standard scenario: questions, values, rules, brief format
 scenarios/               ← one folder of context per scenario (see scenarios/README.md)
+docs/pipeline.md         ← the scrape → standardise → assess pipeline and its plan
+dry-runs/                ← trial runs of the standard scenario
 scripts/
   csv2json.mjs           ← scenarios.csv + assessments.csv → scenarios.json
   assessment-status.mjs  ← which assessments are missing or stale
   check-goals.mjs        ← validates goals/
   scenario-folders.mjs   ← creates scenarios/<id>/ and regenerates each README.md
+  check-overviews.mjs    ← validates overviews against the schema and the full texts; --todo
+  render-overview.mjs    ← overview.json → overview.md and brief.md
 src/
   App.jsx                ← layout shell + route table
   router.js              ← tiny hash router
