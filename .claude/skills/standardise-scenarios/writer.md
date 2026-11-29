@@ -17,7 +17,7 @@ You write the standard scenario overviews for every listed scenario from **one**
 
 ```json
 {
-  "id": "…", "schema_version": "0.3.0", "written": "YYYY-MM-DD", "methods": ["reasoning-v1"],
+  "id": "…", "schema_version": "<version in schema.json>", "written": "YYYY-MM-DD", "methods": ["reasoning-v1"],
   "sources": [{ "slug": "…", "file": "fulltext.txt", "sha256": "<copy from source.json>" }],
   "baseline": "…", "measure": "real terms (purchasing power)",
   "subgroups": [],
@@ -48,8 +48,9 @@ Values: `{ …fields, "basis", "rests_on": [ids] }`; a value's `basis` is `cited
 
 ## What good looks like
 
-- **Length:** workings of 3,000–4,500 words of passage text; brief about 1,200 words. Short, concrete sentences. One fact, one quote.
-- **Quotes** are copied character for character from the text, short (under 25 words) but long enough to be unique. No ellipses.
+- **Length:** no minimum; don't pad a thin source. At most about 4,500 words of workings and 1,200 words of brief. Short, concrete sentences. One fact, one quote.
+- **Quotes** are copied character for character from the text, short (under 25 words) but long enough to be unique. No ellipses, and avoid words hyphenated across a line break. Locators: page numbers, or paragraph numbers for unpaginated web text.
+- **Worst and best off** are about change from the baseline, not standing: the group hit hardest, and the group that gains most, excluding owners.
 - **The social contract is the richest section.** `who` has one passage per group, under 40 words, starting `[group-id]`.
 - **Inference:** name the mechanism. Mark `assumed` whenever you add something the source doesn't say, and name what you added. Follow this scenario's own mechanisms even where they point somewhere unusual: don't default to gaps widening or the young and low-income always faring worst.
 - **Brief:** condenses the workings, never adds. Every sentence has `refs` to the passages or values it rests on. Keep cited and inferred material in separate sentences where you can.

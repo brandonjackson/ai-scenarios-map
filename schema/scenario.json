@@ -1,6 +1,6 @@
 {
   "id": "standard-scenario",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "Draft for review",
   "purpose": "A standard scenario retells one published AI scenario so that it can be compared with every other one. It answers the same questions for each: how the economy works in that world, and what happens to households across the six promises of the social contract. Published scenarios say much more about AI than about the economy, and much more about the economy than about households, so many answers will be inferred. That is expected: the aim is a complete, comparable account, with every answer marked as cited from the source or inferred by us. Each overview has two parts: the workings (every question answered, with evidence and reasoning) and a brief of about 1,200 words written from the workings.",
 
@@ -9,7 +9,7 @@
     "output": "scenarios/<id>/overview.json. overview.md and brief.md are generated from it by scripts/render-overview.mjs; never edit them by hand.",
     "questions_drive_it": "Answer the questions below, in order. Use the source as evidence. Leave out material that bears on no question.",
     "coherence": "The overview is one account of one world. Inferred answers must agree with cited ones and with each other. Where the source contradicts itself, say so and cite both sides.",
-    "length": "Workings of about 3,000–4,500 words of passage text. One fact, one quote. Don't restate the premise in later sections; refer to it with rests_on.",
+    "length": "No minimum length: don't pad thin sources. As a ceiling, about 4,500 words of passage text in the workings. One fact, one quote. Don't restate the premise in later sections; refer to it with rests_on.",
     "versions": "Where the source gives several versions of the scenario (a summary, a full chapter, a revised version), follow the most complete final one and say which in source.reading. Cite other versions only where they differ.",
     "frameworks": "One overview per scenario. Sibling scenarios from the same source may share identical source, timeline and premise answers where they genuinely are identical; each overview must still stand alone.",
 
@@ -26,7 +26,7 @@
       "commentary": "the authors' analysis or recommendations, outside the scenario itself",
       "survey": "survey or workshop responses reported by the source (say if a minority view)"
     },
-    "quotes": "Copy quotes character for character from the file; line breaks may be joined with a single space. No ellipses: split into two quotes. Avoid quotes that span a page break or contain maths. A quote should be long enough to occur only once in the file; if it can't be, list every page in the locator.",
+    "quotes": "Copy quotes character for character from the file; line breaks may be joined with a single space. No ellipses: split into two quotes. Avoid quotes that span a page break, contain maths, or contain a word hyphenated across a line break. A quote should be long enough to occur only once in the file; if it can't be, list every page in the locator.",
     "inference": {
       "strength": {
         "derived": "follows from the scenario's own cited claims with little added: arithmetic, definitions, or a mechanism the source states",
@@ -45,6 +45,9 @@
       "reasoning-v1": "Inference from this scenario's cited content and general economic reasoning.",
       "analogue-v1": "Reserved: inference that draws systematically on comparable scenarios' cited content. Not yet defined."
     },
+
+    "locator": "Page numbers as printed (p. 12) for paginated sources; for web pages and other unpaginated text, numbered paragraphs (para. 7, counting from the first paragraph of the body) or section headings. Say which in source.reading.",
+    "stability": "Values marked assumed or low-confidence can move when an overview is re-run (one dry run judged the same public finances 'strained' and then 'crisis'). Meta-analyses should report results with and without them.",
 
     "ids": "Passage ids: `<section>.<question>.p<n>`; in the social contract `social_contract.<promise>.<question>.p<n>`. Value ids: `<section>.<question>.<value>`; in the social contract `social_contract.<promise>.<value>`. rests_on and brief refs use these ids.",
 
@@ -80,10 +83,10 @@
     },
     "promise_values": {
       "typical": "change for the median household in the scenario's geography",
-      "worst_off": "the group (excluding owners) with the lowest standing on this promise at the end of the window: not the biggest change",
+      "worst_off": "the group (excluding owners) hit hardest on this promise relative to where it started at the baseline: the biggest loss, or the smallest gain if all gain. Not the group with the lowest standing, which would almost always be low-income households.",
       "worst_off_change": "that group's change",
-      "best_off": "the group, excluding owners, with the highest standing at the end of the window",
-      "gap": "between best- and worst-off groups: narrows | unchanged | widens | reorders (groups swap places)",
+      "best_off": "the group (excluding owners) that gains most, or loses least, relative to where it started",
+      "gap": "the distance in standing between the highest- and lowest-standing groups at the end of the window, against the baseline: narrows | unchanged | widens | reorders (groups swap places)",
       "by_group": "group_changes"
     },
 
@@ -243,7 +246,7 @@
   ],
 
   "brief": {
-    "purpose": "About 1,200 words for people to read, written from the workings after they are complete. It condenses; it never adds. Every sentence lists the passages and values it rests on, so the renderer can mark it cited or inferred and the checker can trace it.",
+    "purpose": "Up to about 1,200 words for people to read, written from the workings after they are complete. It condenses; it never adds. Every sentence lists the passages and values it rests on, so the renderer can mark it cited or inferred and the checker can trace it.",
     "format": {
       "summary": "[sentence, …] — the scenario in four or five sentences",
       "economy": "{ \"<question id>\": [sentence, …] } for growth, labour, wages, gains, power, prices, public_finances, international: two to four sentences each, keeping the mechanisms. The renderer adds a table of headline values.",

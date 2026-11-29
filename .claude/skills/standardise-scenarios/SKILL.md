@@ -1,6 +1,6 @@
 ---
 name: standardise-scenarios
-description: Step 2 of the pipeline — write a standard scenario (scenarios/<id>/overview.json, with its workings and a ~1,200-word brief) for each scenario from its source's full text, against schema/scenario.json. Use when asked to standardise, write overviews or briefs, re-run overviews after a schema or method change, or after find-scenarios captures new sources.
+description: Step 2 of the pipeline — write a standard scenario (scenarios/<id>/overview.json, with its workings and a brief of up to ~1,200 words) for each scenario from its source's full text, against schema/scenario.json. Use when asked to standardise, write overviews or briefs, re-run overviews after a schema or method change, or after find-scenarios captures new sources.
 ---
 
 # Standardise scenarios (step 2)
