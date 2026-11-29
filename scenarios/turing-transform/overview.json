@@ -1,0 +1,608 @@
+{
+  "id": "turing-transform",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "sha256": "65abfc6f2961a38ecfe558cbac30e6322314d72cc3a86531e1baffaaca92e42d" }],
+  "baseline": "the paper's pre-AI economy, in which scarce workers with a specialised skill earn a skill premium",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "specialists", "name": "Holders of a scarce skill that AI automates (London cabbies' navigation, doctors' diagnosis, translators, professional writers)", "splits": "professionals" },
+    { "id": "generic-workers", "name": "Workers with widely held skills who gain access to jobs once gated by a scarce skill (ride-hail drivers, nurses and other medical staff, novice call-centre agents, weak writers)", "splits": "in-person" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full Harvard Data Science Review article (2024), archived web text: abstract, sections 1 to 5 and disclosure; references skipped. The NBER working paper (2023) was not read; the HDSR text is followed as the final version.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The model's equations came through the web capture as garbled, duplicated maths; they were read from the surrounding prose and Table 1. The text is unpaginated, so locators are section headings as numbered in the text file (the prose numbers sections one lower).", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The source has one scenario, the Turing Transformation, set against Brynjolfsson's Turing Trap, in which AI automation concentrates wealth and power.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§1 Introduction", "quote": "society can avoid what Brynjolfsson (2022) calls the “Turing Trap,” where AI-enabled automation leads to a concentration of wealth and power.", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The paper's model sets out when automation produces one outcome rather than the other.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§1 Introduction", "quote": "In Section 1, we provide a formal model to characterize the conditions under which automation creates a Turing Transformation rather than a Turing Trap.", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "None in the source; defined against Brynjolfsson's (2022) Turing Trap", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the Turing Transformation as a possibility derived from a formal task-based model, built on Acemoglu (2021b) and illustrated with five examples.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "Abstract", "quote": "We label this possibility the “Turing Transformation.” As such, we argue that AI researchers", "kind": "commentary" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "Through an approach of formal economic modeling, combined with examples, we have demonstrated that our argument is plausible.", "kind": "commentary" }] },
+          { "id": "source.framing.p2", "text": "It is written as a challenge to the view that AI research should be steered from automation towards augmentation.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§1 Introduction", "quote": "In this article, we question this hypothesis.", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "model-result", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call the argument plausible but say it is open whether it will dominate as AI diffuses.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "It remains an open question whether this model and these examples will prove dominant as AI technologies diffuse.", "kind": "commentary" }] },
+          { "id": "source.authors_likelihood.p2", "text": "They say testing it needs more granular data than exists.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "Empirically verifying whether our argument is correct would require much more granular data than is currently available.", "kind": "commentary" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The model is a generic sector. The examples are mostly American, with London cabbies and bilingual Canadian workplaces.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "Fifteen years ago, no one could compete with the ability of London taxi drivers to navigate the city.", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Language Translation", "quote": "Speaking French and English is an advantage in many Canadian workplaces", "kind": "scenario" }] }
+        ],
+        "values": {
+          "scope": { "value": "unspecified", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "A generic economy; examples mainly from the United States, plus London and Canada", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The model compares two equilibria, before and after firms adopt an AI that automates the skilled task. There is no path and no date.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "Suppose now that there exists an AI that could automate task 1 at a unit cost of", "kind": "scenario" }] }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "after AI adoption, against the pre-AI economy (undated)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "AI beat human image classifiers on some tasks in 2015.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§1 Introduction", "quote": "the benchmark for AI researchers was superiority over human classifiers, a goal achieved for some tasks in 2015", "kind": "framing" }] },
+          { "id": "timeline.events.p2", "text": "ChatGPT was released on 30 November 2022.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "On November 30, 2022, OpenAI released ChatGPT.", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "Ride-hailing has already multiplied the number of paid drivers more than tenfold since 2018.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "In the United States, there were approximately 200,000 professional taxi and limo drivers in 2018", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "Today, more than 10 times that number drive for Uber alone.", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "Real-time machine translation is expected to be commercially deployable very soon.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Language Translation", "quote": "there are reasons to expect machine translation to be good enough to deploy commercially in the very near future", "kind": "scenario" }] },
+          { "id": "timeline.events.p5", "text": "The after-AI state arrives task by task, as each skilled task becomes cheap enough to automate; the examples suggest this unfolds over years rather than at once.", "basis": "inferred", "reasoning": "The model has adoption whenever AI's cost is low enough; the examples show different tasks reaching that point at different dates.", "rests_on": ["timeline.events.p1", "timeline.events.p3", "timeline.events.p4", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI automates tasks that need a rare, well-paid skill, such as navigation, diagnosis, translation or writing.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "are about replicating an aspect of the intelligence of a small number of higher-wage human workers", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Firms no longer depend on scarce skilled workers, so the many generic workers can take jobs once reserved for them.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "workers with generic skills are helped when AI is adopted to be able to participate in jobs previously only available to those with specialized skills", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "More workers compete, but productivity rises enough that total labour income rises.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "In the model, more workers compete with one another, but the productivity effect is such that total labor income rises.", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "Specialists whose skill is automated lose, as London taxi drivers did.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "As a result, taxi driver wages have fallen (Berger et al., 2018).", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "The AI in question is mainly prediction: filling in missing information.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples of the Turing Transformation Through AI Automation", "quote": "By prediction, we mean the process of filling in missing information.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "GPT-4 performs at human level on many professional and academic benchmarks.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§1 Introduction", "quote": "OpenAI demonstrated that their GPT-4 model exhibits human-level performance on a wide range of professional and academic benchmarks", "kind": "framing" }] },
+          { "id": "premise.capabilities.p3", "text": "AI can already replace many translators for plain written text, and writes emails, articles and summaries.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Language Translation", "quote": "AI is already good enough to replace many human translators", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "It can write eloquent emails, longer articles, and summarize research and news events.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p4", "text": "In the model, AI does the skilled task at a unit cost below the value of output, so firms are freed from the supply of skilled workers. It does not do the generic task.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "Firms using AI are not constrained by the supply of skilled workers of measure 1.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p5", "text": "Physical and interpersonal work stays human: driving, care and talking to customers are the generic tasks the AI leaves to people.", "basis": "inferred", "reasoning": "In every example the automated task is cognitive (navigation, diagnosis, response selection, translation, writing) and the generic task left to workers is physical or interpersonal.", "rests_on": ["premise.capabilities.p4", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p2", "premise.capabilities.p3", "premise.capabilities.p4"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p5"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Firms adopt AI when it raises their surplus; the cheaper the AI, the more likely adoption.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "the more likely it is that AI is adopted. However, when different workers work in production prior to AI", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Writing tools spread quickly: ChatGPT soon had millions of users.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "This tool quickly gained millions of users because of its ability to produce well-written prose", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "Overall adoption is gradual, one skilled task at a time.", "basis": "inferred", "reasoning": "Adds a pace the source does not state: the examples run from digital maps over fifteen years to writing tools since 2022, suggesting task-by-task diffusion.", "rests_on": ["premise.adoption.p1", "premise.adoption.p2", "timeline.events.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The model treats AI as an input firms buy at a unit cost, in competitive product markets.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "If firms operated in competitive product markets, it would be preferable to hire only skilled workers", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "The authors leave open whether AI owners gain enough market power to capture the value.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "whether the owners of AI technology will have sufficient market power to capture the value", "kind": "commentary" }] },
+          { "id": "premise.provision.p3", "text": "In the taxi case, platforms such as Uber and Lyft deliver the AI bundled with dispatch.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "By combining navigation tools with digital taxi dispatch, Uber and Lyft have enabled almost anyone with a car", "kind": "scenario" }] }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p1", "premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "No policy drives the outcome: it follows from firms' profit-driven adoption. The source is silent on government action within the scenario.", "basis": "inferred", "reasoning": "The model contains only firms, workers and an AI price; the transformation follows from adoption alone.", "rests_on": ["premise.adoption.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "premise.policy.p2", "text": "The authors recommend that researchers and policymakers judge AI by its outcomes, not by whether it automates.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "Abstract", "quote": "we argue that AI researchers and policymakers should focus not on the technical aspects of AI applications", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "They suggest engineers target the skills that earn outsized incomes.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "identify the skills that generate outsized income and build machines that allow many more people to benefit from those skills", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Automating the skilled task raises productivity; the model takes this productivity gain as given and asks who gains.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Call Centers", "quote": "By automating task 1, the AI significantly increases productivity.", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "Our model, in effect, assumes the productivity impact and then looks to see which workers gain.", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "Machine translation raised exports by eBay sellers by 17.5%.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Language Translation", "quote": "AIs used for translation enhance the capacity of sellers on eBay, increasing exports by 17.5%.", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Output rises in sectors whose bottleneck was a scarce skill (transport, health, customer service, trade), because every worker can now be paired with the AI rather than output being capped by the number of specialists.", "basis": "inferred", "reasoning": "In the model, sector output is limited by skilled workers before AI and by the whole workforce after it.", "rests_on": ["economy.growth.p1", "premise.capabilities.p4", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Automating the skilled task opens the sector's jobs to workers in general.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "AI automates task 1, which opens up opportunities for workers, in general, to be employed in this sector.", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Generic workers outnumber skilled ones; after AI, all workers specialise in the generic task.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "Thus, there are more workers with the generic skill than the specialized skill.", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "As we will see, in both cases, AI transforms the job with workers specializing in task 2.", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "For most workers the automating AI works as augmentation, without any new tasks being created.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "turns out to be augmenting for the majority of workers because it opens up an opportunity to work on other tasks", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Writing help raises jobseekers' chance of being hired.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "They document that use of the writing tool increases the likelihood of employment", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "For doctors, automating diagnosis could mean stagnating employment.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Medicine", "quote": "even leading to stagnating employment and wages", "kind": "scenario" }] },
+          { "id": "economy.labour.p6", "text": "Each worker has a fixed two units of time in the model.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "Each worker is endowed with two units of time (i.e., hours).", "kind": "scenario" }] },
+          { "id": "economy.labour.p7", "text": "Unemployment falls slightly as barriers such as poor writing stop blocking hires. The model itself has no unemployment, only self-employment as an outside option.", "basis": "inferred", "reasoning": "Assumes the hiring effect of writing help generalises beyond one study to the wider labour market.", "rests_on": ["economy.labour.p4", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p2"] },
+          "unemployment": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p7"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["economy.labour.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "After adoption, all workers are in demand, so generic workers earn more than their outside option.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "as all workers are now in demand and are technically scarce", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Where only skilled workers were employed before, the skill premium disappears.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "removing the skill premium earned by skilled workers", "kind": "scenario" }] },
+          { "id": "economy.wages.p3", "text": "In a call centre, AI suggestions narrowed the productivity gap between less and more skilled agents.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Call Centers", "quote": "The AI reduces the gap between the less skilled and more skilled workers.", "kind": "scenario" }] },
+          { "id": "economy.wages.p4", "text": "Those who write for a living face more competition and may see wages fall, like taxi drivers.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "They will also face more competition for their work and, like taxi drivers, their wages may fall as their skills are no longer scarce.", "kind": "scenario" }] },
+          { "id": "economy.wages.p5", "text": "Labour as a whole gains, even without new tasks.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "ends up being favorable for labor as a group even without creating new tasks", "kind": "scenario" }] },
+          { "id": "economy.wages.p6", "text": "Labour's share probably rises a little, since workers become the scarce input; but the model gives only ranges for incomes, and AI owners might take the surplus instead.", "basis": "inferred", "reasoning": "Table 1 bounds post-AI worker incomes between the outside wage and the full surplus; where they land depends on scarcity and market power, which we assume favours workers.", "rests_on": ["economy.wages.p1", "economy.wages.p5", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p7", "text": "What pay buys rises for most: generic workers earn more while services that carried a skill premium get cheaper.", "basis": "inferred", "reasoning": "Combines higher generic pay with cheaper skill-intensive services.", "rests_on": ["economy.wages.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1", "economy.wages.p5", "economy.wages.p7"] },
+          "wage_inequality": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.wages.p2", "economy.wages.p3"] },
+          "labour_share": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p6"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "In the examples, those whose skills were automated were relatively well paid, and those who gained opportunities were of lower socioeconomic status.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples of the Turing Transformation Through AI Automation", "quote": "workers that had their skills automated tended to be relatively highly paid", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples of the Turing Transformation Through AI Automation", "quote": "those that received opportunities were likely of lower socioeconomic status", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Automating cabbies' navigation created opportunity for millions of drivers.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "Automation of the taxi drivers’ competitive advantage, however, has meant opportunity for millions of others.", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "If nurses and other medical staff could diagnose with AI, their careers and possibly wages could improve substantially.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Medicine", "quote": "if these non-doctor medical professionals could perform AI-assisted diagnosis, then their career opportunities, and possibly wages, could increase substantially", "kind": "scenario" }] },
+          { "id": "economy.gains.p4", "text": "Adopting firms gain too, since they adopt only when it raises their surplus; customers gain from cheaper services.", "basis": "inferred", "reasoning": "Follows from the model's adoption condition and the lower cost of skill-intensive services.", "rests_on": ["premise.adoption.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2"] },
+          "main_winners": { "value": "Generic-skill workers newly able to do jobs once gated by a scarce skill; adopting firms; customers", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.gains.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The authors warn that incumbent professionals may use their position to defend their roles.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "those who are already doing well can leverage their current positions to defend their roles and reconfigure professional activity to their advantage", "kind": "commentary" }] },
+          { "id": "economy.power.p2", "text": "They also warn that the technology could be used to exploit less powerful workers.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "the technology could be used to exploit workers with less power", "kind": "commentary" }] },
+          { "id": "economy.power.p3", "text": "Within the scenario, economic power disperses as scarce skills stop gatekeeping jobs, and nothing gives AI owners a hold on the state. The source does not discuss the state.", "basis": "inferred", "reasoning": "Adds an assumption about politics the source does not make: that dispersed earning power and competitive AI supply leave the state uncaptured.", "rests_on": ["economy.gains.p1", "premise.provision.p1", "source.set.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Navigation, once a costly skill, is free on any phone.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "Today, the taxi drivers’ superpower is available for free to anyone with a phone.", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "The automating AI replicates a human skill more cheaply.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "It does not provide something new, but it replicates a human skill more cheaply.", "kind": "scenario" }] },
+          { "id": "economy.prices.p3", "text": "Services whose price carried a skill premium (rides, translation, written work, possibly diagnosis) get somewhat cheaper, lowering the typical basket slightly.", "basis": "inferred", "reasoning": "A cheap AI replaces a scarce, premium-earning input; with competitive product markets, costs pass through to prices.", "rests_on": ["economy.prices.p1", "economy.prices.p2", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.prices.p4", "text": "Scarcity flips: once-rare skills become abundant, and ordinary labour becomes the scarce input. Housing, energy and asset prices are not discussed.", "basis": "inferred", "reasoning": "Follows from the model's statement that all workers become scarce after adoption.", "rests_on": ["economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p3"] },
+          "scarce": { "value": "Generic labour becomes the scarce input; once-rare skills (navigation, diagnosis, translation, writing) become abundant", "basis": "inferred", "rests_on": ["economy.prices.p4"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The source says nothing about taxes or public spending. Higher total labour income would widen the income-tax base a little, and wider employment would hold support spending steady or lower.", "basis": "inferred", "reasoning": "Adds a tax system the source does not describe: labour income taxed as today, with benefits tied to low income.", "rests_on": ["economy.wages.p5", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.public_finances.p2", "text": "Advocates of augmentation partly blame unequal tax treatment of capital and labour for holding back human-centric AI; the authors do not take this up.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§1 Introduction", "quote": "What is holding back such innovations is partially rooted in funding, regulation, and unequal tax treatment between capital and labor.", "kind": "framing" }] }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The source is silent on financial markets; nothing in its mechanism points to instability.", "basis": "inferred", "reasoning": "Assumes a gradual, task-by-task productivity gain spread across many workers raises no particular financial risk.", "rests_on": ["premise.adoption.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Machine translation likely means more trade, more travel and faster workplace integration for recent immigrants.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Language Translation", "quote": "It likely means more trade, more travel, faster integration into workplaces for recent immigrants", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "Digital navigation works almost anywhere in the world.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "Digital maps mean that anyone can find the best route, by driving, walking, or transit, in just about any place in the world.", "kind": "scenario" }] },
+          { "id": "economy.international.p3", "text": "Sellers and workers without English or other major languages gain access to richer markets, which may favour poorer, non-anglophone countries.", "basis": "inferred", "reasoning": "Adds a cross-country reading the source does not make: the language barrier falls hardest for those who lacked the skill.", "rests_on": ["economy.international.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The economy reaches households mainly through jobs and pay, as occupations once gated by a scarce skill open up; cheaper services are a secondary channel. Taxes, benefits and public services barely figure.", "basis": "inferred", "reasoning": "The model is about who can do which job and what they earn; prices enter only through the cost of the automated skill.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "Jobs and wages through access to occupations once gated by a scarce skill; then cheaper services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Skills that once gated good jobs stop doing so: people with ordinary skills can do work that needed navigation, diagnosis, translation or writing.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "Once almost anyone has the ability to write clearly, there will be changes in who is capable of which jobs", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Long investments in a rare skill lose value: London cabbies studied three to four years for theirs.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "Most drivers studied three to four years before passing the test.", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p3", "text": "Effort spent on a rare skill pays less; effort in widely held skills pays more, and the playing field levels.", "basis": "inferred", "reasoning": "The skill premium vanishes while generic workers' pay rises above their outside option.", "rests_on": ["economy.wages.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AI removes the scarce-skill bottleneck, so firms hire from the whole workforce and the premium for the rare skill disappears.", "basis": "inferred", "reasoning": "Restates the model's mechanism as it bears on returns to effort.", "rests_on": ["economy.labour.p1", "economy.wages.p2", "economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Newer workers gain most from AI suggestions in call centres.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Call Centers", "quote": "In contrast, it is the least productive workers and the newer workers that benefit.", "kind": "scenario" }] },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Split: specialists whose core skill is automated lose; colleagues such as nurses and pharmacists gain room to use their skills.", "basis": "inferred", "reasoning": "Professionals include both the automated specialists and the medical staff the source says would gain.", "rests_on": ["social_contract.effort.who.p7", "economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Drivers and tradespeople gain: poor writing no longer holds back a landscaper.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "For this landscaper, an inability to write represented a barrier to his labor market opportunities.", "kind": "scenario" }] },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Many in the bottom half of the income distribution get new opportunities.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "with many people in the bottom half of the current income distribution receiving new opportunities while some at the top facing enhanced competition", "kind": "scenario" }] },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older specialists lose most, having sunk years into a skill; older generic workers gain like others.", "basis": "inferred", "reasoning": "Adds age, which the source does not discuss: older specialists hold the most sunk skill investment.", "rests_on": ["social_contract.effort.what.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Adopting firms gain, since they adopt only when it pays.", "basis": "inferred", "reasoning": "From the model's adoption condition.", "rests_on": ["economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[specialists] Doctors may see diagnosis, their central skill, lose much of its value.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Medicine", "quote": "Automating the core skill that many of these doctors bring to their work could eliminate much of the value that doctors bring", "kind": "scenario" }] },
+          { "id": "social_contract.effort.who.p8", "text": "[generic-workers] Language, writing and navigation stop being barriers to jobs.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Language Translation", "quote": "Those whose jobs have been constrained by an inability to speak or write in multiple languages would no longer face those constraints.", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p3", "economy.wages.median_wage"] },
+          "worst_off": { "value": "specialists", "basis": "cited", "rests_on": ["social_contract.effort.who.p7", "economy.wages.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p7", "premise.summary.p4"] },
+          "best_off": { "value": "generic-workers", "basis": "cited", "rests_on": ["social_contract.effort.who.p8", "economy.gains.p1"] },
+          "gap": { "value": "narrows", "basis": "cited", "rests_on": ["economy.wages.p2", "economy.wages.p3"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "specialists": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p7"] },
+            "generic-workers": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p8"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Services whose price carried a skill premium, such as rides, translation and written help, get cheaper.", "basis": "inferred", "reasoning": "Applies the price mechanism to household spending.", "rests_on": ["economy.prices.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.what.p2", "text": "Health care may get cheaper if nurses and others diagnose with AI, though the source discusses jobs, not prices.", "basis": "inferred", "reasoning": "Adds a price effect to the source's job effect: diagnosis by less costly staff could lower care costs.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.what.p3", "text": "With higher pay for most workers, essentials come slightly more within reach. Housing, food and energy are not discussed.", "basis": "inferred", "reasoning": "Higher generic pay against a slightly cheaper basket.", "rests_on": ["economy.wages.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Cheap AI replaces a premium-earning input, and generic workers' pay rises; both improve affordability modestly.", "basis": "inferred", "reasoning": "Combines the price and wage mechanisms.", "rests_on": ["economy.prices.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Rising pay and slightly cheaper services ease costs a little.", "basis": "inferred", "reasoning": "Entrants gain from the wage effect.", "rests_on": ["social_contract.effort.who.p1", "social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Mixed: specialists' incomes fall while other professionals' rise.", "basis": "inferred", "reasoning": "Follows the split in pay.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Higher pay makes essentials a little more affordable.", "basis": "inferred", "reasoning": "In-person workers are mostly generic workers.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] New job openings and cheaper services ease costs slightly.", "basis": "inferred", "reasoning": "Low-income households gain the new opportunities.", "rests_on": ["social_contract.effort.who.p4", "social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees gain slightly from cheaper services, perhaps including care.", "basis": "inferred", "reasoning": "Adds that retirees' incomes do not change while services cheapen.", "rests_on": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Essentials are not a constraint; little changes.", "basis": "inferred", "reasoning": "Owners' living costs are a small share of income.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p7", "text": "[specialists] Incomes fall more than the basket's price, so essentials get slightly less affordable.", "basis": "inferred", "reasoning": "Loss of skill premium outweighs a slight fall in prices.", "rests_on": ["economy.wages.p2", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p8", "text": "[generic-workers] Pay above the old outside option plus cheaper services make essentials clearly more affordable.", "basis": "inferred", "reasoning": "Largest pay rise against the same price fall.", "rests_on": ["economy.wages.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p3"] },
+          "worst_off": { "value": "specialists", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "best_off": { "value": "generic-workers", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p8"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7", "social_contract.essentials.who.p8"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "specialists": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+            "generic-workers": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p8"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The source does not discuss the safety net. Wider employment would mean fewer people relying on benefits.", "basis": "inferred", "reasoning": "Adds a benefit system the source does not describe, tied to being out of work or on low pay.", "rests_on": ["economy.labour.p1", "economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.what.p2", "text": "The authors warn that firms may use the technology to remove employment protections, as in platform work.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "perhaps by firms that use technology to remove employment protections", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Displaced specialists keep working in the generic task, so their loss is mostly a pay cut, not joblessness.", "basis": "inferred", "reasoning": "In the model all workers, including skilled ones, are employed in the generic task after adoption.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Rising employment lowers demand on the net, while the platform form of some new work can strip workplace protections; the two roughly offset.", "basis": "inferred", "reasoning": "Adds a judgement that the two effects are of similar size.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2", "premise.provision.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little change; easier hiring reduces time on support.", "basis": "inferred", "reasoning": "Writing help raises hiring chances.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Little change in protection.", "basis": "inferred", "reasoning": "The source gives no mechanism touching professionals' protections.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] New driving work comes largely through platforms, with weaker employment protections.", "basis": "inferred", "reasoning": "The taxi example runs through Uber and Lyft; the authors warn of protections being removed.", "rests_on": ["premise.provision.p3", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Fewer need benefits as jobs open up.", "basis": "inferred", "reasoning": "More employment for those at the bottom.", "rests_on": ["social_contract.effort.who.p4", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Little change; pensions are not discussed.", "basis": "inferred", "reasoning": "No mechanism in the source touches pensions.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "Owners do not rely on the net.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[specialists] Face a pay cut that unemployment insurance does not cover.", "basis": "inferred", "reasoning": "Adds that support targets job loss rather than lost skill premiums.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p8", "text": "[generic-workers] More jobs, but some in platform form with fewer protections.", "basis": "inferred", "reasoning": "Combines the employment and platform effects.", "rests_on": ["social_contract.safety-net.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "specialists": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+            "generic-workers": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p8"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Working time does not change: the model fixes each worker's hours.", "basis": "inferred", "reasoning": "Hours are an endowment in the model, not a choice.", "rests_on": ["economy.labour.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.what.p2", "text": "Weak writers can draft messages without the stress of putting ideas on paper.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "without the need to stress about how to get the ideas down on paper", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p3", "text": "Translation widens cultural exchange and perhaps social networks.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Language Translation", "quote": "more cross-cultural exchange of ideas, and perhaps even different social networks", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "The mechanism changes who does which job, not how long people work; side effects come from less effortful communication and platform-based work.", "basis": "inferred", "reasoning": "Follows from fixed hours plus the writing and platform examples.", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p2", "premise.provision.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Little change in time.", "basis": "inferred", "reasoning": "Hours fixed.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Little change; AI may make writers more efficient.", "basis": "inferred", "reasoning": "The source says writers may become more efficient; hours stay fixed.", "rests_on": ["social_contract.time.what.p1", "economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Platform driving is flexible but precarious.", "basis": "inferred", "reasoning": "Adds the familiar features of gig work, which the source does not describe.", "rests_on": ["premise.provision.p3", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Less stress and time spent on writing and paperwork.", "basis": "inferred", "reasoning": "Weak writers are likelier to be low-income.", "rests_on": ["social_contract.time.what.p2", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No mechanism touches older people's time.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change.", "basis": "inferred", "reasoning": "No mechanism touches owners' time.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[specialists] Little change in hours.", "basis": "inferred", "reasoning": "Hours fixed; specialists move to the generic task.", "rests_on": ["social_contract.time.what.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p8", "text": "[generic-workers] Communication takes less effort, and translation widens social ties.", "basis": "inferred", "reasoning": "Applies the writing and translation effects to those who lacked the skills.", "rests_on": ["social_contract.time.what.p2", "social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "best_off": { "value": "generic-workers", "basis": "inferred", "rests_on": ["social_contract.time.who.p8"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "specialists": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+            "generic-workers": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p8"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "The source does not discuss politics. By spreading earning power, the Transformation avoids the concentration of wealth and power that defines the Turing Trap.", "basis": "inferred", "reasoning": "Adds a link from economic dispersion to political voice that the source does not draw.", "rests_on": ["source.set.p1", "economy.gains.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.what.p2", "text": "Incumbent professions may use their standing to resist, so voice within workplaces and professional bodies is contested.", "basis": "inferred", "reasoning": "Follows the authors' warning that those doing well can defend their roles.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.what.p3", "text": "The authors say institutional change is too complex to anticipate.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "Third, the economic dynamics and institutional changes are too complex to anticipate.", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Power follows scarcity: when rare skills stop being scarce, their holders lose leverage and ordinary workers gain some.", "basis": "inferred", "reasoning": "Extends the model's scarcity logic from pay to bargaining power.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Little change.", "basis": "inferred", "reasoning": "No mechanism specific to entrants' voice.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Mixed: specialists lose leverage, others gain.", "basis": "inferred", "reasoning": "Follows the split in professional fortunes.", "rests_on": ["social_contract.say.why.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Little change; platform work may weaken collective voice.", "basis": "inferred", "reasoning": "Adds that dispersed platform workers organise less easily.", "rests_on": ["premise.provision.p3", "economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Gain a little: better writing and more work give more economic standing.", "basis": "inferred", "reasoning": "Economic gains bring some voice.", "rests_on": ["social_contract.say.why.p1", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No mechanism specific to older people.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Uncertain: AI owners with market power would gain influence; otherwise little changes.", "basis": "inferred", "reasoning": "Depends on the open question of AI owners' market power.", "rests_on": ["premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p7", "text": "[specialists] Lose leverage as their skill stops being scarce, though they may defend their roles.", "basis": "inferred", "reasoning": "Scarcity logic, against the authors' warning about incumbents.", "rests_on": ["social_contract.say.why.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p8", "text": "[generic-workers] Gain some standing; translation and writing help them be heard.", "basis": "inferred", "reasoning": "Communication barriers fall for those who lacked the skills.", "rests_on": ["social_contract.effort.who.p8", "social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "specialists", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "best_off": { "value": "generic-workers", "basis": "inferred", "rests_on": ["social_contract.say.who.p8"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "specialists": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+            "generic-workers": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p8"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains spread to many who lacked the rare skill.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples of the Turing Transformation Through AI Automation", "quote": "Technologies that replace the core skills of some workers can enable others to get more out of their skills.", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Automating rare, high-value skills works as augmentation for everyone else.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "Automation of rare high-value skills can mean augmentation for everyone else.", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p3", "text": "The authors caution that AI owners with market power could leave even the likely winners no better off.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "leaving even the workers who are most likely to benefit no better off", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "The AI substitutes for a scarce skill held by a few and complements the common skills of many, so gains flow to the many unless AI owners capture them.", "basis": "inferred", "reasoning": "Restates the model's mechanism and its stated caveat.", "rests_on": ["economy.labour.p3", "economy.gains.p1", "premise.provision.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain: AI help lets newcomers perform closer to experienced peers.", "basis": "inferred", "reasoning": "Applies the call-centre finding.", "rests_on": ["social_contract.effort.who.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Mixed: specialists lose their premium while nurses and similar staff gain.", "basis": "inferred", "reasoning": "Follows the split within professionals.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain access to work and tools once tied to rare skills.", "basis": "inferred", "reasoning": "In-person workers hold the generic skills AI complements.", "rests_on": ["social_contract.effort.who.p3", "social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain a real share, through new opportunities.", "basis": "inferred", "reasoning": "The source places new opportunities in the bottom half.", "rests_on": ["social_contract.effort.who.p4", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Mixed: older specialists lose, others gain cheaper services.", "basis": "inferred", "reasoning": "Adds age, which the source does not discuss.", "rests_on": ["social_contract.effort.who.p5", "social_contract.essentials.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Gain some surplus; more if AI owners hold market power.", "basis": "inferred", "reasoning": "Adoption raises surplus; the market-power caveat is open.", "rests_on": ["economy.gains.p4", "premise.provision.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p7", "text": "[specialists] Lose: their skill's value is what the AI replaces.", "basis": "inferred", "reasoning": "The skill premium is removed.", "rests_on": ["economy.wages.p2", "social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p8", "text": "[generic-workers] Gain most: they now do jobs once reserved for specialists, at higher pay.", "basis": "inferred", "reasoning": "Core mechanism of the model.", "rests_on": ["premise.summary.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "worst_off": { "value": "specialists", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "best_off": { "value": "generic-workers", "basis": "inferred", "rests_on": ["social_contract.progress.who.p8"] },
+          "gap": { "value": "narrows", "basis": "cited", "rests_on": ["social_contract.progress.what.p2", "economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "specialists": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+            "generic-workers": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p8"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "Workers must become scarce after adoption. If automation leaves workers in general abundant, the outcome is a Turing Trap instead.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "Instead, a more precise statement of the Turing Trap is that, prior to AI adoption, workers are scarce while, after AI adoption, workers are not scarce", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p2", "text": "In the model, the condition for firms to adopt AI is also the condition for wages to rise.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§2 A Model", "quote": "the conditions for AI adoption and for wages to rise post-adoption are the same", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p3", "text": "It depends on whose tasks are automated: automation must hit those already doing well.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "Instead, the winners and losers are determined by whether the augmentation affects lower wage workers and automation affects those already doing well.", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p4", "text": "If AI instead complements those at the top, as computers and the internet did, inequality rises and the middle is hollowed out.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§4 Information Technology, Intelligence Augmentation, and Increasing Inequality", "quote": "the augmentation technology complemented human labor at the top of the income distribution and reduced employment opportunities and wages for those in the middle", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p5", "text": "If AI automates the whole job, as when a call centre itself is automated, the effect may reverse.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§5 AI, Automation, and the Task-Based Model", "quote": "if AI means that the call center itself becomes automated then the opposite may occur", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p6", "text": "Workers gain only if AI owners lack the market power to capture the surplus, incumbents cannot defend their roles, and firms do not use the technology to strip protections.", "basis": "inferred", "reasoning": "Collects the authors' stated caveats as conditions on the outcome.", "rests_on": ["premise.provision.p2", "economy.power.p1", "economy.power.p2", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "AI writing raises worries about take-home exams and cheating.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Writing", "quote": "leading to worries about the future of take-home exams and the potential for widespread cheating", "kind": "scenario" }] },
+          { "id": "other.other.p2", "text": "History shows automation can erase an occupation: the automatic switch all but ended telephone operating.", "basis": "cited", "evidence": [{ "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§1 Introduction", "quote": "a job that once employed over 200,000 Americans has almost disappeared", "kind": "framing" }] },
+          { "id": "other.other.p3", "text": "Safety, loss of control, geopolitics and the environment are not discussed.", "basis": "undetermined", "reason": "The source is a labour-economics argument and does not address these topics." }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Taxi drivers in the US numbered about 200,000 in 2018; more than ten times that now drive for Uber.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "In the United States, there were approximately 200,000 professional taxi and limo drivers in 2018", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Personal Transportation", "quote": "Today, more than 10 times that number drive for Uber alone.", "kind": "scenario" }] },
+          { "id": "figures.figures.p2", "text": "US physicians and surgeons held 760,000 jobs in 2021 at a median income over $200,000; registered nurses held three million jobs.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Medicine", "quote": "There were 760,000 jobs for physicians and surgeons in the United States in 2021, earning a median income of over $200,000 per year", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Medicine", "quote": "There were also three million jobs for registered nurses", "kind": "scenario" }] },
+          { "id": "figures.figures.p3", "text": "Software-support calls in the call-centre study average over 30 minutes; US translators number in the tens of thousands.", "basis": "cited", "evidence": [
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Call Centers", "quote": "These calls are relatively complicated, averaging over 30 minutes", "kind": "scenario" },
+            { "source": "agrawal-gans-goldfarb-turing-transformation-2024", "file": "fulltext.txt", "locator": "§3 Examples, Language Translation", "quote": "These advances are probably bad news for the tens of thousands of language translators in the United States", "kind": "scenario" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "US professional taxi and limo drivers", "value": "approximately 200,000", "unit": "workers", "year": "2018", "locator": "§3 Examples, Personal Transportation", "basis": "cited" },
+            { "label": "Uber drivers relative to 2018 US taxi and limo drivers", "value": "more than 10", "unit": "times", "year": "at time of writing (2024)", "locator": "§3 Examples, Personal Transportation", "basis": "cited" },
+            { "label": "Study time to pass London's Knowledge test", "value": "3-4", "unit": "years", "year": "at time of writing (2024)", "locator": "§3 Examples, Personal Transportation", "basis": "cited" },
+            { "label": "US physician and surgeon jobs", "value": 760000, "unit": "jobs", "year": "2021", "locator": "§3 Examples, Medicine", "basis": "cited" },
+            { "label": "US physician and surgeon median income", "value": "over 200,000", "unit": "US dollars per year", "year": "2021", "locator": "§3 Examples, Medicine", "basis": "cited" },
+            { "label": "US registered nurse jobs", "value": "three million", "unit": "jobs", "year": "not stated (BLS 2022 data)", "locator": "§3 Examples, Medicine", "basis": "cited" },
+            { "label": "Rise in eBay exports from machine translation", "value": 17.5, "unit": "percent", "year": "not stated (Brynjolfsson et al. 2019)", "locator": "§3 Examples, Language Translation", "basis": "cited" },
+            { "label": "US language translators", "value": "tens of thousands", "unit": "workers", "year": "not stated (BLS 2022 data)", "locator": "§3 Examples, Language Translation", "basis": "cited" },
+            { "label": "Average software-support call length in call-centre study", "value": "over 30", "unit": "minutes", "year": "not stated (Brynjolfsson et al. 2023)", "locator": "§3 Examples, Call Centers", "basis": "cited" },
+            { "label": "Americans once employed as telephone switch operators", "value": "over 200,000", "unit": "workers", "year": "historical peak (not dated)", "locator": "§1 Introduction", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI automates tasks that need a rare, well-paid skill, such as navigation, diagnosis, translation or writing.", "refs": ["premise.summary.p1"] },
+      { "text": "Firms no longer depend on scarce specialists, so the many workers with ordinary skills can take jobs once reserved for them.", "refs": ["premise.summary.p2", "economy.labour.p1"] },
+      { "text": "More workers compete, but productivity rises enough that total labour income rises and the skill premium disappears.", "refs": ["premise.summary.p3", "economy.wages.p2"] },
+      { "text": "Specialists whose skill is automated lose, as London taxi drivers did when digital maps made their Knowledge free.", "refs": ["premise.summary.p4", "economy.prices.p1"] },
+      { "text": "The authors present this as a plausible result of a formal model, not a forecast, and leave open whether it will dominate.", "refs": ["source.framing.p1", "source.authors_likelihood.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Automating the skilled task raises productivity, and machine translation raised eBay sellers' exports by 17.5%.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We infer that output rises moderately in sectors whose bottleneck was a scarce skill, since all workers can now be paired with AI.", "refs": ["economy.growth.p3", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "The sector's jobs open to workers in general, and for most of them the automating AI works as augmentation, without new tasks.", "refs": ["economy.labour.p1", "economy.labour.p3"] },
+        { "text": "Writing help raises jobseekers' chance of being hired, while doctors may face stagnating employment.", "refs": ["economy.labour.p4", "economy.labour.p5"] },
+        { "text": "Hours stay fixed in the model; we infer unemployment falls slightly.", "refs": ["economy.labour.p6", "economy.labour.p7"] }
+      ],
+      "wages": [
+        { "text": "All workers become in demand, the skill premium disappears, and a call-centre AI narrowed the gap between less and more skilled agents.", "refs": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p3"] },
+        { "text": "Those who write for a living may see wages fall as their skills stop being scarce.", "refs": ["economy.wages.p4"] },
+        { "text": "We infer typical real pay rises moderately and labour's share a little, though the model gives only ranges.", "refs": ["economy.wages.p6", "economy.wages.p7", "economy.wages.median_wage"] }
+      ],
+      "gains": [
+        { "text": "In the examples, those who lost were relatively well paid and those who gained were of lower socioeconomic status.", "refs": ["economy.gains.p1"] },
+        { "text": "Automating cabbies' navigation created opportunity for millions of drivers, and AI diagnosis could do the same for nurses.", "refs": ["economy.gains.p2", "economy.gains.p3"] },
+        { "text": "Adopting firms and customers gain too.", "refs": ["economy.gains.p4"] }
+      ],
+      "power": [
+        { "text": "The authors warn that incumbents may defend their roles and that the technology could be used to exploit less powerful workers.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We infer that economic power disperses and the state is not captured, though the source says nothing about politics.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Navigation is free on any phone: the AI replicates a human skill more cheaply.", "refs": ["economy.prices.p1", "economy.prices.p2"] },
+        { "text": "We infer services that carried a skill premium get cheaper, and ordinary labour becomes the scarce input.", "refs": ["economy.prices.p3", "economy.prices.p4"] }
+      ],
+      "public_finances": [
+        { "text": "The source is silent on public finances; we infer a slightly wider income-tax base and no fiscal strain.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "Machine translation likely means more trade, more travel and faster integration of recent immigrants.", "refs": ["economy.international.p1"] },
+        { "text": "We infer that workers and sellers without major languages gain access to richer markets.", "refs": ["economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "The economy reaches households mainly through jobs and pay, as occupations once gated by a scarce skill open up, with cheaper services second.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Skills that once gated good jobs stop doing so: once almost anyone can write clearly, who can do which job changes.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Newer call-centre workers and people in the bottom half of the income distribution gain new opportunities.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p4"] },
+        { "text": "Doctors may see diagnosis lose much of its value, and cabbies' years of study pay less.", "refs": ["social_contract.effort.who.p7", "social_contract.effort.what.p2"] },
+        { "text": "We infer effort in widely held skills pays more and the playing field levels.", "refs": ["social_contract.effort.what.p3", "social_contract.effort.typical"] }
+      ],
+      "essentials": [
+        { "text": "We infer that services which carried a skill premium get cheaper, and that higher pay brings essentials slightly more within reach.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p3"] },
+        { "text": "Health care might get cheaper if nurses diagnose with AI, though the source discusses jobs, not prices.", "refs": ["social_contract.essentials.what.p2"] },
+        { "text": "Specialists, whose incomes fall more than prices, lose a little; housing, food and energy are not discussed.", "refs": ["social_contract.essentials.who.p7", "social_contract.essentials.what.p3"] }
+      ],
+      "safety-net": [
+        { "text": "The authors warn that firms may use the technology to remove employment protections.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "We infer that wider employment eases demand on benefits while platform driving work carries weaker protections, leaving the net roughly unchanged.", "refs": ["social_contract.safety-net.why.p1", "social_contract.safety-net.who.p3"] },
+        { "text": "Displaced specialists keep working, so their loss is a pay cut that support schemes do not cover.", "refs": ["social_contract.safety-net.what.p3", "social_contract.safety-net.who.p7"] }
+      ],
+      "time": [
+        { "text": "Weak writers can draft messages without stress, and translation may widen social networks.", "refs": ["social_contract.time.what.p2", "social_contract.time.what.p3"] },
+        { "text": "We infer working hours do not change, since the model fixes them, and platform driving is flexible but precarious.", "refs": ["social_contract.time.what.p1", "social_contract.time.who.p3"] }
+      ],
+      "say": [
+        { "text": "The authors say institutional change is too complex to anticipate.", "refs": ["social_contract.say.what.p3"] },
+        { "text": "We infer that spreading earning power avoids the concentration of wealth and power that defines the Turing Trap, while incumbent professions may resist.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "Specialists lose some leverage and generic workers gain some standing.", "refs": ["social_contract.say.who.p7", "social_contract.say.who.p8"] }
+      ],
+      "progress": [
+        { "text": "Technologies that replace some workers' core skills let others get more from theirs: automating rare high-value skills means augmentation for everyone else.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "The authors caution that AI owners with market power could leave even the likely winners no better off.", "refs": ["social_contract.progress.what.p3"] },
+        { "text": "We infer generic workers gain most and specialists lose most, so outcomes converge.", "refs": ["social_contract.progress.who.p8", "social_contract.progress.who.p7", "social_contract.progress.why.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "The scenario reverses the usual story: those with rare, well-paid skills lose and those with ordinary skills gain, most strongly on effort and a fair share of progress.", "refs": ["social_contract.effort.worst_off", "social_contract.effort.best_off","economy.gains.p1", "social_contract.progress.why.p1"] },
+      { "text": "Effects on essentials, the safety net, time and voice are small and mostly our inference.", "refs": ["social_contract.essentials.why.p1", "social_contract.safety-net.why.p1", "social_contract.time.why.p1", "social_contract.say.why.p1"] }
+    ],
+    "inference_notes": [
+      { "text": "The model's mechanism, the five examples and the authors' caveats are strongly cited.", "refs": ["premise.summary.p2", "economy.gains.p1", "conditions.conditions.p6"] },
+      { "text": "Prices, public finances, the safety net, time and voice are our inferences, many assumed, because the source discusses only jobs and pay.", "refs": ["economy.prices.p3", "economy.public_finances.p1", "social_contract.safety-net.what.p1", "social_contract.say.what.p1"] },
+      { "text": "The outcome hinges on whose tasks are automated, whether workers become scarce after adoption, and whether AI owners capture the surplus; the authors call these open.", "refs": ["conditions.conditions.p1", "conditions.conditions.p3", "premise.provision.p2", "source.authors_likelihood.p1"] }
+    ]
+  }
+}
