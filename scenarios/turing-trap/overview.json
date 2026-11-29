@@ -1,0 +1,576 @@
+{
+  "id": "turing-trap",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "sha256": "bba9c59159b073a6fd96f42ca969228e05eebd1fedda956f4a1a37fdfc37144f" }],
+  "baseline": "the time of writing (the United States, early 2022)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [{ "id": "superstars", "name": "Workers with unique talents or skills not easily replaced by technology", "splits": "professionals" }],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the whole of fulltext.txt: the author's January 2022 arXiv preprint, marked 'Forthcoming in Dædalus, Spring 2022', including the abstract and endnotes. The published Dædalus text was not captured, so this overview follows the preprint. Locators are the preprint's printed page numbers; the abstract page is numbered 0.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "partial", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The essay contrasts two options: AI that augments workers and shares a growing pie, and AI that replicates and replaces them, risking a trap.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 14", "quote": "The first option offers the opportunity of growing and sharing the economic pie by augmenting the workforce with tools and platforms", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 3", "quote": "the peril of being trapped in an equilibrium where those without power have no way to improve their outcomes", "kind": "scenario" } ] },
+          { "id": "source.set.p2", "text": "The two scenarios on the map, the trap and its escape, are drawn by us from that contrast; the essay does not write them as separate narratives.", "basis": "inferred", "reasoning": "The essay argues one thesis with two outcomes; splitting them follows its own 'first option' and 'second option'.", "rests_on": ["source.set.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "siblings": { "value": "turing-trap-escape (AI steered to augmentation); the pair is built from the essay's two options", "basis": "inferred", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author names the trap as the peril to be avoided while reaping AI's benefits: an equilibrium the powerless cannot escape.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 3", "quote": "The grand challenge of the coming era will be to reap the unprecedented benefits of AI", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 3", "quote": "a situation I call the Turing Trap", "kind": "scenario" } ] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No probability is given. The author says current incentives favour automation and that some of the trap's dynamics are already under way.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 0", "quote": "there are currently excess incentives for automation rather than augmentation among technologists, business executives, and policy-makers", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "Some of the same dynamics are already underway with AI.", "kind": "scenario" } ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The analysis centres on the United States, its tax code and its workers, with a nod to workers around the world.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 13", "quote": "the U.S. tax code currently encourages capital investment over investment in labor", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "More and more Americans, and indeed workers around the world", "kind": "scenario" } ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States (with remarks on workers worldwide)", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The author looks to the coming decade, in which AI becomes more powerful and pervasive and creates record wealth.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 2", "quote": "In the coming decade, machine intelligence will become increasingly powerful and pervasive.", "kind": "framing" } ] },
+          { "id": "timeline.horizon.p2", "text": "The trap is described as an equilibrium set against an alternative, with no dated path between them, so we treat the timeline as a comparison over roughly the coming decade and beyond.", "basis": "inferred", "reasoning": "The essay contrasts two equilibria (trap and augmentation) and gives no sequence of dated events.", "rests_on": ["timeline.horizon.p1", "source.set.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "the coming decade and beyond, from 2022", "basis": "inferred", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Backdrop: over the past forty years the labour share has declined and real wages of Americans with only a high-school education fell, while millionaires and billionaires multiplied.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 5", "quote": "not only is the labor share of the economy declining", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 6", "quote": "the average real wages for Americans with only a high school education fell", "kind": "framing" } ] },
+          { "id": "timeline.events.p2", "text": "The trap's dynamics are already under way with AI: many believe it is creating a billionaire class but not working for them.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "while the technology may be creating a new billionaire class, it is not working for them", "kind": "scenario" } ] },
+          { "id": "timeline.events.p3", "text": "The trap deepens step by step: each round of substitution weakens workers' bargaining power, which makes the next round and the political lock-in easier. No dates are given.", "basis": "inferred", "reasoning": "The essay's mechanism is self-reinforcing (economic concentration begets political concentration), which implies a cumulative rather than a one-off shift.", "rests_on": ["economy.power.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI is built to mimic humans, so machines become better substitutes for labour and workers lose economic and political bargaining power, depending on those who control the technology.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 0", "quote": "workers lose economic and political bargaining power and become increasingly dependent on those who control the technology", "kind": "scenario" } ] },
+          { "id": "premise.summary.p2", "text": "Technologists, businesspeople and policy-makers all find this path alluring, so incentives tilt towards replacement.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 8", "quote": "three groups of people–technologists, businesspeople, and policy-makers–each find it alluring", "kind": "scenario" } ] },
+          { "id": "premise.summary.p3", "text": "Wealth is created, but concentrated wealth begets concentrated political power, trapping a powerless majority in an unhappy equilibrium.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "risks trapping a powerless majority into an unhappy equilibrium", "kind": "scenario" } ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI is matching humans in a growing number of basic tasks such as image and speech recognition, and robots are being deployed in large numbers.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 1", "quote": "matching humans in a growing number of fundamental tasks such as image recognition and speech recognition", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 1", "quote": "we are the first generation to build and deploy real robots in large numbers", "kind": "framing" } ] },
+          { "id": "premise.capabilities.p2", "text": "Ordinary human skills such as comforting a baby or navigating a cluttered forest remain hard for machines, and no occupation studied could be fully done by machine learning.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 9", "quote": "Humans have evolved over millions of years to be able to comfort a baby, navigate a cluttered forest", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 12", "quote": "zero occupations out of 950 in which machine learning could do 100 percent of the necessary tasks", "kind": "framing" } ] },
+          { "id": "premise.capabilities.p3", "text": "In the trap, research aims at human-like AI, which taken to its end would let most paid tasks be automated. We read the trap as AI able to substitute for most routine cognitive work of non-superstar workers, with physical and caring tasks only partly automated.", "basis": "inferred", "reasoning": "Nilsson's point that human-level AI implies most paid tasks could be automated sets the direction; we add that the trap is reached well before full automation, since the essay says no occupation is yet fully automatable.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2", "premise.capabilities.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "premise.capabilities.p4", "text": "The essay quotes the view that human-level AI would imply most paid tasks could be automated.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 3", "quote": "achieving real human-level AI would necessarily imply that most of the tasks that humans perform for pay could be automated", "kind": "scenario" } ] }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Businesses take up automation as the low-hanging fruit: labour is their biggest cost and investors prefer businesses that grow without hiring.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 10", "quote": "substituting machinery for human labor is the low-hanging fruit of innovation", "kind": "scenario" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 11", "quote": "automating jobs is a popular strategy for managers", "kind": "scenario" } ] },
+          { "id": "premise.adoption.p2", "text": "Full gains need firms to reorganise around the technology, which takes time.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 12", "quote": "firms typically need to adopt a new technology as part of a system of mutually reinforcing organizational changes", "kind": "framing" } ] },
+          { "id": "premise.adoption.p3", "text": "Take-up is gradual over the coming decade: plug-and-play task automation spreads quickly, but whole jobs are hard to automate and reorganisation is slow.", "basis": "inferred", "reasoning": "Easy task-level substitution speeds adoption while the need for complementary organisational change slows it; the essay's decade horizon fits a gradual pace.", "rests_on": ["premise.adoption.p1", "premise.adoption.p2", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Human-like AI amplifies the market power of a few, and codified knowledge, unlike knowledge in people's heads, can be owned and concentrated.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 6", "quote": "even as it amplifies the market power of a few", "kind": "scenario" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 7", "quote": "when knowledge shifts from humans to machines, it opens the possibility of concentration of power", "kind": "scenario" } ] },
+          { "id": "premise.provision.p2", "text": "We take control of AI to sit with a few firms and their owners. The essay does not name AI providers or describe supply constraints.", "basis": "inferred", "reasoning": "Concentrated market power over codified knowledge implies few controllers; we add that this means a few providers, which the essay does not state.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Inside the trap, current policy tilts the field towards automation: the US tax code taxes labour more heavily than plant and equipment, and an employee-free firm pays far less tax.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 13", "quote": "policy-makers have also often tilted the playing field toward automating human labor rather than augmenting it", "kind": "scenario" } ] },
+          { "id": "premise.policy.p2", "text": "The author recommends removing the excess incentives for automation, taxing labour no more harshly than capital, possibly expanding the earned income tax credit, and public support for training.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 16", "quote": "The solution is not to slow down technology, but rather to eliminate or reverse the excess incentives for automation over augmentation.", "kind": "commentary" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 14", "quote": "governments policy should directly provide this training or provide incentives for corporate training", "kind": "commentary" } ] },
+          { "id": "premise.policy.p3", "text": "The trap needs no new policy: it is where existing incentives lead if nothing changes.", "basis": "inferred", "reasoning": "The essay attributes the trap to current tax rules and private incentives, and presents policy change as the way out.", "rests_on": ["premise.policy.p1", "premise.policy.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p3"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Automation raises labour productivity; as labour per unit of output falls towards zero, measured productivity heads towards infinity.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 4", "quote": "both automation and augmentation can boost labor productivity", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 4", "quote": "if the human labor used for a given output declines toward zero, then labor productivity would grow to infinity", "kind": "framing" } ] },
+          { "id": "economy.growth.p2", "text": "But automating existing work unlocks less value than augmentation, because most value comes from new goods, not cheaper old ones.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 12", "quote": "automating labor ultimately unlocks less value than augmenting it to create something new", "kind": "scenario" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 12", "quote": "even with unlimited quantities and zero prices", "kind": "scenario" } ] },
+          { "id": "economy.growth.p3", "text": "Output rises above trend but by less than on the augmentation path; we judge the rise moderate. Productivity per hour rises strongly because labour input shrinks.", "basis": "inferred", "reasoning": "Productivity follows arithmetically from falling labour input; GDP gains are capped by the limited value of cheaper existing goods. Sizes are our guess; the essay gives no figures.", "rests_on": ["economy.growth.p1", "economy.growth.p2", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Firms with machines that replicate human abilities replace humans in those tasks.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 3", "quote": "replicate those of human for a given task can and often will replace humans in those tasks", "kind": "scenario" } ] },
+          { "id": "economy.labour.p2", "text": "The fear is of a growing class of unemployable, 'zero marginal product' people.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 6", "quote": "a burgeoning class of unemployable or “zero marginal product” people", "kind": "scenario" } ] },
+          { "id": "economy.labour.p3", "text": "Employment falls and unemployment rises, moderately over the window; hours fall a little as work is withdrawn rather than shared.", "basis": "inferred", "reasoning": "Replacement without new tasks lowers labour demand; we assume the shortfall shows up as joblessness and fewer hours rather than full re-absorption, and guess the size.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "hours": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1", "premise.summary.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Human-like AI substitutes for the many non-superstar workers and drives down their market wages.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 6", "quote": "a better substitute for the many non-superstar workers, driving down their market wages", "kind": "scenario" } ] },
+          { "id": "economy.wages.p2", "text": "Those with unique assets, talents or skills that technology cannot easily replace benefit disproportionately.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 6", "quote": "those with unique assets, talents, or skills that are not easily replaced with technology stand to benefit disproportionately", "kind": "scenario" } ] },
+          { "id": "economy.wages.p3", "text": "Automation lowers the marginal value of workers' contributions and shifts gains to owners, continuing the decline in labour's share.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 5", "quote": "When technologies automate human labor, they tend to reduce the marginal value of workers’ contributions", "kind": "scenario" } ] },
+          { "id": "economy.wages.p4", "text": "We judge the fall in the median real wage moderate, the rise in wage inequality large and the fall in labour's share moderate.", "basis": "inferred", "reasoning": "Directions follow the cited mechanisms; sizes are our guess, scaled to a gradual decade of substitution.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p3", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.wages.p1", "economy.wages.p4"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p4"] },
+          "labour_share": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.wages.p3", "economy.wages.p4"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The gains go to the owners, entrepreneurs, inventors and architects of the new systems.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 5", "quote": "and more of the gains go to the owners, entrepreneurs, inventors, and architects of the new systems", "kind": "scenario" } ] },
+          { "id": "economy.gains.p2", "text": "The pie is divided among an ever-smaller number of people.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "economic pie among an ever-smaller number of people by creating automation that displaces", "kind": "scenario" } ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2"] },
+          "main_winners": { "value": "owners, entrepreneurs, inventors and architects of AI systems; superstar workers with hard-to-replace skills", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.wages.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Concentrated economic power tends to beget concentrated political power.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 7", "quote": "concentration of economic power often begets concentration of political power", "kind": "scenario" } ] },
+          { "id": "economy.power.p2", "text": "Knowledge locked in human brains gives workers income and a voice; once machines make it alienable, decision-making and power concentrate.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 8", "quote": "it is made alienable, it enables greater concentration of decision-making and power", "kind": "scenario" } ] },
+          { "id": "economy.power.p3", "text": "Those who no longer create value would depend precariously on the decisions of those who control the technology.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 3", "quote": "They would depend precariously on the decisions of those in control of the technology.", "kind": "scenario" } ] },
+          { "id": "economy.power.p4", "text": "We judge state capture substantial but not complete: political power concentrates enough to block redistribution, yet the essay also expects populist backlash, so the state still acts, if destructively.", "basis": "inferred", "reasoning": "The cited mechanism gives owners growing political power; the resentment the essay foresees shows that voters still move policy.", "rests_on": ["economy.power.p1", "economy.power.p3", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "substantial", "basis": "inferred", "rests_on": ["economy.power.p4"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Automating existing work makes existing goods cheap, potentially free, but there is only so much value in cheaper old goods.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 12", "quote": "even with unlimited quantities and zero prices", "kind": "scenario" } ] },
+          { "id": "economy.prices.p2", "text": "Goods made by automatable processes get cheaper, so the household basket costs a little less; tasks machines find hard, such as care, stay relatively dear. Scarce: hard-to-replace skills and ownership of codified knowledge.", "basis": "inferred", "reasoning": "Cost falls follow from substitution; we add that care and dexterous services stay human and so gain in relative price, which the essay implies but does not state.", "rests_on": ["economy.prices.p1", "premise.capabilities.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "hard-to-replace human talents; ownership of codified knowledge and AI; human-intensive care", "basis": "inferred", "rests_on": ["economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "A firm with no employees pays the same corporate tax but no payroll tax, and its absent workers pay no taxes, so it pays far less in total.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 13", "quote": "may collect the same corporate taxes, but no payroll taxes and no taxes paid by workers", "kind": "scenario" } ] },
+          { "id": "economy.public_finances.p2", "text": "Labour income faces a top federal rate of 37 percent against 20 percent for long-term capital gains, with deferral and step-up on inheritance.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 13", "quote": "the 2021 top marginal federal tax rates on labor income of 37 percent", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 13", "quote": "a lower statutory tax rate of 20 percent", "kind": "framing" } ] },
+          { "id": "economy.public_finances.p3", "text": "Lost earnings spread costs to communities: alcoholism, crime, opioid abuse.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 7", "quote": "With fading opportunities often come the dark horses of alcoholism, crime, and opioid abuse.", "kind": "scenario" } ] },
+          { "id": "economy.public_finances.p4", "text": "Revenue falls moderately as income shifts from heavily taxed wages to lightly taxed capital, while pressure on spending rises with joblessness and its social costs. Finances are strained; the essay does not say how the state responds.", "basis": "inferred", "reasoning": "Under the cited tax rules a shift from labour to capital income shrinks revenue per dollar of output; we add that displacement raises demand for support. Sizes are our guess.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.public_finances.p3", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The essay says nothing about financial markets. We take markets to stay broadly stable, with wealth concentrating in the owners of superstar firms.", "basis": "inferred", "reasoning": "Nothing in the mechanism implies a financial crisis; concentrated gains to owners imply rising asset wealth at the top. We assume stability.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "As with free trade, the winners gained power and reneged on compensating losers, fuelling a populist backlash and tariffs; the author sees the same dynamics with AI, among workers worldwide.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "As the economic winners gained power, they reneged on the second part of the bargain, leaving many workers worse off than before", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "Some of the same dynamics are already underway with AI.", "kind": "scenario" } ] },
+          { "id": "economy.international.p2", "text": "We expect a protectionist and nationalist turn, as after trade, but the essay gives no detail on trade, capital flows or development gaps under AI.", "basis": "inferred", "reasoning": "The essay's own analogy is the trade backlash that led to tariffs; we assume a similar response to AI.", "rests_on": ["economy.international.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Jobs and wages are the main channel: substitution cuts earnings for non-superstars. Voice is the second: losing bargaining power at work also means losing it in politics, so transfers that could compensate are not secured.", "basis": "inferred", "reasoning": "The essay links economic and political bargaining power through the same mechanism of indispensability.", "rests_on": ["economy.wages.p1", "economy.power.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages; political voice; taxes and transfers", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work pays less for most people: non-superstar wages are driven down as machines replicate what they do.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 6", "quote": "a better substitute for the many non-superstar workers, driving down their market wages", "kind": "scenario" } ] },
+          { "id": "social_contract.effort.what.p2", "text": "Skills that can be codified stop paying off; only unique talents earn a rising return, so effort is a weaker path to a better life.", "basis": "inferred", "reasoning": "When knowledge is alienable it stops conferring bargaining power, so investment in codifiable skills loses its return.", "rests_on": ["economy.power.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Replacement lowers labour demand and the marginal value of work, and the gains flow to owners and superstars.", "basis": "inferred", "reasoning": "Follows the essay's substitution mechanism through jobs and pay.", "rests_on": ["economy.labour.p1", "economy.wages.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Starting out is harder: entry tasks tend to be the codifiable ones machines replicate, and newcomers have little hard-to-replace knowledge to bargain with.", "basis": "inferred", "reasoning": "We assume entry-level work is weighted to codifiable tasks.", "rests_on": ["economy.power.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Non-superstar knowledge workers lose most: their know-how is digitised and codified, so it no longer gives them bargaining power or pay.", "basis": "inferred", "reasoning": "The essay's core mechanism is the shift of useful knowledge from brains to machines, which bears hardest on knowledge work.", "rests_on": ["economy.power.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Partly shielded, since caring and dexterous tasks are hard for machines, but displaced workers crowd in and hold pay down.", "basis": "inferred", "reasoning": "Moravec-type limits protect these tasks; we assume displaced workers move into them.", "rests_on": ["premise.capabilities.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] The forty-year fall in real wages for those with only high-school education continues as they compete with cheaper machines.", "basis": "inferred", "reasoning": "Extends the cited backdrop under the same substitution mechanism.", "rests_on": ["timeline.events.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Experienced workers' tacit knowledge loses value as it is codified, and retraining late in a career pays back less.", "basis": "inferred", "reasoning": "We assume older workers hold more tacit knowledge and have less time to recoup retraining.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain: more of the gains go to owners, entrepreneurs, inventors and architects of the systems.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 5", "quote": "and more of the gains go to the owners, entrepreneurs, inventors, and architects of the new systems", "kind": "scenario" } ] },
+          { "id": "social_contract.effort.who.p7", "text": "[superstars] Those with unique talents or skills not easily replaced benefit disproportionately.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 6", "quote": "those with unique assets, talents, or skills that are not easily replaced with technology stand to benefit disproportionately", "kind": "scenario" } ] } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.what.p1", "economy.wages.p4"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "superstars", "basis": "cited", "rests_on": ["social_contract.effort.who.p7"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.wages.p2", "economy.gains.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p6"] },
+            "superstars": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Goods made by automatable processes get cheaper, but most households' earnings fall, so essentials are cheaper to make yet not clearly easier to afford.", "basis": "inferred", "reasoning": "Falling goods prices and falling non-superstar wages pull in opposite directions; we assume they roughly offset for the median household.", "rests_on": ["economy.prices.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Cheaper automated production lowers some prices; substitution lowers non-superstar pay; care stays human-intensive.", "basis": "inferred", "reasoning": "Combines the price and wage channels.", "rests_on": ["economy.prices.p2", "economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Lower starting pay offsets cheaper goods; housing and care, not automated, stay hard to reach.", "basis": "inferred", "reasoning": "We assume housing and care costs are not reduced by automation.", "rests_on": ["social_contract.effort.who.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] The largest fall in earnings outweighs cheaper goods, so essentials take a bigger share of income.", "basis": "inferred", "reasoning": "Follows from the largest wage loss falling on this group.", "rests_on": ["social_contract.effort.who.p2", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Pay holds up better and goods are cheaper, so affordability changes little.", "basis": "inferred", "reasoning": "Partly shielded wages plus cheaper goods.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Cheaper goods help, but falling wages and weak transfers leave essentials no easier to reach.", "basis": "inferred", "reasoning": "Wage losses and precarious transfers offset lower goods prices.", "rests_on": ["social_contract.effort.who.p4", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on fixed incomes gain a little from cheaper goods; older workers lose earnings.", "basis": "inferred", "reasoning": "We assume retirement income is not directly tied to wages.", "rests_on": ["economy.prices.p2", "social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Rising returns put essentials easily within reach.", "basis": "inferred", "reasoning": "Gains accrue to owners.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.essentials.who.p7", "text": "[superstars] Higher pay and cheaper goods both help.", "basis": "inferred", "reasoning": "Disproportionate gains plus falling goods prices.", "rests_on": ["economy.wages.p2", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "superstars", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p7"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "superstars": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "An automated economy could in principle share its benefits widely, but those no longer needed for production would be too weak to stop their share being cut to little or nothing.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 3", "quote": "A fully automated economy could, in principle, be structured to redistribute the benefits from production widely", "kind": "scenario" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 3", "quote": "the beneficiaries would be in a weak bargaining position to prevent a change in the distribution that left them with little or nothing", "kind": "scenario" } ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Support becomes precarious: promises of compensation, like those made for free trade, are not kept, and the tax base erodes.", "basis": "inferred", "reasoning": "Applies the essay's trade analogy and the tax-base shift.", "rests_on": ["economy.international.p1", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Lost bargaining power and political concentration undermine redistribution, while revenue shifts to lightly taxed capital.", "basis": "inferred", "reasoning": "Power and fiscal channels together.", "rests_on": ["economy.power.p3", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Fewer entry jobs mean less earned entitlement to social insurance, with retraining left to firms that under-invest.", "basis": "inferred", "reasoning": "We assume entitlements depend on work records; training under-provision is the essay's externality point.", "rests_on": ["social_contract.effort.who.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Newly displaced and needing support, but compensation is not reliably delivered.", "basis": "inferred", "reasoning": "Largest displacement meets precarious support.", "rests_on": ["social_contract.effort.who.p2", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Less displaced, so relies less on support, but faces the same weaker net.", "basis": "inferred", "reasoning": "Partial shielding lowers reliance.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Hit hardest: most reliant on transfers that now depend precariously on those controlling the technology.", "basis": "inferred", "reasoning": "Those who rely most on transfers lose most when redistribution weakens.", "rests_on": ["social_contract.safety-net.what.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions face pressure from a narrower tax base; older displaced workers need support for longer.", "basis": "inferred", "reasoning": "We assume pensions are funded partly from labour taxes.", "rests_on": ["economy.public_finances.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Little reliance on public support; favourable capital taxation persists.", "basis": "inferred", "reasoning": "Capital income stays lightly taxed.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[superstars] Rarely need the net; unaffected.", "basis": "inferred", "reasoning": "Rising pay lowers reliance.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p2"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "superstars", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p7"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "superstars": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Automation can free people for leisure, as in the thought experiment of fully automated ancient Greeks.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 11", "quote": "The good news is that labor productivity would soar, freeing the ancient Greeks for a life of leisure.", "kind": "scenario" } ] },
+          { "id": "social_contract.time.what.p2", "text": "But lost work brings alcoholism, crime and opioid abuse to communities, and 'deaths of despair' have already cut US life expectancy.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 7", "quote": "With fading opportunities often come the dark horses of alcoholism, crime, and opioid abuse.", "kind": "scenario" } ] },
+          { "id": "social_contract.time.what.p3", "text": "Free time grows for many, but mostly as joblessness without income or meaning, and community life frays.", "basis": "inferred", "reasoning": "Displacement raises non-work time while the essay ties fading opportunity to social harm.", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Falling labour demand cuts hours involuntarily, and the costs of lost work spill over to families and communities.", "basis": "inferred", "reasoning": "Labour channel plus the essay's externality argument.", "rests_on": ["economy.labour.p3", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] More idle time when entry jobs are scarce, but without the income to use it well.", "basis": "inferred", "reasoning": "Fewer entry jobs.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Displacement brings unwanted time and lost professional identity.", "basis": "inferred", "reasoning": "Largest displacement.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Work largely continues; little change in time.", "basis": "inferred", "reasoning": "Partial shielding.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Hit hardest: fading opportunities bring the despair, addiction and crime the essay describes in low-education communities.", "basis": "inferred", "reasoning": "The essay's deaths-of-despair evidence concerns workers with fading opportunities, overlapping with the high-school-only group.", "rests_on": ["social_contract.time.what.p2", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Older workers pushed into early, unplanned retirement; retirees little changed.", "basis": "inferred", "reasoning": "We assume displaced older workers leave the workforce.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Wealth buys leisure by choice.", "basis": "inferred", "reasoning": "Gains accrue to owners.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.time.who.p7", "text": "[superstars] In demand and well paid; time pressure unchanged.", "basis": "inferred", "reasoning": "Their skills stay scarce.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.what.p3"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "superstars", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.who.p4", "social_contract.time.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "superstars": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "A powerless majority is trapped: concentrated economic power becomes concentrated political power, and those without power cannot improve their outcomes.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "risks trapping a powerless majority into an unhappy equilibrium", "kind": "scenario" } ] },
+          { "id": "social_contract.say.what.p2", "text": "Resentment grows and feeds destructive political instincts and actions.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "the greater the resentments that feed destructive political instincts and actions", "kind": "scenario" } ] } ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "When knowledge moves from people to machines, workers lose the indispensability that gave them a voice at work and in politics.", "basis": "inferred", "reasoning": "The essay's incomplete-contracts and Brandeis arguments.", "rests_on": ["economy.power.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Enter a system where most bargaining power has already shifted to owners.", "basis": "inferred", "reasoning": "General loss of worker voice.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose most: their useful knowledge gave them a voice in decision-making, and it is codified away.", "basis": "inferred", "reasoning": "Those whose knowledge conferred voice lose most when it becomes alienable.", "rests_on": ["economy.power.p2", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Lose political leverage with other workers, though harder-to-automate jobs keep some bargaining power.", "basis": "inferred", "reasoning": "Partial shielding.", "rests_on": ["social_contract.effort.who.p3", "social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Already weak voice weakens further; resentment may turn to populism.", "basis": "inferred", "reasoning": "The essay links being left behind with destructive politics.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Voters' influence declines with everyone else's outside the owning class.", "basis": "inferred", "reasoning": "General concentration of political power.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain political power as wealth concentrates.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 7", "quote": "concentration of economic power often begets concentration of political power", "kind": "scenario" } ] },
+          { "id": "social_contract.say.who.p7", "text": "[superstars] Keep the voice that hard-to-replace knowledge confers.", "basis": "inferred", "reasoning": "Inalienable knowledge still confers bargaining power.", "rests_on": ["economy.power.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "superstars", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.say.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] },
+            "superstars": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Many see AI creating a new billionaire class but not working for them; the pie is divided among ever fewer people.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 15", "quote": "while the technology may be creating a new billionaire class, it is not working for them", "kind": "scenario" } ] },
+          { "id": "social_contract.progress.what.p2", "text": "Households get cheaper versions of existing goods, but fewer of the new goods and services that augmentation would bring, and little ownership of the new wealth.", "basis": "inferred", "reasoning": "The essay says most value comes from new goods, which automation-led AI under-produces, and that gains go to owners.", "rests_on": ["economy.growth.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains concentrate in owners and superstars, and political concentration blocks redistribution.", "basis": "inferred", "reasoning": "Gains and power channels.", "rests_on": ["economy.gains.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Access to cheap AI-made goods, but little prospect of owning a share of the wealth.", "basis": "inferred", "reasoning": "Prices fall; ownership concentrates.", "rests_on": ["social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Their earnings fund less, and their share of national income falls most among workers.", "basis": "inferred", "reasoning": "Largest wage loss.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Cheaper goods, little share of the gains.", "basis": "inferred", "reasoning": "Prices fall; wages flat.", "rests_on": ["economy.prices.p2", "social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Cheaper goods, but left further behind as gains go to the top.", "basis": "inferred", "reasoning": "Continues the cited backdrop.", "rests_on": ["timeline.events.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Those holding shares or pension assets get some of the gains; others little.", "basis": "inferred", "reasoning": "We assume some older households own capital through pensions.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Take most of the gains.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 5", "quote": "and more of the gains go to the owners, entrepreneurs, inventors, and architects of the new systems", "kind": "scenario" } ] },
+          { "id": "social_contract.progress.who.p7", "text": "[superstars] Share disproportionately in the gains.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 6", "quote": "those with unique assets, talents, or skills that are not easily replaced with technology stand to benefit disproportionately", "kind": "scenario" } ] } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "superstars", "basis": "cited", "rests_on": ["social_contract.progress.who.p7"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.gains.p2"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] },
+            "superstars": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The trap holds while technologists, businesspeople and policy-makers keep favouring replacement, including a tax code that favours capital over labour.", "basis": "cited", "evidence": [
+          { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 13", "quote": "a tax code that treats income that uses labor less favorably than income derived from capital will favor automation over augmentation", "kind": "scenario" } ] },
+        { "id": "conditions.conditions.p2", "text": "It tips into the escape if the excess incentives for automation are removed and institutions are made robust to AI's growing power.", "basis": "cited", "evidence": [
+          { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 16", "quote": "we must build political and economic institutions that are robust in the face of the growing power of AI", "kind": "sibling" },
+          { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 14", "quote": "We control the extent to which AI either expands human opportunity through augmentation or replaces humans through automation", "kind": "framing" } ] },
+        { "id": "conditions.conditions.p3", "text": "Escape gets harder the longer the trap lasts, because the power to change incentives drains away from those who would want to.", "basis": "inferred", "reasoning": "Follows from the self-reinforcing link between economic and political concentration.", "rests_on": ["economy.power.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Health: the US has seen its first recorded fall in life expectancy, from suicide, overdose and alcoholism, which the author links to fading opportunity.", "basis": "cited", "evidence": [
+          { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 7", "quote": "the United States has experienced the first decline in life expectancies in its recorded history", "kind": "framing" } ] },
+        { "id": "other.other.p2", "text": "Human-like AI also has non-economic benefits the author values: more robust intelligence and a better understanding of our own minds.", "basis": "cited", "evidence": [
+          { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 2", "quote": "HLAI could help us understand more about ourselves", "kind": "framing" } ] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The essay's figures are historical backdrop and tax rates, not projections: median wages grew more than ten-fold since 1820, and 60 percent of people work in occupations that did not exist in 1940.", "basis": "cited", "evidence": [
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 5", "quote": "Its market price as measured by median wages has grown more than ten-fold since 1820.", "kind": "framing" },
+            { "source": "brynjolfsson-turing-trap-2022", "file": "fulltext.txt", "locator": "p. 12", "quote": "fully 60 percent of people are now employed in occupations that did not exist in 1940", "kind": "framing" } ] }
+        ],
+        "values": { "figures": [
+          { "label": "Growth in median wages (market price of an hour of labour)", "value": "more than ten-fold", "unit": "multiple", "year": "1820 to c.2020", "locator": "p. 5", "basis": "cited" },
+          { "label": "Share of people employed in occupations that did not exist in 1940", "value": 60, "unit": "percent", "year": "c.2020", "locator": "p. 12", "basis": "cited" },
+          { "label": "Occupations in which machine learning could do all tasks", "value": "0 of 950", "unit": "occupations", "year": "c.2018", "locator": "p. 12", "basis": "cited" },
+          { "label": "Top marginal federal tax rate on labour income", "value": 37, "unit": "percent", "year": "2021", "locator": "p. 13", "basis": "cited" },
+          { "label": "Statutory tax rate on long-term capital gains", "value": 20, "unit": "percent", "year": "2021", "locator": "p. 13", "basis": "cited" },
+          { "label": "Spending on intangible human capital per dollar of machine-learning technology", "value": 9, "unit": "US dollars", "year": "c.2021", "locator": "p. 14", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In the Turing Trap, AI is built to imitate people, so machines become better substitutes for workers, who lose economic and political bargaining power.", "refs": ["premise.summary.p1"] },
+      { "text": "Technologists, businesspeople and policy-makers all favour this path, helped by a US tax code that taxes labour more than capital.", "refs": ["premise.summary.p2", "premise.policy.p1"] },
+      { "text": "Concentrated wealth begets concentrated political power, trapping a powerless majority in an equilibrium it cannot escape.", "refs": ["premise.summary.p3", "economy.power.p1"] },
+      { "text": "We read it as a comparison against an augmentation path over the coming decade, reached without any new policy.", "refs": ["timeline.horizon.p2", "premise.policy.p3"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Automation raises labour productivity, but automating existing work unlocks less value than augmentation, because most value comes from new goods.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We judge output to rise moderately above trend, less than on the augmentation path.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "Firms with machines that replicate human abilities replace people in those tasks, raising fears of an unemployable class.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "We expect employment to fall and unemployment to rise moderately.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "Human-like AI drives down the wages of the many non-superstar workers, while those with hard-to-replace talents benefit disproportionately.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "Labour's share keeps falling as gains shift to owners.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Gains go to the owners, entrepreneurs, inventors and architects of the systems, and the pie is divided among ever fewer people.", "refs": ["economy.gains.p1", "economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "Knowledge once locked in workers' heads becomes ownable code, so decision-making concentrates and those no longer needed depend on those who control the technology.", "refs": ["economy.power.p2", "economy.power.p3"] },
+        { "text": "We judge state capture substantial but not complete, since backlash still moves politics.", "refs": ["economy.power.p4"] }
+      ],
+      "prices": [
+        { "text": "Automated goods get cheaper, potentially free, but there is limited value in cheaper old goods.", "refs": ["economy.prices.p1"] },
+        { "text": "We expect a slight fall in the household basket, with care and hard-to-replace skills staying dear.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "A firm with no employees pays no payroll tax and its absent workers pay nothing, and capital is taxed at lower rates than labour.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "We judge revenue to fall and spending pressure to rise, leaving finances strained.", "refs": ["economy.public_finances.p4"] }
+      ],
+      "international": [
+        { "text": "The author compares AI with free trade, whose winners reneged on compensation and fuelled a populist backlash, and sees the same dynamics under way.", "refs": ["economy.international.p1"] },
+        { "text": "We expect a similar protectionist turn, though the essay gives no detail.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Jobs and wages are the main channel, with lost political voice second, which leaves compensating transfers unsecured.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work pays less for most people as machines replicate what they do.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Codifiable skills stop paying off, so non-superstar knowledge workers lose most, while superstars with unique talents gain.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.who.p2", "social_contract.effort.who.p7"] },
+        { "text": "In-person workers are partly shielded because caring and dexterous tasks are hard for machines.", "refs": ["social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "Essentials are cheaper to make but falling earnings offset this for most households, so affordability changes little overall.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Displaced professionals lose most; superstars and owners gain.", "refs": ["social_contract.essentials.who.p2", "social_contract.essentials.who.p7"] }
+      ],
+      "safety-net": [
+        { "text": "An automated economy could share its gains, but those no longer needed would be too weak to stop their share being cut.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We expect compensation to go unpaid, as after free trade, and the tax base to erode, hitting low-income households who rely most on transfers.", "refs": ["social_contract.safety-net.what.p2", "social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "Automation could free people for leisure, but fading opportunity brings alcoholism, crime and opioid abuse.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "We read the extra time as mostly involuntary, falling hardest on low-income communities.", "refs": ["social_contract.time.what.p3", "social_contract.time.who.p4"] }
+      ],
+      "say": [
+        { "text": "A powerless majority is trapped, and resentment feeds destructive politics.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "Professionals lose most, because their useful knowledge was the source of their voice.", "refs": ["social_contract.say.who.p2"] }
+      ],
+      "progress": [
+        { "text": "Many see AI creating a billionaire class but not working for them.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Households get cheaper old goods but fewer new ones and little ownership of the new wealth.", "refs": ["social_contract.progress.what.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens for most households and the gap widens on all six, with non-superstar professionals and low-income households losing most and superstars and owners gaining.", "refs": ["social_contract.effort.gap", "social_contract.say.gap", "social_contract.progress.gap", "social_contract.effort.worst_off", "social_contract.safety-net.worst_off"] }
+    ],
+    "inference_notes": [
+      { "text": "The mechanisms (substitution, falling non-superstar wages, concentration of economic and political power) are cited; the essay gives no projections, so all sizes and most household detail are ours.", "refs": ["economy.wages.p4", "economy.growth.p3"] },
+      { "text": "Treating professionals rather than low-income households as hardest hit on effort and voice follows the essay's codified-knowledge mechanism but is our reading.", "refs": ["social_contract.effort.who.p2", "social_contract.say.who.p2"] },
+      { "text": "Capability level, AI provision, prices, finance and international effects are largely assumed.", "refs": ["premise.capabilities.p3", "premise.provision.p2", "economy.finance.p1", "economy.international.p2"] }
+    ]
+  }
+}
