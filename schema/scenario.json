@@ -1,0 +1,200 @@
+{
+  "id": "standard-scenario",
+  "version": "0.1.0",
+  "status": "Draft for review",
+  "purpose": "A standard scenario retells one published AI scenario so that it can be compared with every other one. It answers the same questions for each: how the economy works in that world, and what happens to households across the six promises of the social contract. Published scenarios say much more about AI than about the economy, and much more about the economy than about households, so most answers in the later sections will be inferred. That is expected: the aim is a complete, comparable account, with every answer marked as cited from the source or inferred by us.",
+
+  "conventions": {
+    "input": "The full text of the scenario's sources in ai-scenarios-map-data/sources/<slug>/. Read the full text, not summaries or memory of it.",
+    "output": "scenarios/<id>/overview.json, one per scenario, in the answer format below. overview.md is generated from it; never edit it by hand.",
+    "questions_drive_it": "Answer the questions below, in order. Use the source as evidence. Leave out material that bears on no question; the full text remains in the data repo.",
+    "coherence": "The overview is one account of one world. Inferred answers must agree with cited ones and with each other: an inferred wage effect must fit the stated adoption speed and the inferred fiscal position. Where the source contradicts itself, say so in the answer and cite both sides.",
+    "own_timeline": "Use the scenario's own timeline. Never impose a standard horizon. Every answer that changes over time says when, in the scenario's own terms (a year, a phase, 'by the end of the transition').",
+    "frameworks": "One overview per scenario. Where a source sets out several scenarios, each overview stands alone: repeat the shared framing in each, and cite claims made across the whole set.",
+
+    "basis": {
+      "cited": "The source says it. The passage carries at least one verbatim quote, naming the source file and a locator. A paraphrase in the answer must not go beyond what the quote supports.",
+      "inferred": "The source does not say it; we do. The passage carries `reasoning` (the mechanism, in one or two sentences), `rests_on` (ids of the passages and values it depends on in this overview, plus any other scenario ids it draws on) and `method` (the inference method and version that produced it).",
+      "undetermined": "Neither the source nor a defensible inference settles it. Allowed only with a `reason` saying what would be needed. Use sparingly: the aim is an answer to every question."
+    },
+    "inference_rules": [
+      "Infer from this scenario's own cited content first, using ordinary economic reasoning about the mechanisms it describes.",
+      "When drawing on other scenarios, use only their cited passages, never their inferences, and list their ids in `rests_on`.",
+      "Do not infer from what the authors probably believe, or from what such scenarios usually say, without naming the scenarios relied on.",
+      "Prefer a hedged inference with clear reasoning to `undetermined`; prefer `undetermined` to an inference with no mechanism behind it."
+    ],
+    "methods": {
+      "reasoning-v1": "Inference from this scenario's cited content and general economic reasoning. The first method.",
+      "analogue-v1": "Reserved: inference that draws systematically on comparable scenarios' cited content. Not yet defined."
+    },
+
+    "value_types": {
+      "enum": "One of the listed `allowed` values.",
+      "change": {
+        "description": "The direction and size of a change over the scenario's timeline, relative to the scenario's own starting point (usually the time of writing).",
+        "fields": {
+          "direction": ["rises", "falls", "unchanged", "mixed"],
+          "size": {
+            "slight": "noticeable in statistics, barely in daily life",
+            "moderate": "clearly felt by many households; within the range of past economic cycles",
+            "large": "beyond anything in the past few decades; a recession-scale or boom-scale shift",
+            "transformative": "a change of kind, not degree: the old pattern no longer describes the economy"
+          },
+          "when": "free text in the scenario's own timeline terms",
+          "figure": "optional: { value, unit, year, locator } when the source gives a number"
+        }
+      },
+      "group": "One of the household groups below.",
+      "groups": "A list of household groups.",
+      "text": "A short free-text value.",
+      "figure": "{ value, unit, year, locator }"
+    },
+
+    "household_groups": {
+      "_note": "A fixed list so that 'what happens to young people starting out' can be compared across every scenario. A scenario may name other groups in its answers; these are the ones every promise is checked against.",
+      "entrants": "Young people entering work",
+      "professionals": "Mid-career office, knowledge and professional workers",
+      "in-person": "Manual, trades, in-person service and care workers",
+      "low-income": "Low-income households and those who rely on benefits",
+      "older": "Older workers and retirees",
+      "owners": "Owners of capital, firms and AI"
+    },
+
+    "answer_format": {
+      "_note": "Each question's answer in overview.json takes this shape. The passages, read in order, form the prose answer; the basis of each passage is the annotation underneath.",
+      "example": {
+        "passages": [
+          {
+            "id": "labour.p1",
+            "text": "Demand for junior analysts and programmers falls as agents take on routine drafting and coding; senior staff shift to supervising agents.",
+            "basis": "cited",
+            "evidence": [
+              { "source": "example-source-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "verbatim words from the source" }
+            ]
+          },
+          {
+            "id": "labour.p2",
+            "text": "Graduate hiring in professional services therefore falls well before overall unemployment moves.",
+            "basis": "inferred",
+            "reasoning": "Firms cut intake before they cut existing staff when the work of junior roles is automated.",
+            "rests_on": ["labour.p1", "premise.adoption.p1"],
+            "method": "reasoning-v1"
+          }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "when": "early 2030s", "basis": "inferred", "rests_on": ["labour.p2"] }
+        }
+      }
+    },
+
+    "header": {
+      "_note": "The top of every overview.json, before the sections.",
+      "id": "scenario id, as in data/scenarios.csv",
+      "schema_version": "the version of this file it was written against",
+      "written": "YYYY-MM-DD",
+      "methods": ["inference methods used"],
+      "sources": [{ "slug": "sources/<slug> in the data repo", "file": "fulltext.txt", "sha256": "hash of the file read" }]
+    }
+  },
+
+  "sections": [
+    {
+      "id": "source",
+      "title": "The source",
+      "purpose": "What was read and how the authors present it. Cited throughout; nothing here is inferred.",
+      "questions": [
+        { "id": "reading", "ask": "What was read? Note any parts of the source that could not be read or were skimmed.", "values": [{ "id": "read", "type": "enum", "allowed": ["full", "partial"] }] },
+        { "id": "set", "ask": "Is this one of a set of scenarios? Name the siblings and the axes or drivers used to build the set.", "values": [{ "id": "siblings", "type": "text" }] },
+        { "id": "framing", "ask": "How do the authors present it: a forecast, a warning, a prescription, a thought experiment or a planning scenario? Quote them if possible.", "values": [{ "id": "framing", "type": "enum", "allowed": ["forecast", "warning", "prescription", "thought-experiment", "planning-scenario"] }] },
+        { "id": "authors_likelihood", "ask": "What do the authors say about how likely it is?", "values": [{ "id": "stated", "type": "enum", "allowed": ["stated", "not-stated"] }] },
+        { "id": "geography", "ask": "Where does it take place?", "values": [{ "id": "scope", "type": "enum", "allowed": ["global", "region", "country", "unspecified"] }, { "id": "place", "type": "text" }] }
+      ]
+    },
+
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "purpose": "The scenario's own timeline, exactly as the source gives it. No standard horizon is imposed. Say clearly how precise the source is.",
+      "questions": [
+        { "id": "horizon", "ask": "What period does the scenario cover, in the source's words?", "values": [{ "id": "start", "type": "text" }, { "id": "end", "type": "text" }, { "id": "precision", "type": "enum", "allowed": ["dated", "approximate", "undated"], "guidance": "dated: explicit years; approximate: 'within a decade', 'by mid-century'; undated: no time given" }] },
+        { "id": "events", "ask": "What happens when? List the dated or ordered events and phases in order, each cited. Any timing we infer is a separate, inferred passage.", "values": [{ "id": "phases", "type": "text", "guidance": "the names of the scenario's phases, if it has them, e.g. 'transition; new equilibrium'" }] }
+      ]
+    },
+
+    {
+      "id": "premise",
+      "title": "The premise",
+      "purpose": "What the scenario assumes about AI and policy. Scenarios usually cover this well, so keep it proportionate: enough to explain the economy that follows.",
+      "questions": [
+        { "id": "summary", "ask": "In three to five sentences, what happens in this world?" },
+        { "id": "capabilities", "ask": "What can AI do: cognitive work, agents acting on their own, physical work through robotics? How reliable and how cheap is it?", "values": [{ "id": "cognitive", "type": "enum", "allowed": ["narrow-tools", "broad-assistance", "most-cognitive-work", "beyond-human"] }, { "id": "physical", "type": "enum", "allowed": ["little", "some-tasks", "widespread"] }] },
+        { "id": "adoption", "ask": "How fast and how widely is AI taken up, by whom, and what speeds or slows it?", "values": [{ "id": "pace", "type": "enum", "allowed": ["slow", "gradual", "fast", "abrupt"] }] },
+        { "id": "provision", "ask": "Who provides AI and who controls it: how many providers, open or closed, what constrains supply (compute, energy, chips)?", "values": [{ "id": "concentration", "type": "enum", "allowed": ["competitive", "few-providers", "near-monopoly", "public-or-open"] }] },
+        { "id": "policy", "ask": "Does the future depend on deliberate new policy? What do governments do inside the story, and what do the authors recommend (kept separate)?", "values": [{ "id": "stance", "type": "enum", "allowed": ["off", "on", "mixed"], "guidance": "off: happens without new policy, even if the authors recommend some; on: depends on policy being enacted; mixed: the scenario contains both" }] }
+      ]
+    },
+
+    {
+      "id": "economy",
+      "title": "How the economy works",
+      "purpose": "The mechanics that connect AI to households. Each answer explains why, not just what: which mechanism drives the change. Many answers will be inferred.",
+      "questions": [
+        { "id": "growth", "ask": "What happens to output and productivity, and where do the gains show up?", "values": [{ "id": "gdp", "type": "change" }, { "id": "productivity", "type": "change" }] },
+        { "id": "labour", "ask": "What happens to demand for work: which tasks and occupations are augmented, which replaced, what new work appears? What happens to employment, unemployment, hours and participation?", "values": [{ "id": "employment", "type": "change" }, { "id": "unemployment", "type": "change" }, { "id": "hours", "type": "change" }, { "id": "mode", "type": "enum", "allowed": ["mostly-augmentation", "mixed", "mostly-replacement"] }] },
+        { "id": "wages", "ask": "What happens to pay: typical wages, the gap between high and low earners, the share of income going to labour rather than capital?", "values": [{ "id": "median_wage", "type": "change" }, { "id": "wage_inequality", "type": "change" }, { "id": "labour_share", "type": "change" }] },
+        { "id": "gains", "ask": "Who captures the gains: AI providers, firms that adopt, owners of land and other scarce assets, workers, consumers through lower prices? Which sectors, regions and countries gain and lose?", "values": [{ "id": "distribution", "type": "enum", "allowed": ["concentrated", "mixed", "broad"] }, { "id": "main_winners", "type": "text" }] },
+        { "id": "prices", "ask": "What gets cheaper and what gets dearer? What becomes scarce or abundant: energy, land, housing, compute, human attention? What happens to asset prices?", "values": [{ "id": "general_prices", "type": "change" }, { "id": "scarce", "type": "text" }] },
+        { "id": "public_finances", "ask": "What happens to the tax base, government revenue, spending pressures and debt? Can the state fund what it promises?", "values": [{ "id": "revenue", "type": "change" }, { "id": "spending_pressure", "type": "change" }, { "id": "fiscal_position", "type": "enum", "allowed": ["stronger", "unchanged", "strained", "crisis"] }] },
+        { "id": "finance", "ask": "What happens in financial markets: valuations, credit, leverage, corrections, crises?", "values": [{ "id": "stability", "type": "enum", "allowed": ["stable", "volatile", "crisis"] }] },
+        { "id": "international", "ask": "What happens between countries: trade, capital flows, migration, development paths, gaps between rich and poor countries?" },
+        { "id": "to_households", "ask": "Bringing the above together: through which channels does this economy reach households (jobs, wages, prices, assets, taxes and benefits, public services), and which matter most?", "values": [{ "id": "main_channels", "type": "text" }] }
+      ]
+    },
+
+    {
+      "id": "social_contract",
+      "title": "The social contract",
+      "purpose": "What happens to households, promise by promise. This is the heart of the standard scenario and should be its richest section. For each promise: what happens, why (pointing to the economy section), when (on the scenario's own timeline), and for whom (checked against every household group).",
+      "per_promise_questions": [
+        { "id": "what", "ask": "What happens to this promise in this world? Describe it as households would experience it." },
+        { "id": "why", "ask": "Which economic mechanisms drive it? Point to the economy passages it rests on." },
+        { "id": "who", "ask": "How does each household group fare? Which group fares worst and which best?" },
+        { "id": "when", "ask": "How does it change over the scenario's timeline: is there a hard transition before a better or worse end state?" }
+      ],
+      "per_promise_values": [
+        { "id": "typical", "type": "change", "guidance": "for a typical household" },
+        { "id": "worst_off", "type": "group" },
+        { "id": "worst_off_change", "type": "change", "guidance": "for the worst-off group" },
+        { "id": "best_off", "type": "group" },
+        { "id": "gap", "type": "enum", "allowed": ["narrows", "unchanged", "widens"], "guidance": "between the best- and worst-off groups" },
+        { "id": "by_group", "type": "groups", "guidance": "a change value for each household group, or undetermined with a reason" }
+      ],
+      "promises": [
+        { "id": "work", "name": "Hard work pays", "vow": "Effort provides a pathway to a better life.", "covers": "Getting a first job, keeping one, being paid fairly for it, progressing; whether credentials and experience still pay off." },
+        { "id": "essentials", "name": "Affordable essentials", "vow": "Housing, food, energy and care stay within reach.", "covers": "The cost of housing, food, energy, transport, childcare and care against household incomes." },
+        { "id": "safety-net", "name": "Reliable safety net", "vow": "If you lose your job, you land safely.", "covers": "Unemployment support, retraining, pensions, health and disability support, and whether the state can fund them." },
+        { "id": "government", "name": "A say in your future", "vow": "Votes matter and collective problems are solved.", "covers": "Whether government responds to citizens rather than to concentrated power, keeps up with change, and solves shared problems; the health of the information ecosystem." },
+        { "id": "time", "name": "Time for what matters", "vow": "Room for family, community and meaning.", "covers": "Working hours, leisure, care, community life, attention, and sources of meaning beyond paid work." },
+        { "id": "progress", "name": "A fair share of progress", "vow": "Scientific progress benefits everyone.", "covers": "Who gets access to what AI makes possible: better health, education, advice, products, and the wealth it creates." }
+      ]
+    },
+
+    {
+      "id": "other",
+      "title": "Other dynamics",
+      "purpose": "Anything else the scenario turns on that shapes the world households live in. Brief.",
+      "questions": [
+        { "id": "other", "ask": "What else matters in this world: safety and loss of control, geopolitics and conflict, the information ecosystem, health, environment, culture?" }
+      ]
+    },
+
+    {
+      "id": "figures",
+      "title": "Key figures",
+      "purpose": "Every number the source gives that bears on the questions above. Cited only.",
+      "questions": [
+        { "id": "figures", "ask": "List each figure with its value, unit or base, year and locator.", "values": [{ "id": "figures", "type": "figure", "list": true }] }
+      ]
+    }
+  ]
+}
