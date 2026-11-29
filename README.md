@@ -42,13 +42,19 @@ The default goal is **The Social Contract** (Windfall Trust): five promises — 
 
 To add your own goal, copy `goals/social-contract/`, edit it, and see [`goals/README.md`](goals/README.md) for the full format. `npm run goals:check` validates every goal (it also runs before `dev` and `build`).
 
+## Pipeline
+
+1. **Scrape** (once per source) — `/find-scenarios` captures each publication's manifest, original file and full text into the private `ai-scenarios-map-data` repo, and adds catalogue rows here.
+2. **Standardise** (whenever the definition changes) — a standard scenario for each scenario, `scenarios/<id>/overview.json`, written from the full text against a standard schema (`schema/scenario.json`): how the economy works and how households fare across the six promises of the social contract, every answer cited or inferred. *In design; existing `extract.md` files are used until it lands.*
+3. **Assess / meta-analyse** — `/assess-scenarios` rates scenarios, scores goals and writes summaries and analyses.
+
 ## Scenario folders
 
-Every scenario has a folder in `scenarios/<id>/` for context about it: a generated `README.md` (metadata, map position, draft scores), an `extract.md` recording everything the source says in a fixed, framework-neutral structure, a `summary.md` reading the scenario through the five promises of the social contract, an `analysis.md` of its big assumptions (policy on or off, what must be true), and any notes you add. The publications themselves are recorded in [`sources/`](sources/README.md). See [`scenarios/README.md`](scenarios/README.md) for the index.
+Every scenario has a folder in `scenarios/<id>/` for context about it: a generated `README.md` (metadata, map position, draft scores), an `extract.md` recording everything the source says in a fixed, framework-neutral structure, a `summary.md` reading the scenario through the five promises of the social contract, an `analysis.md` of its big assumptions (policy on or off, what must be true), and any notes you add. The publications themselves — manifests and full texts — are kept in the private [`ai-scenarios-map-data`](https://github.com/brandonjackson/ai-scenarios-map-data) repo, cloned beside this one. See [`scenarios/README.md`](scenarios/README.md) for the index.
 
 Two Claude Code skills maintain them:
 
-- **`/find-scenarios`** (`.claude/skills/find-scenarios/`) — finds new scenarios (or re-captures existing ones), saves the source, writes `extract.md` and adds the catalogue row.
+- **`/find-scenarios`** (`.claude/skills/find-scenarios/`) — step 1: finds new scenarios (or re-captures missing texts), saves each source into the data repo, logs every candidate and adds the catalogue rows.
 - **`/assess-scenarios`** (`.claude/skills/assess-scenarios/`) — rates scenarios from their extracts: `data/assessments.csv`, policy links, goal scores, `summary.md` and `analysis.md`. Re-run it whenever a framework, axis or goal changes; the extracts stay put.
 
 `node scripts/assessment-status.mjs --todo` lists scenarios with missing or stale assessments (stale = the extract was committed after the assessment).

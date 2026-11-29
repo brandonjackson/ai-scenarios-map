@@ -7,8 +7,8 @@ description: Run the rating pipeline over scenario extracts — tags, map coordi
 
 The map has three layers. This skill owns the third.
 
-1. **Source** — `sources/<slug>/` (find-scenarios)
-2. **Extract** — `scenarios/<id>/extract.md`, plus the catalogue row in `data/scenarios.csv` (find-scenarios)
+1. **Source** — `../ai-scenarios-map-data/sources/<slug>/` in the private data repo, plus the catalogue row in `data/scenarios.csv` (find-scenarios)
+2. **Extract** — `scenarios/<id>/extract.md`. Existing extracts stay in use until the standard scenario overviews (`scenarios/<id>/overview.json`, defined by `schema/scenario.json`) replace them; find-scenarios no longer writes new ones.
 3. **Assessment** — everything derived from the extract under today's frameworks (this skill):
    - `data/assessments.csv` — tags, map coordinates, policy stance, likelihood, `assessed` date
    - `data/scenario-policies.csv` — Policy Atlas policies an `on`/`mixed` scenario depends on
@@ -30,7 +30,7 @@ Work out which **scenarios** and which **analyses** (ids from `analyses.md`: `ra
 
   `·` is missing, `!` is stale (the extract was committed after the assessment), `!?` means the goal's scores file predates the extract — check whether that scenario's rows were rescored. Run every missing or stale analysis for scenarios that have an extract.
 
-Scenarios without an extract (`extract` = `·`) are not assessed: their existing assessments stay as they are. Say in the report that they need find-scenarios to extract them first. Don't build an extract here.
+Scenarios without an extract (`extract` = `·`) are not assessed: their existing assessments stay as they are. Say in the report that they have no extract yet (new scenarios wait for the standard scenario overviews). Don't build an extract here.
 
 Respect dependencies (the *Needs* column in `analyses.md`): `rating` before `links`; `rating`, `map` and `goal:social-contract` before `analysis`.
 
@@ -96,7 +96,7 @@ All must pass. Then `node scripts/assessment-status.mjs <ids…>` should show th
 
 - **Scope:** scenarios and analyses run; scenarios skipped for lack of an extract.
 - **Changes:** for re-runs, a table of what moved against the snapshot (policy, likelihood, coordinates moving more than 0.25, scores changing by 2 or more) with one line on why. For new scenarios, the values set.
-- **Extract gaps:** what the extracts couldn't support, by scenario — candidates for re-extraction with find-scenarios.
+- **Extract gaps:** what the extracts couldn't support, by scenario — to carry into the standard scenario overviews.
 
 Commit if the user wants.
 
