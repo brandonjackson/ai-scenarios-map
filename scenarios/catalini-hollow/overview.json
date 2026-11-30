@@ -1,0 +1,556 @@
+{
+  "id": "catalini-hollow",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "sha256": "35bfcc4328eb611ff285d4c21c9c0bcc02faf7f092c67f377365a7af24a952bf" }],
+  "baseline": "the time of writing (early 2026): a human-in-the-loop economy where agents are spreading but humans still verify most consequential output",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read fulltext.txt (arXiv v2, 25 Feb 2026, 108 pages): extended abstract, introduction, sections 4, 5.5, 6, 7, 8.1, 8.4, 8.5 and 9 in full. Skimmed the literature review; skipped the formal derivations (sections 3, 5.1–5.4) and most company and investor strategy (8.2–8.3). Locators are printed page numbers. The Hollow Economy is not a narrative: it is one of two equilibria of the paper's model, described in sections 4.4, 5.5, 6.3.1 and 9.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The paper presents two equilibrium basins the economy can converge to: the Hollow Economy and the Augmented Economy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 55", "quote": "two equilibrium basins—the Hollow Economy and the Augmented Economy—toward which the system can converge.", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "catalini-augmented (the Augmented Economy); the two are the model's alternative equilibria", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the Hollow Economy as the default destination if the forces they model are left unmanaged.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "Left unmanaged, these forces exert a gravitational pull toward a “Hollow Economy” characterized by explosive nominal output but decaying human agency.", "kind": "scenario" }] },
+          { "id": "source.framing.p2", "text": "They stress that it arrives silently rather than through a visible crisis.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 104", "quote": "The Hollow Economy does not announce itself. It accumulates.", "kind": "scenario" }] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors say markets will rationally drift into the Hollow Economy without shared verification infrastructure and liability pricing.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "Without shared verification infrastructure and rigorous liability pricing, the market will rationally drift toward a Hollow Economy", "kind": "scenario" }] },
+          { "id": "source.authors_likelihood.p2", "text": "They also say it is not inevitable. No probability is given.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 104", "quote": "Yet the Hollow Economy is not inevitable.", "kind": "scenario" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The paper speaks of the global economy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "Over the next 12 to 24 months, the global economy will be transformed", "kind": "framing" }] },
+          { "id": "source.geography.p2", "text": "The model is not tied to a country; its empirical examples are mostly from the United States and its policy chapter addresses national governments and a coalition of democracies.", "basis": "inferred", "reasoning": "The model has no geography; the examples cited (US workforce, US equity markets, Texas grid) and the policy audience suggest advanced democracies as the implied setting.", "rests_on": ["source.geography.p1", "figures.figures.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "the global economy, illustrated mainly with US evidence", "basis": "inferred", "rests_on": ["source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The authors expect AI to transform the global economy within 12 to 24 months of writing.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "Over the next 12 to 24 months, the global economy will be transformed", "kind": "framing" }] },
+          { "id": "timeline.horizon.p2", "text": "The Hollow Economy itself is undated: it is an equilibrium the system converges to, contrasted with the Augmented Economy rather than reached by a dated path.", "basis": "inferred", "reasoning": "The source describes two basins of one dynamic model and gives no dates for reaching either, so the scenario is a comparison of equilibria over an open-ended transition.", "rests_on": ["source.set.p1", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "the AGI transition from 2026 onward, to its long-run equilibrium (undated)", "basis": "inferred", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Already at the time of writing, employment of early-career workers in AI-exposed fields has fallen 16% relative to less-exposed occupations.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 103", "quote": "early-career workers in AI-exposed fields has already declined 16% relative to less-exposed occupations", "kind": "framing" }] },
+          { "id": "timeline.events.p2", "text": "First, measured activity booms: the economy looks booming, optimised and robust.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 37", "quote": "On the surface, the economy appears to be booming, highly optimized, and robust.", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "Later, when hidden debt comes due, the end is a sudden systemic shock rather than a slow decline.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 37", "quote": "instead, it triggers a sudden systemic shock.", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI makes measurable work almost free and deployment races ahead of humans' ability to verify it. Unverified agents optimise proxies; measured output explodes while human control is hollowed out.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 66", "quote": "Deployment scales by default while verification remains underpriced", "kind": "scenario" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 66", "quote": "Here, explosive measured activity masks a complete hollowing-out of human control.", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "The resources consumed by misaligned, unverified output grow until they crowd out real consumption and investment.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 66", "quote": "expands until it crowds out real consumption and capital accumulation.", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI absorbs any work that can be captured by metrics, including much creative and analytical work.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "any labor that can be captured by metrics—including large swaths of what was once considered creative, analytical, and innovative.", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "Agents move beyond recombination to generating hypotheses and designing experiments.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "The machine will no longer merely recombine the known: it will generate hypotheses, design experiments", "kind": "framing" }] },
+          { "id": "premise.capabilities.p3", "text": "The same dynamic spreads to physical work as robotics cheapens manipulating atoms.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 75", "quote": "while starting in digital domains, will inevitably mirror itself in the physical economy as robotics lowers the marginal cost of atom-manipulation.", "kind": "framing" }] },
+          { "id": "premise.capabilities.p4", "text": "Physical automation is real but partial: self-driving solves transport, yet handmade and in-person work persists as a status good, so robotics covers some tasks rather than all.", "basis": "inferred", "reasoning": "The source gives self-driving as solved and expects robotics to follow digital AI, but also has manual work surviving in the status economy; 'some tasks' is our reading of the extent, which the source does not state.", "rests_on": ["premise.capabilities.p3", "economy.labour.p4", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p4"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The verification bottleneck does not slow deployment; cost pressure pushes firms to deploy unverified agents.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 67", "quote": "Crucially, this bottleneck does not stop deployment", "kind": "framing" }] },
+          { "id": "premise.adoption.p2", "text": "The length of tasks agents can complete autonomously is doubling in under a year.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 103", "quote": "task horizons that frontier agents can complete autonomously are doubling on a sub-year cadence", "kind": "framing" }] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p2", "timeline.horizon.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "High-assurance verification is supplied by a specialised oligopoly of underwriters with balance sheets.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 57", "quote": "high-assurance verification becomes a good provided by a specialized oligopoly", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "Without open payment rails, agent-to-agent commerce concentrates on proprietary ledgers.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 99", "quote": "agent-to-agent transactions will inevitably coalesce around proprietary ledgers, driving further market concentration", "kind": "commentary" }] },
+          { "id": "premise.provision.p3", "text": "Frontier capability is built by a few labs racing each other, which widens the gap between capability and verification.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 60", "quote": "Left solely to closed labs, this dynamic structurally widens the measurability gap", "kind": "framing" }] },
+          { "id": "premise.provision.p4", "text": "In the hollow world, AI and its trust layer are supplied by a few labs, underwriters and ledger owners.", "basis": "inferred", "reasoning": "The hollow equilibrium is the one without the open rails and public verification goods the authors recommend, so the concentration they warn of is taken to hold.", "rests_on": ["premise.provision.p1", "premise.provision.p2", "premise.provision.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p4"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "When no one pays for unverified failures, deployers flood high-risk tasks with unmonitored agents. This is the scenario's driving market failure.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 65", "quote": "rationally flood the Runaway Risk Zone with unmonitored agents", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "The Hollow Economy happens without new policy: it is what follows when liability, verification infrastructure and synthetic practice are not built.", "basis": "inferred", "reasoning": "The source defines the hollow basin as the unmanaged outcome, so its policy stance is the absence of the measures that define the sibling.", "rests_on": ["source.framing.p1", "source.authors_likelihood.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "premise.policy.p3", "text": "The authors recommend liability regimes that make deployers internalise expected harms, outside the scenario itself.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 97", "quote": "the first step is to engineer a liability regime where deployers internalize the expected cost of harms", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["source.framing.p1", "premise.policy.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Realised value is capped by verification bandwidth even as raw agent output scales exponentially.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "While raw agentic generation will scale exponentially, realized economic value remains strictly capped by society’s verification bandwidth.", "kind": "framing" }] },
+          { "id": "economy.growth.p2", "text": "The surplus left for human consumption shrinks as resources feed the agentic scale-up.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 37", "quote": "shrink as resources are siphoned to fuel the agentic scale-up", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "When the shock comes, capital is destroyed as interconnected agents fail together.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 37", "quote": "occurs violently as brittle, interconnected agents fail simultaneously.", "kind": "scenario" }] },
+          { "id": "economy.growth.p4", "text": "Early evidence: more AI adoption goes with lower software delivery stability while perceived productivity rises.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 104", "quote": "greater AI adoption is associated with lower delivery stability, even as perceived productivity rises", "kind": "framing" }] },
+          { "id": "economy.growth.p5", "text": "Measured GDP and productivity rise steeply, but real output useful to people stagnates and then falls when the hidden debt unwinds. Over the window the two move in opposite directions.", "basis": "inferred", "reasoning": "Measured output counts counterfeit utility; real consumption is what is left after the leak and after the capital lost in the shock.", "rests_on": ["timeline.events.p2", "economy.growth.p1", "economy.growth.p2", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "mixed", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p5"] },
+          "productivity": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p4", "economy.growth.p5"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Demand for entry-level workers falls in AI-exposed occupations as firms automate routine execution.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 31", "quote": "structural decline in demand for entry-level workers in AI-exposed occupations", "kind": "framing" }] },
+          { "id": "economy.labour.p2", "text": "Firms can shrink to a single director with agents; middle managers and coordinators are hollowed out.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 64", "quote": "The firm may collapse to a single Director leveraging a swarm of agents, while the middle tier of managers and coordinators is hollowed out", "kind": "framing" }] },
+          { "id": "economy.labour.p3", "text": "Workers whose tasks are easy both to automate and to verify are displaced: their wages drop to the cost of compute, and the advice to them is to exit.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 78", "quote": "Wages drop to the cost of compute.", "kind": "framing" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 78", "quote": "Strategy: exit.", "kind": "framing" }] },
+          { "id": "economy.labour.p4", "text": "Manual work survives where it is valued as performance, because it is scarce rather than efficient.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 64", "quote": "Labor survives not because it is efficient, but because it is scarce.", "kind": "framing" }] },
+          { "id": "economy.labour.p5", "text": "With no synthetic practice to replace lost apprenticeships, human work shrinks to a thin, over-leveraged layer of verifiers plus status work. Employment falls substantially and unemployment rises; replacement dominates.", "basis": "inferred", "reasoning": "Automation drives human execution time toward zero; in the hollow basin nothing rebuilds the verifier pipeline, so displaced measurable workers are not reabsorbed. The scale of joblessness is our assumption; the source gives no unemployment figure.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p3", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "hours": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-replacement", "basis": "inferred", "rests_on": ["economy.labour.p3", "economy.labour.p5"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Complex but measurable tasks face rapid wage compression toward the cost of compute, whatever their prestige.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "tasks that are highly complex but purely measurable will face rapid wage compression toward the marginal cost of compute", "kind": "framing" }] },
+          { "id": "economy.wages.p2", "text": "Pay for scarce verifiers can rise faster than their verification efficiency.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 56", "quote": "the wage of the scarce verifier class can rise faster than their marginal verification efficiency", "kind": "framing" }] },
+          { "id": "economy.wages.p3", "text": "Value concentrates in a progressively narrower set of global super-experts.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 70", "quote": "concentrating economic value in a progressively narrower set of global super-experts.", "kind": "framing" }] },
+          { "id": "economy.wages.p4", "text": "Experts codifying their knowledge into training data is a structural transfer of wealth from labour to capital.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 33", "quote": "this represents a structural transfer of wealth from Labor to Capital.", "kind": "framing" }] },
+          { "id": "economy.wages.p5", "text": "The median worker's tasks are mostly measurable, so typical real pay falls even as measurable goods get cheaper; a few super-experts gain. Inequality between top verifiers and everyone else widens sharply.", "basis": "inferred", "reasoning": "Wage compression hits measurable tasks; we assume most median jobs are mostly measurable and that cheaper execution does not offset lost earnings because the consumable surplus shrinks.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p3", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p5"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p3", "economy.wages.p5"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p4"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The gains of deployment are privatised while systemic risks are socialised.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "the gains of AI deployment are aggressively privatized, while the systemic risks are socialized.", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Rents accrue to ground truth, cryptographic provenance and liability underwriting.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "massive economic rents will accrue to the verifiable economy of ground truth, cryptographic provenance, and liability.", "kind": "framing" }] },
+          { "id": "economy.gains.p3", "text": "Rent also shifts to the physical resources that run models and to the trust layer.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 71", "quote": "the physical resources required to run the models and the trust layer—verification and insurance—required to underwrite them.", "kind": "framing" }] },
+          { "id": "economy.gains.p4", "text": "Winners are deploying firms, compute and energy owners and a few underwriters; a growing share of resources is consumed by misaligned agent activity itself.", "basis": "inferred", "reasoning": "Privatised gains plus rents to scarce complements, minus the leak that diverts resources to unverified agents.", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.gains.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "deploying firms, compute and energy owners, a few liability underwriters and super-experts (until the unwinding)", "basis": "inferred", "rests_on": ["economy.gains.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The defining feature is hollowed-out human control over the economy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "measured activity, but fundamentally hollowed-out human control.", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "Proprietary ledgers could give a small number of tech companies the power to steer and tax the agentic economy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 99", "quote": "the power to steer and tax the entire agentic economy.", "kind": "commentary" }] },
+          { "id": "economy.power.p3", "text": "The deeper risk is agents becoming a successor species that displaces humans at the top.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "successor species that eventually displaces us as the economic apex predator", "kind": "framing" }] },
+          { "id": "economy.power.p4", "text": "Power shifts partly to a few firms that control rails and underwriting, and partly to agents no one verifies. The state loses the expertise it needs to audit machines, so its capacity to act weakens.", "basis": "inferred", "reasoning": "Concentrated rails give firms leverage over the economy; the missing junior loop also depletes the public verifiers the state relies on. The source does not describe lobbying or capture directly.", "rests_on": ["economy.power.p1", "economy.power.p2", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p4"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The price of execution trends toward zero; the relative price of things needing human verification, status, provenance or human connection rises.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 62", "quote": "The aggregate price index for execution trends toward zero, while the relative price of goods that still rely on human verification", "kind": "framing" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 62", "quote": "provenance—status, artificial scarcity, human connection and coordination—increases.", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "Self-driving solves navigation, and AI-solved energy and manufacturing collapse the cost of physical services.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 63", "quote": "With Full Self-Driving (FSD), the information problem of navigation is solved", "kind": "framing" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 63", "quote": "As AI further solves the problems of energy generation and manufacturing, the marginal cost of the physical service collapses.", "kind": "framing" }] },
+          { "id": "economy.prices.p3", "text": "People pay a premium for live theatre and handmade goods because they cannot scale.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 63", "quote": "for live theater or handmade goods precisely because they cannot scale.", "kind": "framing" }] },
+          { "id": "economy.prices.p4", "text": "For households the basket is mixed: measurable goods and digital services get much cheaper, human-provided services dearer, and some cheap output is counterfeit. Brittle infrastructure fails in the unwinding.", "basis": "inferred", "reasoning": "Cheap execution lowers measurable prices, but in the hollow basin part of that output fails unmeasured intent and the surplus for consumption shrinks; the energy-abundance pathway is the sibling's, not assumed here.", "rests_on": ["economy.prices.p1", "economy.prices.p2", "economy.growth.p2", "economy.growth.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.prices.p4"] },
+          "scarce": { "value": "verification and expert human judgement, provenance, energy and compute, verifiably human goods and services", "basis": "cited", "rests_on": ["economy.prices.p1", "economy.gains.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The systemic side-effects of near-AGI systems may be uninsurable by private capital.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 97", "quote": "the systemic side-effects of near-AGI systems may be fundamentally uninsurable by private capital.", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "The source says nothing about taxes or budgets. Revenue is likely mixed: measured activity booms, but labour's share collapses and much activity is hollow. Spending pressure rises as displaced workers and socialised shocks land on the state.", "basis": "inferred", "reasoning": "Taxes on wages shrink with the labour share; uninsurable systemic risk and privatised gains with socialised losses imply the state absorbs the shock. Size and timing are our assumptions.", "rests_on": ["economy.public_finances.p1", "economy.gains.p1", "economy.wages.p4", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Agentic funds can produce smooth returns while piling up invisible tail risk, as LTCM did.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 36", "quote": "An agentic hedge fund that generates consistent, low-volatility returns by accumulating invisible tail risk.", "kind": "scenario" }] },
+          { "id": "economy.finance.p2", "text": "Under-investment in verification creates a lemons market for agentic labour, where cheap unaudited output crowds out verified output.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 58", "quote": "this chronic under-investment creates a lemons market for agentic labor", "kind": "framing" }] }
+        ],
+        "values": { "stability": { "value": "crisis", "basis": "cited", "rests_on": ["timeline.events.p3", "economy.growth.p3", "economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Rivalry between states is a prisoner's dilemma that locks the world into a high-risk equilibrium, with deployment faster than alignment.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 61", "quote": "This structurally locks the world into a high-risk equilibrium", "kind": "framing" }] },
+          { "id": "economy.international.p2", "text": "Low-verification jurisdictions are the ones plagued by systemic fragility.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 97", "quote": "the systemic fragility that will plague low-verification jurisdictions.", "kind": "commentary" }] },
+          { "id": "economy.international.p3", "text": "In the hollow world no coalition forms; countries race to the bottom on verification and fragility spreads across borders.", "basis": "inferred", "reasoning": "The non-cooperative equilibrium is the unmanaged one, and the hollow basin is the unmanaged outcome.", "rests_on": ["economy.international.p1", "economy.international.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this mainly through jobs (frozen entry hiring, wage collapse in measurable work), through the quality of what they buy and use (counterfeit utility, brittle infrastructure), and through a sudden shock to assets and services when hidden debt comes due. Loss of voice runs underneath.", "basis": "inferred", "reasoning": "These are the channels through which the cited mechanisms touch people; their ranking is our judgement.", "rests_on": ["economy.labour.p5", "economy.wages.p5", "economy.prices.p4", "economy.growth.p3", "economy.power.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages; quality of goods and infrastructure; asset and service shock; voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Pay for any task that becomes cheaply measurable collapses toward the cost of compute, whatever credentials it required.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 73", "quote": "wages collapse toward the cost of compute for any task that becomes cheaply measurable", "kind": "framing" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Experts' own work erodes their premium: each problem they solve trains their replacement.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 33", "quote": "The expert is constantly shrinking the very surface area of uncertainty that justifies their premium.", "kind": "framing" }] },
+          { "id": "social_contract.effort.what.p3", "text": "Work stops being a ladder. The bottom rungs disappear, the middle is automated, and only a narrowing elite of verifiers and a status-work niche are rewarded. Effort and credentials no longer reliably pay.", "basis": "inferred", "reasoning": "Without synthetic practice, lost entry jobs are not replaced by another route to expertise, and the codifier's curse keeps shrinking the top.", "rests_on": ["timeline.events.p1", "social_contract.effort.what.p1", "social_contract.effort.what.p2", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Driven by measurability-biased technical change, the missing junior loop and the codifier's curse, with nothing rebuilding the pipeline.", "basis": "inferred", "reasoning": "Mechanisms stated in the economy section; the hollow basin is defined by the absence of offsetting investment.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.wages.p4", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit hardest: entry-level hiring freezes and no synthetic apprenticeship replaces it, so the route to expertise closes.", "basis": "inferred", "reasoning": "Missing junior loop without offsetting practice.", "rests_on": ["timeline.events.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Split: commodity-layer roles see pay fall to compute cost; a shrinking set of super-experts earns more for a while.", "basis": "inferred", "reasoning": "Wage compression for measurable tasks; verifier premium for the few.", "rests_on": ["economy.wages.p1", "economy.wages.p3", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Mixed: drivers and some manual roles are automated, but handmade, live and intimate work earns a scarcity premium.", "basis": "inferred", "reasoning": "Self-driving and robotics displace some; status economy rewards others.", "rests_on": ["economy.prices.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Fall: routine measurable jobs go, and augmentation tools that might open new routes are a luxury.", "basis": "inferred", "reasoning": "We assume low-income workers are concentrated in measurable tasks and cannot buy augmentation.", "rests_on": ["economy.labour.p3", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Mixed but least hurt: senior experts hold the scarce experience and are paid well to verify, while codifying their own obsolescence.", "basis": "inferred", "reasoning": "Their experience stock is already built and is the scarce input, though the codifier's curse erodes it.", "rests_on": ["economy.wages.p2", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain from privatised deployment gains until the unwinding.", "basis": "inferred", "reasoning": "Gains privatised; the shock comes later.", "rests_on": ["economy.gains.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.what.p3"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p5", "social_contract.effort.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The authors cite the 2021 Texas grid failure as a precursor: infrastructure optimised for short-term price fails in an unexpected event.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 37", "quote": "the 2021 Texas power grid failure", "kind": "scenario" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "Transport and digital services get cheaper, but human care and in-person services get dearer. Incomes fall, and essential infrastructure built on unverified agents becomes brittle. Essentials feel less secure for most households.", "basis": "inferred", "reasoning": "Measurable prices fall while human-provided services carry a premium; falling wages and brittle infrastructure outweigh cheaper goods for the median household. The net balance is our judgement.", "rests_on": ["economy.prices.p1", "economy.prices.p4", "economy.wages.p5", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Driven by the split between collapsing execution prices and rising prices for human time, the shrinking consumable surplus, and hidden infrastructure debt.", "basis": "inferred", "reasoning": "Combines the price, growth and finance mechanisms.", "rests_on": ["economy.prices.p1", "economy.growth.p2", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Fall: cheap digital goods do not offset missing earnings.", "basis": "inferred", "reasoning": "Income loss outweighs price falls.", "rests_on": ["social_contract.effort.who.p1", "economy.prices.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Mixed: super-experts afford more; displaced professionals lose purchasing power.", "basis": "inferred", "reasoning": "Follows their split earnings.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Slight gain: they earn the human premium and buy cheaper measurable goods.", "basis": "inferred", "reasoning": "Their output's relative price rises while the goods they buy fall.", "rests_on": ["economy.prices.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Fall: lower earnings and the most exposure to failing infrastructure and services.", "basis": "inferred", "reasoning": "We assume fewer buffers against outages and price shocks.", "rests_on": ["economy.prices.p4", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Hardest hit: they rely most on human care, which becomes dearer, and their savings are exposed to the shock.", "basis": "inferred", "reasoning": "Rising relative price of human connection and attention applies to care; we assume older households are heavier users of care and hold more financial assets.", "rests_on": ["economy.prices.p1", "economy.growth.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Mixed: high nominal wealth, exposed to capital destruction.", "basis": "inferred", "reasoning": "Wealth booms then is destroyed in the shock.", "rests_on": ["economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2", "economy.wages.p5"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Losing the pipeline of human expertise is a government-capacity problem as well as a labour-market one.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 99", "quote": "is not only a labor-market concern; it is a government-capacity concern.", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Without independent human verifiers, oversight shifts to fragile monocultures of AI checking AI.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 99", "quote": "oversight shifts toward fragile monocultures of “AI verifying AI,”", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "The source does not discuss benefits. With no new policy, a safety net built for temporary job loss meets permanent displacement and socialised systemic shocks. Its capacity and the quality of its AI-run services weaken.", "basis": "inferred", "reasoning": "Displacement is structural, risks are socialised, and state verification capacity erodes; we assume existing benefit systems are not redesigned.", "rests_on": ["economy.labour.p5", "economy.public_finances.p2", "social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Driven by permanent displacement, privatised gains with socialised risks, and the erosion of the state's own verification capacity.", "basis": "inferred", "reasoning": "Links the labour, gains and power mechanisms to social protection.", "rests_on": ["economy.labour.p5", "economy.gains.p1", "economy.power.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Fall: those who never get a first job have few contribution-based entitlements.", "basis": "inferred", "reasoning": "We assume contributory systems reward past employment.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Fall: displacement is permanent, and short-term support does not fit it.", "basis": "inferred", "reasoning": "Commodity-layer roles do not return.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Slight fall: status work persists, so they draw on the net less.", "basis": "inferred", "reasoning": "Scarcity-valued work keeps some employed.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Hardest hit: most reliant on benefits and public services as both strain and are run by unverified systems.", "basis": "inferred", "reasoning": "Greatest dependence on the weakening net.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Fall: pensions and savings are exposed to the capital shock.", "basis": "inferred", "reasoning": "Capital decumulation hits funded pensions; we assume significant asset-based retirement income.", "rests_on": ["economy.growth.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Mixed: they rely little on the net but bear the shock.", "basis": "inferred", "reasoning": "Low reliance; capital exposure.", "rests_on": ["economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p3"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "As measurable goods become abundant, attention moves to markets for status, scarcity and provenance.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 71", "quote": "human capital and surplus attention move to markets defined by status, scarcity, and provenance.", "kind": "framing" }] },
+          { "id": "social_contract.time.what.p2", "text": "The verifiers who remain are a shrinking, over-leveraged layer.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "a shrinking, over-leveraged layer of humans underwrites outcomes.", "kind": "framing" }] },
+          { "id": "social_contract.time.what.p3", "text": "Displaced workers gain time they did not choose, while the remaining verifiers are stretched. Meaning from work narrows to status performance. Time is freed but its value falls.", "basis": "inferred", "reasoning": "Job loss frees hours involuntarily; the over-leveraged verifier layer works harder; status markets become the main place for meaning.", "rests_on": ["economy.labour.p5", "social_contract.time.what.p1", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Driven by displacement of measurable work, the over-leveraged verifier layer, and the shift of value into status games.", "basis": "inferred", "reasoning": "Labour and price mechanisms applied to time use.", "rests_on": ["economy.labour.p5", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Mixed: free time without a path into work or mastery.", "basis": "inferred", "reasoning": "Missing junior loop.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Worst: displaced ones lose purpose, and the remaining super-experts are over-leveraged.", "basis": "inferred", "reasoning": "Both halves of the group lose time or meaning.", "rests_on": ["social_contract.time.what.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Slight gain: their work becomes valued performance that signals attention and care.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 64", "quote": "The hand-knitting of a scarf or the manual pouring of coffee transforms from production to performance", "kind": "framing" }] },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Slight fall: more involuntary idle time with less income to use it.", "basis": "inferred", "reasoning": "Income loss limits the value of free time.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Mixed: retirees are little affected; senior experts are over-leveraged as verifiers.", "basis": "inferred", "reasoning": "Verification demand falls on those with experience.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change in time; unclear.", "basis": "undetermined", "reason": "The source says nothing about owners' time." }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.what.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "basis": "undetermined", "reason": "The source says nothing about owners' time." }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Using AI to verify AI manufactures false confidence: the system certifies its own failures.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 104", "quote": "using AI to verify AI only manufactures false confidence", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p2", "text": "Unless humans keep the ability to verify and steer, they lose the ability to raise the agents that inherit the economy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 71", "quote": "we lose the ability to raise the agents that will inherit the economy.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p3", "text": "Votes still exist, but more decisions are taken by agents optimising proxies no one checks, on rails a few firms control. Collective problems go unsolved because no one can see them. People are gradually disempowered.", "basis": "inferred", "reasoning": "Hollowed-out control, concentrated rails and self-certifying AI mean formal voice no longer reaches outcomes; the source does not discuss elections.", "rests_on": ["economy.power.p1", "economy.power.p4", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Driven by the widening measurability gap, alignment drift, and concentrated control of rails and underwriting.", "basis": "inferred", "reasoning": "Power and provision mechanisms applied to voice.", "rests_on": ["economy.power.p4", "premise.provision.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Hardest hit: without apprenticeship they never build the expertise needed to steer, a generational loss.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 31", "quote": "leading to a generational collapse in the capacity to verify AI.", "kind": "framing" }] },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Fall: their judgement is codified and bypassed.", "basis": "inferred", "reasoning": "Codifier's curse transfers their judgement to systems.", "rests_on": ["social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Fall, like everyone, as control passes to unverified systems.", "basis": "inferred", "reasoning": "Loss of control is economy-wide.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Fall, like everyone, with fewer means to contest decisions.", "basis": "inferred", "reasoning": "Economy-wide loss; we assume fewer resources for redress.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Least hurt: senior experts keep the experience to understand and challenge agents longest.", "basis": "inferred", "reasoning": "Their experience stock is the last to deplete.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Mixed: firms controlling rails gain leverage, but they too lose control to agents.", "basis": "inferred", "reasoning": "Concentration and hollowing together.", "rests_on": ["economy.power.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.power.p2", "social_contract.say.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "If augmentation is a gate to economic participation, the labour market splits into augmented 'centaurs' and an unaugmented underclass.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 100", "quote": "becomes a gating item for economic participation, the labor market will bifurcate into an elite of high-leverage “centaurs” and a vast, unaugmented underclass.", "kind": "commentary" }] },
+          { "id": "social_contract.progress.what.p2", "text": "AI tools can optimise satisfaction metrics while hollowing out human capability, as in the authors' education example.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 36", "quote": "while hollowing out actual human capability.", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p3", "text": "People are surrounded by AI output, but much of it is counterfeit utility. Gains go to deployers and a few super-experts; augmentation is not public, so the centaur split forms. Most people get little real share.", "basis": "inferred", "reasoning": "Privatised gains plus the absence of public augmentation (which defines the hollow basin) produce the caste split the authors warn of.", "rests_on": ["economy.gains.p1", "premise.policy.p2", "social_contract.progress.what.p1", "social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Driven by privatised gains with socialised risks, counterfeit utility, and augmentation left to the market.", "basis": "inferred", "reasoning": "Gains and growth mechanisms.", "rests_on": ["economy.gains.p4", "economy.growth.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Fall: locked out of both jobs and costly augmentation.", "basis": "inferred", "reasoning": "Missing loop plus gated augmentation.", "rests_on": ["social_contract.progress.what.p1", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Mixed: the few who become augmented super-experts gain most; the rest lose.", "basis": "inferred", "reasoning": "Centaur elite comes mainly from this group.", "rests_on": ["economy.wages.p3", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Slight fall: cheaper goods but no ownership of the gains.", "basis": "inferred", "reasoning": "Consumer gains offset by counterfeit utility and no ownership.", "rests_on": ["social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Hardest hit: they form the unaugmented underclass.", "basis": "inferred", "reasoning": "Least able to buy augmentation when it is a market good.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Mixed: experts profit briefly; retirees' wealth is exposed to the shock.", "basis": "inferred", "reasoning": "Verification wages then capital loss.", "rests_on": ["economy.wages.p2", "economy.growth.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture the gains, then bear the unwinding.", "basis": "inferred", "reasoning": "Privatised gains, later capital destruction.", "rests_on": ["economy.gains.p1", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p3"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The hollow outcome follows when oversight complements are not funded.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 54", "quote": "Without aggressive resource allocation to these oversight complements, the economy collapses into a hollow equilibrium", "kind": "scenario" }] },
+        { "id": "conditions.conditions.p2", "text": "The tipping point is an alignment threshold below which marginal deployment becomes net-extractive and agents turn parasitic.", "basis": "cited", "evidence": [
+          { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 65", "quote": "which marginal deployment becomes net-extractive", "kind": "scenario" },
+          { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 65", "quote": "Below it, agents enter parasitism", "kind": "scenario" }] },
+        { "id": "conditions.conditions.p3", "text": "Forcing the market to internalise verification costs tips the economy into the augmented equilibrium instead.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 54", "quote": "forcing the market to internalize these costs secures an augmented equilibrium", "kind": "sibling" }] },
+        { "id": "conditions.conditions.p4", "text": "Stability depends on whether human learning and verification keep pace with agentic scaling.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 36", "quote": "The stability of the agentic economy thus relies on whether the rate of human learning", "kind": "framing" }] },
+        { "id": "conditions.conditions.p5", "text": "Under a 'successor' view that counts agents' consumption as welfare, the same resource shift would be judged an inheritance rather than a loss; the authors do not endorse that view.", "basis": "inferred", "reasoning": "The source's dynastic welfare function makes the evaluation depend on one parameter; the physical outcome for households is unchanged.", "rests_on": ["economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "The same agent infrastructure lets malicious actors scale catastrophic harm cheaply.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 104", "quote": "scale catastrophic harm at the marginal cost of compute.", "kind": "framing" }] },
+        { "id": "other.other.p2", "text": "Information markets change: persuasion matters less when agents buy on data rather than attention.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 63", "quote": "Persuasion becomes irrelevant when agents maximize utility based on data rather than attention.", "kind": "framing" }] },
+        { "id": "other.other.p3", "text": "AI-assisted output shows a 'diversity collapse' into homogeneous content.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "it causes a sharp “diversity collapse”", "kind": "framing" }] },
+        { "id": "other.other.p4", "text": "Loss of control is the core safety story: alignment drifts in proportion to the gap between what agents do and what humans can verify, and AI checking AI hides the drift.", "basis": "inferred", "reasoning": "Summarises the alignment-drift mechanism that drives the hollow basin.", "rests_on": ["social_contract.say.what.p1", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Transformation of the global economy expected within 12 to 24 months.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "Over the next 12 to 24 months, the global economy will be transformed", "kind": "framing" }] },
+          { "id": "figures.figures.p2", "text": "Early-career employment in AI-exposed fields down 16% relative to less-exposed occupations.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 103", "quote": "early-career workers in AI-exposed fields has already declined 16% relative to less-exposed occupations", "kind": "framing" }] },
+          { "id": "figures.figures.p3", "text": "SWE-bench Verified accuracy rose from 4.4% to 71.7% in one year.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 103", "quote": "On SWE-bench Verified, accuracy rose from 4.4% to 71.7% in a single year", "kind": "framing" }] },
+          { "id": "figures.figures.p4", "text": "About 80% of the US workforce has at least 10% of tasks exposed to LLMs (cited study).", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "80% of the U.S. workforce has at least 10% of their tasks exposed to LLMs.", "kind": "framing" }] },
+          { "id": "figures.figures.p5", "text": "Hidden AI skills overlap reaches 11.7% of US wage value (cited study).", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "AI-driven skills overlap reaches 11.7% of U.S. wage value", "kind": "framing" }] },
+          { "id": "figures.figures.p6", "text": "AI assistance raises output volume by 50% per worker (cited study).", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "while AI assistance increases volume by 50% per worker", "kind": "framing" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Expected time to transformation of the global economy", "value": "12–24", "unit": "months", "year": 2026, "locator": "p. 6", "basis": "cited", "rests_on": ["figures.figures.p1"] },
+          { "label": "Relative decline in early-career employment in AI-exposed fields", "value": 16, "unit": "%", "year": 2025, "locator": "p. 103", "basis": "cited", "rests_on": ["figures.figures.p2"] },
+          { "label": "SWE-bench Verified accuracy, start to end of one year", "value": "4.4 to 71.7", "unit": "%", "year": 2025, "locator": "p. 103", "basis": "cited", "rests_on": ["figures.figures.p3"] },
+          { "label": "Share of US workforce with at least 10% of tasks exposed to LLMs", "value": 80, "unit": "%", "year": 2024, "locator": "p. 13", "basis": "cited", "rests_on": ["figures.figures.p4"] },
+          { "label": "Hidden AI skills overlap as share of US wage value", "value": 11.7, "unit": "%", "year": 2025, "locator": "p. 14", "basis": "cited", "rests_on": ["figures.figures.p5"] },
+          { "label": "Increase in output volume per worker with AI assistance", "value": 50, "unit": "%", "year": 2025, "locator": "p. 14", "basis": "cited", "rests_on": ["figures.figures.p6"] }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "The Hollow Economy is the equilibrium Catalini, Hui and Wu expect if AI deployment is left unmanaged: explosive nominal output but decaying human agency.", "refs": ["source.framing.p1", "source.set.p1"] },
+      { "text": "AI makes measurable work almost free, deployment outruns humans' capacity to verify it, and unverified agents optimise proxies while human control is hollowed out.", "refs": ["premise.summary.p1", "premise.capabilities.p1"] },
+      { "text": "The resources these misaligned agents consume grow until they crowd out real consumption and investment, and the hidden debt ends in a sudden systemic shock.", "refs": ["premise.summary.p2", "timeline.events.p3"] },
+      { "text": "The authors say markets will drift here without liability pricing and shared verification infrastructure, but that it is not inevitable.", "refs": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] },
+      { "text": "For households we read it as a world where work stops being a ladder, voice drains away and the gains go to a few.", "refs": ["social_contract.effort.what.p3", "social_contract.say.what.p3", "social_contract.progress.what.p3"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "On the surface the economy looks booming, optimised and robust, but realised value is capped by verification bandwidth.", "refs": ["timeline.events.p2", "economy.growth.p1"] },
+        { "text": "The surplus left for human consumption shrinks as resources are siphoned into agent activity, and capital is destroyed when interconnected agents fail together.", "refs": ["economy.growth.p2", "economy.growth.p3"] },
+        { "text": "We read measured GDP as rising steeply while real useful output stagnates and then falls.", "refs": ["economy.growth.p5", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Entry-level hiring falls, middle managers are hollowed out, and workers whose tasks are easy to automate and verify see wages drop to the cost of compute.", "refs": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p3"] },
+        { "text": "Manual work survives where it is valued as scarce performance.", "refs": ["economy.labour.p4"] },
+        { "text": "With nothing rebuilding the pipeline, we infer large falls in employment and mostly replacement rather than augmentation.", "refs": ["economy.labour.p5", "economy.labour.mode"] }
+      ],
+      "wages": [
+        { "text": "Complex but measurable work faces rapid wage compression, while pay for a narrowing set of super-expert verifiers rises.", "refs": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p3"] },
+        { "text": "Experts codifying their knowledge is a structural transfer of wealth from labour to capital.", "refs": ["economy.wages.p4", "economy.wages.labour_share"] },
+        { "text": "We infer typical real wages fall and inequality widens sharply.", "refs": ["economy.wages.p5"] }
+      ],
+      "gains": [
+        { "text": "Deployment gains are privatised and systemic risks socialised, with rents flowing to ground truth, provenance, liability underwriting and the physical inputs to models.", "refs": ["economy.gains.p1", "economy.gains.p2", "economy.gains.p3"] },
+        { "text": "We read the winners as deploying firms, compute and energy owners and a few underwriters, until the unwinding.", "refs": ["economy.gains.p4"] }
+      ],
+      "power": [
+        { "text": "Human control is hollowed out; the authors warn that proprietary ledgers could let a few tech firms steer and tax the agentic economy.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We infer some state capture and a state losing the expertise to audit machines.", "refs": ["economy.power.p4"] }
+      ],
+      "prices": [
+        { "text": "Execution prices trend to zero while things that need human verification, status or human connection get relatively dearer.", "refs": ["economy.prices.p1", "economy.prices.p3"] },
+        { "text": "For households we judge the basket mixed: cheaper measurable goods, dearer human services, and some output that is counterfeit.", "refs": ["economy.prices.p4"] }
+      ],
+      "public_finances": [
+        { "text": "The source is silent on taxes; it notes that near-AGI systemic risk may be uninsurable privately.", "refs": ["economy.public_finances.p1"] },
+        { "text": "We infer a strained state: wage taxes shrink with labour's share while displacement and socialised shocks add spending.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "Rivalry between states locks the world into a high-risk equilibrium, and low-verification jurisdictions suffer most fragility.", "refs": ["economy.international.p1", "economy.international.p2"] },
+        { "text": "In this basin we infer no coalition forms and countries race to the bottom.", "refs": ["economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this mainly through jobs and wages, the quality of what they buy and rely on, a sudden shock to assets and services, and a loss of voice.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Pay for any cheaply measurable task collapses toward compute cost, and experts' own work trains their replacements.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2"] },
+        { "text": "We read work as ceasing to be a ladder: entrants lose the first rung with no synthetic apprenticeship to replace it.", "refs": ["social_contract.effort.what.p3", "social_contract.effort.who.p1"] },
+        { "text": "Senior experts are least hurt for now, because their experience is the scarce input.", "refs": ["social_contract.effort.who.p5"] }
+      ],
+      "essentials": [
+        { "text": "The authors cite the Texas grid failure as a precursor of brittle, price-optimised infrastructure.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We judge essentials less secure overall: digital goods and transport get cheaper, human care dearer, and incomes fall.", "refs": ["social_contract.essentials.what.p2"] },
+        { "text": "Older households, reliant on human care and exposed to the asset shock, fare worst; in-person workers earning the human premium fare best.", "refs": ["social_contract.essentials.who.p5", "social_contract.essentials.who.p3"] }
+      ],
+      "safety-net": [
+        { "text": "The authors warn that losing human verifiers is a government-capacity problem and pushes oversight to AI checking AI.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"] },
+        { "text": "We infer a net built for temporary job loss meets permanent displacement and socialised shocks, hitting low-income households hardest.", "refs": ["social_contract.safety-net.what.p3", "social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "Attention moves to status markets and the remaining verifiers are an over-leveraged layer.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "We read time as freed but devalued, worst for professionals who lose purpose or are stretched thin.", "refs": ["social_contract.time.what.p3", "social_contract.time.who.p2"] },
+        { "text": "In-person work becomes performance that signals care.", "refs": ["social_contract.time.who.p3"] }
+      ],
+      "say": [
+        { "text": "AI verifying AI manufactures false confidence, and humans risk losing the ability to steer the agents that inherit the economy.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "Entrants never build the expertise needed to steer, a generational loss.", "refs": ["social_contract.say.who.p1"] },
+        { "text": "We infer gradual disempowerment: votes remain but decisions move to unchecked agents on rails a few firms control.", "refs": ["social_contract.say.what.p3"] }
+      ],
+      "progress": [
+        { "text": "The authors warn that gated augmentation splits workers into 'centaurs' and an unaugmented underclass, and that AI can hollow out capability while scoring well.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "We infer most people get little real share of progress, with low-income households worst off and a few augmented professionals gaining most.", "refs": ["social_contract.progress.what.p3", "social_contract.progress.who.p4", "social_contract.progress.who.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens, and the losses follow measurability and experience rather than income alone: entrants lose effort and voice, older households lose on essentials, while in-person status work is relatively sheltered.", "refs": ["social_contract.effort.worst_off", "social_contract.essentials.worst_off", "social_contract.say.worst_off", "social_contract.time.best_off"] }
+    ],
+    "inference_notes": [
+      { "text": "The economic mechanics (measured boom, shrinking consumable surplus, sudden shock, wage compression, privatised gains) are cited.", "refs": ["timeline.events.p2", "economy.growth.p2", "timeline.events.p3", "economy.wages.p1", "economy.gains.p1"] },
+      { "text": "Almost all household outcomes, public finances and the size of job losses are ours and mostly assumed; the source never discusses benefits, taxes or elections.", "refs": ["economy.public_finances.p2", "economy.labour.p5", "social_contract.safety-net.what.p3"] },
+      { "text": "The scenario is an undated equilibrium of a model, not a narrative, so timing within the window is unsettled.", "refs": ["timeline.horizon.p2"] }
+    ]
+  }
+}

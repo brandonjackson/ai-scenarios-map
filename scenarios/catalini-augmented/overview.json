@@ -1,0 +1,553 @@
+{
+  "id": "catalini-augmented",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "sha256": "35bfcc4328eb611ff285d4c21c9c0bcc02faf7f092c67f377365a7af24a952bf" }],
+  "baseline": "the time of writing (early 2026): a human-in-the-loop economy where agents are spreading but humans still verify most consequential output",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read fulltext.txt (arXiv v2, 25 Feb 2026, 108 pages): extended abstract, introduction, sections 4, 5.5, 6, 7, 8.1, 8.4, 8.5 and 9 in full. Skimmed the literature review; skipped the formal derivations (sections 3, 5.1–5.4) and most company and investor strategy (8.2–8.3). Locators are printed page numbers. The Augmented Economy is one of two equilibria of the paper's model, described in sections 4.4, 5.5, 6.3.1 and 9; the policy chapter (8.4) spells out the investments that reach it.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The paper presents two equilibrium basins the economy can converge to: the Hollow Economy and the Augmented Economy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 55", "quote": "two equilibrium basins—the Hollow Economy and the Augmented Economy—toward which the system can converge.", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "catalini-hollow (the Hollow Economy); the two are the model's alternative equilibria", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the Augmented Economy as what verification scaled alongside agentic power can achieve.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "the very forces that threaten systemic collapse become the catalyst for unbounded discovery, experimentation, and execution—powering an “Augmented Economy”.", "kind": "scenario" }] },
+          { "id": "source.framing.p2", "text": "It is reached only through deliberate societal investment, which the paper's playbook sets out.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 66", "quote": "The Augmented Economy is the alternative, reached only through deliberate societal investment", "kind": "scenario" }] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call the path simple to state but exceptionally hard to achieve. No probability is given.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 66", "quote": "The condition for survival is simple to state but exceptionally hard to achieve", "kind": "scenario" }] },
+          { "id": "source.authors_likelihood.p2", "text": "Without these investments, markets rationally drift to the hollow alternative instead.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "Without shared verification infrastructure and rigorous liability pricing, the market will rationally drift toward a Hollow Economy", "kind": "sibling" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The paper speaks of the global economy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "Over the next 12 to 24 months, the global economy will be transformed", "kind": "framing" }] },
+          { "id": "source.geography.p2", "text": "The model is not tied to a country; its evidence is mostly from the United States, and its policy route runs through national governments and a coalition of democracies.", "basis": "inferred", "reasoning": "The model has no geography; the examples and the coalition of democracies suggest advanced democracies as the implied setting.", "rests_on": ["source.geography.p1", "economy.international.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "the global economy, led by a coalition of democracies; evidence mainly from the US", "basis": "inferred", "rests_on": ["source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The authors expect AI to transform the global economy within 12 to 24 months of writing.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "Over the next 12 to 24 months, the global economy will be transformed", "kind": "framing" }] },
+          { "id": "timeline.horizon.p2", "text": "The Augmented Economy itself is undated: it is an equilibrium contrasted with the Hollow Economy rather than reached by a dated path.", "basis": "inferred", "reasoning": "The source describes two basins of one dynamic model and gives no dates for reaching either.", "rests_on": ["source.set.p1", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "the AGI transition from 2026 onward, to its long-run equilibrium (undated)", "basis": "inferred", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "At the time of writing, employment of early-career workers in AI-exposed fields has already fallen 16% relative to less-exposed occupations: the problem the augmented path must fix.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 103", "quote": "early-career workers in AI-exposed fields has already declined 16% relative to less-exposed occupations", "kind": "framing" }] },
+          { "id": "timeline.events.p2", "text": "The order is investment first, then bounded deployment: verification, simulation and liability must scale faster than compute lowers the cost of automation. No dates are given.", "basis": "inferred", "reasoning": "The source states the condition (verification complements outpacing automation) but not a sequence in time; we read it as investment preceding safe scale.", "rests_on": ["source.framing.p2", "conditions.conditions.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Societies invest in observability tools, simulated apprenticeships and faster talent discovery, so AI scale stays bound to what can be verified and underwritten.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 66", "quote": "In this scenario, AI scale is safely and endogenously bound to what can be verified and underwritten.", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Agents then act as multipliers, funding their own costs and a massive increase in human consumption.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 38", "quote": "In this stable regime, agents function as multipliers", "kind": "scenario" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 38", "quote": "their own resource costs and a massive, structural increase in human consumption.", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Humans stay cognitive peers of their creation by scaling their own cognition.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "whether we build an Augmented Economy—systematically scaling human cognition to remain peers with our creation", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI absorbs any work that can be captured by metrics, including much creative and analytical work.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "any labor that can be captured by metrics—including large swaths of what was once considered creative, analytical, and innovative.", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "Agents move beyond recombination to generating hypotheses and designing experiments.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "The machine will no longer merely recombine the known: it will generate hypotheses, design experiments", "kind": "framing" }] },
+          { "id": "premise.capabilities.p3", "text": "The same dynamic spreads to physical work as robotics cheapens manipulating atoms.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 75", "quote": "while starting in digital domains, will inevitably mirror itself in the physical economy as robotics lowers the marginal cost of atom-manipulation.", "kind": "framing" }] },
+          { "id": "premise.capabilities.p4", "text": "Physical automation is real but partial: self-driving solves transport, yet handmade and in-person work persists as a status good, so robotics covers some tasks rather than all.", "basis": "inferred", "reasoning": "The source gives self-driving as solved and expects robotics to follow, but also has manual work surviving in the status economy; 'some tasks' is our reading of the extent.", "rests_on": ["premise.capabilities.p3", "economy.labour.p3", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p4"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The length of tasks agents can complete autonomously is doubling in under a year.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 103", "quote": "task horizons that frontier agents can complete autonomously are doubling on a sub-year cadence", "kind": "framing" }] },
+          { "id": "premise.adoption.p2", "text": "The aim is not to slow automation; adoption stays fast but is paced by verified throughput rather than raw capability.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 97", "quote": "The primary objective of robust policy is not to slow automation", "kind": "commentary" }] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p2", "timeline.horizon.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "High-assurance verification tends to be supplied by a specialised oligopoly of underwriters.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 57", "quote": "high-assurance verification becomes a good provided by a specialized oligopoly", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "Even if models and inference are commoditised, the capital needed to insure outcomes keeps a financial moat.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 79", "quote": "Thus, the financial moat persists", "kind": "commentary" }] },
+          { "id": "premise.provision.p3", "text": "The augmented route funds interpretability as open public infrastructure.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 98", "quote": "Interpretability must be treated as essential public infrastructure", "kind": "commentary" }] },
+          { "id": "premise.provision.p4", "text": "Models may be open or commoditised, but underwriting stays with a few well-capitalised firms; public verification goods and open rails limit their hold.", "basis": "inferred", "reasoning": "Combines the persistent underwriting moat with the public and open infrastructure that defines the augmented route.", "rests_on": ["premise.provision.p1", "premise.provision.p2", "premise.provision.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p4"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Governments make deployers internalise the expected cost of harms through liability regimes.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 97", "quote": "the first step is to engineer a liability regime where deployers internalize the expected cost of harms", "kind": "commentary" }] },
+          { "id": "premise.policy.p2", "text": "They fund public measurement infrastructure: certified datasets, outcome registries and evaluation harnesses.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 98", "quote": "Governments must invest in certified datasets, sector-specific outcome registries", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "They fund simulators for work to keep a strategic reserve of human expertise.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 99", "quote": "Policy must fund high-fidelity “flight simulators for work” to maintain a strategic human capital reserve", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "They treat augmentation as a universal utility rather than a luxury.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 100", "quote": "ensuring that the capacity to leverage AI is not a luxury good but a universal utility.", "kind": "commentary" }] },
+          { "id": "premise.policy.p5", "text": "The scenario depends on this policy: the authors' recommendations are the content of the 'deliberate societal investment' that defines it.", "basis": "inferred", "reasoning": "The source defines the Augmented Economy as reached only through these investments, so its policy stance is on.", "rests_on": ["source.framing.p2", "premise.policy.p1", "premise.policy.p3", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["source.framing.p2", "premise.policy.p5"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Above the alignment threshold, deployment acts as a massive economic multiplier.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 65", "quote": "deployment acts as a massive economic multiplier", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "The result is a new production function for discovery, not just faster automation.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 104", "quote": "When that infrastructure holds, the result is not faster automation. It is a new production function for discovery itself.", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Real output and productivity rise transformatively, but only as far as verification allows; measured output grows more slowly than in the hollow world, and more of it is real.", "basis": "inferred", "reasoning": "Verified deployment multiplies output and funds a large rise in consumption; binding scale to verification limits measured growth relative to unbounded deployment.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "economy.growth.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Firms adopt a 'sandwich': human intent, then agent execution, then human verification and underwriting. The middle layer of coordinators is hollowed out.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 64", "quote": "The firm may collapse to a single Director leveraging a swarm of agents, while the middle tier of managers and coordinators is hollowed out", "kind": "framing" }] },
+          { "id": "economy.labour.p2", "text": "Individuals operate at a scale that once needed a funded team.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "compress the timeline to mastery, and operate at a scale that previously required a funded team.", "kind": "commentary" }] },
+          { "id": "economy.labour.p3", "text": "Manual work survives where it is valued as performance, because it is scarce.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 64", "quote": "Labor survives not because it is efficient, but because it is scarce.", "kind": "framing" }] },
+          { "id": "economy.labour.p4", "text": "Teaching and mentoring command a premium because people value helping others learn.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 71", "quote": "mentoring and teaching can command a premium because individuals derive intrinsic utility from helping others learn and develop", "kind": "framing" }] },
+          { "id": "economy.labour.p5", "text": "Measurable execution is still automated, but people are retrained through simulation into directing, verifying, underwriting, meaning-making and teaching. Employment changes shape rather than collapsing; unemployment rises a little during switching.", "basis": "inferred", "reasoning": "Synthetic practice and universal augmentation replace the missing junior loop, and new roles absorb displaced workers; the net employment effect is our assumption, as the source gives none.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p4", "premise.policy.p3", "premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "unemployment": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "hours": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.labour.p1", "economy.labour.p5"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Complex but measurable tasks still face wage compression toward the cost of compute.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "tasks that are highly complex but purely measurable will face rapid wage compression toward the marginal cost of compute", "kind": "framing" }] },
+          { "id": "economy.wages.p2", "text": "Pay for hard-to-automate work must rise with aggregate productivity.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 61", "quote": "wages must rise with aggregate productivity Y to clear labor markets.", "kind": "framing" }] },
+          { "id": "economy.wages.p3", "text": "That premium is precarious: once a task's measurement problem is digitised, its pay collapses.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 61", "quote": "This scarcity premium is precarious: any breakthrough that successfully digitizes the underlying measurement problem reclassifies the task into the measurable set", "kind": "framing" }] },
+          { "id": "economy.wages.p4", "text": "Typical real pay rises: people move into non-measurable roles whose pay tracks productivity, and the things they buy get much cheaper. Universal augmentation limits the centaur divide, so inequality is mixed: compressed at the bottom, but a super-expert premium remains. Labour's share still falls as execution becomes capital.", "basis": "inferred", "reasoning": "Wages for unmeasured work rise with output and prices fall; we assume most workers reach such roles through simulation and augmentation. The codifier's curse still converts expertise into capital.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.prices.p1", "premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p4"] },
+          "wage_inequality": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p4"] },
+          "labour_share": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p4"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Rents accrue to ground truth, cryptographic provenance and liability underwriting.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "massive economic rents will accrue to the verifiable economy of ground truth, cryptographic provenance, and liability.", "kind": "framing" }] },
+          { "id": "economy.gains.p2", "text": "Advantage goes to those who can certify and insure output, not those who merely generate it.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 105", "quote": "durable advantage belongs not to those who generate output but to those who can certify it, insure it", "kind": "framing" }] },
+          { "id": "economy.gains.p3", "text": "Treating augmentation as public infrastructure is meant to share productivity gains broadly.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 100", "quote": "the productivity gains of the agentic age are broadly shared rather than narrowly captured.", "kind": "commentary" }] },
+          { "id": "economy.gains.p4", "text": "Gains are mixed: underwriters, owners of verification-grade data and well-capitalised firms earn rents, while consumers gain through cheap goods and public services and augmented workers through new roles.", "basis": "inferred", "reasoning": "Rents to scarce complements coexist with broad consumer and public-good gains on the augmented route.", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.gains.p3", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p4"] },
+          "main_winners": { "value": "liability underwriters, owners of verification-grade data, augmented experts and consumers of cheap goods and public services", "basis": "inferred", "rests_on": ["economy.gains.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Augmentation is a prerequisite for keeping human agency, not only a productivity tool.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 39", "quote": "human augmentation functions as more than a standard productivity multiplier; it is a structural prerequisite for", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "Open, permissionless payment rails are meant to stop a few firms gaining power to steer and tax the agentic economy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 99", "quote": "the power to steer and tax the entire agentic economy.", "kind": "commentary" }] },
+          { "id": "economy.power.p3", "text": "The state keeps the capacity to act: it owns public ground truth, sets liability and keeps an expert reserve. Open rails limit firms' leverage, so we see little capture.", "basis": "inferred", "reasoning": "The augmented route puts verification capacity in public hands and prevents rail concentration; the source does not discuss lobbying.", "rests_on": ["economy.power.p1", "economy.power.p2", "premise.policy.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The price of execution trends toward zero; the relative price of things needing human verification, status, provenance or human connection rises.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 62", "quote": "The aggregate price index for execution trends toward zero, while the relative price of goods that still rely on human verification", "kind": "framing" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 62", "quote": "provenance—status, artificial scarcity, human connection and coordination—increases.", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "Self-driving solves navigation, and AI-solved energy and manufacturing collapse the cost of physical services.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 63", "quote": "With Full Self-Driving (FSD), the information problem of navigation is solved", "kind": "framing" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 63", "quote": "As AI further solves the problems of energy generation and manufacturing, the marginal cost of the physical service collapses.", "kind": "framing" }] },
+          { "id": "economy.prices.p3", "text": "Public goods expand at marginal costs that make universal access feasible: diagnostic-quality healthcare, individualised education, expert public administration.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "provision in generations, delivered at marginal costs that make genuine universal access economically feasible.", "kind": "scenario" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 11", "quote": "diagnostic-quality healthcare, individualized education, and expert-level public", "kind": "scenario" }] },
+          { "id": "economy.prices.p4", "text": "Premiums rise for goods carrying proof of human origin.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 71", "quote": "Premiums rise for goods that carry proof of human origin", "kind": "framing" }] },
+          { "id": "economy.prices.p5", "text": "The typical basket gets much cheaper: transport, energy, manufactured goods, advice, diagnostics and education. Human-provided care, crafts and live services get relatively dearer.", "basis": "inferred", "reasoning": "In this basin execution is verified, so cheap output is real; the human-time premium applies to care and services.", "rests_on": ["economy.prices.p1", "economy.prices.p2", "economy.prices.p3", "economy.prices.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.prices.p5"] },
+          "scarce": { "value": "verification and expert human judgement, provenance, human attention and connection, energy and compute", "basis": "cited", "rests_on": ["economy.prices.p1", "economy.prices.p4"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Governments already subsidise training in high-stakes sectors; the augmented route widens that to many more domains.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 99", "quote": "Governments already subsidize training in high-stakes sectors", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "The source does not discuss taxes or debt. The state takes on new spending (simulators, ground truth, augmentation, audits), while cheap provision and liability insurance shift costs to firms. With output growing, we judge the fiscal position roughly unchanged; how it is funded is unclear.", "basis": "inferred", "reasoning": "New public goods add spending; low marginal cost of AI-delivered services and growth in verified output add capacity. Revenue rising is our assumption.", "rests_on": ["economy.public_finances.p1", "economy.prices.p3", "premise.policy.p1", "economy.growth.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Leading AI firms come to be valued like insurers: by underwriting margin, loss experience and reserves.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 96", "quote": "investors should expect leading firms to be valued like insurers", "kind": "commentary" }] },
+          { "id": "economy.finance.p2", "text": "With liability priced and hidden risk bounded, markets are broadly stable; tail risks remain outside the coalition and from misuse.", "basis": "inferred", "reasoning": "Bounded leak and priced liability remove the hidden-debt mechanism behind the hollow crash.", "rests_on": ["economy.finance.p1", "premise.policy.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Verification turns safety into a comparative advantage: a high-trust zone against fragile low-verification jurisdictions.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 97", "quote": "convert safety from a regulatory burden into a comparative advantage", "kind": "commentary" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 97", "quote": "the systemic fragility that will plague low-verification jurisdictions.", "kind": "commentary" }] },
+          { "id": "economy.international.p2", "text": "Democracies form a supply-chain coalition that conditions access to their markets on verifiable safety standards.", "basis": "cited", "evidence": [
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 100", "quote": "democracies must form a supply chain coalition", "kind": "commentary" },
+            { "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 100", "quote": "conditions access to the world’s largest markets on verifiable safety standards", "kind": "commentary" }] },
+          { "id": "economy.international.p3", "text": "Countries outside the coalition face digital border measures and stay more fragile; the gap between high- and low-verification countries may widen.", "basis": "inferred", "reasoning": "Market access is conditioned on certification; the source does not discuss poorer countries.", "rests_on": ["economy.international.p1", "economy.international.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this mainly through prices and public services (cheap goods, universal AI healthcare and education), through jobs reshaped by synthetic practice and augmentation, and through retained voice over systems they can audit.", "basis": "inferred", "reasoning": "These are the channels through which the cited mechanisms touch people; their ranking is our judgement.", "rests_on": ["economy.prices.p5", "economy.labour.p5", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "prices and public services; jobs via synthetic practice and augmentation; voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "The augmented economy inverts the old bargain between talent and resources.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "the augmented economy inverts the old bargain between talent and resources", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Hiring shifts from credentials to proven aptitude, releasing talent that was priced out of self-discovery.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 62", "quote": "effectively liquidating the trapped human potential that was previously priced out of self-discovery", "kind": "framing" }] },
+          { "id": "social_contract.effort.what.p3", "text": "Synthetic practice compresses years of experience into months.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 74", "quote": "to compress years of traditional experience into months of self-directed, AI-assisted practice.", "kind": "commentary" }] },
+          { "id": "social_contract.effort.what.p4", "text": "Effort pays again, but differently: aptitude and practice speed matter more than credentials or tenure. Experts must keep moving to stay ahead of codification.", "basis": "inferred", "reasoning": "Simulation replaces apprenticeship and talent discovery is cheap; the codifier's curse and precarious premiums still erode established positions.", "rests_on": ["social_contract.effort.what.p1", "social_contract.effort.what.p2", "social_contract.effort.what.p3", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Driven by publicly funded synthetic practice, universal augmentation and collapsing experimentation costs, against continuing wage compression in measurable work.", "basis": "inferred", "reasoning": "Policy and wage mechanisms.", "rests_on": ["premise.policy.p3", "premise.policy.p4", "economy.wages.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Gain most: synthetic apprenticeship and fast talent discovery replace the lost junior rung, and aptitude beats credentials.", "basis": "inferred", "reasoning": "The barrier to entry shifts from years of training to speed of iteration.", "rests_on": ["social_contract.effort.what.p2", "social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hardest hit: commodity-layer roles lose their premium, and experts must repeatedly retrain to escape codification.", "basis": "inferred", "reasoning": "Wage compression and the codifier's curse persist even on the augmented route.", "rests_on": ["economy.wages.p1", "economy.wages.p3", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Slight gain: craft, care and live work earn a scarcity premium, though robotics automates some tasks.", "basis": "inferred", "reasoning": "Status economy versus robotics.", "rests_on": ["economy.labour.p3", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Gain: cheap experimentation and universal augmentation open routes once priced out.", "basis": "inferred", "reasoning": "Liquidating trapped potential applies most to those previously priced out; we assume they take up public augmentation.", "rests_on": ["social_contract.effort.what.p2", "premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Mixed: experience is valued for verification, but repeated domain-switching is harder late in a career.", "basis": "inferred", "reasoning": "We assume shorter horizons to recoup retraining.", "rests_on": ["economy.wages.p2", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain as underwriters and verification-data owners.", "basis": "inferred", "reasoning": "Rents to scarce complements.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p4"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "gap": { "value": "reorders", "basis": "inferred", "rests_on": ["social_contract.effort.what.p2", "social_contract.effort.what.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The authors posit that physical constraints are information problems that AI can solve.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 62", "quote": "we posit that physical constraints are fundamentally information problems.", "kind": "scenario" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "Transport, energy, goods, healthcare and education get much cheaper or are provided universally. Human care and in-person services become relatively dearer. Essentials come well within reach for most.", "basis": "inferred", "reasoning": "Verified execution makes cheap output real; the human-time premium applies to care.", "rests_on": ["economy.prices.p5", "economy.prices.p3", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Driven by execution prices falling toward compute cost and by universal, low-cost public services.", "basis": "inferred", "reasoning": "Price and public-goods mechanisms.", "rests_on": ["economy.prices.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Large gain: cheap goods and free AI education and advice.", "basis": "inferred", "reasoning": "Low prices and universal services.", "rests_on": ["economy.prices.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Gain as consumers, despite pressure on their pay.", "basis": "inferred", "reasoning": "Price falls outweigh wage compression for most.", "rests_on": ["economy.prices.p5", "economy.wages.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Gain: they earn the human premium and buy cheap goods.", "basis": "inferred", "reasoning": "Relative price of their work rises.", "rests_on": ["economy.prices.p1", "economy.prices.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain most: essentials and universal services fall furthest relative to their budgets.", "basis": "inferred", "reasoning": "We assume essentials are a larger share of low-income budgets.", "rests_on": ["economy.prices.p3", "economy.prices.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Smallest gain: AI diagnostics help, but human care becomes dearer.", "basis": "inferred", "reasoning": "We assume older households use more human care, whose relative price rises.", "rests_on": ["economy.prices.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Gain, but essentials were already within reach.", "basis": "inferred", "reasoning": "Small relative change.", "rests_on": ["economy.prices.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "economy.prices.p3"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Augmentation tools are treated as public infrastructure, like literacy or internet access, to stop a permanent cognitive caste system.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 100", "quote": "prevent the cognitive divide from cementing into a permanent caste system", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "The net becomes one of retraining and augmentation: publicly funded simulators, universal augmentation, mandatory liability insurance against agent harms and cheap public services. Income support is not discussed.", "basis": "inferred", "reasoning": "The cited policies are re-skilling and protection rather than cash benefits; we read them as strengthening the net for structural job loss.", "rests_on": ["premise.policy.p1", "premise.policy.p3", "premise.policy.p4", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Driven by public investment in simulators and augmentation, liability rules and low-cost public services.", "basis": "inferred", "reasoning": "Policy and public-finance mechanisms.", "rests_on": ["premise.policy.p5", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Gain: simulators give a funded route to expertise.", "basis": "inferred", "reasoning": "Synthetic practice replaces apprenticeship.", "rests_on": ["premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Gain: retraining support when their domain is codified.", "basis": "inferred", "reasoning": "Simulation lets displaced experts move domains.", "rests_on": ["premise.policy.p3", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Slight gain from cheaper public services.", "basis": "inferred", "reasoning": "Less exposed to displacement; gain via services.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain most: universal augmentation and services reach those who could not buy them.", "basis": "inferred", "reasoning": "Public provision matters most to those reliant on it.", "rests_on": ["social_contract.safety-net.what.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Little change: the policies target skills, and pensions are not discussed.", "basis": "inferred", "reasoning": "Retraining helps retirees little; we assume pensions are unchanged.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Bear more liability costs; rely little on the net.", "basis": "inferred", "reasoning": "Liability internalised by deployers.", "rests_on": ["premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "The authors frame the shift as an elevation of human purpose, not a retreat into obsolescence.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "The answer is not a retreat into obsolescence, but a radical elevation of human purpose.", "kind": "framing" }] },
+          { "id": "social_contract.time.what.p2", "text": "Individuals must treat AI-augmented learning as a continuous career investment.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 73", "quote": "individuals must treat AI-augmented learning and experimentation as deliberate and continuous career investments.", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p3", "text": "Human connection gains value: the premium goes to unscalable intimacy.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 64", "quote": "The wage premium accrues to those who create specific, unscalable intimacy", "kind": "framing" }] },
+          { "id": "social_contract.time.what.p4", "text": "Time spent on connection, teaching and meaning is rewarded, but careers demand constant practice and re-skilling. The balance is mixed.", "basis": "inferred", "reasoning": "Value shifts toward human connection and mentoring, while staying relevant requires continuous synthetic practice.", "rests_on": ["social_contract.time.what.p2", "social_contract.time.what.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Driven by the status and connection premium and by the codifier's curse, which forces continual relearning.", "basis": "inferred", "reasoning": "Price and wage mechanisms applied to time.", "rests_on": ["economy.prices.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Mixed: dense practice cycles are demanding but shorter than years of apprenticeship.", "basis": "inferred", "reasoning": "Compressed mastery trades intensity for duration.", "rests_on": ["social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Hardest hit: they must repeatedly re-skill to escape codification.", "basis": "inferred", "reasoning": "Codifier's curse demands constant domain-switching.", "rests_on": ["social_contract.time.what.p2", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Gain most: care, teaching and live work become valued time spent on people.", "basis": "inferred", "reasoning": "Intimacy and mentoring premiums.", "rests_on": ["social_contract.time.what.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Slight gain: cheaper essentials ease the need for long hours.", "basis": "inferred", "reasoning": "Lower costs reduce work needed.", "rests_on": ["economy.prices.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Slight gain: mentoring gains value and retirees benefit from cheaper services.", "basis": "inferred", "reasoning": "Teaching premium suits experienced people.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change; unclear.", "basis": "undetermined", "reason": "The source says nothing about owners' time." }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.what.p4"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p4"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "basis": "undetermined", "reason": "The source says nothing about owners' time." }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Whether this is humanity's greatest amplifier or a succession event depends on institutions choosing before the market does.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 105", "quote": "Whether this transition constitutes humanity’s most profound amplifier or a succession event depends on a choice our institutions must make before the market makes it for them", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p2", "text": "Governments move to stronger, privacy-preserving identity and authentication.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 99", "quote": "Governments must accelerate the transition to stronger, privacy-preserving authentication standards.", "kind": "commentary" }] },
+          { "id": "social_contract.say.what.p3", "text": "Humans remain in control: public audits, provenance and open rails let people and the state see what agents do. Voice holds or improves slightly against the baseline.", "basis": "inferred", "reasoning": "The augmented basin is the one where institutions chose to scale verification; public ground truth and open infrastructure keep decisions legible.", "rests_on": ["social_contract.say.what.p1", "economy.power.p3", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Driven by augmentation as a condition for human agency and by public verification infrastructure.", "basis": "inferred", "reasoning": "Power mechanisms.", "rests_on": ["economy.power.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Gain: simulated practice builds the expertise to steer.", "basis": "inferred", "reasoning": "Rebuilt verifier pipeline.", "rests_on": ["premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Gain most: directors and verifiers hold the steering roles.", "basis": "inferred", "reasoning": "Sandwich topology puts these roles at the top and bottom.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Slight gain from legible, auditable systems.", "basis": "inferred", "reasoning": "Economy-wide legibility.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Slight gain if universal augmentation reaches them.", "basis": "inferred", "reasoning": "Depends on take-up of public augmentation.", "rests_on": ["premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Little change: least likely to adopt augmentation tools.", "basis": "inferred", "reasoning": "We assume slower adoption of new tools by older people.", "rests_on": ["premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Slight fall: open rails and liability limit their leverage.", "basis": "inferred", "reasoning": "Policy constrains concentration.", "rests_on": ["economy.power.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "The cycle from hypothesis to working product compresses everywhere, and rapid talent discovery replaces apprenticeship.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 104", "quote": "it compresses the cycle from hypothesis to working product across every domain, replaces apprenticeship with rapid talent discovery", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Everyone gets access to AI healthcare, education and advice through universal public provision, and augmentation is public. Ownership rents still go to underwriters and data holders, so progress is widely shared in access but not in ownership.", "basis": "inferred", "reasoning": "Universal public goods and public augmentation spread access; rents to scarce complements keep ownership concentrated.", "rests_on": ["economy.prices.p3", "economy.gains.p3", "economy.gains.p1", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Driven by universal public goods, public augmentation and verified output that is real rather than counterfeit.", "basis": "inferred", "reasoning": "Gains and prices mechanisms.", "rests_on": ["economy.gains.p4", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Large gain: free personalised education and fast discovery of their aptitude.", "basis": "inferred", "reasoning": "Individualised education and talent discovery.", "rests_on": ["economy.prices.p3", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Smallest gain: their premium is stripped even as they gain access.", "basis": "inferred", "reasoning": "Wage compression offsets consumer gains.", "rests_on": ["economy.wages.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain: cheaper services and a premium for human work.", "basis": "inferred", "reasoning": "Consumer gains plus status premium.", "rests_on": ["economy.prices.p4", "economy.prices.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most: diagnostic healthcare, education and expert advice once rationed by price become universal.", "basis": "inferred", "reasoning": "Universal access matters most to those previously priced out.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain: diagnostic-quality healthcare at low cost.", "basis": "inferred", "reasoning": "Healthcare matters most to older people.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Gain: underwriting and data rents.", "basis": "inferred", "reasoning": "Rents to scarce complements.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "Forcing the market to internalise verification costs secures the augmented equilibrium.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 54", "quote": "forcing the market to internalize these costs secures an augmented equilibrium", "kind": "scenario" }] },
+        { "id": "conditions.conditions.p2", "text": "Augmentation must keep pace with agentic scaling.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 66", "quote": "provided our rate of augmentation keeps pace with agentic scaling.", "kind": "scenario" }] },
+        { "id": "conditions.conditions.p3", "text": "Simulation can bring people up to the knowledge frontier but not beyond it, which limits how far practice can rebuild expertise.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 53", "quote": "practice can bring human expertise up to the current knowledge frontier, it cannot push beyond it", "kind": "framing" }] },
+        { "id": "conditions.conditions.p4", "text": "Without these oversight investments, the economy collapses into the hollow equilibrium.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 54", "quote": "Without aggressive resource allocation to these oversight complements, the economy collapses into a hollow equilibrium", "kind": "sibling" }] },
+        { "id": "conditions.conditions.p5", "text": "Other tipping risks: geopolitical racing that undercuts coalition standards, AI verifying AI giving false confidence, and world models absorbing the remaining human niches.", "basis": "inferred", "reasoning": "Each weakens one of the conditions above: coalition enforcement, honest verification, or a surviving unmeasured domain.", "rests_on": ["economy.international.p2", "economy.wages.p3", "conditions.conditions.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "The same agent infrastructure lets malicious actors scale catastrophic harm cheaply.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 104", "quote": "scale catastrophic harm at the marginal cost of compute.", "kind": "framing" }] },
+        { "id": "other.other.p2", "text": "Information markets change: persuasion matters less when agents buy on data rather than attention.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 63", "quote": "Persuasion becomes irrelevant when agents maximize utility based on data rather than attention.", "kind": "framing" }] },
+        { "id": "other.other.p3", "text": "Augmentation can extend how long humans stay relevant.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 69", "quote": "potentially extending the duration of human relevance.", "kind": "framing" }] },
+        { "id": "other.other.p4", "text": "Crypto rails and proof of personhood become core infrastructure for provenance, identity and agent payments.", "basis": "inferred", "reasoning": "The authors repeatedly name blockchains and cryptographic provenance as the tools for public ground truth and neutral rails.", "rests_on": ["economy.power.p2", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Transformation of the global economy expected within 12 to 24 months.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "Over the next 12 to 24 months, the global economy will be transformed", "kind": "framing" }] },
+          { "id": "figures.figures.p2", "text": "Early-career employment in AI-exposed fields down 16% relative to less-exposed occupations.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 103", "quote": "early-career workers in AI-exposed fields has already declined 16% relative to less-exposed occupations", "kind": "framing" }] },
+          { "id": "figures.figures.p3", "text": "SWE-bench Verified accuracy rose from 4.4% to 71.7% in one year.", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 103", "quote": "On SWE-bench Verified, accuracy rose from 4.4% to 71.7% in a single year", "kind": "framing" }] },
+          { "id": "figures.figures.p4", "text": "About 80% of the US workforce has at least 10% of tasks exposed to LLMs (cited study).", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "80% of the U.S. workforce has at least 10% of their tasks exposed to LLMs.", "kind": "framing" }] },
+          { "id": "figures.figures.p5", "text": "Hidden AI skills overlap reaches 11.7% of US wage value (cited study).", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "AI-driven skills overlap reaches 11.7% of U.S. wage value", "kind": "framing" }] },
+          { "id": "figures.figures.p6", "text": "AI assistance raises output volume by 50% per worker (cited study).", "basis": "cited", "evidence": [{ "source": "catalini-simple-economics-agi-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "while AI assistance increases volume by 50% per worker", "kind": "framing" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Expected time to transformation of the global economy", "value": "12–24", "unit": "months", "year": 2026, "locator": "p. 6", "basis": "cited", "rests_on": ["figures.figures.p1"] },
+          { "label": "Relative decline in early-career employment in AI-exposed fields", "value": 16, "unit": "%", "year": 2025, "locator": "p. 103", "basis": "cited", "rests_on": ["figures.figures.p2"] },
+          { "label": "SWE-bench Verified accuracy, start to end of one year", "value": "4.4 to 71.7", "unit": "%", "year": 2025, "locator": "p. 103", "basis": "cited", "rests_on": ["figures.figures.p3"] },
+          { "label": "Share of US workforce with at least 10% of tasks exposed to LLMs", "value": 80, "unit": "%", "year": 2024, "locator": "p. 13", "basis": "cited", "rests_on": ["figures.figures.p4"] },
+          { "label": "Hidden AI skills overlap as share of US wage value", "value": 11.7, "unit": "%", "year": 2025, "locator": "p. 14", "basis": "cited", "rests_on": ["figures.figures.p5"] },
+          { "label": "Increase in output volume per worker with AI assistance", "value": 50, "unit": "%", "year": 2025, "locator": "p. 14", "basis": "cited", "rests_on": ["figures.figures.p6"] }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "The Augmented Economy is the equilibrium Catalini, Hui and Wu say societies can reach by scaling verification alongside agentic power, turning AI into an engine of discovery.", "refs": ["source.framing.p1", "source.set.p1"] },
+      { "text": "It is reached only through deliberate investment: liability rules, public ground truth, simulators for work and universal augmentation, so AI scale stays bound to what can be verified.", "refs": ["source.framing.p2", "premise.summary.p1", "premise.policy.p1", "premise.policy.p3", "premise.policy.p4"] },
+      { "text": "Agents then act as multipliers, funding their own costs and a massive increase in human consumption, while humans stay cognitive peers of their creation.", "refs": ["premise.summary.p2", "premise.summary.p3"] },
+      { "text": "The authors call the path exceptionally hard to achieve.", "refs": ["source.authors_likelihood.p1"] },
+      { "text": "For households we read it as cheap essentials and universal AI services, with effort rewarded by aptitude rather than credentials, though rents still go to underwriters.", "refs": ["social_contract.essentials.what.p2", "social_contract.effort.what.p4", "social_contract.progress.what.p2"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Verified deployment acts as a massive economic multiplier and a new production function for discovery.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We infer transformative growth in real output, bounded by verification and so slower in measured terms than the hollow boom, but real.", "refs": ["economy.growth.p3", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Firms reorganise around human intent, agent execution and human verification; middle coordinators are hollowed out, and individuals can work at the scale of a funded team.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Scarce human work, teaching and mentoring command premiums.", "refs": ["economy.labour.p3", "economy.labour.p4"] },
+        { "text": "We infer employment changes shape rather than collapsing, with a mix of replacement and augmentation.", "refs": ["economy.labour.p5", "economy.labour.mode"] }
+      ],
+      "wages": [
+        { "text": "Measurable work still faces wage compression, while pay for hard-to-automate work rises with productivity, until its measurement problem is solved.", "refs": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p3"] },
+        { "text": "We infer typical real wages rise moderately, inequality is mixed and labour's share still falls.", "refs": ["economy.wages.p4"] }
+      ],
+      "gains": [
+        { "text": "Rents go to ground truth, provenance and underwriting: to those who can certify and insure output.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "Public augmentation aims to share gains broadly; we judge the distribution mixed.", "refs": ["economy.gains.p3", "economy.gains.p4"] }
+      ],
+      "power": [
+        { "text": "Augmentation is a prerequisite for human agency, and open payment rails are meant to stop a few firms steering the agentic economy.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We infer the state keeps its capacity to act, with little capture.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Execution prices trend to zero, AI-solved energy and manufacturing collapse physical costs, and public services reach universal access at marginal cost.", "refs": ["economy.prices.p1", "economy.prices.p2", "economy.prices.p3"] },
+        { "text": "Goods with proof of human origin carry premiums.", "refs": ["economy.prices.p4"] },
+        { "text": "We judge the typical basket much cheaper, with human care relatively dearer.", "refs": ["economy.prices.p5"] }
+      ],
+      "public_finances": [
+        { "text": "Governments already subsidise high-stakes training; the augmented route widens this to many domains.", "refs": ["economy.public_finances.p1"] },
+        { "text": "We infer new public spending offset by cheap provision and growth, leaving the fiscal position roughly unchanged; funding is not discussed.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "Democracies form a coalition that conditions market access on verifiable safety, turning safety into a comparative advantage.", "refs": ["economy.international.p1", "economy.international.p2"] },
+        { "text": "We infer countries outside it stay more fragile.", "refs": ["economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this mainly through prices and universal public services, jobs reshaped by synthetic practice and augmentation, and retained voice.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "The old bargain between talent and resources inverts: hiring moves from credentials to proven aptitude, and synthetic practice compresses years into months.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2", "social_contract.effort.what.p3"] },
+        { "text": "We infer entrants gain most, while mid-career professionals in measurable roles lose their premium and must keep retraining.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p2"] },
+        { "text": "The ranking of who gets ahead reorders around aptitude.", "refs": ["social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "The authors treat physical constraints as information problems AI can solve.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer essentials come well within reach, most for low-income households and least for older ones who rely on increasingly dear human care.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.who.p4", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Augmentation is treated as public infrastructure to stop a permanent cognitive caste system.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We read the net as one of retraining, augmentation and liability insurance rather than income support, helping low-income households most and leaving retirees about where they were.", "refs": ["social_contract.safety-net.what.p2", "social_contract.safety-net.who.p4", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "The authors frame the shift as an elevation of human purpose, with premiums for intimacy and mentoring, but individuals must treat learning as a continuous investment.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p3", "social_contract.time.what.p2"] },
+        { "text": "We judge the balance mixed: in-person and caring work gains, while professionals are pushed into constant re-skilling.", "refs": ["social_contract.time.what.p4", "social_contract.time.who.p3", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "The authors say whether AI amplifies humanity or succeeds it depends on institutions choosing first, and call for stronger privacy-preserving identity.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer humans stay in control and voice holds or improves slightly, most for professionals in steering roles.", "refs": ["social_contract.say.what.p3", "social_contract.say.who.p2"] }
+      ],
+      "progress": [
+        { "text": "The cycle from hypothesis to product compresses across every domain.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We infer progress is widely shared in access, through universal healthcare, education and augmentation, but not in ownership; low-income households gain most.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.who.p4"] }
+      ]
+    },
+    "across": [
+      { "text": "Most promises strengthen, and the pattern runs against the usual story: entrants and low-income households gain most, while mid-career professionals in measurable roles gain least or lose.", "refs": ["social_contract.effort.best_off", "social_contract.progress.best_off", "social_contract.effort.worst_off", "social_contract.progress.worst_off"] }
+    ],
+    "inference_notes": [
+      { "text": "The mechanisms (wage compression, rents to verification, cheap execution, universal public goods) and the required policies are cited, but the policies come from the authors' recommendations rather than a narrative.", "refs": ["economy.wages.p1", "economy.gains.p1", "economy.prices.p3", "premise.policy.p5"] },
+      { "text": "Household outcomes, employment, fiscal effects and the stability of markets are ours and mostly assumed; the source never discusses benefits, pensions or taxes.", "refs": ["economy.labour.p5", "economy.public_finances.p2", "social_contract.safety-net.what.p2"] },
+      { "text": "The scenario is an undated equilibrium, and the authors warn that even augmented human niches are precarious as world models improve.", "refs": ["timeline.horizon.p2", "economy.wages.p3"] }
+    ]
+  }
+}
