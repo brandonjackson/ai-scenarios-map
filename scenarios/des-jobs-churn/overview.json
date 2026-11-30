@@ -1,0 +1,635 @@
+{
+  "id": "des-jobs-churn",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "sha256": "0681afc625f5e1479ed96f90e79c9bded7cfea7a279403d62398c3a9a0b62d6b" }],
+  "baseline": "CBO's February 2026 extended baseline for 2026-2056 (which already includes a small AI effect), i.e. the same years without the scenario's additional AI effects",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "displaced-clerical", "name": "Workers displaced by AI who struggle to move, many in clerical or administrative roles", "splits": "professionals" },
+    { "id": "top-quintile-earners", "name": "Workers in the top fifth of the income distribution", "splits": "professionals" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full paper (Brookings, August 2026, 39 pages) from fulltext.txt, skipping only the references. Followed section IV, which sets out this scenario, plus the introduction, Table 1, the shared budget method in sections II and III, and the conclusion. Locators are printed page numbers. The paper does not estimate debt separately for this scenario.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "This is the third of four illustrative scenarios for the US economy, built by layering effects onto CBO's long-term projections. It adds job losses and new jobs to the second scenario.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we examine four illustrative scenarios for the macroeconomic effects of the rise of AI", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "The scenarios build on the latest projections from the Congressional Budget Office", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "The third scenario adds significant job losses combined with the emergence of new jobs", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "des-rising-tide, des-inequality, des-capital-wins: the same CBO-based calculation with proportional gains, gains to the top quintile, and gains to capital with permanent displacement", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as illustrations, not predictions. Each is costed for the federal budget with no policy change, and then possible fiscal responses are discussed.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "The scenarios are not intended to be specific predictions, but rather illustrations", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we explore the effects of each scenario on the U.S. federal budget in the absence of policy changes", "kind": "framing" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors decline to give probabilities for any scenario.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "We do not attempt to assign probabilities to the different scenarios, which seems to us exceedingly difficult.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario concerns the US economy and federal budget. Unlike the China shock, job losses are spread across the country rather than concentrated in particular places.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "will probably generate major changes in the U.S. economy", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "the drop in labor demand is not as geographically concentrated as with the China shock", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario runs over the 30 years of CBO's extended baseline, from 2026 to about 2056. The labour-market effects build over the first decade, and displacement rolls across occupations over time.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "In this third scenario, as in the first and second scenarios, the rise of AI boosts average annual TFP growth", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "rises by 1 percentage point over the next decade relative to what they would do otherwise", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "over the next 30 years (2026 to about 2056)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Displacement moves across occupations over time: first perhaps call-centre workers, then some types of lawyers, and so on.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "AI displaces large numbers of workers across occupations over time—first, perhaps, call-center workers, and then some types of lawyers", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Job losses arrive at a moderate pace, as the extra productivity emerges.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "job losses occur at a moderate pace as additional TFP emerges", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "GDP follows the second scenario's path, about 5% above baseline after a decade and 16% after three.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "assume that GDP follows the same path as in the second scenario", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "GDP again would be roughly 5% higher than otherwise at the end of the coming decade and 16% higher at the end of three decades", "kind": "sibling" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI raises productivity growth as in the first two scenarios, and the gains go to the top fifth as in the second. It also displaces large numbers of workers across occupations. New jobs emerge, but displaced workers struggle to find ones that match their skills, so some leave the labour force and others stay unemployed for long periods.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "workers who lose jobs struggle to find ones that match their skills, so some leave the labor force and others face prolonged unemployment", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "so both GDP and the labor share of income are the same in this scenario as in the first two scenarios", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI can take over whole jobs in a widening range of office occupations, from call centres to some legal work, while new jobs still emerge. That fits AI that handles broad swathes of cognitive work but not most of it. The paper says nothing about robotics.", "basis": "inferred", "reasoning": "Displacement of call-centre staff and some lawyers implies capable cognitive automation; continued job creation and a modest 2% fall in workers imply it stops short of most cognitive work. Physical capability is assumed limited.", "rests_on": ["timeline.events.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p1"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is gradual: job losses come at a moderate pace, occupation by occupation. The authors note that faster change would be more disruptive.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "Faster changes would be more disruptive and would increase public pressure for policy responses", "kind": "framing" }
+          ] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "cited", "rests_on": ["timeline.events.p2", "premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The source does not say who supplies AI. Gains go to top earners as both labour and capital income, not to providers specifically, so no provider concentration is implied.", "basis": "inferred", "reasoning": "The distribution rule splits gains between capital and labour of the top fifth. Adds a market-structure reading the source does not give.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenario is costed under current law and CBO's projection methods, with no significant change in fiscal policy.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "provide a rough estimate of the effect on the federal budget in the absence of significant changes in fiscal policy", "kind": "framing" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The authors' options for displaced workers: expand unemployment insurance, establish wage insurance, and expand training and employment services, on top of the earlier options on progressivity.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "We consider in turn three possible approaches to assisting workers who lose their jobs", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p3", "text": "Arguments against a response include that retraining may not work and that special help may be unfair to others without suitable jobs.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "Arguments against a policy response could include the concerns that retraining efforts could be ineffective", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "GDP is the same as in the second scenario. Lost labour input is made up by more labour of other kinds, perhaps longer hours or AI-improved skills.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "We assume further that the foregone labor input is made up through additional labor input", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "In an alternative version, job losses are not offset and GDP is lower than in the second scenario.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "In that case, debt would not decline as much relative to GDP", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "figure": { "value": "16", "unit": "% above baseline", "year": "after 30 years", "locator": "p. 10" }, "basis": "cited", "rests_on": ["timeline.events.p3", "economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "moderate", "figure": { "value": "0.5", "unit": "percentage point a year added to NFB TFP growth", "year": "2026-2056", "locator": "p. 12" }, "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Unemployment ends 1 point higher and participation 1 point lower, about 2% fewer workers, or some 3 million people out of work at any time.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "unemployment rate ends up 1 percentage point higher and the labor force participation rate 1 percentage point lower", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "affecting 3 million people at any given time (2% of a labor force of roughly 170 million)", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "The shock is much bigger than the China shock, which cost about 1.5 to 2 million manufacturing jobs in 2000-2007, and over decades touches many millions.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "the AI shock in our parameterization is much bigger than the China shock", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "spurred the loss of about 1.5 million to 2 million manufacturing jobs between 2000 and 2007", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Displaced workers often move to lower-paying jobs in other occupations because they lack the skills for new jobs in their own. After the China shock, local jobs recovered mostly through new entrants, not re-employment of those laid off.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "workers who do not have the skills needed to perform newly created jobs within their occupation often take lower-paying jobs in other occupations", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "the rebounds occurred almost entirely because new people entered those labor markets", "kind": "commentary" }
+          ] },
+          { "id": "economy.labour.p4", "text": "Many of the highly exposed workers who would struggle to move are now in clerical or administrative roles, although exposure and adaptability are positively correlated.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "adaptive capacity and AI exposure are positively correlated", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "Many of those workers now have clerical or administrative roles", "kind": "commentary" }
+          ] },
+          { "id": "economy.labour.p5", "text": "Those still employed work somewhat more, or more productively, to make up the lost labour; AI both replaces and creates work.", "basis": "inferred", "reasoning": "The authors offset lost labour with extra hours or human capital; displacement alongside new jobs is a mixed mode. Which of the two offsets dominates is not settled.", "rests_on": ["economy.growth.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "slight", "figure": { "value": "2", "unit": "% fewer workers", "year": "after about a decade", "locator": "p. 13" }, "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "slight", "figure": { "value": "1", "unit": "percentage point", "year": "over the next decade", "locator": "p. 2" }, "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          "hours": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.labour.p5"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "As in the second scenario, all extra income goes to the top fifth, and labour's share of income is unchanged.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "entirely to people in the top quintile of the distribution and not at all to those in the rest of the distribution", "kind": "sibling" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Workers who lose jobs suffer earnings losses that persist for years.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "workers who lose jobs often suffer earnings losses that persist for years", "kind": "commentary" }
+          ] },
+          { "id": "economy.wages.p3", "text": "Median real pay is roughly unchanged; top-fifth pay rises far faster than GDP; displaced workers fall back. Wage inequality rises sharply.", "basis": "inferred", "reasoning": "Distribution rule as in the second scenario, plus persistent losses for the displaced 2%. Assumes the top fifth's baseline share is about half of income.", "rests_on": ["economy.wages.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "unchanged", "basis": "cited", "rests_on": ["premise.summary.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Top-fifth earners and capital owners capture the gains. Displaced workers bear the losses. Because affected occupations are spread out, no region is hit as hard as under the China shock.", "basis": "inferred", "reasoning": "Distribution rule plus cited dispersion of job losses.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "source.geography.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "main_winners": { "value": "top-fifth earners and capital owners", "basis": "cited", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The authors note worries that greater income inequality hinders democracy and gives some people the resources for disproportionate political power.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "giving some individuals the resources to exercise disproportionate political power", "kind": "commentary" }
+          ] },
+          { "id": "economy.power.p2", "text": "Some influence shifts toward the top fifth; the state keeps its capacity, and displacement adds public pressure for a response.", "basis": "inferred", "reasoning": "Applies the authors' inequality mechanism; job losses raise pressure for policy, as the authors note for faster change.", "rests_on": ["economy.power.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "In the shared growth path, CBO expects interest rates to rise by about the increment to TFP growth.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "CBO anticipates that interest rates would be higher by roughly the increment to TFP growth", "kind": "sibling" }
+          ] },
+          { "id": "economy.prices.p2", "text": "The general price level is unchanged. Top earners' spending may bid up housing and other scarce goods.", "basis": "inferred", "reasoning": "Assumes monetary policy holds inflation on its baseline path and that concentrated income raises demand for location-bound goods; neither is in the source.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "jobs matching displaced workers' skills; housing favoured by top earners (assumed)", "basis": "inferred", "rests_on": ["premise.summary.p1", "economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "With GDP and labour's share as in the second scenario, debt follows roughly the same path: about 49 points of GDP below baseline after 30 years. Extra means-tested spending on the jobless is not estimated.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "the path of federal debt would be roughly the same as well", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 11", "quote": "greater inequality would reduce the ratio of federal debt to GDP by 49 percentage points", "kind": "sibling" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Spending pressure is mixed: programmes lag GDP under current law, but unemployment, lost earnings and calls for support for the displaced push the other way.", "basis": "inferred", "reasoning": "Current-law drift from the shared scenarios plus unmodelled means-tested and unemployment costs for 3 million more people out of work.", "rests_on": ["economy.public_finances.p1", "economy.labour.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "stronger", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "No correction or crisis features in this scenario.", "basis": "inferred", "reasoning": "The source discusses no financial instability; a gradual shock with stable GDP gives no evident trigger. Assumed.", "rests_on": ["timeline.events.p2", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The paper leaves out effects on other countries; it uses the China trade shock only as a domestic comparison.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "discuss potential effects of AI on other countries or on international trade and financial flows", "kind": "framing" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The main channel is jobs: displacement, long searches and lower-paid re-employment for those hit. Secondary channels are relative standing as the top fifth pulls away, and unemployment insurance and other support.", "basis": "inferred", "reasoning": "This scenario's addition to the second is job loss; the distribution rule and support programmes are the other routes.", "rests_on": ["economy.labour.p3", "economy.wages.p3", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and re-employment; relative incomes; unemployment support", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Workers who lose jobs face large professional and personal obstacles. Many did everything asked of them, only to find their expertise outdated.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "Workers who lose jobs because of structural drops in labor demand face substantial obstacles both professionally and personally", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "often did everything society asked of them in the old system", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "For the typical worker, pay is unchanged but the risk that skills suddenly stop paying rises; for the top fifth, effort pays far more.", "basis": "inferred", "reasoning": "Median pay is unchanged while displacement rolls through occupations and gains go to the top.", "rests_on": ["economy.wages.p3", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AI replaces whole occupations; displaced workers lack the skills for new jobs and take lower-paid work or leave; gains go to the top fifth.", "basis": "inferred", "reasoning": "Combines the cited displacement mechanism with the distribution rule.", "rests_on": ["economy.labour.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Least hurt by churn: new jobs go mostly to new entrants, who can choose unaffected fields.", "basis": "inferred", "reasoning": "After past shocks, recovery came through new entrants; gradual change lets new workers enter other fields.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Split: top earners gain, while lawyers and others in exposed occupations risk displacement.", "basis": "inferred", "reasoning": "The group spans both subgroups.", "rests_on": ["timeline.events.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Little direct exposure; pay unchanged, though displaced office workers may compete for their jobs.", "basis": "inferred", "reasoning": "Displaced workers move to other occupations, often lower-paid ones. Assumes in-person work is less exposed.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Pay unchanged; call-centre and similar jobs at risk; relative position falls.", "basis": "inferred", "reasoning": "Early displacement hits call-centre work; no share of gains.", "rests_on": ["timeline.events.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Long-tenured workers who lose jobs face the largest losses; gradual change lets some simply retire.", "basis": "inferred", "reasoning": "High-seniority displaced workers suffer most; gradual demand shifts are absorbed partly by retirement.", "rests_on": ["social_contract.time.what.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Top-fifth owners take the capital share of gains.", "basis": "inferred", "reasoning": "Distribution rule.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p7", "text": "[displaced-clerical] Hardest hit: long searches, lower-paid re-employment or exit, with losses persisting for years.", "basis": "inferred", "reasoning": "Cited evidence on displaced workers applied to the clerical group the authors name.", "rests_on": ["economy.labour.p4", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p8", "text": "[top-quintile-earners] Pay rises far faster than GDP.", "basis": "inferred", "reasoning": "Distribution rule.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Job losses build over the first decade and keep rolling into new occupations; the top fifth's gains grow over all three decades.", "basis": "inferred", "reasoning": "Follows the cited timing of labour effects and GDP.", "rests_on": ["timeline.horizon.p1", "timeline.events.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.what.p2"] },
+          "worst_off": { "value": "displaced-clerical", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "best_off": { "value": "top-quintile-earners", "basis": "inferred", "rests_on": ["social_contract.effort.who.p8"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "displaced-clerical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+            "top-quintile-earners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p8"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Most households can afford what they could before. Displaced households lose income: unemployment insurance replaces about half of former pay, up to a cap, for 26 weeks, and many take longer to find work.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "a worker who is laid off generally receives benefits equal to about half of their former wage, up to a cap, for 26 weeks", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 16", "quote": "workers whose occupations experience sharp drops in demand may take longer than six months to find new jobs", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Unchanged incomes for most, persistent earnings losses for the displaced, and short, capped unemployment support.", "basis": "inferred", "reasoning": "Combines the distribution rule with cited displacement losses and UI design.", "rests_on": ["economy.wages.p3", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "Incomes and prices unchanged for them.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Split between gaining top earners and displaced workers who struggle.", "basis": "inferred", "reasoning": "The group spans both subgroups.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "Little direct exposure; incomes unchanged.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Those displaced from call-centre and similar jobs struggle; others unchanged.", "basis": "inferred", "reasoning": "Early displacement in lower-paid office work.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees unchanged; displaced older workers face a sharp income drop before retirement.", "basis": "inferred", "reasoning": "Benefits unaffected; older displaced workers lose most.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Better off.", "basis": "inferred", "reasoning": "Capital income rises.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.essentials.who.p7", "text": "[displaced-clerical] Income falls sharply; benefits replace about half of pay for six months, then lower-paid work or nothing.", "basis": "inferred", "reasoning": "Cited UI design and earnings losses applied to this group.", "rests_on": ["social_contract.essentials.what.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.essentials.who.p8", "text": "[top-quintile-earners] Essentials take a much smaller share of income.", "basis": "inferred", "reasoning": "Large real income gain.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Hardship arrives occupation by occupation, concentrated in the first decade's build-up of job losses and recurring as new occupations are hit.", "basis": "inferred", "reasoning": "Follows the cited timing of displacement.", "rests_on": ["timeline.events.p1", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "worst_off": { "value": "displaced-clerical", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "best_off": { "value": "top-quintile-earners", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p8"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "displaced-clerical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+            "top-quintile-earners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p8"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The existing net copes poorly with structural job loss. Some workers, such as gig and informal workers, are not covered; benefits stop after six months; and nothing tops up pay for those re-employed at lower wages.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 16", "quote": "such as workers in the gig economy or informal employment", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 16", "quote": "for laid-off workers who become reemployed at lower wages, unemployment insurance does not provide any further support", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Trade Adjustment Assistance, which offered training and wage insurance, has lapsed, and US spending on training and employment services is under a fifth of the advanced-economy average.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "authorization for the program lapsed, and workers who lost jobs after June 30, 2022, are not eligible to receive benefits", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 18", "quote": "less than one-fifth of the average among advanced economies when measured relative to GDP", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Job loss also brings health harms: higher mortality for high-seniority men, and more fatal overdoses in places hit by the China shock.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "male workers with high seniority who lose jobs have much higher mortality during the year following job loss", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "experienced larger increases in fatal drug overdoses", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "The net was built for short, cyclical job loss, not for occupations being hollowed out; without new policy, the gap falls on the displaced. Stronger public finances leave room to fix it.", "basis": "inferred", "reasoning": "Cited limits of UI and lapsed TAA meet a structural shock; debt is lower than baseline.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Rarely displaced, so rarely need it; unchanged.", "basis": "inferred", "reasoning": "New jobs go mostly to entrants.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Higher earners who are displaced get capped benefits, so the net replaces a small share of their pay.", "basis": "inferred", "reasoning": "UI is capped, so replacement falls with former pay.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little change; gig and informal workers among them remain outside unemployment insurance.", "basis": "inferred", "reasoning": "Little exposure; existing coverage gaps persist.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Keep means-tested benefits; displaced low earners in uncovered work get little.", "basis": "inferred", "reasoning": "Eligibility preserved by flat incomes; coverage gaps for some.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Retirees' benefits unaffected; displaced older workers lose most and face health risks, and TAA's wage insurance for over-50s has lapsed.", "basis": "inferred", "reasoning": "Cited mortality evidence and TAA lapse.", "rests_on": ["social_contract.safety-net.what.p2", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Little reliance on the safety net; unchanged.", "basis": "inferred", "reasoning": "Owners rely little on public benefits.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[displaced-clerical] The net falls short: six months of half pay, no top-up after lower-paid re-employment, little training.", "basis": "inferred", "reasoning": "Cited limits applied to the group most likely to need them.", "rests_on": ["social_contract.safety-net.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p8", "text": "[top-quintile-earners] Rarely need it; unchanged.", "basis": "inferred", "reasoning": "They gain income and are less exposed.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Strain on the net builds over the first decade as job losses rise, and continues as displacement rolls on.", "basis": "inferred", "reasoning": "Follows the timing of displacement.", "rests_on": ["timeline.horizon.p1", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "displaced-clerical", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "displaced-clerical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+            "top-quintile-earners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p8"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "If demand for a skill falls gradually, some workers with it retire and new workers enter other fields, so fewer are laid off.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "some workers with those skills would retire, and new workers would enter other fields", "kind": "framing" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Those still in work may work somewhat longer hours to make up lost labour. Displaced workers gain empty time, not leisure: prolonged unemployment, exit from work and health harms.", "basis": "inferred", "reasoning": "The authors' offset is perhaps extra hours; cited evidence on job loss shows health and personal costs.", "rests_on": ["economy.labour.p5", "social_contract.safety-net.what.p3", "social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Lost labour is made up by those who remain, while displacement removes work's structure for others.", "basis": "inferred", "reasoning": "Labour-input offset plus displacement.", "rests_on": ["economy.growth.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Little change.", "basis": "inferred", "reasoning": "Rarely displaced.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Those who stay may work somewhat longer.", "basis": "inferred", "reasoning": "Extra hours make up lost labour input.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "Little exposure.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little change unless displaced.", "basis": "inferred", "reasoning": "Exposure limited to some occupations.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Some exposed older workers retire early rather than retrain; others lose jobs late in their careers.", "basis": "inferred", "reasoning": "With gradual change, some workers with declining skills retire rather than being laid off.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "Nothing changes their time use.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[displaced-clerical] Time freed by job loss brings stress and health risks, not rest.", "basis": "inferred", "reasoning": "Cited health effects of job loss.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p8", "text": "[top-quintile-earners] May work somewhat longer, but can buy time with higher pay.", "basis": "inferred", "reasoning": "Extra hours offset; higher income buys services. The latter is assumed.", "rests_on": ["economy.labour.p5", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Changes build over the first decade with the job losses.", "basis": "inferred", "reasoning": "Follows the labour-market timing.", "rests_on": ["timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "worst_off": { "value": "displaced-clerical", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "displaced-clerical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+            "top-quintile-earners": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p8"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Most people's voice weakens slightly as top earners gain political resources. Displacement creates pressure for a response, and the authors set out options, but the scenario assumes none is enacted.", "basis": "inferred", "reasoning": "Inequality mechanism plus cited policy options and no-policy costing.", "rests_on": ["economy.power.p2", "premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Concentrated gains shift political resources upward; dispersed job losses produce scattered rather than regional pressure.", "basis": "inferred", "reasoning": "Inequality mechanism; job losses are spread across places, so no single region pushes hard. The second point is assumed.", "rests_on": ["economy.power.p1", "source.geography.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Voice slightly weaker relative to the top.", "basis": "inferred", "reasoning": "Political resources shift upward.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Split between gaining top earners and exposed workers.", "basis": "inferred", "reasoning": "The group spans both subgroups.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Voice slightly weaker relative to the top.", "basis": "inferred", "reasoning": "Political resources shift upward.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Lose ground relative to the top; depend on political will to redistribute.", "basis": "inferred", "reasoning": "Furthest from gains and most reliant on transfers.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Retirees keep strong voice through established programmes.", "basis": "inferred", "reasoning": "Social Security is politically protected; assumed from the paper's wider discussion.", "rests_on": ["social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain influence with income.", "basis": "inferred", "reasoning": "Resources for disproportionate political power.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p7", "text": "[displaced-clerical] Their case for help is argued by others, but they are scattered across places and occupations.", "basis": "inferred", "reasoning": "The authors cite arguments for helping them; dispersion weakens organised voice. The latter is assumed.", "rests_on": ["social_contract.effort.what.p1", "social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p8", "text": "[top-quintile-earners] Gain influence with income.", "basis": "inferred", "reasoning": "Resources for disproportionate political power.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Pressure peaks as job losses build in the first decade; the influence shift grows over all three.", "basis": "inferred", "reasoning": "Follows labour and income timing.", "rests_on": ["timeline.horizon.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "displaced-clerical", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "best_off": { "value": "top-quintile-earners", "basis": "inferred", "rests_on": ["social_contract.say.who.p8"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "displaced-clerical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+            "top-quintile-earners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p8"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains go to the top fifth, while its costs fall on displaced workers. Others share only through public services that grow a little with the economy.", "basis": "inferred", "reasoning": "Distribution rule plus displacement; public services track GDP after the first decade and a half.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "The distribution rule routes gains upward; displacement imposes losses lower down; no new policy spreads either.", "basis": "inferred", "reasoning": "Combines the distribution rule, displacement and no-policy costing.", "rests_on": ["economy.wages.p1", "economy.labour.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Share only if they reach the top fifth; otherwise through public services.", "basis": "inferred", "reasoning": "Distribution rule.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Split: top earners share fully, exposed workers bear costs.", "basis": "inferred", "reasoning": "The group spans both subgroups.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Barely share, through public services.", "basis": "inferred", "reasoning": "Distribution rule.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Barely share and fall further behind.", "basis": "inferred", "reasoning": "No income gain from a low base.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Share-owning retirees gain; displaced older workers lose.", "basis": "inferred", "reasoning": "Equity gains go to shareholders; older displaced workers lose most.", "rests_on": ["economy.prices.p1", "social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Take the capital share of gains.", "basis": "inferred", "reasoning": "Distribution rule.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p7", "text": "[displaced-clerical] Bear the costs of progress: lasting earnings losses.", "basis": "inferred", "reasoning": "Cited persistent losses.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p8", "text": "[top-quintile-earners] Take the labour share of gains.", "basis": "inferred", "reasoning": "Distribution rule.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Costs come early with job losses; gains to the top build over all three decades.", "basis": "inferred", "reasoning": "Follows the cited timing.", "rests_on": ["timeline.horizon.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "displaced-clerical", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "best_off": { "value": "top-quintile-earners", "basis": "inferred", "rests_on": ["social_contract.progress.who.p8"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "displaced-clerical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+            "top-quintile-earners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p8"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on new jobs emerging and on lost labour being made up elsewhere. If it is not, GDP is lower and debt falls less.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "In that case, debt would not decline as much relative to GDP", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p2", "text": "It rests on the shock's moderate pace and geographic spread, which lessen the risk of regional downward spirals; faster change would be more disruptive.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "downward regional spirals related to local public finances and business confidence", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p3", "text": "If displacement became permanent, with gains going wholly to capital, this would tip into the fourth scenario.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "AI has more profound effects, with even faster economic growth, major permanent job displacement, and income gains going exclusively to capital rather than labor", "kind": "sibling" }
+          ] },
+          { "id": "conditions.conditions.p4", "text": "Household outcomes depend on whether policymakers expand unemployment insurance, wage insurance and training, whose design matters; the scenario assumes they do not.", "basis": "inferred", "reasoning": "The costing assumes no policy change; the authors set out the options and their trade-offs.", "rests_on": ["premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Health is the main other dynamic: job loss raises mortality and overdoses, as already noted. The paper leaves out the environment, social interactions, national security and AI regulation.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "people who lose jobs can suffer from significant health problems as well", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "We do not deal with the immediate or potential effects of AI on the environment, social interactions, or national security", "kind": "framing" }
+          ] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Some sector-focused training programmes produce substantial and persistent earnings gains, though the overall US record is mixed.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 18", "quote": "the programs generate substantial and persistent earning gains", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 18", "quote": "have a mixed record for youth, disadvantaged adults, and dislocated adult workers", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "Added NFB TFP growth", "value": "0.5", "unit": "percentage point a year (1.1% to 1.6%)", "year": "2026-2056", "locator": "p. 12", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          { "label": "Unemployment rate / participation rate vs baseline", "value": "+1 / -1", "unit": "percentage points", "year": "over the next decade", "locator": "p. 2", "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          { "label": "People affected at any time", "value": "3 million (2% of about 170 million)", "unit": "people", "year": "2026-2056", "locator": "p. 13", "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          { "label": "China shock manufacturing job losses (comparison)", "value": "1.5 to 2 million", "unit": "jobs", "year": "2000-2007", "locator": "p. 13", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          { "label": "Unemployment insurance", "value": "about half of former wage, capped, 26 weeks", "unit": "benefit", "year": "current", "locator": "p. 15", "basis": "cited", "rests_on": ["social_contract.essentials.what.p1"] },
+          { "label": "US training and employment spending vs advanced-economy average", "value": "less than one-fifth", "unit": "ratio, relative to GDP", "year": "2026", "locator": "p. 18", "basis": "cited", "rests_on": ["social_contract.safety-net.what.p2"] },
+          { "label": "Federal debt vs baseline (as second scenario)", "value": "about -49", "unit": "percentage points of GDP", "year": "after 30 years", "locator": "p. 13", "basis": "cited", "rests_on": ["economy.public_finances.p1"] }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI raises US productivity growth by 0.5 point a year for 30 years, with all extra income going to the top fifth, and it also displaces workers across occupations, from call centres to some legal work.", "refs": ["premise.summary.p1", "timeline.events.p1"] },
+      { "text": "New jobs emerge, but displaced workers struggle to find ones that match their skills, so unemployment ends 1 point higher and participation 1 point lower.", "refs": ["premise.summary.p1", "economy.labour.p1"] },
+      { "text": "GDP and debt follow the second scenario, because the lost labour is assumed to be made up elsewhere.", "refs": ["economy.growth.p1", "economy.public_finances.p1"] },
+      { "text": "For households the story is the inequality of the second scenario plus a scattered but large group of displaced workers whom the existing safety net serves poorly.", "refs": ["economy.to_households.p1", "social_contract.safety-net.why.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "GDP is 16% above baseline after 30 years, as in the second scenario, because lost labour is made up by other labour input.", "refs": ["economy.growth.p1", "timeline.events.p3"] },
+        { "text": "If it were not, GDP would be lower and debt would fall less.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "About 3 million people, 2% of the labour force, are out of work because of AI at any time, a shock much bigger than the China shock.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Displaced workers often take lower-paid jobs in other occupations, and past recoveries came mostly from new entrants rather than re-employment.", "refs": ["economy.labour.p3"] },
+        { "text": "Many of the exposed workers who would struggle to move are in clerical or administrative roles.", "refs": ["economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "All extra income goes to the top fifth, labour's share is unchanged, and displaced workers suffer earnings losses that last for years.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "Median pay is roughly unchanged while wage inequality rises sharply.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Top-fifth earners and capital owners capture the gains and displaced workers bear the losses, with no region hit as hard as under the China shock.", "refs": ["economy.gains.p1"] }
+      ],
+      "power": [
+        { "text": "The authors note that inequality can give some people disproportionate political power.", "refs": ["economy.power.p1"] },
+        { "text": "We read some shift of influence upward, alongside public pressure to help the displaced.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Interest rates rise with growth as in the first scenario.", "refs": ["economy.prices.p1"] },
+        { "text": "We assume the general price level is unchanged; the scarcest thing is jobs that match displaced workers' skills.", "refs": ["economy.prices.p2", "economy.prices.scarce"] }
+      ],
+      "public_finances": [
+        { "text": "Debt follows roughly the second scenario's path, about 49 points of GDP below baseline after 30 years.", "refs": ["economy.public_finances.p1"] },
+        { "text": "Unmodelled costs of supporting the jobless push against the current-law drift in spending.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "The paper leaves other countries out and uses the China shock only as a domestic comparison.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Jobs are the main channel, through displacement and lower-paid re-employment, followed by relative incomes and unemployment support.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Displaced workers face large professional and personal obstacles, and many did everything asked of them only to find their expertise outdated.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "For the typical worker pay is unchanged, but the risk that skills suddenly stop paying rises.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.why.p1"] },
+        { "text": "Entrants fare relatively well because new jobs go mostly to new workers; displaced clerical workers fare worst.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p7"] }
+      ],
+      "essentials": [
+        { "text": "Unemployment insurance replaces about half of pay for 26 weeks, and many displaced workers take longer than that to find work.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Most households can afford what they could before; displaced households face a sharp drop.", "refs": ["social_contract.essentials.why.p1", "social_contract.essentials.who.p7"] }
+      ],
+      "safety-net": [
+        { "text": "The net copes poorly: gig workers are not covered, nothing tops up lower-paid re-employment, Trade Adjustment Assistance has lapsed and training spending is low.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"] },
+        { "text": "Job loss also brings higher mortality and overdoses.", "refs": ["social_contract.safety-net.what.p3"] },
+        { "text": "Built for short, cyclical job loss, the net leaves the displaced exposed, though stronger finances leave room to fix it.", "refs": ["social_contract.safety-net.why.p1"] }
+      ],
+      "time": [
+        { "text": "With gradual change, some workers retire and new workers enter other fields.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "Those in work may work somewhat longer, while displaced workers gain empty time rather than leisure.", "refs": ["social_contract.time.what.p2"] }
+      ],
+      "say": [
+        { "text": "Voice weakens slightly as top earners gain resources, while displacement creates pressure for help that the scenario assumes goes unanswered.", "refs": ["social_contract.say.what.p1", "social_contract.say.why.p1"] }
+      ],
+      "progress": [
+        { "text": "Gains go to the top fifth and costs fall on displaced workers; others share only through slowly growing public services.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.why.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens for one scattered group, the displaced, while the top fifth gains on effort and progress, so gaps widen across the board even though the median household barely moves.", "refs": ["social_contract.effort.worst_off", "social_contract.safety-net.worst_off", "social_contract.progress.gap", "social_contract.essentials.typical"] }
+    ],
+    "inference_notes": [
+      { "text": "The labour-market figures, safety-net gaps and evidence on job-loss costs are cited; how these fall on each group is our inference.", "refs": ["economy.labour.p1", "social_contract.safety-net.what.p1", "social_contract.effort.who.p7"] },
+      { "text": "The displaced-clerical subgroup rests on cited research about who struggles to move, not on the scenario's own definition.", "refs": ["economy.labour.p4"] },
+      { "text": "Whether those still employed work longer hours is uncertain, since the authors offer it only as one possible offset.", "refs": ["economy.labour.p5"] }
+    ]
+  }
+}

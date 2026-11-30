@@ -1,0 +1,609 @@
+{
+  "id": "des-rising-tide",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "sha256": "0681afc625f5e1479ed96f90e79c9bded7cfea7a279403d62398c3a9a0b62d6b" }],
+  "baseline": "CBO's February 2026 extended baseline for 2026-2056 (which already includes a small AI effect), i.e. the same years without the scenario's additional AI effects",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full paper (Brookings, August 2026, 39 pages) from fulltext.txt, skipping only the references. Followed section II, which sets out this scenario, plus the introduction, Table 1 and the conclusion. Locators are printed page numbers. Figure 1 is a chart whose data are not in the text.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "This is the first of four illustrative scenarios for the US economy, built by layering effects onto CBO's long-term projections; the second is this one plus an upward shift of income.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we examine four illustrative scenarios for the macroeconomic effects of the rise of AI", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "The scenarios build on the latest projections from the Congressional Budget Office", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 11", "quote": "By construction, this second scenario is simply the first scenario plus a shift of income upward in the distribution", "kind": "sibling" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "des-inequality, des-jobs-churn, des-capital-wins: the same CBO-based calculation with, in turn, gains to the top quintile, job churn, and gains to capital with permanent displacement", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as illustrations, not predictions. Each is costed for the federal budget with no policy change, and then possible fiscal responses are discussed.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "The scenarios are not intended to be specific predictions, but rather illustrations", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we explore the effects of each scenario on the U.S. federal budget in the absence of policy changes", "kind": "framing" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors decline to give probabilities for any scenario.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "We do not attempt to assign probabilities to the different scenarios, which seems to us exceedingly difficult.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario concerns the US economy and the US federal budget. Effects on other countries and on trade and financial flows are left out.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "will probably generate major changes in the U.S. economy", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "discuss potential effects of AI on other countries or on international trade and financial flows", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario runs over the 30 years of CBO's extended baseline, from 2026 to about 2056, with effects reported after one, two and three decades.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "boosts average annual growth of TFP in the NFB sector over the next 30 years by 0.5 percentage point", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "extended baseline shows federal debt rising from 101% of GDP in 2026 to 175% in three decades", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "over the next 30 years (2026 to about 2056)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "GDP rises gradually above the baseline: about 5% after a decade, 10% after two and 16% after three.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "increase in GDP is ultimately about 5% after a decade, 10% after two decades, and 16% after three decades", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "In the first decade, Medicare spending is held at baseline and discretionary spending rises only with inflation; by 2056 discretionary spending falls to 4.5% of GDP from 6.1% in 2025.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 5", "quote": "CBO holds such spending unchanged over the first 10 years of its alternative scenarios", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "discretionary spending falls from 6.1% of GDP in 2025 to 4.5% in 2056 under our approach", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "After three decades, federal debt is 39 percentage points of GDP lower than in the baseline.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "would lower the ratio of publicly held federal debt to GDP by 39 percentage points", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI is a rising tide that lifts all boats in proportion. It adds 0.5 percentage point a year to productivity growth, and GDP ends about 16% above the baseline. The extra national income goes to capital owners and workers in proportion to the incomes they would have had without AI.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "In the first scenario, AI is a rising tide that lifts all boats proportionally", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "additional national income goes to capital owners and workers in proportion to their incomes in the absence of AI", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "The paper says nothing about what AI can do. It specifies only extra productivity growth. A boost of this size with no job losses fits AI as broad assistance in office work, with little physical automation.", "basis": "inferred", "reasoning": "The scenario is defined by a TFP increment alone; a moderate TFP gain with labour demand intact implies AI that complements rather than replaces workers. Adds a capability reading the source does not give.", "rests_on": ["premise.summary.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p1"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "AI's effects build steadily over three decades rather than arriving at once.", "basis": "inferred", "reasoning": "GDP rises step by step to 16% above baseline over 30 years, which implies gradual diffusion.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "premise.adoption.p2", "text": "The authors set aside a world in which AI has only small effects, for example because public resistance slows its spread.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "One alternative we do not explore is that AI might have only small effects on productivity", "kind": "framing" }
+          ] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The source does not say who supplies AI. Because gains are shared in proportion to existing incomes, there is no outsized return to AI providers, which fits a competitive market.", "basis": "inferred", "reasoning": "A proportional split of new income leaves no room for large provider rents. Adds a market-structure reading the source does not give.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenario is costed under current law and CBO's projection methods, with no significant change in fiscal policy.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "provide a rough estimate of the effect on the federal budget in the absence of significant changes in fiscal policy", "kind": "framing" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The authors' option: accept that benefits, taxes and public spending drift relative to incomes, or adjust policy to keep budget categories in their historical relation to GDP.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "whether to accept those outcomes or instead to adjust policies to maintain closer historical relationships between major budget categories and GDP", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p3", "text": "Across scenarios, the authors suggest starting now with policies that work in several futures, such as a modernised Trade Adjustment Assistance or small equity purchases by a sovereign wealth fund.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 32", "quote": "institute a modernized form of TAA on a limited scale or to begin modest public purchases of equities through a sovereign wealth fund", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "The nonfarm business sector is about 75% of the economy, so extra TFP growth adds 0.38 percentage point a year to GDP growth directly. Extra capital investment adds more, taking GDP 16% above baseline after 30 years.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "The NFB sector is about 75% of the economy, so that increase in annual TFP growth would raise annual GDP growth directly by 0.38 percentage point", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "But faster TFP growth also leads to more capital investment and other economic adjustments", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "figure": { "value": "16", "unit": "% above baseline", "year": "after 30 years", "locator": "p. 4" }, "basis": "cited", "rests_on": ["economy.growth.p1", "timeline.events.p1"] },
+          "productivity": { "direction": "rises", "size": "moderate", "figure": { "value": "0.5", "unit": "percentage point a year added to NFB TFP growth", "year": "2026-2056", "locator": "p. 1" }, "basis": "cited", "rests_on": ["timeline.horizon.p1", "premise.summary.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Job losses enter only in the third scenario, which adds them to this one.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "The third scenario adds significant job losses combined with the emergence of new jobs", "kind": "sibling" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Employment, unemployment and hours stay as in the baseline. AI raises the output of existing work rather than replacing it.", "basis": "inferred", "reasoning": "With no job losses and income shared in proportion, labour input follows CBO's baseline and AI acts as augmentation.", "rests_on": ["economy.labour.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.labour.p3", "text": "The authors set aside a variant in which workers use higher earnings to choose more leisure.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "many workers take advantage of their higher earnings by choosing more leisure", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p2", "economy.labour.p3"] },
+          "mode": { "value": "mostly-augmentation", "basis": "inferred", "rests_on": ["economy.labour.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Labour and capital incomes rise in proportion across the distribution.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "Capital and labor incomes across the distribution are assumed to rise proportionally", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Typical real pay ends roughly 16% above baseline after 30 years. The gap between high and low earners and labour's share of income are unchanged.", "basis": "inferred", "reasoning": "If all incomes rise in proportion to GDP, the median wage tracks GDP and shares are fixed by construction.", "rests_on": ["economy.wages.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains are shared across all income groups, workers and capital owners alike. People on fixed public benefits gain least, because benefits do not keep pace with others' incomes.", "basis": "inferred", "reasoning": "Proportional sharing spreads gains broadly; price-indexed benefits and fixed programme rules leave beneficiaries behind in relative terms.", "rests_on": ["premise.summary.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "workers and capital owners in proportion to their incomes", "basis": "cited", "rests_on": ["premise.summary.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The source does not discuss power in this scenario. With income shares unchanged and public finances stronger, the balance of power and the state's capacity to act stay as they are.", "basis": "inferred", "reasoning": "Nothing shifts income or wealth between groups, so there is no new source of political influence; better finances add fiscal room. Assumes political power tracks economic shares.", "rests_on": ["economy.wages.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "CBO expects interest rates to rise by about the increment to TFP growth. An AI boom could add investment in computing capacity and energy.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "CBO anticipates that interest rates would be higher by roughly the increment to TFP growth", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "an AI boom might spur ongoing investment in computer capacity and energy production", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Share prices rise in anticipation of AI-driven growth, which helps many retirees.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "owned stocks whose values rose immediately in anticipation of AI-driven growth", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "the rise of AI spurs equity-price increases that are good for many retirees", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p3", "text": "Health care costs have historically outpaced GDP, and the cost of public services rises with wages elsewhere.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "healthcare costs have historically risen faster than GDP", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "the cost of providing existing services rises as wages elsewhere in the economy increase", "kind": "commentary" }
+          ] },
+          { "id": "economy.prices.p4", "text": "The general price level of a household basket is unchanged. Labour-intensive services such as health and care become relatively dearer as wages rise.", "basis": "inferred", "reasoning": "Assumes monetary policy keeps inflation on its baseline path, which the source does not discuss; rising wages lift the relative cost of labour-intensive services (cost disease).", "rests_on": ["economy.prices.p3", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p4"] },
+          "scarce": { "value": "computing capacity and energy; labour-intensive services such as health care", "basis": "cited", "rests_on": ["economy.prices.p1", "economy.prices.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Revenue rises only slightly relative to GDP: 0.14% of GDP after three decades, through progressive brackets indexed to prices rather than incomes.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 5", "quote": "would raise revenue after three decades by just 0.14% of GDP", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Noninterest spending falls relative to GDP. Benefits of those already retired are indexed to prices, so Social Security grows more slowly than GDP; this accounts for 30 of the 39 points of debt reduction.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 5", "quote": "already retired recipients are indexed to price growth and so do not respond to changes in GDP", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "overwhelmingly from the reduction in noninterest spending relative to GDP (30 percentage points)", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p3", "text": "Debt ends 39 points of GDP below baseline, offsetting about half of the projected rise from 101% to 175% of GDP; debt still rises.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "so this hypothesized increase in growth would offset roughly half of that projected rise", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p4", "text": "The improvement may be partly illusory, because policymakers have historically kept revenue and much spending stable relative to GDP.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "from faster TFP growth may prove at least partly illusory if policymakers ultimately choose to maintain historical relationships", "kind": "commentary" }
+          ] },
+          { "id": "economy.public_finances.p5", "text": "If interest rates did not rise, debt would be lower still, by 12% of GDP after three decades.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "by an amount that builds to 12% of GDP by the end of three decades", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "figure": { "value": "0.14", "unit": "% of GDP", "year": "after 30 years", "locator": "p. 5" }, "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "stronger", "basis": "cited", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_response": { "value": "unclear", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Households expecting faster income growth tend to consume more than their immediate gains.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "faster income growth would tend to increase consumption by more than their immediate income gains", "kind": "scenario" }
+          ] },
+          { "id": "economy.finance.p2", "text": "No correction or crisis features. Markets rise in step with a gradual, broadly shared boom.", "basis": "inferred", "reasoning": "The source describes rising share prices and higher rates but no instability; a gradual, broadly shared rise gives no evident trigger for a crisis. Adds a judgement the source does not make.", "rests_on": ["economy.prices.p2", "economy.finance.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The paper leaves out effects on other countries. Its one cross-border note is that faster US growth might attract foreign capital and hold down interest rates.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "faster growth spurred by AI might attract foreign capital, which would hold down interest rates", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through rising pay and capital income. Secondary channels are taxes taking a rising share of income, and benefits and public services falling behind private incomes.", "basis": "inferred", "reasoning": "The scenario's mechanisms are proportional income growth plus current-law fiscal drift; these are the routes by which it reaches households.", "rests_on": ["economy.wages.p2", "economy.public_finances.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "wages and capital income; taxes; benefits and public services relative to incomes", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work pays more over time. Pay climbs to about 16% above what it would have been, nobody loses a job to AI, and skills keep their value.", "basis": "inferred", "reasoning": "Follows from proportional income growth with labour input unchanged.", "rests_on": ["economy.wages.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Productivity gains raise output and are shared with labour in proportion, with no displacement, so the return to each hour of work rises.", "basis": "inferred", "reasoning": "Proportional sharing of a TFP gain raises real earnings per worker.", "rests_on": ["economy.growth.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Gain most over their careers: they work through all three decades of faster pay growth.", "basis": "inferred", "reasoning": "The gain cumulates over time, so those with the longest working lives ahead capture most of it.", "rests_on": ["timeline.events.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Pay rises in line with the economy; experience and credentials keep their value.", "basis": "inferred", "reasoning": "Proportional sharing applies to their earnings.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Pay rises by the same proportion as for other workers.", "basis": "inferred", "reasoning": "Proportional sharing applies across the distribution.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Earnings rise in proportion, small in dollars; some lift out of means-tested eligibility, so part of the gain is offset by lost benefits.", "basis": "inferred", "reasoning": "Means-tested eligibility falls as incomes rise, acting like an implicit tax on the gain.", "rests_on": ["economy.wages.p1", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers get only the early part of the boost before retiring.", "basis": "inferred", "reasoning": "The gain builds over decades, so those near retirement capture less of it.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Capital income rises in proportion, like labour income.", "basis": "inferred", "reasoning": "Proportional sharing applies to capital income.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "The reward builds slowly: about a third of the final gain after one decade, the full gain after three.", "basis": "inferred", "reasoning": "Pay tracks GDP, which is 5% above baseline after one decade and 16% after three.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials become easier to afford as incomes rise and the general price level is unchanged. Health care and care services take a growing share of budgets, and Medicare premiums rise with health costs.", "basis": "inferred", "reasoning": "Real incomes rise while basket prices hold; labour-intensive services get relatively dearer. Rests on the assumed price path.", "rests_on": ["economy.wages.p2", "economy.prices.p3", "economy.prices.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Higher real pay drives the gain; cost disease in health and care services works against it.", "basis": "inferred", "reasoning": "Wages rise everywhere, including where productivity does not, raising the relative cost of services.", "rests_on": ["economy.wages.p2", "economy.prices.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Higher pay makes housing and living costs easier to meet.", "basis": "inferred", "reasoning": "Real pay rises with prices unchanged.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Essentials take a smaller share of rising pay.", "basis": "inferred", "reasoning": "Real pay rises with prices unchanged.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Pay rises with everyone else's, so essentials are easier to afford.", "basis": "inferred", "reasoning": "Proportional pay growth with prices unchanged.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Higher earnings help, partly offset where rising income ends eligibility for programmes such as SNAP or health subsidies.", "basis": "inferred", "reasoning": "Means-tested support phases out as incomes rise.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on price-indexed benefits see no gain while health costs and Medicare premiums rise; share-price gains help some.", "basis": "inferred", "reasoning": "Existing benefits are price-indexed and health costs outpace GDP; equity gains offset this for retirees who hold shares.", "rests_on": ["economy.public_finances.p2", "economy.prices.p2", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Comfortably better off as capital income rises.", "basis": "inferred", "reasoning": "Capital income rises in proportion.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Affordability improves gradually as pay compounds over the three decades.", "basis": "inferred", "reasoning": "Follows the GDP path.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Under current law, retirees' benefits fall relative to workers' incomes, and rising incomes take some people out of eligibility for means-tested programmes such as SNAP.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "federal benefits received by retirees would decline relative to the incomes of workers", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "growth probably would reduce the number of people eligible for means-tested programs like SNAP", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "The authors ask whether this would feel like a continuation of the safety net or a breach of the generational social contract.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "an inappropriate breach of the generational social contract", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Programme rules drive it: benefits of those already retired are price-indexed and programme spending does not keep pace with GDP. Stronger public finances leave room to restore relative generosity.", "basis": "inferred", "reasoning": "Indexing rules and fixed thresholds make benefits lag incomes; lower debt creates fiscal space.", "rests_on": ["economy.public_finances.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Future pensions are indexed to wages at retirement, so they rise with productivity.", "basis": "inferred", "reasoning": "New retirees' Social Security benefits are wage-indexed.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Little change in cover; future pensions rise with wages.", "basis": "inferred", "reasoning": "No displacement; wage-indexed benefits for future retirees.", "rests_on": ["economy.labour.p2", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little change in cover; no AI job losses to insure against.", "basis": "inferred", "reasoning": "No displacement in this scenario.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Need falls as incomes rise, so fewer qualify; support for those still eligible is unchanged in real terms.", "basis": "inferred", "reasoning": "Eligibility thresholds are fixed while incomes rise.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Current retirees' benefits hold in real terms but fall behind workers' incomes.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "retirees fall markedly relative to the incomes of workers", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Little reliance on the safety net; unchanged.", "basis": "inferred", "reasoning": "Owners rely little on public benefits.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "The relative slippage of benefits widens each decade as incomes pull ahead of price-indexed payments.", "basis": "inferred", "reasoning": "The gap between price-indexed benefits and incomes grows with GDP.", "rests_on": ["timeline.events.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Working time and work patterns stay as they are. The authors set aside the variant in which people take their gains as leisure, so higher pay does not buy more free time here.", "basis": "inferred", "reasoning": "Labour input follows the baseline and the leisure variant is explicitly excluded.", "rests_on": ["economy.labour.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "No displacement and no change in hours: the scenario holds labour input at its baseline.", "basis": "inferred", "reasoning": "Hours are unchanged by construction.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] No change in working time.", "basis": "inferred", "reasoning": "Hours unchanged.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] No change in working time.", "basis": "inferred", "reasoning": "Hours unchanged.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] No change in working time.", "basis": "inferred", "reasoning": "Hours unchanged.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] No change in working time.", "basis": "inferred", "reasoning": "Hours unchanged.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirement ages and timing unchanged.", "basis": "inferred", "reasoning": "No policy change and no displacement.", "rests_on": ["social_contract.time.why.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "Nothing in the scenario changes their time use.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "No change across the three decades.", "basis": "inferred", "reasoning": "Labour input follows the baseline throughout.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Politics works much as before. Policymakers have long kept revenue and much spending stable relative to GDP, so the government is likely to respond to the drift the scenario creates.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "policymakers have generally acted to keep federal revenue and spending apart from the largest benefit programs roughly stable relative to GDP", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "No group gains economic weight at others' expense, and public finances improve, so democratic choices stay open.", "basis": "inferred", "reasoning": "Unchanged income shares leave political influence where it was; fiscal room widens options.", "rests_on": ["economy.power.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Voice unchanged.", "basis": "inferred", "reasoning": "No shift in economic power.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Voice unchanged.", "basis": "inferred", "reasoning": "No shift in economic power.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Voice unchanged.", "basis": "inferred", "reasoning": "No shift in economic power.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Voice unchanged.", "basis": "inferred", "reasoning": "No shift in economic power.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Retirees' relative incomes become a live political question, but Social Security keeps its political protection.", "basis": "inferred", "reasoning": "The authors flag retirees' relative decline as a contested choice; established programmes are politically protected.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Influence unchanged; their income share does not grow.", "basis": "inferred", "reasoning": "Capital's share is unchanged.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "No change over the window; the fiscal choices sharpen as drift accumulates in later decades.", "basis": "inferred", "reasoning": "Benefit and spending drift compounds with GDP.", "rests_on": ["social_contract.safety-net.when.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains are shared by everyone in proportion to what they had. Outcomes do not converge, but no group is left out of the income gains; people on public benefits share least.", "basis": "inferred", "reasoning": "Proportional sharing spreads gains without changing relative positions; benefit drift leaves beneficiaries behind.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "The scenario's defining assumption is that extra income goes to workers and owners in proportion to their incomes.", "basis": "inferred", "reasoning": "The distribution rule fixes who shares.", "rests_on": ["premise.summary.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Share fully, and for longest.", "basis": "inferred", "reasoning": "Gains cumulate over their working lives.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Share in proportion to their pay.", "basis": "inferred", "reasoning": "Proportional sharing.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Share in proportion to their pay.", "basis": "inferred", "reasoning": "Proportional sharing.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Share in proportion, a small amount in dollars, partly offset by lost means-tested benefits.", "basis": "inferred", "reasoning": "Proportional sharing from a low base; eligibility falls as income rises.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Retirees share mainly through rising share prices; price-indexed benefits do not grow.", "basis": "inferred", "reasoning": "Equity gains help retirees who hold shares; benefits stay flat in real terms.", "rests_on": ["economy.prices.p2", "social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Share in proportion to capital income, no more.", "basis": "inferred", "reasoning": "Proportional sharing.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Shares grow with GDP: small after a decade, about 16% after three.", "basis": "inferred", "reasoning": "Follows the GDP path.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on gains being shared in proportion. If they went only to the top fifth, this would become the second scenario.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "AI is again a rising tide, but it lifts only some boats", "kind": "sibling" }
+          ] },
+          { "id": "conditions.conditions.p2", "text": "The fiscal gain rests on policymakers letting benefits, taxes and public spending drift relative to GDP; restoring historical relations would erase much of it.", "basis": "inferred", "reasoning": "30 of the 39 points come from spending lagging GDP, which the authors say policymakers have historically resisted.", "rests_on": ["economy.public_finances.p2", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "conditions.conditions.p3", "text": "The authors also set aside a future in which AI raises productivity more for workers outside the top fifth, which would narrow inequality.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "AI might raise productivity more sharply for workers outside the top quintile than within it", "kind": "framing" }
+          ] }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "The paper leaves out AI's effects on the environment, social interactions and national security, and does not examine AI regulation.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "We do not deal with the immediate or potential effects of AI on the environment, social interactions, or national security", "kind": "framing" }
+          ] },
+          { "id": "other.other.p2", "text": "Half of Americans were more concerned than excited about AI in 2025.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "found that 50% of Americans were more concerned than excited about AI", "kind": "survey" }
+          ] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "CBO's baseline already includes 0.1 percentage point a year of AI-driven TFP growth over the coming decade; the scenario's effects come on top.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "owing to AI of 0.1 percentage point over the coming decade", "kind": "framing" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "AI-driven TFP growth already in CBO baseline", "value": "0.1", "unit": "percentage point a year", "year": "2026-2036", "locator": "p. 1", "basis": "cited", "rests_on": ["figures.figures.p1"] },
+          { "label": "Added NFB TFP growth", "value": "0.5", "unit": "percentage point a year (1.1% to 1.6%)", "year": "2026-2056", "locator": "p. 1", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          { "label": "Direct boost to GDP growth", "value": "0.38", "unit": "percentage point a year", "year": "2026-2056", "locator": "p. 4", "basis": "cited", "rests_on": ["economy.growth.p1"] },
+          { "label": "GDP above baseline", "value": "5 / 10 / 16", "unit": "%", "year": "after 10 / 20 / 30 years", "locator": "p. 4", "basis": "cited", "rests_on": ["timeline.events.p1"] },
+          { "label": "Revenue change", "value": "0.14", "unit": "% of GDP", "year": "after 30 years", "locator": "p. 5", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          { "label": "Discretionary spending", "value": "6.1 to 4.5", "unit": "% of GDP", "year": "2025 to 2056", "locator": "p. 6", "basis": "cited", "rests_on": ["timeline.events.p2"] },
+          { "label": "Federal debt vs baseline", "value": "-39", "unit": "percentage points of GDP", "year": "after 30 years", "locator": "p. 6", "basis": "cited", "rests_on": ["timeline.events.p3"] },
+          { "label": "CBO baseline federal debt", "value": "101 to 175", "unit": "% of GDP", "year": "2026 to 2056", "locator": "p. 6", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          { "label": "Debt reduction from lower noninterest spending", "value": "30", "unit": "percentage points of GDP", "year": "after 30 years", "locator": "p. 7", "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          { "label": "Further debt reduction if interest rates unchanged", "value": "12", "unit": "% of GDP", "year": "after 30 years", "locator": "p. 8", "basis": "cited", "rests_on": ["economy.public_finances.p5"] }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI adds 0.5 percentage point a year to US productivity growth for 30 years, and the extra income goes to workers and capital owners in proportion to what they would otherwise have earned.", "refs": ["premise.summary.p1"] },
+      { "text": "GDP ends about 16% above CBO's baseline, and nobody loses a job to AI in this scenario.", "refs": ["timeline.events.p1", "economy.labour.p1"] },
+      { "text": "Under current law federal debt ends 39 points of GDP lower, mostly because benefits and public spending fail to keep pace with GDP.", "refs": ["timeline.events.p3", "economy.public_finances.p2"] },
+      { "text": "The authors present it as one of four illustrations, not a prediction, and ask whether that fiscal drift is acceptable.", "refs": ["source.framing.p1", "premise.policy.p2"] },
+      { "text": "For households it is the most benign of the four: real incomes rise broadly, with retirees on fixed benefits gaining least.", "refs": ["economy.wages.p2", "economy.gains.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Faster TFP growth in the nonfarm business sector, about 75% of the economy, adds 0.38 point a year to GDP growth directly, and extra capital investment adds more.", "refs": ["economy.growth.p1"] },
+        { "text": "GDP is about 5% above baseline after a decade, 10% after two and 16% after three.", "refs": ["timeline.events.p1"] }
+      ],
+      "labour": [
+        { "text": "The paper introduces job losses only in its third scenario.", "refs": ["economy.labour.p1"] },
+        { "text": "Here employment, unemployment and hours follow the baseline, and AI augments work rather than replacing it.", "refs": ["economy.labour.p2"] },
+        { "text": "The authors set aside a variant in which workers take their gains as extra leisure.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "Labour and capital incomes rise in proportion across the distribution.", "refs": ["economy.wages.p1"] },
+        { "text": "Typical real pay ends about 16% above baseline, with wage inequality and labour's share unchanged.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "Gains are broadly shared between workers and owners.", "refs": ["economy.gains.p1", "economy.gains.main_winners"] },
+        { "text": "People on fixed public benefits gain least, because benefits do not keep pace with others' incomes.", "refs": ["economy.gains.p1"] }
+      ],
+      "power": [
+        { "text": "The paper does not discuss power here; with income shares unchanged and finances stronger, the balance of power and the state's capacity stay as they are.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "Interest rates rise by about the increment to TFP growth, and an AI boom could drive investment in computing and energy.", "refs": ["economy.prices.p1"] },
+        { "text": "Share prices rise in anticipation of growth, which helps many retirees.", "refs": ["economy.prices.p2"] },
+        { "text": "Health care costs tend to outpace GDP, and public services cost more as wages rise.", "refs": ["economy.prices.p3"] },
+        { "text": "We assume the general price level is unchanged, with labour-intensive services becoming relatively dearer.", "refs": ["economy.prices.p4"] }
+      ],
+      "public_finances": [
+        { "text": "Revenue rises by just 0.14% of GDP, while noninterest spending falls relative to GDP because existing retirees' benefits are price-indexed and other programmes lag growth.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "Debt ends 39 points lower, offsetting about half of the projected rise from 101% to 175% of GDP.", "refs": ["economy.public_finances.p3"] },
+        { "text": "The authors warn the gain may be partly illusory, since policymakers have historically kept budget categories stable relative to GDP.", "refs": ["economy.public_finances.p4"] }
+      ],
+      "international": [
+        { "text": "The paper leaves other countries out, noting only that faster US growth might attract foreign capital and hold down interest rates.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through rising pay and capital income, with taxes taking a slowly rising share and benefits falling behind private incomes.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work pays more: pay climbs to about 16% above what it would have been, and skills keep their value.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.why.p1"] },
+        { "text": "Entrants gain most because they work through all three decades of faster growth; older workers get only the early part.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p5"] },
+        { "text": "Low-income workers lose some of the gain as rising earnings end eligibility for means-tested help.", "refs": ["social_contract.effort.who.p4"] }
+      ],
+      "essentials": [
+        { "text": "Essentials become easier to afford as real incomes rise, though health and care services take a growing share of budgets.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.why.p1"] },
+        { "text": "Retirees on price-indexed benefits see no gain while health costs rise, except where they hold shares.", "refs": ["social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Under current law retirees' benefits fall relative to workers' incomes, and rising incomes take some people out of means-tested programmes.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "The authors ask whether that is a continuation of the safety net or a breach of the generational social contract.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "Nothing is cut in real terms, and stronger public finances leave room to restore relative generosity.", "refs": ["social_contract.safety-net.why.p1"] }
+      ],
+      "time": [
+        { "text": "Working time is unchanged: the scenario holds labour input at baseline and sets aside the leisure variant.", "refs": ["social_contract.time.what.p1", "social_contract.time.why.p1"] }
+      ],
+      "say": [
+        { "text": "Policymakers have long kept revenue and much spending stable relative to GDP, so politics is likely to respond to the drift.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "No group gains economic weight at others' expense, so democratic choices stay open.", "refs": ["social_contract.say.why.p1"] }
+      ],
+      "progress": [
+        { "text": "Everyone shares in AI's gains in proportion to what they had, so outcomes do not converge but no one is left out.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.why.p1"] },
+        { "text": "Retirees share mainly through rising share prices rather than through benefits.", "refs": ["social_contract.progress.who.p5"] }
+      ]
+    },
+    "across": [
+      { "text": "Material promises improve modestly and evenly, the non-material ones are unchanged, and the only group that slips in relative terms is retirees on price-indexed benefits.", "refs": ["social_contract.effort.typical", "social_contract.progress.typical", "social_contract.time.typical", "social_contract.safety-net.who.p5"] }
+    ],
+    "inference_notes": [
+      { "text": "The macro and fiscal numbers are cited; nearly all household effects are our inference from the proportional-sharing rule.", "refs": ["premise.summary.p1", "economy.public_finances.p3", "economy.wages.p2"] },
+      { "text": "The flat price level, the capability reading and the market structure are assumptions the source does not make.", "refs": ["economy.prices.p4", "premise.capabilities.p1", "premise.provision.p1"] },
+      { "text": "Whether benefits and public spending are allowed to drift is left open by the authors, and it decides much of the fiscal result.", "refs": ["conditions.conditions.p2", "economy.public_finances.p4"] }
+    ]
+  }
+}
