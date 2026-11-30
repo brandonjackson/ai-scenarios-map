@@ -1,0 +1,634 @@
+{
+  "id": "des-capital-wins",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "sha256": "0681afc625f5e1479ed96f90e79c9bded7cfea7a279403d62398c3a9a0b62d6b" }],
+  "baseline": "CBO's February 2026 extended baseline for 2026-2056 (which already includes a small AI effect), i.e. the same years without the scenario's additional AI effects",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full paper (Brookings, August 2026, 39 pages) from fulltext.txt, skipping only the references. Followed section V, which sets out this scenario, plus the introduction, Table 1, the shared budget method in sections II and III, and the conclusion. Locators are printed page numbers. Debt estimates leave aside interest-rate changes.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "This is the fourth and most disruptive of four illustrative scenarios for the US economy, built by layering effects onto CBO's long-term projections.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we examine four illustrative scenarios for the macroeconomic effects of the rise of AI", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "The scenarios build on the latest projections from the Congressional Budget Office", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 30", "quote": "such as an ongoing economy-wide shortfall of jobs or a dramatic shift in income toward capital, would be fundamentally new developments", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "des-rising-tide, des-inequality, des-jobs-churn: the same CBO-based calculation with proportional gains, gains to the top quintile, and added job churn", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as illustrations, not predictions. Each is costed for the federal budget with no policy change, and then possible fiscal responses are discussed.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "The scenarios are not intended to be specific predictions, but rather illustrations", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we explore the effects of each scenario on the U.S. federal budget in the absence of policy changes", "kind": "framing" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors decline to give probabilities for any scenario.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "We do not attempt to assign probabilities to the different scenarios, which seems to us exceedingly difficult.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario concerns the US economy and the US federal budget. Effects on other countries are left out.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "will probably generate major changes in the U.S. economy", "kind": "framing" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "discuss potential effects of AI on other countries or on international trade and financial flows", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario runs over the 30 years of CBO's extended baseline, 2026 to about 2056. Job displacement phases in over the three decades as productivity rises.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 19", "quote": "with those effects phasing in over three decades as productivity rises", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "over the next 30 years (2026 to about 2056)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "GDP is about 9% above baseline after a decade, 21% after two and 35% after three.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 19", "quote": "GDP will be roughly 9% higher after a decade, 21% higher after two decades, and 35% higher after three decades", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Job losses gradually raise unemployment by 2 points and cut participation by 4 points.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "job losses gradually raise the unemployment rate by 2 percentage points and reduce the labor force participation rate by 4 percentage points", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "After three decades, federal debt is 49 points of GDP below baseline, before any interest-rate effects.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "the rise in AI in this scenario would reduce federal debt by 49% of GDP in three decades", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI has more profound effects: faster growth, major permanent job displacement, and income gains going only to capital. TFP growth is 1 point a year higher, twice the other scenarios. All extra income goes to capital owners in the top fifth; workers who keep jobs see living standards unchanged apart from more public services, and those who lose them fall behind.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "AI has more profound effects, with even faster economic growth, major permanent job displacement, and income gains going exclusively to capital rather than labor", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 18", "quote": "TFP growth is 1 percentage point per year higher than in the absence of AI, which is twice the difference in the first three scenarios", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 19", "quote": "all of the increase in income accrues to capital owners in the top quintile of the distribution", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI and capital replace a large share of human work permanently, and the capital and labour shares nearly reverse. That fits AI able to do most cognitive work. The authors expect AI-enabled machines to provide more personal care, though not all of it.", "basis": "inferred", "reasoning": "A near-reversal of income shares with permanent displacement implies broad automation of cognitive work; the cited expectation about care machines implies some physical capability. The cognitive level is our reading.", "rests_on": ["economy.wages.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p1"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is gradual: displacement phases in over three decades at a moderate pace as productivity rises.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "job losses occur at a moderate pace as additional TFP emerges", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "cited", "rests_on": ["premise.adoption.p1", "timeline.horizon.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Half of AI's capital income comes from existing assets and above-normal profits, and much AI wealth is created in private markets. That suggests returns concentrated in a limited set of firms.", "basis": "inferred", "reasoning": "The authors' tax calculation assumes half the income is supernormal returns or existing assets; supernormal returns imply market power. Adds a market-structure reading the source does not state.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenario is costed under current law and CBO's projection methods, with no significant change in fiscal policy.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "provide a rough estimate of the effect on the federal budget in the absence of significant changes in fiscal policy", "kind": "framing" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The authors' further options: foster jobs (subsidies, public care jobs, earlier retirement, shorter weeks), a universal basic income, higher taxes on capital, and public ownership through a sovereign wealth fund or individual accounts.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 24", "quote": "We consider four potential approaches for addressing those additional challenges", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 24", "quote": "Personal care for older people and children might satisfy the criteria, though", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "policymakers might lower the age for receiving full Social Security benefits", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p3", "text": "A UBI of $15,000 a year would cost over $5 trillion annually; with permanently weak labour demand, reduced labour supply may matter little.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "The total annual cost of such payments would exceed $5 trillion", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "in a scenario with permanently insufficient labor demand, reductions in labor supply may not concern policymakers much", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p4", "text": "The authors suggest starting now with small, scalable steps, such as a modernised Trade Adjustment Assistance or modest equity purchases by a sovereign wealth fund.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 32", "quote": "institute a modernized form of TAA on a limited scale or to begin modest public purchases of equities through a sovereign wealth fund", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Lost labour is replaced by extra capital investment, so GDP growth rises by the full TFP increment and GDP ends 35% above baseline.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 19", "quote": "so GDP growth is boosted by the increment to TFP growth", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Because the top saves heavily, there is a higher risk that demand falls short of supply on an ongoing basis, not only in recessions, constraining monetary policy at the lower bound.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 19", "quote": "means an increase in the income share of people who generally have high saving rates", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 20", "quote": "demand for goods and services would fall short of potential supply on an ongoing basis and not only during recessions", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "figure": { "value": "35", "unit": "% above baseline", "year": "after 30 years", "locator": "p. 19" }, "basis": "cited", "rests_on": ["timeline.events.p1", "economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "large", "figure": { "value": "1", "unit": "percentage point a year added to TFP growth", "year": "2026-2056", "locator": "p. 18" }, "basis": "cited", "rests_on": ["premise.summary.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "About 6% fewer people work. The scenario posits ongoing weak labour demand, unlike typical experience.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "this scenario posits an ongoing weakness in labor demand that differs sharply from typical experience", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "If AI supplants junior workers' immediate tasks, firms will under-provide junior positions, the apprenticeships that train future seniors.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "Junior positions can be effectively apprenticeships", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "it could become much larger if AI supplants many of those immediate services", "kind": "commentary" }
+          ] },
+          { "id": "economy.labour.p3", "text": "AI and capital mostly replace labour. Hours of those who stay employed are not discussed and are taken as unchanged.", "basis": "inferred", "reasoning": "Lost labour is made up by capital, not by extra hours; the source says nothing on hours per worker, so we assume no change.", "rests_on": ["economy.growth.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "figure": { "value": "6", "unit": "% fewer workers", "year": "after 30 years", "locator": "p. 3" }, "basis": "cited", "rests_on": ["timeline.events.p2", "economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "figure": { "value": "2", "unit": "percentage points", "year": "after 30 years", "locator": "p. 2" }, "basis": "cited", "rests_on": ["timeline.events.p2"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-replacement", "basis": "inferred", "rests_on": ["economy.labour.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The capital and labour shares of income nearly reverse.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 23", "quote": "the capital and labor shares of income nearly reverse in this fourth scenario", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "For people who keep their jobs, living standards are unchanged apart from more government services; for those who lose them, living standards presumably fall.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 19", "quote": "For people who keep their jobs, living standards are unchanged except that government services increase", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 19", "quote": "For people who lose their jobs, living standards presumably fall.", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p3", "text": "Median real pay is unchanged. Wage inequality among workers changes little, since no wages gain; the divide runs between capital and labour and between workers and the jobless.", "basis": "inferred", "reasoning": "All gains go to capital, so pay is flat across the wage distribution.", "rests_on": ["economy.wages.p2", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Capital owners in the top fifth capture all the gains. Much AI wealth is generated in private markets, and digital firms are well placed to avoid tax.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 28", "quote": "sector may be especially well-positioned to take advantage of some of those provisions", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["premise.summary.p1"] },
+          "main_winners": { "value": "capital owners in the top fifth", "basis": "cited", "rests_on": ["premise.summary.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Capital owners with a much larger share of income would presumably gain more political power. Waiting to see the outcome could foreclose policy options as vested interests strengthen.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 28", "quote": "owners who received a much larger share of national income would presumably gain even more political power", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 32", "quote": "waiting to observe that outcome definitively might foreclose some policy options altogether as vested interests become stronger", "kind": "commentary" }
+          ] },
+          { "id": "economy.power.p2", "text": "Owners of AI come to shape policy substantially, though the state keeps fiscal capacity and options such as public ownership remain open early on.", "basis": "inferred", "reasoning": "The authors' power mechanism applied to a near-reversal of income shares; lower debt preserves capacity.", "rests_on": ["economy.power.p1", "economy.wages.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "substantial", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "More saving at the top lowers interest rates.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 20", "quote": "First, interest rates would be lower, which would reduce interest payments", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "The general price level is roughly unchanged, with chronic weak demand pushing it down at times. Jobs are the scarce good.", "basis": "inferred", "reasoning": "Demand shortfall with monetary policy at the lower bound implies disinflation pressure; assumes policy broadly holds inflation, which the source does not discuss.", "rests_on": ["economy.growth.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.prices.p3", "text": "Demand for human care stays high in an ageing population, even as AI-enabled machines take on more of it; many will want eldercare and be unable to afford it.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "we expect that AI-enabled machines will provide an increasing amount of personal care", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "we expect that the desire for human care will remain high", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "many people will probably want eldercare and be unable to afford it", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "jobs; human care, especially eldercare", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.prices.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The extra income is taxed at a low capital rate, so although growth is twice the second scenario's, debt falls by the same 49 points of GDP.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "the income derived from the additional economic growth goes to capital alone rather than to capital and labor", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "The authors build an effective capital tax rate of 15%: 10% on new investment, 28% on existing assets and above-normal returns, averaging 19%, cut to 15% for evasion.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "yields a total tax rate for the top quintile on capital income from existing assets and supernormal returns of 28%", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "further adjustment for potential tax evasion by reducing that assumed tax rate from 19% to 15%", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p3", "text": "If the gains went to both capital and labour at the top, debt would fall by 94 points of GDP, below today's level.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "Federal debt would be reduced by 94% of GDP after three decades", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p4", "text": "Lost jobs would cut employer-sponsored health insurance, pushing for wider public insurance; demand shortfalls add pressure for countercyclical spending.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 23", "quote": "Moreover, the drop in employment would probably generate a significant loss of", "kind": "scenario" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 23", "quote": "which would increase pressure on policymakers to expand access to public insurance", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p5", "text": "Spending pressure rises overall: health insurance, support for the jobless and countercyclical demands outweigh the current-law drift of programmes below GDP.", "basis": "inferred", "reasoning": "Cited pressures from job loss and weak demand against the drift from faster growth; the net balance is our judgement.", "rests_on": ["economy.public_finances.p4", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p5"] },
+          "fiscal_position": { "value": "stronger", "basis": "cited", "rests_on": ["timeline.events.p3"] },
+          "fiscal_response": { "value": "unclear", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Persistent demand shortfalls and policy rates stuck near zero make the economy more prone to slumps, though no crisis is described.", "basis": "inferred", "reasoning": "The cited risk of ongoing demand shortfall at the lower bound implies macro volatility; no financial crisis is stated.", "rests_on": ["economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Global capital mobility means higher US capital taxes, without international coordination, raise less revenue and cost more growth.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "the global mobility of capital means that, without coordination by policymakers around the world", "kind": "commentary" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world through jobs and through ownership: whether they keep work, and whether they own capital. Public services, health insurance and benefits come next.", "basis": "inferred", "reasoning": "Gains go only to capital owners; losses come through displacement; public services are the only shared channel.", "rests_on": ["economy.wages.p2", "premise.summary.p1", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs; capital ownership; public services and health insurance", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stops being the route to sharing in growth. Pay for those in work is flat, about 6% fewer people work, and the jobless lose purpose and social contact as well as income.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "just a loss of income but also a loss of purpose and social contact", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Capital replaces labour and takes all the gains, so no extra reward flows to work.", "basis": "inferred", "reasoning": "Labour share collapses and lost labour is replaced by capital.", "rests_on": ["economy.wages.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hardest hit: junior posts shrink if AI supplants their tasks, and there is no surge of new jobs for newcomers.", "basis": "inferred", "reasoning": "Cited under-provision of junior positions plus permanently weak demand; unlike past shocks, new entrants cannot absorb the slack.", "rests_on": ["economy.labour.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Pay flat; growing risk of permanent displacement with large lasting losses.", "basis": "inferred", "reasoning": "Displacement plus flat pay; technological job loss brings lasting losses.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Least hurt: care work stays in demand because people want human care.", "basis": "inferred", "reasoning": "The authors expect desire for human care to remain high.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Pay flat; if displaced workers are disproportionately low-wage, they bear much of the job loss.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 20", "quote": "if displaced workers are disproportionately low-wage, their average federal income tax rate might be close to, or even below, the capital income tax rate", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers who lose jobs struggle; many may leave for retirement instead.", "basis": "inferred", "reasoning": "Gradual demand shifts are absorbed partly through retirement; work matters less to people of retirement age.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Capture all the gains.", "basis": "inferred", "reasoning": "Distribution rule.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "The erosion deepens steadily as displacement phases in over three decades.", "basis": "inferred", "reasoning": "Follows the cited phasing.", "rests_on": ["timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1", "social_contract.effort.why.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Households in work can afford what they could before. Those who lose jobs lose income and often employer health insurance. Eldercare stays out of reach for many.", "basis": "inferred", "reasoning": "Cited flat living standards for keepers, loss of employer insurance, and unaffordable eldercare.", "rests_on": ["economy.wages.p2", "economy.public_finances.p4", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Flat pay, job loss tied to health cover, and scarce human care drive it; lower interest rates are the only general relief.", "basis": "inferred", "reasoning": "Combines cited mechanisms; assumes lower rates ease borrowing costs, which the source does not discuss for households.", "rests_on": ["social_contract.essentials.what.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Without work, many struggle to cover housing and health costs on their own.", "basis": "inferred", "reasoning": "Fewer jobs for newcomers and no employer cover.", "rests_on": ["social_contract.effort.who.p1", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Unchanged in work; displaced lose income and health insurance.", "basis": "inferred", "reasoning": "Cited split between keepers and job losers.", "rests_on": ["economy.wages.p2", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Unchanged; care work holds up.", "basis": "inferred", "reasoning": "Demand for human care remains high.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Most exposed: if displaced workers are mostly low-wage, they lose income and employer cover with least cushion.", "basis": "inferred", "reasoning": "Applies the authors' conditional on who is displaced.", "rests_on": ["social_contract.effort.who.p4", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on Medicare keep health cover; many cannot afford the eldercare they need.", "basis": "inferred", "reasoning": "Medicare unaffected; cited eldercare affordability gap.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Much better off.", "basis": "inferred", "reasoning": "All gains accrue to them.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Hardship grows with displacement over the three decades.", "basis": "inferred", "reasoning": "Follows the cited phasing.", "rests_on": ["timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The net is built for temporary job loss, not a permanent shortfall. People out of work for years earn fewer credits and get smaller Social Security benefits; displaced workers lose employer health cover.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 23", "quote": "People who ended up without work for several years or more would receive fewer earnings credits and thus smaller Social Security benefits", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Social Security and Medicare are seen as earned and enjoy political protection other programmes lack.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 23", "quote": "retirements gives Social Security and Medicare political protection that other federal benefit programs do not have", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Programmes tied to work history and employers fail people with no work; public finances are stronger, so the state could respond but, in the scenario, does not.", "basis": "inferred", "reasoning": "Earnings-linked benefits and employer cover lapse with permanent job loss; costing assumes no policy change.", "rests_on": ["social_contract.safety-net.what.p1", "economy.public_finances.p4", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Thin work histories mean little unemployment cover and fewer pension credits.", "basis": "inferred", "reasoning": "Benefits depend on earnings records.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Displaced mid-career workers lose employer health cover and get capped, short unemployment benefits; future pensions shrink.", "basis": "inferred", "reasoning": "Cited loss of employer insurance and earnings credits.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Mostly unchanged; care work holds up.", "basis": "inferred", "reasoning": "Lower displacement risk.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Means-tested help remains, but displaced low earners lose cover and credits.", "basis": "inferred", "reasoning": "Means-tested programmes persist; work-linked cover lapses.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Retirees keep politically protected Social Security and Medicare.", "basis": "inferred", "reasoning": "Cited political protection of these programmes.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Little reliance on the safety net; unchanged.", "basis": "inferred", "reasoning": "Owners rely little on public benefits.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Gaps widen as displacement phases in; pension shortfalls show up only as the long-term jobless reach retirement, late in or after the window.", "basis": "inferred", "reasoning": "Earnings credits affect benefits only at retirement.", "rests_on": ["timeline.horizon.p1", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Work matters far more to people of working age than of retirement age: the long-term unemployed report a big rise in life satisfaction when they retire.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "belief in the significance of work seems to apply much more strongly to people viewed as being of working age", "kind": "commentary" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "who have been unemployed for a long time report a large improvement in life satisfaction when they retire", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Two-thirds of Americans think a world where most people lack traditional jobs would be mostly bad. Whether attitudes would shift to accept dignified non-work is an open question.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "67% chose “mostly a bad thing,” 21% chose “mostly a good thing,” and 13% said they were not sure", "kind": "survey" },
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 23", "quote": "whether social attitudes might change if job displacement becomes widespread", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Displacement frees time without income or status; for working-age people that time is experienced as loss, not leisure.", "basis": "inferred", "reasoning": "Cited loss of purpose and social contact, and attitudes to work by age.", "rests_on": ["social_contract.effort.what.p1", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Most at risk of idle years without purpose; young people prefer a jobs programme to cash.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "rather than a “universal payment” more pronounced among younger people", "kind": "survey" }
+          ] },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Displaced mid-career workers lose work's structure and social contact.", "basis": "inferred", "reasoning": "Cited non-income harms of joblessness.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "Lower displacement risk.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Displaced low earners lose purpose as well as pay.", "basis": "inferred", "reasoning": "Cited non-income harms; conditional on who is displaced.", "rests_on": ["social_contract.time.why.p1", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Leaving work near retirement fits social norms and can raise satisfaction.", "basis": "inferred", "reasoning": "Cited evidence on retirement from unemployment.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Free to choose how to spend time.", "basis": "inferred", "reasoning": "Large income gains without dependence on work. Assumed.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "The loss grows as participation falls over three decades; attitudes might shift later if displacement becomes widespread.", "basis": "inferred", "reasoning": "Follows the cited phasing and the authors' open question on attitudes.", "rests_on": ["timeline.horizon.p1", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Political power follows economic power toward capital owners, and the longer policymakers wait, the more options close as vested interests strengthen. Public concern about AI is already high.", "basis": "inferred", "reasoning": "Cited power mechanism and foreclosure risk, plus survey evidence of concern.", "rests_on": ["economy.power.p1", "other.other.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "A near-reversal of income shares hands capital owners resources and influence; public ownership is discussed partly as a way to keep power dispersed.", "basis": "inferred", "reasoning": "The authors argue ownership stakes are harder to reverse than tax rates, which matters when owners gain power.", "rests_on": ["economy.wages.p1", "economy.power.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Lose influence; their preference for job programmes may go unmet.", "basis": "inferred", "reasoning": "Power shifts to owners; cited youth preference for jobs.", "rests_on": ["social_contract.say.why.p1", "social_contract.time.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose influence relative to owners.", "basis": "inferred", "reasoning": "Labour's share collapses.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Lose influence relative to owners.", "basis": "inferred", "reasoning": "Labour's share collapses.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Lose most: most reliant on redistribution as political power moves to capital.", "basis": "inferred", "reasoning": "Furthest from gains and most dependent on policy.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Keep a strong voice through politically protected programmes.", "basis": "inferred", "reasoning": "Cited political protection of Social Security and Medicare.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain substantial political power.", "basis": "inferred", "reasoning": "Cited power mechanism.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Power shifts steadily as capital's share grows; policy windows close over time.", "basis": "inferred", "reasoning": "Cited foreclosure risk with delay.", "rests_on": ["economy.power.p1", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains go only to capital owners at the top. Others share only through government services, which grow by less than GDP. Observers warn AI could widen wealth inequality unless ownership broadens.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 23", "quote": "artificial intelligence could widen wealth inequality if ownership does not broaden alongside it", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Ownership, not work, decides who shares; without public ownership or higher capital taxes, nothing spreads the gains.", "basis": "inferred", "reasoning": "Distribution rule plus no-policy costing; the authors' ownership options target exactly this.", "rests_on": ["premise.summary.p1", "premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Share least: no capital, fewer jobs.", "basis": "inferred", "reasoning": "Young people own little capital and face the job shortfall. Assumes low youth ownership.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Share through public services and any savings; displaced ones lose.", "basis": "inferred", "reasoning": "Keepers unchanged except services; displaced fall.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Share through public services only.", "basis": "inferred", "reasoning": "Keepers' living standards unchanged except services.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Share through services but lose most if displaced.", "basis": "inferred", "reasoning": "Conditional on who is displaced.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Retirees who own shares gain; others share through services.", "basis": "inferred", "reasoning": "Capital gains accrue to owners, including retired ones. Assumes many retirees hold shares.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture all the gains.", "basis": "inferred", "reasoning": "Distribution rule.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "The divergence grows with GDP: 9% after a decade, 35% after three, all to capital.", "basis": "inferred", "reasoning": "Follows the cited GDP path.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["economy.wages.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.wages.p1", "social_contract.progress.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The fiscal result rests on gains going to capital, taxed at about 15%; if top earners' labour shared them, debt would fall by 94 rather than 49 points.", "basis": "inferred", "reasoning": "Restates the cited alternative version and tax assumptions.", "rests_on": ["economy.public_finances.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "conditions.conditions.p2", "text": "The capital share might rise even higher, or stabilise well below 100% even with near-complete automation.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 23", "quote": "the capital share might stabilize well below 100%", "kind": "commentary" }
+          ] },
+          { "id": "conditions.conditions.p3", "text": "Household outcomes turn on early policy: the authors propose small steps now, or automatic triggers such as equity purchases when the capital share passes a threshold.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 32", "quote": "public purchases of equities would begin if the capital share of income rose above a preset level", "kind": "commentary" }
+          ] },
+          { "id": "conditions.conditions.p4", "text": "If new jobs emerged and displacement were temporary, this would look more like the third scenario.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "The third scenario adds significant job losses combined with the emergence of new jobs", "kind": "sibling" }
+          ] }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "The paper leaves out AI's effects on the environment, social interactions and national security, and does not examine AI regulation.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "We do not deal with the immediate or potential effects of AI on the environment, social interactions, or national security", "kind": "framing" }
+          ] },
+          { "id": "other.other.p2", "text": "Half of Americans were more concerned than excited about AI in 2025.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "found that 50% of Americans were more concerned than excited about AI", "kind": "survey" }
+          ] },
+          { "id": "other.other.p3", "text": "Asked how to secure incomes if AI did almost all paid work, 39% of Americans chose a guaranteed jobs programme and 31% a universal cash payment.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "39% chose “a guaranteed public service/job program paying wages to anyone who wants one,” 31% chose", "kind": "survey" }
+          ] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Eliminating payroll taxes would cut the cost of employing workers by about 15%; the tax code favours capital over employment.", "basis": "cited", "evidence": [
+            { "source": "dynan-elmendorf-sheiner-fiscal-ai-2026", "file": "fulltext.txt", "locator": "p. 24", "quote": "the cost of employing workers or of being self-employed by roughly 15%", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "Added TFP growth", "value": "1", "unit": "percentage point a year", "year": "2026-2056", "locator": "p. 18", "basis": "cited", "rests_on": ["premise.summary.p1"] },
+          { "label": "GDP above baseline", "value": "9 / 21 / 35", "unit": "%", "year": "after 10 / 20 / 30 years", "locator": "p. 19", "basis": "cited", "rests_on": ["timeline.events.p1"] },
+          { "label": "Unemployment / participation vs baseline", "value": "+2 / -4", "unit": "percentage points", "year": "phased in by 2056", "locator": "p. 2", "basis": "cited", "rests_on": ["timeline.events.p2"] },
+          { "label": "Effective tax rate on AI capital income", "value": "15", "unit": "%", "year": "2026-2056", "locator": "p. 21", "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          { "label": "Tax rate on existing assets and supernormal returns", "value": "28", "unit": "%", "year": "2026-2056", "locator": "p. 21", "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          { "label": "Federal debt vs baseline", "value": "-49", "unit": "percentage points of GDP", "year": "after 30 years", "locator": "p. 21", "basis": "cited", "rests_on": ["timeline.events.p3"] },
+          { "label": "Federal debt vs baseline if gains shared with top-fifth labour", "value": "-94", "unit": "percentage points of GDP", "year": "after 30 years", "locator": "p. 21", "basis": "cited", "rests_on": ["economy.public_finances.p3"] },
+          { "label": "Cost of a $15,000 UBI", "value": "over 5", "unit": "trillion dollars a year", "year": "today", "locator": "p. 26", "basis": "cited", "rests_on": ["premise.policy.p3"] },
+          { "label": "Americans who think a mostly jobless future is mostly bad / good", "value": "67 / 21", "unit": "%", "year": "2025", "locator": "p. 22", "basis": "cited", "rests_on": ["social_contract.time.what.p2"] },
+          { "label": "Payroll-tax share of employment cost", "value": "about 15", "unit": "%", "year": "current", "locator": "p. 24", "basis": "cited", "rests_on": ["figures.figures.p1"] }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI adds 1 point a year to US productivity growth, twice the other scenarios, and GDP ends 35% above baseline after 30 years.", "refs": ["premise.summary.p1", "timeline.events.p1"] },
+      { "text": "Capital replaces labour: unemployment ends 2 points higher, participation 4 points lower, and the capital and labour shares of income nearly reverse.", "refs": ["timeline.events.p2", "economy.wages.p1"] },
+      { "text": "All extra income goes to capital owners in the top fifth; workers who keep jobs see living standards unchanged apart from more public services, while those who lose them fall behind.", "refs": ["premise.summary.p1", "economy.wages.p2"] },
+      { "text": "Because capital is lightly taxed, debt falls only as much as in the second scenario, and the authors warn that owners' growing political power could close off policy options.", "refs": ["economy.public_finances.p1", "economy.power.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Extra capital investment replaces lost labour, so GDP grows by the full TFP increment.", "refs": ["economy.growth.p1"] },
+        { "text": "Because the rich save more, demand risks falling short of supply on an ongoing basis, leaving monetary policy stuck near zero.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "About 6% fewer people work, and weak labour demand persists rather than passing.", "refs": ["economy.labour.p1", "economy.labour.employment"] },
+        { "text": "If AI supplants junior workers' tasks, firms will offer fewer of the junior posts that train future seniors.", "refs": ["economy.labour.p2"] },
+        { "text": "AI mostly replaces rather than augments work.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "The capital and labour shares nearly reverse, and living standards of those in work are unchanged apart from public services.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "With no wage gains anywhere, the divide runs between capital and labour and between workers and the jobless.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Capital owners in the top fifth capture everything, and digital firms are well placed to avoid tax.", "refs": ["economy.gains.p1", "economy.gains.main_winners"] }
+      ],
+      "power": [
+        { "text": "The authors expect capital owners to gain political power and warn that delay could foreclose options as vested interests strengthen.", "refs": ["economy.power.p1"] },
+        { "text": "We read this as substantial influence by owners over policy, with the state's fiscal capacity intact.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Interest rates fall as saving at the top rises.", "refs": ["economy.prices.p1"] },
+        { "text": "Demand for human care stays high, and many will want eldercare they cannot afford.", "refs": ["economy.prices.p3"] },
+        { "text": "We assume the general price level holds broadly steady, with jobs the scarce good.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Extra income is taxed at an effective capital rate of about 15%, so debt falls by 49 points of GDP despite double the growth; if top earners' labour shared the gains, it would fall by 94.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.public_finances.p3"] },
+        { "text": "Lost employer health insurance and weak demand add pressure for public spending.", "refs": ["economy.public_finances.p4", "economy.public_finances.p5"] }
+      ],
+      "international": [
+        { "text": "Mobile global capital limits how much higher US capital taxes can raise without international coordination.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Whether a household keeps work and whether it owns capital decide how it fares; public services and health cover come next.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stops being the route to sharing in growth, and the jobless lose purpose and social contact as well as income.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.why.p1"] },
+        { "text": "Entrants are hit hardest as junior posts shrink and no wave of new jobs arrives.", "refs": ["social_contract.effort.who.p1"] },
+        { "text": "Care workers fare best because people still want human care.", "refs": ["social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "Households in work can afford what they could before, but displaced households lose income and often employer health cover.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "If displaced workers are mostly low-wage, low-income households are most exposed.", "refs": ["social_contract.essentials.who.p4"] }
+      ],
+      "safety-net": [
+        { "text": "People out of work for years earn fewer credits and smaller Social Security benefits.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "Social Security and Medicare keep political protection, so retirees are safest.", "refs": ["social_contract.safety-net.what.p2", "social_contract.safety-net.who.p5"] },
+        { "text": "A net tied to work history and employers fails displaced mid-career workers and entrants; the state could respond but, in the scenario, does not.", "refs": ["social_contract.safety-net.why.p1", "social_contract.safety-net.who.p2"] }
+      ],
+      "time": [
+        { "text": "Work matters more to working-age people than to retirees, and two-thirds of Americans think a mostly jobless future would be bad.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "Freed time arrives as loss rather than leisure for the young, who prefer a jobs programme, while older people leaving work fare better.", "refs": ["social_contract.time.why.p1", "social_contract.time.who.p1", "social_contract.time.who.p5"] }
+      ],
+      "say": [
+        { "text": "Political power follows economic power to capital owners, and options close the longer policymakers wait.", "refs": ["social_contract.say.what.p1", "social_contract.say.why.p1"] },
+        { "text": "Low-income households, most reliant on redistribution, lose most voice.", "refs": ["social_contract.say.who.p4"] }
+      ],
+      "progress": [
+        { "text": "Gains go only to capital owners; others share only through public services that grow by less than GDP.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Ownership rather than work decides who shares, which is why the authors discuss public ownership.", "refs": ["social_contract.progress.why.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens for working-age households, most for entrants and the displaced, while retirees with protected programmes and care workers hold up and capital owners gain transformatively.", "refs": ["social_contract.effort.worst_off", "social_contract.time.worst_off", "social_contract.safety-net.best_off", "social_contract.effort.best_off", "social_contract.progress.by_group"] }
+    ],
+    "inference_notes": [
+      { "text": "The macro, tax and debt figures and the flat living standards of those in work are cited; the effects on each group are mostly our inference.", "refs": ["timeline.events.p1", "economy.public_finances.p2", "economy.wages.p2"] },
+      { "text": "Entrants as worst off rests on the authors' point about junior posts, which they raise as a policy rationale rather than a scenario outcome.", "refs": ["economy.labour.p2", "social_contract.effort.who.p1"] },
+      { "text": "Who is displaced is not settled: the authors only raise the possibility that displaced workers are mostly low-wage.", "refs": ["social_contract.effort.who.p4"] },
+      { "text": "Market concentration, capability level and the price path are our assumptions.", "refs": ["premise.provision.p1", "premise.capabilities.p1", "economy.prices.p2"] }
+    ]
+  }
+}
