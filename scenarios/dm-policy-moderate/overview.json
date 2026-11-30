@@ -1,0 +1,502 @@
+{
+  "id": "dm-policy-moderate",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "sha256": "3554d6858a0b587b192b6bfb7c722202005f7ac545723b722177a4a189fcdafb" }],
+  "baseline": "the time of writing (2026), before AI shows up in most economic data",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read in full the DeepMind Institute essay 'Economic policy for AGI' (Jacobs and Imas, 16 September 2026), including its four rating tables. The longer SSRN paper it summarises could not be read: SSRN blocked access.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Only one version was available. The text is unpaginated, so locators name the section heading and count paragraphs within it ('Introduction' is the text before '11 policies we evaluated'); tables are named by their heading.", "basis": "record" },
+          { "id": "source.reading.p3", "text": "The essay gives this scenario four short paragraphs, mostly about policy. Most economic and household answers are therefore inferred.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "partial", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The essay matches three 'least-regret' policy packages to three scenarios of rising disruption.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 17", "quote": "our methodology identifies three \"least-regret\" interventions matched to distinct scenarios", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "Policies are rated for durability across mild disruption, broad displacement and complete economic transformation.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 14", "quote": "A policy’s suitability across scenarios marked by mild disruption, broad displacement and complete economic transformation", "kind": "framing" }] },
+          { "id": "source.set.p3", "text": "Ratings come from literature reviews, surveys and a panel of 51 AI agents modelled on real economists.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 15", "quote": "51 AI agent raters trained on real economists to evaluate 11 commonly discussed policy ideas", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "dm-policy-mild (Scenario 1) and dm-policy-structural (Scenario 3): a ladder of rising disruption, each matched to policies triggered by empirical thresholds", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as a basis for flexible policy tied to empirical triggers.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 8", "quote": "it is important to develop flexible economic policy responses tied to clear empirical triggers", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "Scenario 2's policy is turning the EITC into a negative income tax once data show long unemployment spells and falling median wages.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 19", "quote": "could be triggered if data reveals prolonged unemployment spells and falling median wages that outpace job reinstatement", "kind": "scenario" }] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors say they cannot predict which scenario will occur or when.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 1", "quote": "Since we cannot reliably predict when AGI might emerge, nor the precise nature of its economic impacts", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p2", "text": "They note economists see no definitive evidence yet of systemic employment or wage effects.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 6", "quote": "economists are currently not seeing definitive evidence of systemic employment or wage impacts", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The essay's policy discussion is about the US system, and its surveys are of Americans.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 2", "quote": "in the US system, UI often provides replacement but at a lower wage, expires quickly, and typically excludes non-traditional workers, such as gig workers and freelancers", "kind": "framing" }] },
+          { "id": "source.geography.p2", "text": "The instruments (EITC turned negative income tax, wage insurance) are US policies, so the scenario is read as set in the United States.", "basis": "inferred", "reasoning": "The policies evaluated are US institutions and public support is measured among Americans.", "rests_on": ["source.geography.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "inferred", "rests_on": ["source.geography.p2"] },
+          "place": { "value": "United States", "basis": "inferred", "rests_on": ["source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario is undated: a state of the labour market that policy should respond to once data show it.", "basis": "inferred", "reasoning": "The authors give no dates and describe the scenario as conditions to be detected by triggers, so it is a snapshot of one possible future.", "rests_on": ["source.authors_likelihood.p1", "source.framing.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "once data show prolonged unemployment and falling median wages (undated)", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Expanded EITC and UI, designed for mild disruption, pave the way for a negative income tax if displacement deepens.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "pave the way for a Negative Income Tax if displacement deepens (Scenario 2)", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "The authors suggest implementing UI and negative income taxes sooner, since they adjust automatically.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 5", "quote": "Interventions like expanded unemployment insurance and negative income taxes may be worth implementing sooner since they automatically adjust to labor market conditions", "kind": "commentary" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AGI capabilities advance and displace workers moderately to broadly.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 1", "quote": "In scenarios where AGI capabilities advance and result in moderate-to-broad displacement", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Labour churn rises, unemployment spells lengthen, and some under- or unemployment may become permanent.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 1", "quote": "we would expect more substantial labor market churn, prolonged unemployment spells, and potentially permanent under/unemployment", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Efficiency gains create new demand, especially where human involvement is part of the value or human expertise and oversight are needed.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 1", "quote": "jobs would be likely to change as efficiency gains drive new demand, particularly in sectors where human involvement is part of the value, and areas demanding human expertise or oversight", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "But new jobs arrive more slowly than automation removes old ones.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 1", "quote": "Yet labor reinstatement effects may take longer to unfold relative to the pace of automation", "kind": "scenario" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Durability table note", "quote": "Broad Displacement: widespread displacement outrunning new job creation.", "kind": "scenario" }] },
+          { "id": "premise.summary.p5", "text": "Median wages fall. The safety net shifts from temporary to durable income support through a negative income tax.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 2", "quote": "safety nets should shift from temporary transition support to durable income support", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "The essay defines AGI as systems that perform cognitive tasks at least as well as the average person.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 2", "quote": "advanced AI systems capable of performing cognitive tasks at least at the level of the average person", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "AI can do much cognitive work, enough to displace workers faster than new jobs appear. Work where human presence is valued survives; we assume physical automation stays limited.", "basis": "inferred", "reasoning": "Broad displacement under the AGI definition implies most cognitive work is automatable; new demand in human-involvement sectors suggests in-person work is not automated, which we add as an assumption.", "rests_on": ["premise.capabilities.p1", "premise.summary.p1", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is fast: automation moves faster than the economy creates new work.", "basis": "inferred", "reasoning": "Reinstatement lagging the pace of automation implies diffusion faster than labour markets adjust.", "rests_on": ["premise.summary.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The essay does not say who provides or controls AI.", "basis": "undetermined", "reason": "No passage discusses AI providers, market structure or supply constraints." }
+        ],
+        "values": { "concentration": { "basis": "undetermined", "reason": "The source is silent on who supplies AI." } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Under the negative income tax, people below an income threshold automatically get cash transfers that phase out as earnings rise.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 3", "quote": "individuals below a particular income threshold automatically receive cash transfers, which phase out as their earned wages rise", "kind": "commentary" }] },
+          { "id": "premise.policy.p2", "text": "This guarantees a basic standard of living while keeping incentives to work.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 3", "quote": "the state could guarantee a basic standard of living while preserving incentives for work", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "Support depends on income, not on whether AI caused the loss, which avoids the problem wage insurance has in identifying AI displacement.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 4", "quote": "An NIT provides support based strictly on income level, rather than the cause of income loss", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "The authors reject UBI here as inflationary, expensive and blunt, and as giving no stake in the automated economy.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 2", "quote": "the program risks kindling inflationary pressure, and, most importantly, is an expensive and blunt instrument that may fail to concentrate sufficient relief where it is needed most", "kind": "commentary" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 2", "quote": "UBI may also leave people with no direct stake in the automated parts of the economy", "kind": "commentary" }] },
+          { "id": "premise.policy.p5", "text": "No government acts inside the story; all policy is the authors' recommendation. Because the scenario is defined by its policy, this overview reads it as the displacement world with a negative income tax enacted.", "basis": "inferred", "reasoning": "The essay names each scenario with its matched policy, so household outcomes are read with that policy in place.", "rests_on": ["source.framing.p2", "premise.summary.p5", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stance": { "value": "on", "basis": "inferred", "rests_on": ["premise.policy.p5"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Productivity rises substantially as AI automates much cognitive work, and output rises with it, though weaker household demand from falling median wages tempers growth.", "basis": "inferred", "reasoning": "Efficiency gains are cited; their size and the demand drag from lower wages are our assumptions.", "rests_on": ["premise.summary.p3", "premise.capabilities.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Employment falls and unemployment rises as displacement outruns reinstatement; spells lengthen and some leave work for good. Under-employment cuts hours for some.", "basis": "inferred", "reasoning": "Direct consequence of the cited churn, long spells and lagging reinstatement; sizes are our judgement of 'moderate' displacement.", "rests_on": ["premise.summary.p2", "premise.summary.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.labour.p2", "text": "New work grows in human-centred roles and in expertise and oversight of AI, but not fast enough to absorb the displaced; replacement dominates augmentation.", "basis": "inferred", "reasoning": "New demand exists but lags automation, so on net tasks are replaced more than augmented.", "rests_on": ["premise.summary.p3", "premise.summary.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "hours": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "mode": { "value": "mostly-replacement", "basis": "inferred", "rests_on": ["economy.labour.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "With labour in surplus, the median wage falls (a cited trigger of this scenario) and labour's share drops as productivity gains go to capital. Inequality widens between displaced workers and those in expertise and oversight roles.", "basis": "inferred", "reasoning": "Excess labour supply lowers pay; productivity outpacing pay lowers labour's share; we assume the surviving expert roles keep their premium.", "rests_on": ["source.framing.p2", "economy.labour.p1", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["source.framing.p2"] },
+          "wage_inequality": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains are concentrated among firms deploying AI and owners of capital, with some reaching workers in expert and oversight roles and consumers through lower prices.", "basis": "inferred", "reasoning": "Rising productivity with falling median wages means gains go mainly to capital; we assume some pass to consumers.", "rests_on": ["economy.growth.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "inferred", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "AI-adopting firms and owners of capital; workers in expertise and oversight roles", "basis": "inferred", "rests_on": ["economy.gains.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "UBI dominates public debate about AGI policy.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 2", "quote": "Universal basic income (UBI) programs dominate public discourse about economic policies for a world with AGI", "kind": "commentary" }] },
+          { "id": "economy.power.p2", "text": "The state keeps the capacity to restructure the tax code into a negative income tax; no capture by AI owners is described, though the panel rates the NIT's political support low.", "basis": "inferred", "reasoning": "The scenario's policy requires an able state; absence of capture is our assumption from the source's silence.", "rests_on": ["premise.policy.p5", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The authors expect AGI to reduce the costs of goods and services throughout the economy.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 3", "quote": "By reducing the costs of goods and services throughout the economy, an AGI transition could kindle significant improvements to human well being, health, and prosperity", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "AI-produced goods and services get cheaper, while work where human involvement is the value becomes relatively dear. Targeted transfers avoid the inflation risk the authors see in UBI.", "basis": "inferred", "reasoning": "Cost falls in automated activities; relative scarcity of valued human input; the NIT's targeting limits demand pressure, per the authors' UBI critique.", "rests_on": ["economy.prices.p1", "premise.summary.p3", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "human involvement, expertise and oversight", "basis": "inferred", "rests_on": ["economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The negative income tax pays only those below a threshold, making it cheaper than UBI.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 2 section, para. 4", "quote": "making the program much cheaper and more feasible than alternatives like UBI", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "The panel rates the NIT's economic feasibility high (78.9) but its political support low (22.9).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Feasibility table", "quote": "Negative Income Tax (NIT)22.978.936.766.538.457.950.2", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p3", "text": "Funding mechanisms are assessed only in the unread full paper.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 21", "quote": "evaluation of 14 potential funding mechanisms for each policy are described in our Economic Policy for AGI paper", "kind": "framing" }] },
+          { "id": "economy.public_finances.p4", "text": "Lower wages and employment shrink the labour tax base while transfers grow; the budget is strained. How the gap is filled is not said here.", "basis": "inferred", "reasoning": "Falling wage income cuts payroll and income tax receipts; more people below the NIT threshold raises spending.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "premise.policy.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_response": { "value": "unclear", "basis": "cited", "rests_on": ["economy.public_finances.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are not discussed.", "basis": "undetermined", "reason": "The essay says nothing about valuations, credit or financial stability in this scenario." }
+        ],
+        "values": { "stability": { "basis": "undetermined", "reason": "The source is silent on financial markets." } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The authors say AGI's global development impacts still need research; the essay says nothing on trade, capital flows or migration.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 4", "quote": "research studying the global economic developmental impacts of AGI—is necessary to further validate policy options", "kind": "commentary" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this economy mainly through jobs (long spells out of work) and wages (a falling median), with the negative income tax as the main offsetting channel and cheaper goods a lesser one.", "basis": "inferred", "reasoning": "These are the channels the scenario and its policy act on.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "premise.policy.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages, offset by negative-income-tax transfers", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Effort pays less reliably: finding work again takes longer, some never return, and pay falls. Because NIT transfers phase out gradually, taking work still raises income.", "basis": "inferred", "reasoning": "Long spells and falling median wages lower the return to effort; the NIT's phase-out preserves a work incentive, as the authors say.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Automation outruns job creation, leaving surplus labour and lower pay; new openings concentrate in human-centred and oversight roles.", "basis": "inferred", "reasoning": "Follows from the labour and wage mechanisms.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Fewer openings as reinstatement lags; first jobs take longer to find.", "basis": "inferred", "reasoning": "We assume firms cut hiring before laying off, so entrants face the slowdown first.", "rests_on": ["premise.summary.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit hardest: cognitive work is most automatable, and displaced office workers face long spells and lower pay; those in expertise and oversight roles do better.", "basis": "inferred", "reasoning": "AGI is defined by cognitive capability; expertise and oversight are where new demand appears.", "rests_on": ["premise.capabilities.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Least affected: demand grows where human involvement is the value, though displaced office workers compete for these jobs.", "basis": "inferred", "reasoning": "New demand in human-centred sectors, offset by crowding from displaced workers.", "rests_on": ["premise.summary.p3", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Pay falls a little, but the NIT tops up low earnings while keeping a reason to work.", "basis": "inferred", "reasoning": "Transfers phase out as wages rise, preserving incentives.", "rests_on": ["premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Displaced older workers are most likely to face permanent under- or unemployment.", "basis": "inferred", "reasoning": "We assume older workers find it hardest to switch careers after displacement.", "rests_on": ["premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain as productivity rises and labour costs fall.", "basis": "inferred", "reasoning": "Gains are concentrated among owners of capital.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6", "economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "A guaranteed basic standard of living keeps essentials within reach at the bottom, but middle earners whose pay falls feel squeezed, only partly offset by cheaper goods. Housing and care are not discussed.", "basis": "inferred", "reasoning": "The NIT floor protects those below the threshold; falling median wages cut purchasing power above it.", "rests_on": ["premise.policy.p2", "economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Falling median wages cut purchasing power; the NIT floor and modest price falls offset this for the lowest incomes.", "basis": "inferred", "reasoning": "Combines the wage, transfer and price channels.", "rests_on": ["economy.wages.p1", "premise.policy.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Squeezed by slow hiring, though the NIT covers those with little income.", "basis": "inferred", "reasoning": "Low or no earnings fall below the NIT threshold.", "rests_on": ["social_contract.effort.who.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Lose most: large pay falls leave them above the NIT threshold yet with commitments set by former incomes.", "basis": "inferred", "reasoning": "The NIT only pays below a threshold; we assume fixed costs like housing reflect past earnings.", "rests_on": ["social_contract.effort.who.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Little changed; human-centred services hold their value.", "basis": "inferred", "reasoning": "Their work and pay are least affected.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain slightly: an automatic income floor replaces patchier support.", "basis": "inferred", "reasoning": "The NIT guarantees a basic standard of living to those below the threshold.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees little affected; displaced older workers fall back on the floor.", "basis": "inferred", "reasoning": "Retirees are outside the labour channel; pensions are not discussed.", "rests_on": ["social_contract.effort.who.p5", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "Their incomes rise.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net becomes durable rather than temporary: anyone whose income falls below the threshold is covered automatically, whatever caused the fall, so it copes with permanent as well as short job losses.", "basis": "inferred", "reasoning": "Restates the NIT's design against the scenario's long and permanent unemployment.", "rests_on": ["premise.summary.p5", "premise.policy.p1", "premise.policy.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Long and permanent spells outlast temporary unemployment insurance, so support shifts to an income-tested floor; growing claims strain the budget.", "basis": "inferred", "reasoning": "Follows from the labour mechanism, the policy and public finances.", "rests_on": ["economy.labour.p1", "premise.policy.p1", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Gain: covered by income, without needing a work record.", "basis": "inferred", "reasoning": "The NIT tests income, not past contributions.", "rests_on": ["premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Gain least: the floor replaces only a small share of former pay.", "basis": "inferred", "reasoning": "A basic floor is far below professional earnings.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Gain: low-paid and irregular workers are covered whatever caused the income drop.", "basis": "inferred", "reasoning": "Support depends on income, not cause.", "rests_on": ["premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain most: a permanent, automatic floor replaces time-limited support.", "basis": "inferred", "reasoning": "The NIT targets those below the threshold.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Gain: those pushed out for good have lasting support until retirement.", "basis": "inferred", "reasoning": "Durable support suits permanent displacement.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected, though they may bear more tax to fund it.", "basis": "inferred", "reasoning": "We assume funding falls partly on capital; the source does not say.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "The authors stress that people value work for more than money, across the income distribution.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Welfare and agency, para. 2", "quote": "people often attach significant amounts of non-monetary value to the work that they do, and this is true across the income distribution", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p2", "text": "Many people have more time but less of the purpose and status work gave them; time out of work is involuntary, not chosen leisure.", "basis": "inferred", "reasoning": "Long spells and under-employment free time but remove work's non-monetary value.", "rests_on": ["economy.labour.p1", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Displacement and under-employment cut hours; because work carries meaning, the extra time is felt as loss.", "basis": "inferred", "reasoning": "Follows from the labour mechanism and the authors' view of work's value.", "rests_on": ["economy.labour.p1", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Waiting longer to start work delays the identity and networks work brings.", "basis": "inferred", "reasoning": "Slower hiring of entrants.", "rests_on": ["social_contract.effort.who.p1", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lose most: long spells strip the status and purpose of established careers.", "basis": "inferred", "reasoning": "Most displaced; we assume their identity is closely tied to career.", "rests_on": ["social_contract.effort.who.p2", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little changed.", "basis": "inferred", "reasoning": "Least displaced.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little changed; the NIT keeps a reason to work.", "basis": "inferred", "reasoning": "Phase-out preserves work incentives.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Mixed: some gain time through early exit, at the cost of purpose.", "basis": "inferred", "reasoning": "Permanent displacement near retirement becomes de facto retirement.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "Nothing changes their time.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Anxiety about AI and jobs is already a top political concern, especially for the young.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 1", "quote": "It is already a top concern for political candidates and for younger generations", "kind": "framing" }] },
+          { "id": "social_contract.say.what.p2", "text": "The authors warn that growth concentrated in a small segment of society is socially and politically fraught.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 6", "quote": "economic growth that concentrates among a small segment of society is socially and politically fraught", "kind": "commentary" }] },
+          { "id": "social_contract.say.what.p3", "text": "Political pressure rises as displacement spreads. Government can respond with an NIT, but the policy has weak political support, so voice is tested and some feel unheard.", "basis": "inferred", "reasoning": "Concentrated gains and visible job loss raise discontent; low political support for the NIT suggests a hard fight to enact it.", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p2", "economy.public_finances.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Concentrated gains and falling median wages shift economic weight toward capital owners, while the state keeps its capacity to act.", "basis": "inferred", "reasoning": "Follows from gains and power passages.", "rests_on": ["economy.gains.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Most anxious and least established; feel least heard.", "basis": "inferred", "reasoning": "Younger generations are named as concerned; we assume weak hiring compounds it.", "rests_on": ["social_contract.say.what.p1", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose some economic standing and with it influence.", "basis": "inferred", "reasoning": "Displacement weakens their bargaining position.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "Least affected economically.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Unchanged; policy is designed around their needs.", "basis": "inferred", "reasoning": "The NIT targets them.", "rests_on": ["premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No change in political position is described.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain economic weight as gains concentrate.", "basis": "inferred", "reasoning": "Gains flow to capital.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "The panel rates the NIT middling on ownership of AI gains (39.8 of 100).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Agency table", "quote": "Negative Income Tax (NIT)64.239.857.053.7", "kind": "commentary" }] },
+          { "id": "social_contract.progress.what.p2", "text": "AI's gains flow mainly to capital. Households share through transfers and cheaper goods rather than ownership, and the typical household sees little net gain.", "basis": "inferred", "reasoning": "Concentrated gains and a falling median wage, partly offset by the NIT and lower prices.", "rests_on": ["economy.gains.p1", "economy.wages.p1", "economy.prices.p2", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Productivity outpaces pay, so the gains accrue to owners; redistribution is through income-tested cash, not a stake.", "basis": "inferred", "reasoning": "Follows from the wage and gains mechanisms and the policy design.", "rests_on": ["economy.wages.p1", "economy.gains.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Share mainly as consumers while waiting for work.", "basis": "inferred", "reasoning": "Cheaper goods without stable earnings.", "rests_on": ["economy.prices.p2", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Lose most: their pay falls as AI does their work, except in expert and oversight roles.", "basis": "inferred", "reasoning": "Most displaced group.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain slightly as consumers with steady work.", "basis": "inferred", "reasoning": "Cheaper goods, little displacement.", "rests_on": ["economy.prices.p2", "social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain slightly through the NIT and cheaper goods.", "basis": "inferred", "reasoning": "Two channels reach this group.", "rests_on": ["premise.policy.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Retirees with savings in equities share in rising returns; displaced older workers do not.", "basis": "inferred", "reasoning": "We assume retirement savings are partly in equities.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture most of the gains.", "basis": "inferred", "reasoning": "Gains are concentrated in capital.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "social_contract.progress.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The scenario is reached from Scenario 1 when displacement deepens; expanded EITC and UI pave the way for the NIT.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "expanded EITC and UI programs could be preemptively designed to manage any mild labor market disruption (Scenario 1)", "kind": "sibling" }] },
+        { "id": "conditions.conditions.p2", "text": "It tips into Scenario 3 if labour's share of GDP declines in a sustained way while capital returns rise.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 20", "quote": "could be designed now but deployed if macroeconomic indicators indicate a sustained decline in labor’s share of GDP alongside increasing capital returns", "kind": "sibling" }] },
+        { "id": "conditions.conditions.p3", "text": "The outcome for households depends on new human-centred work eventually catching up, on the NIT overcoming weak political support, and on data good enough to trigger it in time.", "basis": "inferred", "reasoning": "Reinstatement lag defines the scenario; the NIT is rated low on political support; the authors tie policy to data triggers.", "rests_on": ["premise.summary.p4", "economy.public_finances.p2", "source.framing.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "The authors call for better, timelier labour-market data, since platform metrics and lagging official data cannot show AI's net effect on employment.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 9", "quote": "Platform usage metrics cannot tell us how AI alters net employment", "kind": "commentary" }] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Figures are the simulated panel's broad-displacement durability scores and the NIT's ratings (0-100).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Durability table", "quote": "Negative Income Tax (NIT)74.069.865.069.6", "kind": "commentary" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Durability in broad displacement: Negative Income Tax", "value": 69.8, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in broad displacement: Unemployment Insurance", "value": 65.9, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in broad displacement: Universal Basic Income", "value": 57.0, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in broad displacement: EITC", "value": 52.3, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in broad displacement: Wage insurance", "value": 38.9, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Welfare composite: Negative Income Tax (highest of 11)", "value": 69.8, "unit": "panel score 0-100", "year": "2026", "locator": "Welfare table", "basis": "cited" },
+          { "label": "NIT economic feasibility", "value": 78.9, "unit": "panel score 0-100", "year": "2026", "locator": "Feasibility table", "basis": "cited" },
+          { "label": "NIT political support", "value": 22.9, "unit": "panel score 0-100", "year": "2026", "locator": "Feasibility table", "basis": "cited" },
+          { "label": "NIT ownership of gains", "value": 39.8, "unit": "panel score 0-100", "year": "2026", "locator": "Agency table", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In the middle scenario of Jacobs and Imas's essay, AGI advances and displaces workers moderately to broadly, with more churn, long unemployment spells and possibly permanent under-employment.", "refs": ["premise.summary.p1", "premise.summary.p2"] },
+      { "text": "Efficiency gains create new demand where human involvement, expertise or oversight matter, but new jobs arrive more slowly than automation removes old ones.", "refs": ["premise.summary.p3", "premise.summary.p4"] },
+      { "text": "The matched policy turns the EITC into a negative income tax: automatic cash below an income threshold, phasing out as earnings rise.", "refs": ["source.framing.p2", "premise.policy.p1"] },
+      { "text": "Read with that policy in place, households face weaker returns to work and a falling median wage, but a durable income floor.", "refs": ["premise.policy.p5", "social_contract.effort.what.p1", "social_contract.safety-net.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The authors expect efficiency gains to drive new demand and AGI to cut costs across the economy.", "refs": ["premise.summary.p3", "economy.prices.p1"] },
+        { "text": "We infer a large rise in productivity but only a moderate rise in output, as falling wages weigh on demand.", "refs": ["economy.growth.p1", "economy.growth.productivity", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Employment falls and unemployment rises as displacement outruns reinstatement, with some never returning.", "refs": ["economy.labour.p1", "economy.labour.employment"] },
+        { "text": "New work grows in human-centred and oversight roles, but not fast enough, so replacement dominates.", "refs": ["economy.labour.p2"] }
+      ],
+      "wages": [
+        { "text": "Falling median wages are one of the triggers that define this scenario.", "refs": ["source.framing.p2", "economy.wages.median_wage"] },
+        { "text": "We infer labour's share falls and inequality widens between displaced workers and those in surviving expert roles.", "refs": ["economy.wages.p1", "economy.wages.labour_share"] }
+      ],
+      "gains": [
+        { "text": "We infer the gains are concentrated in AI-adopting firms and capital owners.", "refs": ["economy.gains.p1", "economy.gains.distribution"] }
+      ],
+      "power": [
+        { "text": "UBI dominates public debate, but the authors favour a targeted NIT.", "refs": ["economy.power.p1", "premise.policy.p4"] },
+        { "text": "We infer the state keeps its capacity to act, though the NIT's political support is weak.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "We infer AI-produced goods get cheaper while human-centred work becomes relatively dear; targeting avoids the inflation risk the authors see in UBI.", "refs": ["economy.prices.p2", "premise.policy.p4"] }
+      ],
+      "public_finances": [
+        { "text": "The NIT is much cheaper than UBI because it pays only those below a threshold; the panel rates it economically feasible but politically weak.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "We infer a shrinking labour tax base and rising transfers strain the budget; funding is discussed only in the unread full paper.", "refs": ["economy.public_finances.p4", "economy.public_finances.p3"] }
+      ],
+      "international": [
+        { "text": "The essay says AGI's global development impacts still need research and is otherwise silent on international effects.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this economy through lost jobs and falling wages, offset mainly by negative-income-tax transfers.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "The NIT is designed to guarantee a basic standard of living while keeping incentives to work.", "refs": ["premise.policy.p2"] },
+        { "text": "We infer effort pays less reliably, with displaced professionals hit hardest and in-person workers least.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.who.p2", "social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "We infer the income floor keeps essentials within reach at the bottom, while middle earners whose pay falls are squeezed.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.who.p2", "social_contract.essentials.who.p4"] }
+      ],
+      "safety-net": [
+        { "text": "The authors want safety nets to shift from temporary to durable support, based on income rather than the cause of its loss.", "refs": ["premise.summary.p5", "premise.policy.p3"] },
+        { "text": "We infer this copes with permanent job loss; low-income households gain most and professionals least, since the floor replaces little of their pay.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.who.p4", "social_contract.safety-net.who.p2"] }
+      ],
+      "time": [
+        { "text": "The authors stress that work carries meaning across the income distribution.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "We infer many gain time they did not choose and lose the purpose work gave, professionals most.", "refs": ["social_contract.time.what.p2", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "AI and jobs is already a top political concern, and the authors warn that concentrated growth is politically fraught.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer voice is tested as gains concentrate, with entrants feeling least heard.", "refs": ["social_contract.say.what.p3", "social_contract.say.who.p1"] }
+      ],
+      "progress": [
+        { "text": "The panel rates the NIT middling on giving people ownership of AI's gains.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We infer gains flow to capital and households share through transfers and cheaper goods, with little net gain for the typical household.", "refs": ["social_contract.progress.what.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "The safety net strengthens while effort, essentials and time weaken; mid-career professionals lose most and low-income households, protected by the floor, least.", "refs": ["social_contract.safety-net.typical", "social_contract.effort.typical", "social_contract.effort.worst_off", "social_contract.essentials.best_off"] }
+    ],
+    "inference_notes": [
+      { "text": "The scenario's labour-market premise and the NIT design are cited; nearly all economic sizes and household effects are ours.", "refs": ["source.reading.p3", "premise.summary.p2", "premise.policy.p1"] },
+      { "text": "Assumed: US setting, limited physical automation, professionals as most exposed, and the strain on public finances.", "refs": ["source.geography.p2", "premise.capabilities.p2", "social_contract.effort.who.p2", "economy.public_finances.p4"] },
+      { "text": "Household outcomes assume the NIT is enacted; the source is silent on AI providers and financial markets.", "refs": ["premise.policy.p5", "premise.provision.p1", "economy.finance.p1"] }
+    ]
+  }
+}

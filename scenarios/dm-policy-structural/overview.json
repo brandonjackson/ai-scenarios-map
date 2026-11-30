@@ -1,0 +1,512 @@
+{
+  "id": "dm-policy-structural",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "sha256": "3554d6858a0b587b192b6bfb7c722202005f7ac545723b722177a4a189fcdafb" }],
+  "baseline": "the time of writing (2026), before AI shows up in most economic data",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read in full the DeepMind Institute essay 'Economic policy for AGI' (Jacobs and Imas, 16 September 2026), including its four rating tables. The longer SSRN paper it summarises could not be read: SSRN blocked access.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Only one version was available. The text is unpaginated, so locators name the section heading and count paragraphs within it ('Introduction' is the text before '11 policies we evaluated'; the Scenario 3 section resumes after the welfare table as paras. 4-6); tables are named by their heading.", "basis": "record" },
+          { "id": "source.reading.p3", "text": "The essay gives this scenario six short paragraphs, mostly about capital-sharing policy. Most economic and household answers are therefore inferred.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "partial", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The essay matches three 'least-regret' policy packages to three scenarios of rising disruption.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 17", "quote": "our methodology identifies three \"least-regret\" interventions matched to distinct scenarios", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "Policies are rated for durability across mild disruption, broad displacement and complete economic transformation.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 14", "quote": "A policy’s suitability across scenarios marked by mild disruption, broad displacement and complete economic transformation", "kind": "framing" }] },
+          { "id": "source.set.p3", "text": "Ratings come from literature reviews, surveys and a panel of 51 AI agents modelled on real economists.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 15", "quote": "51 AI agent raters trained on real economists to evaluate 11 commonly discussed policy ideas", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "dm-policy-mild (Scenario 1) and dm-policy-moderate (Scenario 2): a ladder of rising disruption, each matched to policies triggered by empirical thresholds", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as a basis for flexible policy tied to empirical triggers.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 8", "quote": "it is important to develop flexible economic policy responses tied to clear empirical triggers", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "Scenario 3's policy is a universal basic capital backstop, designed now and deployed if labour's share of GDP falls in a sustained way as capital returns rise.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 20", "quote": "could be designed now but deployed if macroeconomic indicators indicate a sustained decline in labor’s share of GDP alongside increasing capital returns", "kind": "scenario" }] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call this scenario hypothetical and extreme.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 1", "quote": "a hypothetical and extreme scenario in which AGI marks a fundamental discontinuity in the history of economics and human social order", "kind": "scenario" }] },
+          { "id": "source.authors_likelihood.p2", "text": "They say they cannot predict which scenario will occur or when.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 1", "quote": "Since we cannot reliably predict when AGI might emerge, nor the precise nature of its economic impacts", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "UBC could resemble proposals to invest US Social Security and other trust funds in equities.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 5", "quote": "This could take a form similar to recent proposals to invest Social Security and other trust funds in US equity markets", "kind": "commentary" }] },
+          { "id": "source.geography.p2", "text": "The instruments and the surveys of Americans place the scenario in the United States, with Alaska's fund as a domestic example.", "basis": "inferred", "reasoning": "The policies evaluated are US institutions and public support is measured among Americans.", "rests_on": ["source.geography.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "inferred", "rests_on": ["source.geography.p2"] },
+          "place": { "value": "United States", "basis": "inferred", "rests_on": ["source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario is undated: an end state in which growth has decoupled from labour, to be detected in macroeconomic data.", "basis": "inferred", "reasoning": "The authors give no dates and define the scenario by data triggers, so it is a snapshot of one possible future.", "rests_on": ["source.authors_likelihood.p2", "source.framing.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "once data show a sustained decoupling of growth from labour (undated)", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["source.authors_likelihood.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Deploying UBC now would be premature; it is a backstop triggered when data show growth decoupling from much of the labour market.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 6", "quote": "triggered when macroeconomic data suggests signals of an economy-wide decoupling of economic growth from much of the labor market (Scenario 3)", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "In the near term the priority is designing UBC's governance, funding and distribution so it is ready.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 6", "quote": "In the near term, the priority should be to design the institutional architecture", "kind": "commentary" }] },
+          { "id": "timeline.events.p3", "text": "As wages decline, the NIT from Scenario 2 soon becomes a universal income floor.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "an NIT could soon after function as a universal income floor as earned wages declined", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AGI marks a fundamental break in economic history and social order.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 1", "quote": "AGI marks a fundamental discontinuity in the history of economics and human social order. In such a world", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "The marginal productivity of human labour could approach zero in many sectors.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 1", "quote": "the marginal productivity of human labor could approach zero in many sectors", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Without policy, a narrow segment owns the capital and captures the returns, while the public is locked out of productive roles.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 2", "quote": "some scenarios of AI-enabled growth could calcify economic inequalities, where a narrow segment of the population controls the capital, captures the returns to innovation", "kind": "scenario" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 2", "quote": "the broader public is locked out of a meaningful role in the productive parts of the economy", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "This is most likely if growth shifts from labour to capital and new AGI-complemented jobs are slow to appear.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 2", "quote": "if AGI were to result in a shift in economic growth from labor to capital, and if new AGI-complemented jobs took longer than expected to emerge", "kind": "scenario" }] },
+          { "id": "premise.summary.p5", "text": "Policy pairs an income floor with universal basic capital, so citizens get cash at once and keep an ownership stake in growth.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "citizens would be protected immediately by cash transfers while retaining a durable ownership stake in capital-driven growth", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AGI is versatile, adaptable and recursively improving, eroding the mechanisms that have created new jobs.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 1", "quote": "AGI that is versatile, adaptable, and recursively improving could theoretically erode the traditional mechanisms through which economies have created new jobs", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "The authors describe the extreme case as one where broad and dexterous AGI cuts demand for labour in most cognitive occupations.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 6", "quote": "the broad and dexterous nature of AGI capabilities could mark a break with prior technologies, reducing demand for human labor in most cognitive occupations", "kind": "framing" }] },
+          { "id": "premise.capabilities.p3", "text": "Recursive improvement implies capabilities beyond human level in cognitive work. 'Dexterous' and 'many sectors' suggest some physical work is automated too, though robotics is not discussed.", "basis": "inferred", "reasoning": "Recursive self-improvement and near-zero marginal product of labour imply AI outperforms humans; the extent of physical automation is our reading of 'dexterous'.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The authors describe an unprecedented wave of disruption that decouples labour from growth.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "where AGI were to usher in an unprecedented wave of disruption and decoupling of labor from economic growth (Scenario 3)", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Adoption is fast and economy-wide, outpacing any re-creation of jobs.", "basis": "inferred", "reasoning": "An unprecedented, economy-wide wave implies faster diffusion than in past technology waves; we do not judge it abrupt, as the triggers assume time to detect a sustained trend.", "rests_on": ["premise.adoption.p1", "source.framing.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The essay does not name AI providers, but its warning of a narrow segment controlling capital suggests AI is owned by few.", "basis": "inferred", "reasoning": "We assume concentrated ownership of capital extends to the AI systems that drive growth; the source does not discuss providers.", "rests_on": ["premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "UBC gives people a direct ownership stake, such as shares in a public fund of equities and bonds, so their wealth grows with the economy.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 5", "quote": "UBC works by granting people a direct ownership stake—such as shares in a publicly managed fund invested in equity markets and bonds—so their wealth compounds automatically alongside the broader economy", "kind": "commentary" }] },
+          { "id": "premise.policy.p2", "text": "The stake goes to people regardless of work status and underpins the safety net with capital.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 5", "quote": "could grant people—regardless of work status—a stake in the economy’s gains, creating a capital underpinning for the safety net", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "An AI sovereign wealth fund, funded for example by higher corporate taxes, is discussed as an alternative; Alaska paid $1,000 in 2025.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 3", "quote": "this might involve the government capturing a share of AI-generated wealth—such as through increased corporate tax rates—investing the proceeds", "kind": "commentary" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 3", "quote": "eligible residents receive an annual cash dividend (such as the $1,000 payout in 2025)", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "The authors judge it premature to deploy UBC now.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 6", "quote": "it may be premature to deploy UBC as a reaction to advanced AI systems right now", "kind": "commentary" }] },
+          { "id": "premise.policy.p5", "text": "No government acts inside the story; all policy is the authors' recommendation. Because the scenario is defined by its policy, this overview reads it as the decoupled world with an income floor and UBC enacted.", "basis": "inferred", "reasoning": "The essay names each scenario with its matched policy, so household outcomes are read with that policy in place; without it, the source's own warning of a locked-out public applies.", "rests_on": ["source.framing.p2", "premise.summary.p3", "premise.summary.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stance": { "value": "on", "basis": "inferred", "rests_on": ["premise.policy.p5"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "The authors expect AGI, if it emerges, to increase growth.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 6", "quote": "If AGI emerges and does indeed increase economic growth, as we expect", "kind": "framing" }] },
+          { "id": "economy.growth.p2", "text": "Output and productivity rise by a change of kind, as machines replace labour across most sectors; gains appear across the economy, not just in AI.", "basis": "inferred", "reasoning": "A discontinuity in which labour's marginal product nears zero while growth continues implies output driven by AI capital at a scale beyond past waves; sizing is our judgement.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "economy.growth.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Employment falls steeply as AI replaces human labour in many sectors and job creation stalls; some work remains where humans are still valued.", "basis": "inferred", "reasoning": "Near-zero marginal product of labour and eroded job-creation mechanisms mean little demand for human work; 'many sectors', not all, leaves some.", "rests_on": ["premise.summary.p2", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "hours": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "mode": { "value": "mostly-replacement", "basis": "inferred", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Earned wages decline and labour's share of GDP falls in a sustained way; the median wage falls sharply. Inequality among remaining earners is not discussed; we assume a few roles retain high pay.", "basis": "inferred", "reasoning": "Wages track marginal product, which nears zero in many sectors; the falling labour share and declining wages are the scenario's cited triggers.", "rests_on": ["source.framing.p2", "timeline.events.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["source.framing.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains flow to owners of capital; with UBC, all citizens become part-owners through a public fund.", "basis": "inferred", "reasoning": "Capital returns rise as labour's share falls; the UBC stake spreads part of those returns.", "rests_on": ["premise.summary.p3", "source.framing.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["premise.summary.p3"] },
+          "main_winners": { "value": "owners of capital and AI; citizens through a UBC stake if enacted", "basis": "inferred", "rests_on": ["economy.gains.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The authors warn that growth concentrated in a small segment is socially and politically fraught.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 6", "quote": "economic growth that concentrates among a small segment of society is socially and politically fraught", "kind": "commentary" }] },
+          { "id": "economy.power.p2", "text": "Owners of capital gain economic power and some political influence, but the state keeps capacity to tax AI wealth and build a public fund.", "basis": "inferred", "reasoning": "Concentrated capital translates into influence (assumed); the scenario's policy presumes a state able to act.", "rests_on": ["premise.summary.p3", "economy.power.p1", "premise.policy.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The authors expect AGI to reduce the costs of goods and services throughout the economy.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 3", "quote": "By reducing the costs of goods and services throughout the economy, an AGI transition could kindle significant improvements to human well being, health, and prosperity", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "Unlike oil, AGI's gains should appear throughout the economy, not just in the AI sector.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 4", "quote": "these gains should appear throughout the economy, not just in the AI sector", "kind": "framing" }] },
+          { "id": "economy.prices.p3", "text": "AI-produced goods and services become much cheaper. Capital and assets become the scarce source of income, so asset prices rise; land and housing are not discussed.", "basis": "inferred", "reasoning": "Near-costless AI labour cuts production costs; rising capital returns lift asset values.", "rests_on": ["economy.prices.p1", "source.framing.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.prices.p3"] },
+          "scarce": { "value": "capital ownership; asset prices rise", "basis": "inferred", "rests_on": ["economy.prices.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Funding mechanisms are assessed only in the unread full paper.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 21", "quote": "evaluation of 14 potential funding mechanisms for each policy are described in our Economic Policy for AGI paper", "kind": "framing" }] },
+          { "id": "economy.public_finances.p2", "text": "Income and payroll tax bases shrink as wages fall, while income-floor spending rises sharply. Taxing capital and AI wealth, as the sovereign fund idea suggests, is the obvious response.", "basis": "inferred", "reasoning": "Falling labour share erodes labour taxes; a near-universal floor raises spending; the authors mention higher corporate taxes for a public fund.", "rests_on": ["economy.wages.p1", "timeline.events.p3", "premise.policy.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "tax-more", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Rising capital returns lift equity values, and UBC ties household wealth to equity and bond markets; stability is not discussed.", "basis": "undetermined", "reason": "The essay says nothing about valuations, credit or crises; exposure to markets via UBC is noted but its stability is not." }
+        ],
+        "values": { "stability": { "basis": "undetermined", "reason": "The source is silent on financial stability." } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The authors say AGI's global development impacts still need research; the essay says nothing on trade, capital flows or migration.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 4", "quote": "research studying the global economic developmental impacts of AGI—is necessary to further validate policy options", "kind": "commentary" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Jobs and wages fade as channels. Households are reached mainly through transfers (the income floor), assets (the UBC stake) and cheaper goods.", "basis": "inferred", "reasoning": "With labour's share falling, income must come from transfers and capital; prices fall.", "rests_on": ["economy.labour.p1", "premise.summary.p5", "premise.policy.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "transfers (income floor), assets (UBC stake) and prices; jobs and wages fade", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "The authors argue that keeping people able to contribute to the economy should be a central aim of AGI policy.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Welfare and agency, para. 2", "quote": "maintaining people’s ability to contribute to the economy should be a salient dimension of a potential AGI policy", "kind": "commentary" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Work stops being the main path to a better life: human labour is worth little in many sectors and the public is locked out of productive roles. Income comes from the floor and the capital stake, regardless of work.", "basis": "inferred", "reasoning": "Near-zero marginal product of labour plus support granted regardless of work status breaks the link between effort and reward.", "rests_on": ["premise.summary.p2", "premise.summary.p3", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Labour's marginal product collapses and job creation stalls, so wages no longer reward effort.", "basis": "inferred", "reasoning": "Follows from the labour and wage mechanisms.", "rests_on": ["economy.labour.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit hardest: they never gain a foothold, as AGI-complemented jobs are slow to emerge.", "basis": "inferred", "reasoning": "We assume stalled job creation shuts out those not yet established first.", "rests_on": ["premise.summary.p4", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Lose established careers as cognitive occupations lose most demand.", "basis": "inferred", "reasoning": "The authors name cognitive occupations as most affected.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Lose heavily, though some work where humans are valued survives longer.", "basis": "inferred", "reasoning": "'Many sectors', not all; partial physical automation is our reading.", "rests_on": ["premise.capabilities.p3", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose less: low earnings were already topped up, and the floor now holds regardless of work.", "basis": "inferred", "reasoning": "Less earned income at stake; floor and stake are unconditional.", "rests_on": ["timeline.events.p3", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Least affected: retirees no longer depend on work, though older workers lose their final working years.", "basis": "inferred", "reasoning": "Retirees' income does not depend on effort.", "rests_on": ["social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain: returns to capital replace returns to effort.", "basis": "inferred", "reasoning": "Capital captures the returns.", "rests_on": ["premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6", "premise.summary.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The authors say pairing automatic stabilizers with pre-designed UBC could insulate living standards even through radical transformation.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "could insulate living standards and economic opportunity, even if society were to undergo a radical transformation", "kind": "scenario" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "With a floor, a capital stake and much cheaper goods, essentials stay within reach for most. Those who lose high earnings face the biggest drop in what they can afford; housing and land costs are not discussed.", "basis": "inferred", "reasoning": "Transfers and falling prices offset lost wages; the offset is smallest relative to former income for high earners.", "rests_on": ["social_contract.essentials.what.p1", "economy.prices.p3", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Wage income collapses, but transfers, UBC returns and falling prices replace it.", "basis": "inferred", "reasoning": "Combines the wage, transfer, asset and price channels.", "rests_on": ["economy.wages.p1", "economy.to_households.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Covered by the floor and a stake, but without savings or a starting income.", "basis": "inferred", "reasoning": "UBC and the floor do not depend on work history; we assume entrants have little saved.", "rests_on": ["premise.policy.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Lose most: the floor replaces little of former pay, and costs fixed by past incomes remain.", "basis": "inferred", "reasoning": "Biggest income drop relative to baseline; fixed costs assumed.", "rests_on": ["social_contract.effort.who.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Roughly unchanged: low wages lost are replaced by the floor and cheaper goods.", "basis": "inferred", "reasoning": "Former pay was close to the floor.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain: a universal floor, a capital stake and cheaper goods add up to more than before.", "basis": "inferred", "reasoning": "New support exceeds what they lose.", "rests_on": ["timeline.events.p3", "premise.policy.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Gain slightly from cheaper goods; retirees with assets also gain from rising returns.", "basis": "inferred", "reasoning": "Retirees lose no wages and benefit from falling prices; asset holdings assumed.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Gain; essentials were never a strain.", "basis": "inferred", "reasoning": "Capital income rises.", "rests_on": ["premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6", "social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net becomes universal and capital-backed: an income floor for everyone whose earnings decline, plus a stake that compounds with the economy. It copes with permanent job loss by design.", "basis": "inferred", "reasoning": "Restates the matched policies against permanent loss of work.", "rests_on": ["timeline.events.p3", "premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Labour income can no longer carry households, so support shifts to transfers and capital; funding depends on taxing capital as the labour tax base shrinks.", "basis": "inferred", "reasoning": "Follows from the wage mechanism and public finances.", "rests_on": ["economy.wages.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Gain: covered without a work record.", "basis": "inferred", "reasoning": "Support regardless of work status.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Gain least relative to what they lost; the floor is basic.", "basis": "inferred", "reasoning": "Large income loss against a basic floor.", "rests_on": ["social_contract.essentials.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Gain: an unconditional floor and stake replace insecure low pay.", "basis": "inferred", "reasoning": "New support is close to or above former pay.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain most: a universal floor plus, for the first time, capital.", "basis": "inferred", "reasoning": "Largest improvement relative to baseline support.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Gain: a capital underpinning adds to pensions.", "basis": "inferred", "reasoning": "UBC resembles investing Social Security in equities.", "rests_on": ["source.geography.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected by the net, though likely taxed to fund it.", "basis": "inferred", "reasoning": "Funding from capital is assumed.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "The authors stress that people value work for more than money, across the income distribution.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Welfare and agency, para. 2", "quote": "people often attach significant amounts of non-monetary value to the work that they do, and this is true across the income distribution", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p2", "text": "The panel rates UBC only moderately on meaning and human value (52.3 of 100).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Welfare table", "quote": "Universal Basic Capital (UBC)69.852.364.062.0", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p3", "text": "Most people have far more free time, but lose the purpose, status and social ties work gave; whether the time becomes leisure or idleness is not settled.", "basis": "inferred", "reasoning": "Large falls in hours plus the non-monetary value of work, which UBC does little to replace.", "rests_on": ["economy.labour.p1", "social_contract.time.what.p1", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Work disappears for many while income is secured by transfers and capital, freeing time but removing a source of meaning.", "basis": "inferred", "reasoning": "Follows from the labour mechanism and the policy design.", "rests_on": ["economy.labour.p1", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Plenty of time but no working identity to build.", "basis": "inferred", "reasoning": "Shut out before starting.", "rests_on": ["social_contract.effort.who.p1", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lose most: careers that defined status and purpose end.", "basis": "inferred", "reasoning": "We assume identity is closely tied to professional careers.", "rests_on": ["social_contract.effort.who.p2", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Mixed: freed from often hard, long work, but lose its meaning and ties.", "basis": "inferred", "reasoning": "We assume much in-person work is physically demanding.", "rests_on": ["social_contract.effort.who.p3", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Mixed: secure income frees time once spent juggling insecure work.", "basis": "inferred", "reasoning": "Floor and stake replace precarious work; meaning is lost too.", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Gain slightly: retirees keep their time, with more secure income.", "basis": "inferred", "reasoning": "Not dependent on work; capital underpinning adds security.", "rests_on": ["social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "Nothing changes owners' time.", "rests_on": ["social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.what.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "The panel rates UBC highest of eleven policies on agency, including democratic voice (67.2) and ownership of gains (94.9).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Agency table", "quote": "Universal Basic Capital (UBC)66.794.967.276.3", "kind": "commentary" }] },
+          { "id": "social_contract.say.what.p2", "text": "UBC faces political headwinds, legal challenges and needs new institutions; only 54% of Americans support it.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Some interventions are more feasible than others, para. 3", "quote": "could face significant political headwinds, alongside possibly more tepid public support (54% of Americans surveyed were in favor of a UBC program)", "kind": "survey" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Some interventions are more feasible than others, para. 4", "quote": "UBC confronts entrenched political philosophies regarding the relationship between citizens and their state, may face legal challenges", "kind": "commentary" }] },
+          { "id": "social_contract.say.what.p3", "text": "With the public locked out of production and capital concentrated, ordinary people lose economic leverage and some political influence; a UBC stake restores part of it.", "basis": "inferred", "reasoning": "Losing a productive role removes bargaining power; ownership gives a stake and, per the panel, some voice.", "rests_on": ["premise.summary.p3", "economy.power.p2", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Economic power follows capital ownership; when labour no longer matters to production, workers' leverage fades unless ownership is shared.", "basis": "inferred", "reasoning": "Follows from gains and power passages.", "rests_on": ["economy.gains.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Lose most: no productive role, no accumulated assets, and the most anxious about AI.", "basis": "inferred", "reasoning": "Locked out before establishing a position.", "rests_on": ["social_contract.effort.who.p1", "social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose the leverage of scarce skills.", "basis": "inferred", "reasoning": "Cognitive skills lose value.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Lose workplace voice as jobs shrink.", "basis": "inferred", "reasoning": "Fewer jobs, less workplace leverage.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Gain a stake they never had, offsetting a weak starting position.", "basis": "inferred", "reasoning": "UBC gives ownership to all.", "rests_on": ["premise.policy.p1", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Little changed; their voice rests less on work.", "basis": "inferred", "reasoning": "Retirees' influence is not tied to employment.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain economic and political weight.", "basis": "inferred", "reasoning": "Capital concentrates.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "The authors say policy should ensure people keep a stake in the economy.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 2", "quote": "policy should ensure that people continue to have a stake in the economy", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "With UBC, every household owns part of the growing capital stock, so AI's gains are shared through ownership as well as cheaper goods. Owners still gain most.", "basis": "inferred", "reasoning": "A universal stake that compounds with the economy spreads capital returns; concentrated private ownership remains.", "rests_on": ["premise.policy.p1", "economy.prices.p3", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Growth shifts to capital; UBC is the mechanism that routes part of capital's returns to everyone.", "basis": "inferred", "reasoning": "Follows from the wage and gains mechanisms.", "rests_on": ["economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain a stake and cheap goods, but no earnings to build wealth beyond it.", "basis": "inferred", "reasoning": "UBC plus lower prices against no labour income.", "rests_on": ["premise.policy.p2", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Mixed: lose high labour income, gain a stake and cheaper goods.", "basis": "inferred", "reasoning": "Largest loss of earnings offset by universal stake.", "rests_on": ["social_contract.effort.who.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain: stake and much cheaper goods outweigh modest lost pay.", "basis": "inferred", "reasoning": "Former pay low relative to new support.", "rests_on": ["social_contract.essentials.who.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most: ownership of capital for the first time.", "basis": "inferred", "reasoning": "Largest change relative to baseline wealth.", "rests_on": ["premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain: rising asset values and cheaper goods.", "basis": "inferred", "reasoning": "Asset holdings assumed.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Gain most in absolute terms as capital captures the returns.", "basis": "inferred", "reasoning": "Capital returns rise.", "rests_on": ["source.framing.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "social_contract.progress.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The scenario is reached from Scenario 2 if decoupling deepens; the NIT then becomes a universal floor.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "pave the way for a Negative Income Tax if displacement deepens (Scenario 2)", "kind": "sibling" }] },
+        { "id": "conditions.conditions.p2", "text": "Timing matters: acting too early imposes costs and distortions; acting too late leaves society unable to handle early shocks.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 5", "quote": "Interventions deployed too early could impose unnecessary costs and market distortions, while policies deployed too late could leave society unable to address initial AI-labor shocks", "kind": "commentary" }] },
+        { "id": "conditions.conditions.p3", "text": "The shared outcome depends on UBC being designed in advance and enacted despite weak political support, and on taxing capital to fund it. Without it, the authors' own warning applies: a narrow elite owns the economy and the public is locked out.", "basis": "inferred", "reasoning": "UBC is rated least feasible but most durable here; the counterfactual is the source's stated risk.", "rests_on": ["timeline.events.p2", "social_contract.say.what.p2", "premise.summary.p3", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "The authors call for better, timelier labour-market data, since platform metrics and lagging official data cannot show AI's net effect on employment.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 9", "quote": "Platform usage metrics cannot tell us how AI alters net employment", "kind": "commentary" }] },
+        { "id": "other.other.p2", "text": "Safety, loss of control, geopolitics and the information ecosystem are not discussed, despite the scenario's recursively improving AGI.", "basis": "undetermined", "reason": "The essay is confined to household-facing economic policy." }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Figures are the Alaska dividend, US survey support for UBC, and the simulated panel's AGI-transformation durability and UBC ratings (0-100).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Durability table", "quote": "Universal Basic Capital (UBC)63.066.093.574.2", "kind": "commentary" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Alaska Permanent Fund dividend", "value": 1000, "unit": "USD per eligible resident", "year": "2025", "locator": "Scenario 3 section, para. 3", "basis": "cited" },
+          { "label": "US support for universal basic capital", "value": 54, "unit": "% of Americans", "year": "2026", "locator": "Some interventions are more feasible than others, para. 3", "basis": "cited" },
+          { "label": "Durability in AGI transformation: Universal Basic Capital", "value": 93.5, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in AGI transformation: Universal Basic Services", "value": 78.0, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in AGI transformation: Negative Income Tax", "value": 65.0, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in AGI transformation: Universal Basic Income", "value": 65.0, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in AGI transformation: Active labour-market policies", "value": 5.9, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "UBC ownership of gains", "value": 94.9, "unit": "panel score 0-100", "year": "2026", "locator": "Agency table", "basis": "cited" },
+          { "label": "UBC agency composite (highest of 11)", "value": 76.3, "unit": "panel score 0-100", "year": "2026", "locator": "Agency table", "basis": "cited" },
+          { "label": "UBC feasibility composite", "value": 33.1, "unit": "panel score 0-100", "year": "2026", "locator": "Feasibility table", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In the extreme scenario of Jacobs and Imas's essay, which they call hypothetical, AGI marks a fundamental break in economic history and the marginal productivity of human labour approaches zero in many sectors.", "refs": ["source.authors_likelihood.p1", "premise.summary.p1", "premise.summary.p2"] },
+      { "text": "Without policy, a narrow segment owns the capital and captures the returns while the public is locked out of productive roles.", "refs": ["premise.summary.p3"] },
+      { "text": "The matched policy pairs an income floor, grown out of a negative income tax, with universal basic capital: a public fund stake for every citizen, regardless of work.", "refs": ["timeline.events.p3", "premise.policy.p1", "premise.policy.p2"] },
+      { "text": "Read with those policies in place, work stops being the path to a better life, but households keep income and a share of growth through transfers and ownership.", "refs": ["premise.policy.p5", "social_contract.effort.what.p2", "social_contract.progress.what.p2"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The authors expect AGI to increase growth and its gains to appear throughout the economy, not just in AI.", "refs": ["economy.growth.p1", "economy.prices.p2"] },
+        { "text": "We infer a transformative rise in output and productivity driven by AI capital.", "refs": ["economy.growth.p2", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Recursively improving AGI erodes the mechanisms that have created new jobs.", "refs": ["premise.capabilities.p1"] },
+        { "text": "We infer employment and hours fall steeply, with some work surviving where humans are still valued.", "refs": ["economy.labour.p1", "economy.labour.employment"] }
+      ],
+      "wages": [
+        { "text": "A sustained fall in labour's share of GDP alongside rising capital returns is the scenario's trigger.", "refs": ["source.framing.p2", "economy.wages.labour_share"] },
+        { "text": "We infer the median wage falls sharply as earned wages decline.", "refs": ["economy.wages.p1", "economy.wages.median_wage"] }
+      ],
+      "gains": [
+        { "text": "The authors warn that a narrow segment could capture the returns to innovation.", "refs": ["premise.summary.p3"] },
+        { "text": "We infer UBC would make all citizens part-owners, spreading some of those returns.", "refs": ["economy.gains.p1"] }
+      ],
+      "power": [
+        { "text": "The authors call concentrated growth socially and politically fraught.", "refs": ["economy.power.p1"] },
+        { "text": "We infer owners gain some political influence while the state keeps the capacity to tax AI wealth and build a fund.", "refs": ["economy.power.p2", "economy.power.state_capture"] }
+      ],
+      "prices": [
+        { "text": "The authors expect AGI to cut the cost of goods and services across the economy.", "refs": ["economy.prices.p1"] },
+        { "text": "We infer goods become much cheaper while capital becomes the scarce source of income and asset prices rise.", "refs": ["economy.prices.p3"] }
+      ],
+      "public_finances": [
+        { "text": "A sovereign AI fund could be financed by higher corporate taxes; funding for UBC is discussed only in the unread paper.", "refs": ["premise.policy.p3", "economy.public_finances.p1"] },
+        { "text": "We infer the labour tax base shrinks and floor spending rises, so the state is strained and must tax capital.", "refs": ["economy.public_finances.p2", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "The essay says AGI's global development impacts still need research and is otherwise silent on international effects.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Jobs and wages fade as channels; households are reached through the income floor, the UBC stake and cheaper goods.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "The authors want policy to keep people able to contribute to the economy.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "We infer effort no longer pays, with entrants hit hardest as they never gain a foothold and retirees least.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.who.p1", "social_contract.effort.who.p5"] }
+      ],
+      "essentials": [
+        { "text": "The authors say stabilizers paired with pre-designed UBC could insulate living standards even through radical transformation.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer essentials stay within reach for most, with low-income households gaining and former high earners facing the steepest drop.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.who.p4", "social_contract.essentials.who.p2"] }
+      ],
+      "safety-net": [
+        { "text": "UBC gives a stake regardless of work status and creates a capital underpinning for the safety net.", "refs": ["premise.policy.p2"] },
+        { "text": "We infer the safety net becomes universal and copes with permanent job loss, helping low-income households most.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "The authors stress work's non-monetary value, and the panel rates UBC only moderately on meaning.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "We infer most people gain free time but lose purpose and status, professionals most.", "refs": ["social_contract.time.what.p3", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "The panel rates UBC highest on agency, but it faces political headwinds, legal challenges and only 54% US support.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer people lose economic leverage when shut out of production, entrants most, with a UBC stake restoring part of it.", "refs": ["social_contract.say.what.p3", "social_contract.say.who.p1"] }
+      ],
+      "progress": [
+        { "text": "The authors say policy should ensure people keep a stake in the economy.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We infer UBC shares gains through ownership, with low-income households gaining most relative to where they started and owners most in absolute terms.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.who.p4", "social_contract.progress.who.p6"] }
+      ]
+    },
+    "across": [
+      { "text": "Effort, time and voice collapse while the safety net and share of progress strengthen; the pattern inverts the usual story, as low-income households gain most and entrants and professionals lose most.", "refs": ["social_contract.effort.typical", "social_contract.safety-net.typical", "social_contract.progress.best_off", "social_contract.effort.worst_off", "social_contract.essentials.worst_off"] }
+    ],
+    "inference_notes": [
+      { "text": "The premise, the falling labour share and the UBC design are cited; effect sizes and nearly all household outcomes are ours.", "refs": ["source.reading.p3", "premise.summary.p2", "premise.policy.p1"] },
+      { "text": "Assumed: US setting, few AI providers, partial physical automation, owners gaining political influence, and funding by taxing capital.", "refs": ["source.geography.p2", "premise.provision.p1", "premise.capabilities.p3", "economy.power.p2", "economy.public_finances.p2"] },
+      { "text": "Household outcomes assume the floor and UBC are enacted; without them the source's own warning of a locked-out public applies, and financial stability is not settled.", "refs": ["premise.policy.p5", "conditions.conditions.p3", "economy.finance.p1"] }
+    ]
+  }
+}
