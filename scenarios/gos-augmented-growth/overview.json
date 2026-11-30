@@ -1,0 +1,607 @@
+{
+  "id": "gos-augmented-growth",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "sha256": "d3b30f6fd2b10a0894c465cf8d21811c6134690da36131dbb821dca64bc74c93" }],
+  "baseline": "the time of writing (2026)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full GOV.UK HTML text of the June 2026 update: foreword, executive summary, chapters 1 to 4 (including the DHSC case study), the full Augmented Growth narrative and its outlook to 2040, and Annexes A to C (including Table 7 on economic assumptions). The reference list was skipped. The full Chapter 3 narrative was followed over the shorter summaries. The text is unpaginated, so locators are section headings.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "Augmented Growth is one of five scenarios, built by combining six critical uncertainties (capability, distribution and model access, security, adoption, labour displacement, global cooperation) with the same method as the 2023 set, which cut 32 combinations to a shortlist voted on by experts.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Executive summary, Methodology", "quote": "The scenarios use the same methodology as the previous set from 2023.", "kind": "framing" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 2, Introduction", "quote": "The extremes of these 5 axes generated 32 possible scenario combinations.", "kind": "framing" }
+          ] },
+          { "id": "source.set.p2", "text": "Augmented Growth is new in this update, added to balance risks and opportunities. It shares the continued-progress trajectory with Transformation Economy, from which it differs mainly in keeping humans in the loop.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 2, Updated AI 2030 scenarios", "quote": "has been added to help provide a more balanced picture of risks and opportunities", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "Slow Burn, Open Frontier, Transformation Economy, Take-Off (GO-Science AI Scenarios 2030, 2026 update)", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as tools for stress-testing and developing policy, not predictions; the real future may mix elements of all five.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Foreword", "quote": "They are not predictions, and the future may involve elements from all scenarios.", "kind": "framing" }
+          ] },
+          { "id": "source.framing.p2", "text": "In Augmented Growth, AI is highly capable but has not yet replaced most workers because it still lacks some key cognitive abilities, and safety makes significant progress.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex C", "quote": "AI systems are highly capable but have not yet replaced most human workers given they still lack some key cognitive abilities", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors give no likelihood: estimating it is outside the report's scope.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 1, Project scope", "quote": "Estimations of the likelihood of each scenario are outside the scope of this report.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenarios are global in scope but focus mainly on implications for the UK; household outcomes here are read for the UK.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 1, Project scope", "quote": "focus primarily on implications for the UK, they are global in scope", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United Kingdom, among allied nations with shared AI safety standards", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The narrative describes the world in 2030; a short outlook sketches the 2030s, which the authors say is much more uncertain.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 1, Key principles", "quote": "they focus on key outcomes by 2030", "kind": "framing" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 3, Guide to the scenario narratives", "quote": "though outcomes become significantly more uncertain over this time horizon", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "by 2030", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.events.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Before 2030: dangerous real-world AI incidents and earlier malicious use drive progress on technical safety and mobilise international cooperation.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Security – 5", "quote": "Dangerous real-world AI incidents have driven significant progress on technical safety", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Global cooperation – 5", "quote": "Earlier incidents of malicious use and malfunctions have mobilised international cooperation.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Over the 2030s the economy could grow by up to a third; one-off integration gains give way to AI-driven science as the main driver.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Outlook to 2040", "quote": "as these one-off integration gains are exhausted, the role of AI in accelerating scientific discovery becomes the primary driver", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "By 2030 AI can do most tasks a remote worker could, drives major scientific breakthroughs, transforms public services and creates an economic boom. Social, legal and practical constraints, including scarce compute, keep humans in the loop for most tasks, and many new jobs appear. Allies agree shared safety standards, though compliance is hard to verify.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "societal, practical, and legal considerations have kept humans ‘in the loop’ for most tasks", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4", "quote": "Economic pressures drive significant adoption, transforming businesses and services and restoring early-2000s growth rates", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI matches an average human across most cognitive tasks, works autonomously within human-set bounds on month-long tasks, and errors are rare enough to earn trust.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Capability – 3", "quote": "By 2030, AI systems match the performance of an average human across the majority of cognitive tasks", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "Agents automate much of AI R&D, with diminishing returns as compute and data constrain progress.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Capability – 3", "quote": "Agents automate a large proportion of AI R&D, but with diminishing returns, as compute and high-quality data constrain progress.", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p3", "text": "Robots perform some tasks in real-world settings but are not widespread outside industry.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Capability – 3; Transformation Economy, Capability – 3; Annex A, Trajectory 2", "quote": "though they are not widespread outside industrial settings", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "some-tasks", "basis": "cited", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "AI is adopted at the pace of smartphones in the 2010s, and around half of businesses use it.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex B, Table 7", "quote": "AI is adopted at the pace of smartphones in the 2010s. Around half of businesses have adopted the technology.", "kind": "framing" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Adoption has outstripped grid and data-centre capacity, so organisations must prioritise where they deploy AI.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4", "quote": "widespread adoption has outstripped energy grid expansion and data centre capacity, creating compute bottlenecks", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p3", "text": "Public trust in AI is reasonably high because of transformed public services, despite worries about energy, displacement and inequality.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4", "quote": "public trust in AI is reasonably high in light of transformed public services", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Several US companies develop the leading systems; compute limits access to the most capable ones, but open-weight systems have partly closed the gap and other systems are widely used.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Distribution and model access – 3", "quote": "The leading systems are developed by several US companies", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Distribution and model access – 3", "quote": "open-weight systems having partially narrowed the gap in capabilities with closed systems", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "The US government uses policy levers to steer the leading AI companies but has not taken ownership of them.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Distribution and model access – 3", "quote": "but has not yet taken full ownership of them", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenarios deliberately assume no UK government policy intervention, so they can be used to test policy.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Executive summary, Methodology", "quote": "they therefore do not account for any policy intervention from the UK government", "kind": "framing" }
+          ] },
+          { "id": "premise.policy.p2", "text": "Inside the story, allies including the EU and Five Eyes agree shared safety standards and red lines keeping humans in the loop militarily; law and regulation help keep humans in the loop at work.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Global cooperation – 5", "quote": "allies, including the EU and Five Eyes nations, have established shared international safety standards for the most capable systems", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p3", "text": "The authors' outlook says the UK stays near the frontier provided it sustains investment in skills, infrastructure and R&D; they also say more positive futures are possible with the right intervention.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Outlook to 2040", "quote": "provided it can sustain investment in skills, infrastructure, and R&D", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 1, Key principles", "quote": "Though more positive futures are possible with the right intervention.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "mixed", "basis": "inferred", "rests_on": ["premise.policy.p1", "premise.policy.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Widespread adoption of labour-augmenting AI brings substantial economy-wide productivity growth and an economic boom, restoring early-2000s growth rates.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex B, Table 7", "quote": "Substantial economy-wide productivity growth from widespread business adoption of labour augmenting technology.", "kind": "framing" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Investment in intangible assets and compute infrastructure rises significantly.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex B, Table 7", "quote": "Significant increase in investment in intangible assets and compute infrastructure.", "kind": "framing" }
+          ] },
+          { "id": "economy.growth.p3", "text": "The economy could expand by as much as a third over the 2030s.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Outlook to 2040", "quote": "The economy could expand by as much as a third over the 2030s.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "All cognitive roles are exposed, but AI stays mainly complementary; roles with high exposure and low task variety are displaced while many new roles appear in the AI sector and in AI integration and oversight.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "While many roles with high AI exposure and low task variability are displaced, many new roles emerge in the rapidly expanding AI sector or in AI integration and oversight.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Most firms use AI to raise output rather than cut headcount, and overall unemployment stays stable.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "Most firms also use AI to increase output rather than drastically reduce headcounts, with overall unemployment remaining stable.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Humans direct teams of agents; this enriches some skilled roles but makes lower-skilled roles more demanding and less rewarding, and erodes cognitive skills.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "This enriches certain skilled roles by shifting focus towards strategy, creativity, and relationships, while making other lower-skilled roles more demanding and less rewarding.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p4", "text": "Rising pay for exposed workers lifts spending and demand for low-exposure work such as hospitality and construction.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "Rising salaries among exposed workers increase consumer spending, stimulating demand in the wider economy, including roles in hospitality and construction with low AI exposure.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p5", "text": "With stable unemployment, new roles and spillover demand, employment edges up and hours are unchanged.", "basis": "inferred", "reasoning": "Output-raising adoption plus spillover demand adds jobs at the margin. Assumed: hours unchanged, not discussed.", "rests_on": ["economy.labour.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "unemployment": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Exposed workers see significant productivity gains that push real-wage growth to levels last seen in the 2000s; augmentation brings real wage increases for the majority.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "Workers in AI-exposed roles generally experience significant increases in productivity, pushing real-wage growth to levels last seen in the 2000s.", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex B, Table 7", "quote": "Labour-augmenting productivity gains produce real wage increases for the majority", "kind": "framing" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Pay gaps widen slightly, since gains are largest in exposed, mostly higher-paid roles and lower-skilled roles become less rewarding, though spillover demand lifts low-exposure pay. Labour's share is roughly unchanged as wages track productivity.", "basis": "inferred", "reasoning": "Augmentation passes productivity into wages; exposed roles gain most. Assumed: exposed roles are mostly higher-paid.", "rests_on": ["economy.wages.p1", "economy.labour.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains are broadly shared through wages for the majority, transformed public services and access to expert skills for everyone; slower or less-resourced organisations are disrupted by AI-native start-ups.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4; Transformation Economy, Adoption – 5", "quote": "AI removes bottlenecks to execution, giving everyone access to expert technical skills and advice", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4", "quote": "While slower moving, or less resourced organisations are disrupted by dynamic AI-native start-ups.", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Faster-adopting, wealthier nations pull ahead in output, living standards and power; the UK's strengths in IT, life sciences and advanced manufacturing keep it near the frontier.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4", "quote": "Faster adopting, wealthier, and more technologically advanced nations pull ahead", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.wages.p1"] },
+          "main_winners": { "value": "AI-exposed workers, the AI sector, AI-native start-ups, faster-adopting wealthy nations", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.wages.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The US government steers the leading AI firms rather than the reverse, and allied states agree safety standards; we infer no capture of the UK state by AI owners.", "basis": "inferred", "reasoning": "The cited direction of control runs from states to firms, and several competing providers limit any one firm's leverage. Assumed: no other capture channel.", "rests_on": ["premise.provision.p1", "premise.provision.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Energy grid and data-centre capacity are the binding constraints; compute is scarce and must be rationed.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4", "quote": "compute constraints force organisations to make difficult prioritisation decisions", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "The household price level is mixed: AI makes expert services cheaper, while a demand boom and pressure on energy push some prices up.", "basis": "inferred", "reasoning": "Cheap expert advice lowers some service costs; rising energy demand and boom-level spending push others up. Assumed: energy pressure reaches household bills.", "rests_on": ["economy.gains.p1", "economy.prices.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "compute, energy grid and data-centre capacity", "basis": "cited", "rests_on": ["economy.prices.p1", "premise.adoption.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The source does not discuss public finances. A boom with rising real wages and stable unemployment lifts tax revenue, and AI-transformed public services ease spending pressure, so the fiscal position strengthens without a new response.", "basis": "inferred", "reasoning": "Labour income taxes grow with wages; unemployment costs are flat. Assumed: service efficiency gains reduce cost pressure.", "rests_on": ["economy.growth.p1", "economy.wages.p1", "economy.labour.p2", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "No financial correction is described; stable aggregate demand and an investment boom suggest stable markets.", "basis": "inferred", "reasoning": "The source names stable demand and rising investment and no crisis. Assumed: valuations are supported by real gains.", "rests_on": ["economy.growth.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Strategic rivalry continues, but allies share safety standards and military red lines; compliance is only partial, with suspicion that some nations subvert the rules.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Global cooperation – 5", "quote": "with growing suspicion that certain nations are subverting measures", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p2", "text": "Economic success depends on integrating AI into productive firms with skilled workforces, and faster-adopting nations pull ahead.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Outlook to 2040", "quote": "economic success depends on the effective integration of AI into highly productive firms with skilled workforces", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through rising real wages, transformed public services (especially healthcare), and access to expert advice; job churn matters for those in low-variety exposed roles.", "basis": "inferred", "reasoning": "These are the channels the scenario stresses.", "rests_on": ["economy.wages.p1", "economy.gains.p1", "economy.labour.p1", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "real wages, public services (health), access to expert advice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Effort pays better for most: exposed workers become more productive and see 2000s-level real-wage growth, and new roles open in AI integration and oversight.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "pushing real-wage growth to levels last seen in the 2000s", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "But lower-skilled roles become more demanding and less rewarding, many workers come to depend entirely on AI, and cognitive skills atrophy.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "many workers now depend entirely on AI to perform their roles effectively and struggle when systems fail", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Humans stay in the loop and firms expand output rather than cut staff, so productivity gains flow into pay instead of displacement.", "basis": "inferred", "reasoning": "Points to the labour and wage passages.", "rests_on": ["economy.labour.p2", "economy.wages.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Mixed: low-variety entry tasks are displaced, but new roles in the expanding AI sector and oversight open up.", "basis": "inferred", "reasoning": "Both cited effects plausibly fall on entrants. Assumed: entry roles are disproportionately low-variety.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Gain most: skilled roles are enriched towards strategy, creativity and relationships, with strong real-wage growth.", "basis": "inferred", "reasoning": "Cited enrichment and wage growth for exposed skilled workers.", "rests_on": ["economy.labour.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Gain: spending by better-paid exposed workers raises demand for hospitality and construction work.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "including roles in hospitality and construction with low AI exposure", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Mixed: lower-skilled roles become more demanding and less rewarding, though spillover demand helps.", "basis": "inferred", "reasoning": "Cited degradation of lower-skilled roles offset by spillover demand. Assumed: low-income workers hold these roles.", "rests_on": ["economy.labour.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Gain: experienced workers suit the oversight and stakeholder roles humans keep.", "basis": "inferred", "reasoning": "Humans keep review, stakeholder and strategy roles. Assumed: experience is valued for them.", "rests_on": ["economy.labour.p3", "premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain from the boom, though slower organisations are disrupted by AI-native start-ups.", "basis": "inferred", "reasoning": "Follows from the boom and cited disruption.", "rests_on": ["economy.growth.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials get easier to afford for most: real wages rise strongly and AI-driven treatment, diagnostics and personalised care improve healthcare access. Energy is the pressure point, as AI demand outstrips grid expansion.", "basis": "inferred", "reasoning": "Real wage gains outpace prices; cited health gains add in-kind value; cited energy constraints may raise bills. Assumed: bills rise only modestly.", "rests_on": ["economy.wages.p1", "economy.prices.p2", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Incomes grow faster than prices in a labour-augmenting boom, while compute's energy needs compete with households for power.", "basis": "inferred", "reasoning": "Points to wages and prices.", "rests_on": ["economy.wages.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Rises slightly with wage growth, though housing is not discussed.", "basis": "inferred", "reasoning": "Wage gains; assumed housing costs on trend.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Rises most, with the strongest wage gains.", "basis": "inferred", "reasoning": "Exposed workers get the largest real-wage rises.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Rises with spillover demand for their work.", "basis": "inferred", "reasoning": "Cited spillover demand lifts pay.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Rises slightly: better health services help, but energy bills weigh most on them.", "basis": "inferred", "reasoning": "Energy is a larger budget share for poorer households. Assumed: energy price rise.", "rests_on": ["economy.prices.p2", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Rises: they gain most from better healthcare access and outcomes.", "basis": "inferred", "reasoning": "Older people use healthcare most. Assumed: that usage pattern.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Little changed; essentials are a small share of their spending.", "basis": "inferred", "reasoning": "Assumed spending pattern.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net is not discussed, but it sits on stronger foundations: unemployment is stable, revenue grows, and AI-transformed health services improve care.", "basis": "inferred", "reasoning": "Fiscal strength and flat claims give room; health services are cited as transformed. Assumed: the net keeps its current design.", "rests_on": ["economy.public_finances.p1", "economy.labour.p2", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "A boom without mass displacement widens the tax base without adding claims.", "basis": "inferred", "reasoning": "Points to public finances.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little changed; those displaced from low-variety roles find new roles.", "basis": "inferred", "reasoning": "Stable unemployment and new roles.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Little changed; their main risk is dependence on AI when systems fail, which the net does not address.", "basis": "inferred", "reasoning": "Cited dependence on AI. Assumed: no insurance for it.", "rests_on": ["social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little changed.", "basis": "inferred", "reasoning": "Stable employment.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Slightly better: fiscal room and better public services support those who rely on them.", "basis": "inferred", "reasoning": "Assumed: some fiscal room reaches benefits and services.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Better: improved healthcare and secure public finances for pensions.", "basis": "inferred", "reasoning": "Health gains and fiscal strength. Assumed: pensions secure.", "rests_on": ["economy.public_finances.p1", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Little changed.", "basis": "inferred", "reasoning": "No tax change described.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Work changes in quality more than quantity: skilled workers direct teams of agents and focus on strategy, creativity and relationships, while lower-skilled roles get more demanding; hours are not described as changing.", "basis": "inferred", "reasoning": "Cited shifts in work content; assumed unchanged hours.", "rests_on": ["economy.labour.p3", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Firms take AI gains as more output rather than fewer staff or shorter hours.", "basis": "inferred", "reasoning": "Points to the cited output choice.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No cited change specific to them.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Better: work shifts to strategy, creativity and relationships.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "This enriches certain skilled roles by shifting focus towards strategy, creativity, and relationships", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Unchanged; more demand for their work, same hours.", "basis": "inferred", "reasoning": "Assumed: extra demand met by more workers, not longer hours.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Worse: lower-skilled roles become more demanding and less rewarding.", "basis": "inferred", "reasoning": "Cited degradation. Assumed: low-income workers hold these roles.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No cited change.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No cited change.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "cited", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.who.p2", "social_contract.time.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Collective problems are being tackled: allies agree shared safety standards, humans stay in the loop, and public trust in AI is reasonably high because public services improved.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4", "quote": "public trust in AI is reasonably high in light of transformed public services", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "Enforcement is the weak point: compliance with international baselines is partial and the long-term security of AI cannot be assured.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Outlook to 2040", "quote": "The continued long-term security of AI systems cannot be assured.", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Incidents spurred cooperation and safety research, states steer AI firms, and broad gains sustain trust.", "basis": "inferred", "reasoning": "Points to events, power and gains.", "rests_on": ["timeline.events.p1", "economy.power.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Roughly unchanged.", "basis": "inferred", "reasoning": "No group-specific change in voice is described.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Roughly unchanged; they keep judgement over AI at work.", "basis": "inferred", "reasoning": "Humans stay in the loop.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Roughly unchanged.", "basis": "inferred", "reasoning": "No group-specific change.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Roughly unchanged; inequality concerns persist.", "basis": "inferred", "reasoning": "Cited public concern about inequality.", "rests_on": ["premise.adoption.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Roughly unchanged.", "basis": "inferred", "reasoning": "No group-specific change.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Roughly unchanged; states steer AI firms.", "basis": "inferred", "reasoning": "Follows from the power inference.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Many citizens benefit from transformed public services, including better healthcare through AI-driven treatment, diagnostics and personalised care, and everyone gains access to expert skills and advice.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Adoption – 4; Transformation Economy, Adoption – 5", "quote": "Many citizens benefit from transformed public services, including better healthcare access and outcomes through AI-driven treatments", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "AI contributes to major advances in biotechnology, materials and energy.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Capability – 3", "quote": "They contribute to several important insights that drive major scientific advances in fields including biotechnology", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains spread through wages for the majority and through public services, rather than pooling with owners.", "basis": "inferred", "reasoning": "Points to wages and gains.", "rests_on": ["economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain from expert advice and new AI-sector roles.", "basis": "inferred", "reasoning": "Cited access and new roles.", "rests_on": ["social_contract.progress.what.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain most: higher productivity and pay plus better services.", "basis": "inferred", "reasoning": "Exposed workers get the largest wage gains.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain through spillover demand and better services.", "basis": "inferred", "reasoning": "Cited spillovers and services.", "rests_on": ["economy.labour.p4", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain through better public services and expert advice, less through pay.", "basis": "inferred", "reasoning": "Services are universal; pay gains favour exposed roles. Assumed: reliance on public services.", "rests_on": ["social_contract.progress.what.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain strongly through better healthcare access and outcomes.", "basis": "inferred", "reasoning": "Assumed: higher healthcare use.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Gain from the boom and investment.", "basis": "inferred", "reasoning": "Follows from growth.", "rests_on": ["economy.growth.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.why.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The outcome rests on social, practical and legal constraints, plus scarce compute, keeping humans in the loop and firms choosing more output over fewer staff.", "basis": "cited", "evidence": [
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "with compute constraints also placing some limit on labour automation, allowing the labour market to adapt", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "The labour-augmenting character cannot be guaranteed: if the reasons for keeping humans in the loop fall away, structural unemployment or a shift into face-to-face and manual work could follow.", "basis": "cited", "evidence": [
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Outlook to 2040", "quote": "The ‘labour-augmenting’ nature of AI cannot be guaranteed long-term.", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p3", "text": "If firms instead used AI to cut headcount and providers consolidated, this world would tip into Transformation Economy, which shares its capability level.", "basis": "inferred", "reasoning": "Transformation Economy has the same capability trajectory but substitutive use, concentrated provision and profits leaking overseas.", "rests_on": ["source.set.p2", "conditions.conditions.p2", "gos-transformation-economy"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "AI systems generally act as intended and are harder to hijack; malicious use persists but defensive AI mitigates most large threats.", "basis": "cited", "evidence": [
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Security – 5", "quote": "malicious use persists but defensive AI capabilities mitigate most large-scale threats", "kind": "scenario" }
+        ] },
+        { "id": "other.other.p2", "text": "Reliance on AI erodes many workers' cognitive skills, a particular worry in high-stakes industries.", "basis": "cited", "evidence": [
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Labour displacement – 2", "quote": "raising particular concern in high-stakes industries", "kind": "scenario" }
+        ] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "On the five-point axes, Augmented Growth scores about 5 on security, 4 on cooperation, 3 to 4 on adoption, 3 on capability and distribution, and about 2 on displacement.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Scenario 3: Augmented Growth, radar chart", "quote": "with strong scores for Cooperation at around 4 and Adoption at around 3 to 4", "kind": "scenario" }
+          ] },
+          { "id": "figures.figures.p2", "text": "The economy could expand by as much as a third over the 2030s.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Augmented Growth, Outlook to 2040", "quote": "The economy could expand by as much as a third over the 2030s.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "Capability axis score", "value": 3, "unit": "score (1-5)", "year": 2030, "locator": "Augmented Growth, Capability – 3", "basis": "cited" },
+          { "label": "Distribution and model access axis score", "value": 3, "unit": "score (1-5)", "year": 2030, "locator": "Augmented Growth, Distribution and model access – 3", "basis": "cited" },
+          { "label": "Security axis score", "value": 5, "unit": "score (1-5)", "year": 2030, "locator": "Augmented Growth, Security – 5", "basis": "cited" },
+          { "label": "Adoption axis score", "value": 4, "unit": "score (1-5)", "year": 2030, "locator": "Augmented Growth, Adoption – 4", "basis": "cited" },
+          { "label": "Labour displacement axis score", "value": 2, "unit": "score (1-5)", "year": 2030, "locator": "Augmented Growth, Labour displacement – 2", "basis": "cited" },
+          { "label": "Global cooperation axis score", "value": 5, "unit": "score (1-5)", "year": 2030, "locator": "Augmented Growth, Global cooperation – 5", "basis": "cited" },
+          { "label": "Share of businesses that have adopted AI", "value": "around half", "unit": "share of businesses", "year": 2030, "locator": "Annex B, Table 7", "basis": "cited" },
+          { "label": "Possible expansion of the economy over the 2030s", "value": "up to one third", "unit": "share of GDP", "year": 2040, "locator": "Augmented Growth, Outlook to 2040", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Augmented Growth is the UK government's optimistic 2030 future: AI matches an average human at most cognitive tasks, yet humans stay in the loop and an economic boom follows.", "refs": ["premise.capabilities.p1", "premise.summary.p1"] },
+      { "text": "Social, legal and practical constraints, plus scarce compute, keep AI mainly complementary, and firms use it to raise output rather than cut staff.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+      { "text": "Exposed workers see 2000s-level real-wage growth, unemployment stays stable, and public services, especially healthcare, are transformed.", "refs": ["economy.wages.p1", "social_contract.progress.what.p1"] },
+      { "text": "Allies agree shared safety standards after earlier incidents, though compliance is hard to verify.", "refs": ["premise.policy.p2", "economy.international.p1"] },
+      { "text": "The scenario assumes no UK policy intervention and gives no likelihood.", "refs": ["premise.policy.p1", "source.authors_likelihood.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Widespread adoption of labour-augmenting AI brings substantial economy-wide productivity growth and an economic boom.", "refs": ["economy.growth.p1"] },
+        { "text": "Investment in intangibles and compute rises significantly, and the economy could grow by up to a third over the 2030s.", "refs": ["economy.growth.p2", "economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "Roles with high exposure and low task variety are displaced, but many new roles appear in the AI sector and in AI oversight.", "refs": ["economy.labour.p1"] },
+        { "text": "Unemployment stays stable, and better-paid exposed workers lift demand for hospitality and construction work.", "refs": ["economy.labour.p2", "economy.labour.p4"] },
+        { "text": "Skilled roles are enriched while lower-skilled roles become more demanding and less rewarding.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "Real wages rise for the majority, with exposed workers seeing growth last seen in the 2000s.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer pay gaps widen slightly while labour's share holds.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "Gains spread through wages, transformed public services and access to expert advice for everyone, while slower organisations are disrupted by AI-native start-ups.", "refs": ["economy.gains.p1"] },
+        { "text": "Faster-adopting, wealthier nations pull ahead.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "The US government steers the leading AI firms without owning them, and allies agree safety standards.", "refs": ["premise.provision.p2", "premise.policy.p2"] },
+        { "text": "We infer no capture of the UK state by AI owners.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "Compute, energy grid and data-centre capacity are the scarce inputs.", "refs": ["economy.prices.p1"] },
+        { "text": "We infer mixed price effects: cheaper expert services, but pressure on energy and from boom-level demand.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Public finances are not discussed; we infer revenue rises with wages, spending pressure eases, and the fiscal position strengthens.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "Allies share safety standards and military red lines, but compliance is partial and some nations are suspected of subverting them.", "refs": ["economy.international.p1"] },
+        { "text": "Success depends on integrating AI into productive firms with skilled workforces, where the UK is well placed.", "refs": ["economy.international.p2", "economy.gains.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "We infer households feel this world mainly through rising real wages, transformed public services and access to expert advice.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Effort pays better for most, with 2000s-level real-wage growth for exposed workers.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Lower-skilled roles become more demanding and less rewarding, and many workers depend entirely on AI.", "refs": ["social_contract.effort.what.p2"] },
+        { "text": "We infer professionals gain most and low-income workers least, widening the gap.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p4", "social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "We infer essentials become easier to afford as real wages rise and healthcare improves, with energy the pressure point.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer low-income households gain least, since energy weighs most in their budgets.", "refs": ["social_contract.essentials.who.p4"] }
+      ],
+      "safety-net": [
+        { "text": "The safety net is not discussed; we infer it rests on stronger foundations as revenue grows and unemployment stays stable.", "refs": ["social_contract.safety-net.what.p1"] }
+      ],
+      "time": [
+        { "text": "Skilled roles shift towards strategy, creativity and relationships.", "refs": ["social_contract.time.who.p2"] },
+        { "text": "We infer hours are unchanged while lower-skilled work gets more demanding.", "refs": ["social_contract.time.what.p1", "social_contract.time.who.p4"] }
+      ],
+      "say": [
+        { "text": "Allies agree safety standards and public trust in AI is reasonably high thanks to better public services.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "Enforcement is the weak point, and long-term security cannot be assured.", "refs": ["social_contract.say.what.p2"] }
+      ],
+      "progress": [
+        { "text": "Many citizens benefit from transformed public services and better healthcare, and AI drives advances in biotechnology, materials and energy.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "We infer gains reach every group, with low-income households gaining mainly through services rather than pay.", "refs": ["social_contract.progress.why.p1", "social_contract.progress.who.p4"] }
+      ]
+    },
+    "across": [
+      { "text": "We infer this is the one scenario where most promises strengthen, with the main strain on the quality of lower-skilled work.", "refs": ["social_contract.effort.typical", "social_contract.progress.typical", "social_contract.time.who.p4"] }
+    ],
+    "inference_notes": [
+      { "text": "Wages, unemployment, public services and the growth boom are strongly cited; public finances, prices and most group differences are our inferences.", "refs": ["economy.wages.p1", "economy.labour.p2", "economy.public_finances.p1", "economy.prices.p2"] },
+      { "text": "The authors warn the augmenting character cannot be guaranteed beyond 2030.", "refs": ["conditions.conditions.p2"] }
+    ]
+  }
+}

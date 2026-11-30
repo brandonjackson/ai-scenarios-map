@@ -1,0 +1,624 @@
+{
+  "id": "gos-transformation-economy",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "sha256": "d3b30f6fd2b10a0894c465cf8d21811c6134690da36131dbb821dca64bc74c93" }],
+  "baseline": "the time of writing (2026)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [{ "id": "skilled-experts", "name": "Highly skilled professionals and experienced experts whose demand holds", "splits": "professionals" }],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full GOV.UK HTML text of the June 2026 update: foreword, executive summary, chapters 1 to 4 (including the DHSC case study), the full Transformation Economy narrative and its outlook to 2040, and Annexes A to C (including Table 7 on economic assumptions). The reference list was skipped. The full Chapter 3 narrative was followed over the shorter summaries. The text is unpaginated, so locators are section headings. In this overview [professionals] means displaced or exposed cognitive workers; the elite who keep their demand are the subgroup [skilled-experts].", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "Transformation Economy is one of five scenarios, built by combining six critical uncertainties (capability, distribution and model access, security, adoption, labour displacement, global cooperation) with the same method as the 2023 set, which cut 32 combinations to a shortlist voted on by experts.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Executive summary, Methodology", "quote": "The scenarios use the same methodology as the previous set from 2023.", "kind": "framing" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 2, Introduction", "quote": "The extremes of these 5 axes generated 32 possible scenario combinations.", "kind": "framing" }
+          ] },
+          { "id": "source.set.p2", "text": "The five are grouped into three capability trajectories; Transformation Economy shares the continued-progress trajectory with Augmented Growth. It updates the 2023 'AI Disrupts the Workforce' scenario, with adoption raised to the maximum because widespread displacement requires it.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex C", "quote": "given how many firms would need to adopt AI for widespread job displacement to occur", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "Slow Burn, Open Frontier, Augmented Growth, Take-Off (GO-Science AI Scenarios 2030, 2026 update)", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as tools for stress-testing and developing policy, not predictions; the real future may mix elements of all five.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Foreword", "quote": "They are not predictions, and the future may involve elements from all scenarios.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors give no likelihood: estimating it is outside the report's scope.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 1, Project scope", "quote": "Estimations of the likelihood of each scenario are outside the scope of this report.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenarios are global in scope but focus mainly on implications for the UK; this scenario is explicit about UK unemployment, profit leakage and fiscal strain.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 1, Project scope", "quote": "focus primarily on implications for the UK, they are global in scope", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United Kingdom, dependent on US frontier AI", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The narrative describes the world in 2030; a short outlook sketches the 2030s, which the authors say is much more uncertain.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 1, Key principles", "quote": "they focus on key outcomes by 2030", "kind": "framing" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Chapter 3, Guide to the scenario narratives", "quote": "though outcomes become significantly more uncertain over this time horizon", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "by 2030", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.events.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "From 2029: AI matches an average human at most cognitive tasks, and large, sudden shifts in the workforce begin.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Capability – 3", "quote": "From 2029 onwards, AI systems match the performance of an average human at the majority of cognitive tasks", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Near term after 2030: deflationary pressure threatens recession; later, displaced workers move into care, hospitality and construction at much lower wages.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "In the near term, deflationary pressures from labour displacement threaten to push the UK into recession.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "By 2040: large-scale automation of physical labour looks increasingly likely.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "large-scale automation of physical labour appears increasingly likely to arrive by 2040", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "From 2029 AI can do most remote-worker tasks, and economic incentives drive unprecedented adoption. Two US firms dominate supply. Firms automate most remote-capable roles, pushing UK unemployment to recession-era levels while profits flow overseas, so falling wages and demand almost cancel AI's growth benefits. A minority of skilled professionals and asset owners take the gains, entry-level hiring collapses, and AI becomes the decisive political issue.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "AI pushes unemployment to recession-era levels and reduces economic growth, with profits largely accruing outside the UK.", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "A minority of highly skilled professionals and asset owners monopolise gains – echoing the dynamics of early industrialisation.", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI matches an average human at most cognitive tasks, works autonomously within human-set bounds on month-long tasks, and is reliable enough to be trusted.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Capability – 3", "quote": "From 2029 onwards, AI systems match the performance of an average human at the majority of cognitive tasks", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "AI R&D is largely automated but compute and data increasingly strain progress.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Capability – 3", "quote": "as compute and high-quality data are increasingly straining progress", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p3", "text": "Robots perform some real-world tasks but are not widespread outside industry, though robotics and autonomous vehicles are displacing manufacturing jobs.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Capability – 3; Augmented Growth, Capability – 3; Annex A, Trajectory 2", "quote": "though they are not widespread outside industrial settings", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "some-tasks", "basis": "cited", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "AI is adopted at an unprecedented pace and used by most businesses; disruption by AI-native firms pushes others to accept the legal risks of adoption.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex B, Table 7", "quote": "AI is adopted at an unprecedented pace and is used by the majority of businesses.", "kind": "framing" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "which encourages other businesses to take on the legal risks associated with adoption", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Agents get significant autonomy and run projects end to end; humans keep final approval on strategy but override AI less and less.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "but override AI less and less, gradually eroding human influence over decision-making", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "abrupt", "basis": "cited", "rests_on": ["premise.adoption.p1", "timeline.events.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Two US companies develop the systems most users rely on, with unprecedented market share and control of critical inputs, creating a winner-takes-all economy; open-weight systems lag about 18 months.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Distribution and model access – 1", "quote": "The leading systems on which most users rely are developed by 2 US companies, which command unprecedented market share", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Distribution and model access – 1", "quote": "Open-weight systems lag the frontier by around 18 months.", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "Running costs have fallen so far that an AI worker is substantially cheaper than hiring a human for the same job.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Distribution and model access – 1", "quote": "AI is affordable for most applications, with an AI-worker replacement substantially cheaper than hiring a human to do the same job", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenarios deliberately assume no UK government policy intervention, so they can be used to test policy.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Executive summary, Methodology", "quote": "they therefore do not account for any policy intervention from the UK government", "kind": "framing" }
+          ] },
+          { "id": "premise.policy.p2", "text": "Inside the story, the US government steers its leading AI firms; the UK does not act. The outlook says that without intervention unemployment keeps rising and a new social contract may be needed.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "Without intervention, unemployment will continue to rise as organisations restructure and overcome remaining barriers to adoption.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Adopting businesses gain substantial labour-saving efficiency and productivity rises dramatically, but the cost of model access leaks profits to overseas AI firms.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex B, Table 7", "quote": "economic gains for UK businesses are partially offset by the cost of accessing models resulting in profit leakage to overseas frontier AI firms", "kind": "framing" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Unemployment and falling wages cut consumer demand, almost entirely cancelling the expected growth benefits.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "Heightened unemployment and falling wages have reduced consumer demand, almost entirely counteracting the expected economic growth benefits from advanced AI.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI is mainly substitutive; from 2029 most firms automate many remote-capable roles and large enterprises run with minimal staff.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4; Take-Off, Labour displacement – 5", "quote": "while some firms focus on increasing output, most automate many roles that can be performed remotely", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Only half of those replaced find new work, many in less secure, lower-paid jobs centred on manual dexterity, physical presence or human connection.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4; Take-Off, Labour displacement – 5", "quote": "only half of those replaced find new employment, with many forced to accept wage reductions and less secure work", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Entry-level recruitment has collapsed while demand for experienced experts holds, removing entry points for the young and creating shortages as experienced professionals retire.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "Entry-level recruitment in many sectors has collapsed, while demand for experienced experts has held.", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "This exacerbates income inequality, removes entry-points for young people and creates labour shortages as experienced professionals leave the workforce.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p4", "text": "Physical and face-to-face roles are comparatively stable, but robotics and autonomous vehicles are growing displacement in manufacturing; cost and compute place some limits on automation.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "Model costs and compute constraints place some limits on automation.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p5", "text": "Employment falls substantially; hours among those still employed are not described, but the move into less secure work implies more irregular hours.", "basis": "inferred", "reasoning": "Recession-era unemployment means fewer jobs; insecure work typically brings irregular hours. Assumed: that link.", "rests_on": ["economy.labour.p2", "premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p5", "premise.summary.p1"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["premise.summary.p1"] },
+          "hours": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Displacement puts competitive pressure on wages and employment, and wages are falling; income inequality rises.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Annex B, Table 7", "quote": "Growth is reduced. Labour displacement from adoption of human-level AI models results in competitive pressure on wages and employment.", "kind": "framing" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Labour's share falls sharply: AI workers cost much less than humans, gains go to asset owners and a skilled minority, and rents flow to overseas AI firms.", "basis": "inferred", "reasoning": "Cheap substitution moves income from wages to capital and AI-provider margins. Assumed: size.", "rests_on": ["premise.provision.p2", "premise.summary.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.wages.p1", "economy.growth.p2"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.labour.p3"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "A minority of highly skilled professionals and asset owners monopolise the gains; the two US frontier firms and overseas cloud providers capture much of the rest.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "This requires the UK to increasingly rely on European cloud computing, pushing profits overseas", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Intermediation businesses such as software-as-a-service firms and knowledge brokers collapse, and faster-adopting nations and organisations pull ahead.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "This reduction in friction overwhelms institutions, transforms consumer transactions, and causes many businesses predicated on intermediation to collapse", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1", "premise.summary.p1"] },
+          "main_winners": { "value": "Two US frontier AI firms, asset owners, a minority of highly skilled professionals, overseas cloud providers", "basis": "cited", "rests_on": ["economy.gains.p1", "premise.provision.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Dependence on foreign AI constrains UK policy: continued access to the best systems is shaped by geopolitical alignment, and trade imbalances weaken the UK's leverage.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Global cooperation – 1", "quote": "In some cases, continued access to the most advanced systems is shaped by broader geopolitical alignment, creating potential constraints on national policy choices.", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "Inside firms, humans override AI less and less, gradually eroding human influence over decisions; the outlook expects growing disempowerment as decisions are delegated.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "Even if systems remain secure, humans will likely become increasingly disempowered as more key decisions are delegated to AI.", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p3", "text": "The UK state's room to act is constrained by foreign AI owners and the US government rather than captured by domestic AI owners: some capture, from outside.", "basis": "inferred", "reasoning": "Access conditioned on alignment gives foreign firms and states leverage over UK choices. Assumed: this counts as partial capture.", "rests_on": ["economy.power.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Displacement creates deflationary pressure; AI-delivered services and expert advice become very cheap.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "In the near term, deflationary pressures from labour displacement threaten to push the UK into recession.", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Compute is scarce in the UK because of high domestic energy prices and planning constraints.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "domestic supply struggles to keep pace due to high domestic energy prices and planning constraints", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "cited", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "domestic compute and energy; entry-level jobs", "basis": "cited", "rests_on": ["economy.prices.p2", "economy.labour.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Falling labour income tax revenue and rising welfare spending make the fiscal environment increasingly challenging.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "Declining labour income tax revenues and rising welfare expenditures are creating an increasingly challenging fiscal environment for government.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Without economic reform, growth could coexist with rising inequality, deflation and falling tax revenue; because the scenario excludes UK intervention, the response is unclear.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040; Take-Off, Outlook to 2040", "quote": "In the absence of economic reform, continued economic growth could co-exist with rising inequality, deflationary pressures and falling tax revenues.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p1", "premise.summary.p1"] },
+          "fiscal_position": { "value": "strained", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2", "premise.policy.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets are volatile: intermediation businesses collapse, competitors to the two leaders fold, and falling demand threatens recession, though no crisis is described.", "basis": "inferred", "reasoning": "Combines cited business collapses with recession risk. Assumed: this shows up in asset prices and credit.", "rests_on": ["economy.gains.p2", "premise.provision.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Concentrated AI capability reduces the autonomy and resilience of countries outside the core value chain, including the UK; the UK risks becoming a net importer of AI services and an exporter of lower-value labour.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Global cooperation – 1", "quote": "has reduced the strategic autonomy and economic resilience of countries outside the core AI value chain, including the UK", "kind": "scenario" },
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "leaving the UK as a net importer of AI services and exporter of lower value labour", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through jobs and wages: recession-level unemployment, collapsed entry hiring and falling pay, compounded by a strained safety net. Cheaper AI services and better healthcare partly offset this.", "basis": "inferred", "reasoning": "Labour income is most households' main income, and it is where the cited shocks land.", "rests_on": ["premise.summary.p1", "economy.labour.p3", "economy.public_finances.p1", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages, benefits under fiscal strain, cheaper AI services and healthcare", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "The link between effort and reward breaks for many: an AI worker is far cheaper than a human, so roles that can be done remotely are automated, half of those displaced find no new job, and the rest often take lower pay and less secure work.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4; Take-Off, Labour displacement – 5", "quote": "only half of those replaced find new employment, with many forced to accept wage reductions and less secure work", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Cheap human-level AI and competitive pressure make substitution the dominant use, and collapsing demand removes the spillover jobs that might have absorbed the displaced.", "basis": "inferred", "reasoning": "Points to provision, labour and growth passages.", "rests_on": ["premise.provision.p2", "economy.labour.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit hardest: entry-level recruitment has collapsed, removing entry points for young people.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "removes entry-points for young people", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Large losses: exposed cognitive workers are automated; half find no job, and others drop into lower-paid, insecure work.", "basis": "inferred", "reasoning": "All cognitive roles are exposed and AI is substitutive.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p3", "text": "[skilled-experts] Gain: demand for experienced experts holds, retirements create shortages, and this minority shares the gains.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "Entry-level recruitment in many sectors has collapsed, while demand for experienced experts has held.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p4", "text": "[in-person] Comparatively stable, but displaced cognitive workers crowd in and manufacturing jobs are lost to robots, pushing down pay.", "basis": "inferred", "reasoning": "Cited relative stability, cited manufacturing displacement, and the outlook's lower-wage reallocation into care, hospitality and construction.", "rests_on": ["economy.labour.p4", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[low-income] Worse: more competition for low-paid in-person jobs and falling wages.", "basis": "inferred", "reasoning": "Displaced workers move into the low-paid sectors where low-income workers are. Assumed: that overlap.", "rests_on": ["timeline.events.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[older] Roughly stable: experienced workers keep their value, and many are leaving the workforce.", "basis": "inferred", "reasoning": "Cited demand for experience and retirements.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[owners] Gain: asset owners monopolise gains alongside the skilled minority.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "A minority of highly skilled professionals and asset owners monopolise gains", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1", "premise.summary.p1"] },
+          "worst_off": { "value": "entrants", "basis": "cited", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "skilled-experts", "basis": "cited", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.labour.p3", "social_contract.effort.who.p7"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "skilled-experts": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p3"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials slip out of reach for many: incomes fall faster than prices. Deflation and cheap AI services help, and healthcare improves, but high UK energy prices persist.", "basis": "inferred", "reasoning": "Falling wages and mass unemployment cut income more than mild deflation cuts costs. Assumed: housing and energy costs do not fall with wages.", "rests_on": ["economy.wages.p1", "economy.prices.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Labour income collapses for the displaced while fixed costs such as housing and energy do not.", "basis": "inferred", "reasoning": "Points to wages and prices.", "rests_on": ["economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Worse: no entry jobs makes rent and independent living harder.", "basis": "inferred", "reasoning": "No income, housing costs unchanged. Assumed.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Hit hardest relative to where they started: households built on professional salaries lose them.", "basis": "inferred", "reasoning": "Largest income drop against commitments set at higher pay. Assumed: fixed commitments.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[skilled-experts] Better: incomes hold or rise while some prices fall.", "basis": "inferred", "reasoning": "Stable demand plus deflation.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[in-person] Slightly worse as wages are pushed down.", "basis": "inferred", "reasoning": "Crowding into their sectors.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[low-income] Worse: lower wages and benefits under fiscal strain.", "basis": "inferred", "reasoning": "Wage pressure plus strained welfare budget. Assumed: benefits lag.", "rests_on": ["social_contract.effort.who.p5", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[older] Roughly stable: mild deflation and better healthcare offset pension strain.", "basis": "inferred", "reasoning": "Assumed: pensions are protected in the short term.", "rests_on": ["economy.prices.p1", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p7", "text": "[owners] Better: asset income rises.", "basis": "inferred", "reasoning": "Asset owners monopolise gains.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "skilled-experts", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3", "social_contract.essentials.who.p5"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "skilled-experts": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net is under growing strain: welfare spending rises as labour tax revenue falls, and the outlook says displacement may require a new social contract.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "Labour displacement will likely continue to grow, potentially culminating in the need for a new social contract.", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "A net built on taxing labour faces more claimants and a shrinking labour tax base, while profits accrue overseas beyond UK tax reach.", "basis": "inferred", "reasoning": "Points to public finances and profit leakage. Assumed: overseas profits are lightly taxed in the UK.", "rests_on": ["economy.public_finances.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Poorly covered: never-hired young people have thin contribution records.", "basis": "inferred", "reasoning": "Assumed: contribution-based support.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Hit hardest: a net designed for temporary job loss meets permanent displacement and lost professional pay.", "basis": "inferred", "reasoning": "Half the displaced do not find work. Assumed: support is short-term and flat-rate.", "rests_on": ["economy.labour.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[skilled-experts] Little affected; rarely need it.", "basis": "inferred", "reasoning": "Demand for them holds.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[in-person] Slightly worse as the net is stretched.", "basis": "inferred", "reasoning": "General fiscal strain.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[low-income] Worse: benefits they rely on are stretched across many more claimants.", "basis": "inferred", "reasoning": "Rising welfare costs under a shrinking base. Assumed: per-claimant support erodes.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[older] Slightly worse: pensions face fiscal pressure.", "basis": "inferred", "reasoning": "Assumed: pensions are not fully protected.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[owners] Face possible higher taxes in time, but none are described by 2030.", "basis": "inferred", "reasoning": "The scenario excludes UK policy.", "rests_on": ["premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "skilled-experts", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "skilled-experts": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Many have time without security: unemployment is high, and those re-employed often take less secure work. For those still in cognitive jobs, humans mainly approve what agents produce.", "basis": "inferred", "reasoning": "Unemployment and insecure work reduce time for chosen pursuits through stress and irregularity. Assumed: involuntary idleness does not count as time for what matters.", "rests_on": ["economy.labour.p2", "premise.adoption.p2", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Labour-saving AI cuts jobs, not hours, and the re-employed land in precarious work.", "basis": "inferred", "reasoning": "Points to labour passages.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Worse: idle time without a path into work.", "basis": "inferred", "reasoning": "Collapsed entry hiring.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Worse: displacement or a move into insecure work.", "basis": "inferred", "reasoning": "Cited insecure re-employment.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[skilled-experts] Mixed: they oversee agent teams, but labour shortages raise their workload.", "basis": "inferred", "reasoning": "Cited shortages of experienced staff. Assumed: longer hours.", "rests_on": ["economy.labour.p3", "premise.adoption.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[in-person] Slightly worse: more competition brings less secure work.", "basis": "inferred", "reasoning": "Crowding into their sectors.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[low-income] Slightly worse: more precarious work.", "basis": "inferred", "reasoning": "Crowding into low-paid work.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[older] Unchanged or better: many experienced professionals leave the workforce.", "basis": "inferred", "reasoning": "Cited exits from the workforce. Assumed: largely by choice.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No cited change.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "skilled-experts": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Politics polarises around AI: public opinion splits between winners and those facing unemployment, with large anti-AI protests, populist campaigns and AI as the decisive political issue.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "There are large anti-AI protests and populist parties campaign against its use, with AI now the decisive political issue.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "At the same time, the UK's ability to act is constrained by dependence on foreign AI, and human influence over decisions erodes as AI is overridden less.", "basis": "inferred", "reasoning": "Combines the cited constraints on national choices and the cited erosion of human influence.", "rests_on": ["economy.power.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Concentrated gains and mass unemployment fuel protest, but foreign ownership of AI and fiscal strain limit what a responsive government can deliver.", "basis": "inferred", "reasoning": "Points to gains, power and public finances.", "rests_on": ["economy.gains.p1", "economy.power.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Falls: excluded from work and its institutions; voice mainly through protest.", "basis": "inferred", "reasoning": "Collapsed entry hiring plus cited protests. Assumed: young people join them.", "rests_on": ["economy.labour.p3", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Falls: those facing unemployment are on the losing side of a split public.", "basis": "inferred", "reasoning": "Cited split between winners and the unemployed.", "rests_on": ["social_contract.say.what.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[skilled-experts] Little changed: they are among the winners and keep final approval at work.", "basis": "inferred", "reasoning": "Cited winners and retained approval rights.", "rests_on": ["premise.summary.p1", "premise.adoption.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[in-person] Falls slightly with the state's reduced room to act.", "basis": "inferred", "reasoning": "General constraint on policy.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[low-income] Falls: a strained state has less to offer them.", "basis": "inferred", "reasoning": "Fiscal strain limits responsiveness.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[older] Falls slightly with the state's reduced room to act.", "basis": "inferred", "reasoning": "General constraint on policy.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p7", "text": "[owners] Gain influence relative to others, though foreign AI owners gain most.", "basis": "inferred", "reasoning": "Concentrated gains bring leverage. Assumed: that link.", "rests_on": ["economy.gains.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.what.p2", "social_contract.say.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "skilled-experts", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "skilled-experts": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Access to AI's products is wide: transformed public services improve healthcare, and everyone gets expert technical skills and advice.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5; Augmented Growth, Adoption – 4", "quote": "Many citizens benefit from transformed public services, including better healthcare access and outcomes through AI-driven treatments", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "Ownership of the wealth is narrow: a minority of skilled professionals and asset owners take the gains, and much of the profit leaves the UK.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "A minority of highly skilled professionals and asset owners monopolise gains", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "AI's outputs are cheap and widely available, but its income flows to capital, a skilled elite and overseas providers.", "basis": "inferred", "reasoning": "Points to provision, gains and wages.", "rests_on": ["premise.provision.p2", "economy.gains.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Mixed: free expert advice, but locked out of the jobs where gains are paid.", "basis": "inferred", "reasoning": "Cited access and collapsed entry hiring.", "rests_on": ["social_contract.progress.what.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Lose: better services do not offset lost incomes.", "basis": "inferred", "reasoning": "Displacement outweighs in-kind gains. Assumed: weighting.", "rests_on": ["social_contract.effort.who.p2", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[skilled-experts] Gain most among workers: they share the monopolised gains.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "echoing the dynamics of early industrialisation", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.who.p4", "text": "[in-person] Mixed: better healthcare and cheap advice, lower pay.", "basis": "inferred", "reasoning": "Cited services; inferred pay pressure.", "rests_on": ["social_contract.progress.what.p1", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[low-income] Mixed: better public healthcare, but lower wages and stretched benefits.", "basis": "inferred", "reasoning": "Cited services; inferred income losses.", "rests_on": ["social_contract.progress.what.p1", "social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[older] Gain: better healthcare access and outcomes.", "basis": "inferred", "reasoning": "Assumed: higher healthcare use.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p7", "text": "[owners] Gain most: asset owners monopolise the gains.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "A minority of highly skilled professionals and asset owners monopolise gains", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "skilled-experts", "basis": "cited", "rests_on": ["social_contract.progress.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.progress.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "skilled-experts": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.who.p3"] },
+            "in-person": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The outcome rests on cheap human-level AI being used to substitute rather than augment, on two US firms dominating supply, and on the UK's weak position in compute and the AI value chain.", "basis": "cited", "evidence": [
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Labour displacement – 4", "quote": "The UK’s weak position in the frontier AI and compute value chain causes profits in highly exposed sectors", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "If the UK fails to build domestic AI strengths, even high-productivity sectors send profits abroad; US nationalisation of its AI firms or a sudden breakthrough from fully automated AI R&D could make things worse.", "basis": "cited", "evidence": [
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "The US could nationalise its leading AI companies and restrict access to its leading systems.", "kind": "scenario" },
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Outlook to 2040", "quote": "Sudden breakthroughs could be imminent which could further increase security risks.", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p3", "text": "Keeping humans in the loop and using AI to raise output would tip this world towards Augmented Growth; a capability take-off would tip it towards Take-Off.", "basis": "inferred", "reasoning": "Augmented Growth shares the capability level but uses AI to augment; Take-Off adds recursive capability gains.", "rests_on": ["source.set.p2", "conditions.conditions.p2", "gos-augmented-growth", "gos-take-off"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Systems generally act as intended, but serious malicious use persists; open models still uplift threat actors, and AI in payment systems and critical infrastructure raises the stakes of cyberattacks.", "basis": "cited", "evidence": [
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Adoption – 5", "quote": "Rapid integration of AI into payment systems and other critical infrastructure increases the potential impact of cyberattacks.", "kind": "scenario" }
+        ] },
+        { "id": "other.other.p2", "text": "Scientific breakthroughs drive transformative improvements in health.", "basis": "cited", "evidence": [
+          { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Scenario summaries, Scenario 4; Scenario 4: Transformation Economy", "quote": "Scientific breakthroughs drive transformative improvements, such as in health, while productivity dramatically increases.", "kind": "scenario" }
+        ] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "On the five-point axes, Transformation Economy scores about 5 on adoption, 4 on security and displacement, 3 on capability, and close to 1 on distribution and cooperation.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Scenario 4: Transformation Economy, radar chart", "quote": "Adoption is highest at around 5, followed by strong scores in Security and Displacement at around 4", "kind": "scenario" }
+          ] },
+          { "id": "figures.figures.p2", "text": "Two US companies develop the leading systems, open-weight systems lag about 18 months, and only half of those replaced find new employment.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-scenarios-2030-2026", "file": "fulltext.txt", "locator": "Transformation Economy, Distribution and model access – 1", "quote": "Only 2 US companies command the capital and compute needed to sustain the training runs leading systems require.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "Capability axis score", "value": 3, "unit": "score (1-5)", "year": 2030, "locator": "Transformation Economy, Capability – 3", "basis": "cited" },
+          { "label": "Distribution and model access axis score", "value": 1, "unit": "score (1-5)", "year": 2030, "locator": "Transformation Economy, Distribution and model access – 1", "basis": "cited" },
+          { "label": "Security axis score", "value": 4, "unit": "score (1-5)", "year": 2030, "locator": "Transformation Economy, Security – 4", "basis": "cited" },
+          { "label": "Adoption axis score", "value": 5, "unit": "score (1-5)", "year": 2030, "locator": "Transformation Economy, Adoption – 5", "basis": "cited" },
+          { "label": "Labour displacement axis score", "value": 4, "unit": "score (1-5)", "year": 2030, "locator": "Transformation Economy, Labour displacement – 4", "basis": "cited" },
+          { "label": "Global cooperation axis score", "value": 1, "unit": "score (1-5)", "year": 2030, "locator": "Transformation Economy, Global cooperation – 1", "basis": "cited" },
+          { "label": "Number of companies developing the leading systems", "value": 2, "unit": "US companies", "year": 2030, "locator": "Transformation Economy, Distribution and model access – 1", "basis": "cited" },
+          { "label": "Lag of open-weight systems behind the frontier", "value": 18, "unit": "months", "year": 2030, "locator": "Transformation Economy, Distribution and model access – 1", "basis": "cited" },
+          { "label": "Share of displaced workers who find new employment", "value": "about half", "unit": "share of displaced workers", "year": 2030, "locator": "Transformation Economy, Labour displacement – 4", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Transformation Economy is the UK government's 2030 future in which human-level AI arrives from 2029 and is used mainly to replace cognitive workers.", "refs": ["premise.capabilities.p1", "economy.labour.p1"] },
+      { "text": "Two US firms dominate supply, and an AI worker costs far less than a human, so adoption is unprecedented.", "refs": ["premise.provision.p1", "premise.provision.p2", "premise.adoption.p1"] },
+      { "text": "UK unemployment reaches recession-era levels, entry-level hiring collapses, and falling wages and demand almost cancel AI's growth benefits while profits flow overseas.", "refs": ["premise.summary.p1", "economy.labour.p3", "economy.growth.p2"] },
+      { "text": "A minority of skilled professionals and asset owners take the gains, public finances strain, and AI becomes the decisive political issue.", "refs": ["economy.gains.p1", "economy.public_finances.p1", "social_contract.say.what.p1"] },
+      { "text": "The scenario assumes no UK policy intervention and gives no likelihood.", "refs": ["premise.policy.p1", "source.authors_likelihood.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Productivity rises dramatically, but model-access costs leak profits to overseas AI firms.", "refs": ["economy.growth.p1"] },
+        { "text": "Unemployment and falling wages cut consumer demand, almost entirely cancelling the expected growth benefits.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "Most firms automate remote-capable roles, and only half of those replaced find new work, often less secure and lower paid.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Entry-level recruitment collapses while demand for experienced experts holds.", "refs": ["economy.labour.p3"] },
+        { "text": "Physical and face-to-face roles are comparatively stable, though robotics is displacing manufacturing jobs.", "refs": ["economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "Displacement puts pressure on wages, which are falling, and income inequality rises.", "refs": ["economy.wages.p1", "economy.labour.p3"] },
+        { "text": "We infer labour's share falls sharply as cheap AI workers replace paid ones.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "A minority of skilled professionals and asset owners monopolise the gains, and UK reliance on European cloud computing sends profits abroad.", "refs": ["economy.gains.p1"] },
+        { "text": "Intermediation businesses such as software-as-a-service firms collapse.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "Access to the best systems depends on geopolitical alignment, constraining UK policy choices.", "refs": ["economy.power.p1"] },
+        { "text": "Humans override AI less and less, eroding human influence over decisions.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Displacement creates deflationary pressure, while high UK energy prices and planning limits keep domestic compute scarce.", "refs": ["economy.prices.p1", "economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Falling labour tax revenue and rising welfare spending make public finances increasingly strained.", "refs": ["economy.public_finances.p1"] },
+        { "text": "Without reform, growth could coexist with rising inequality, deflation and falling tax revenue.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "Concentrated AI capability reduces the UK's autonomy and resilience, and it risks becoming a net importer of AI services and an exporter of lower-value labour.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "We infer households feel this world mainly through lost jobs and falling wages, compounded by a strained safety net, with cheaper AI services and better healthcare as partial offsets.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Half of those displaced find no new job, and many others take lower pay and less secure work.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Entry-level recruitment has collapsed, removing entry points for young people.", "refs": ["social_contract.effort.who.p1"] },
+        { "text": "Demand for experienced experts holds, so a skilled minority gains.", "refs": ["social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "We infer essentials slip out of reach for many, because incomes fall faster than mild deflation lowers prices.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer displaced professionals lose most relative to where they started.", "refs": ["social_contract.essentials.who.p2"] }
+      ],
+      "safety-net": [
+        { "text": "Welfare spending rises as labour tax revenue falls, and the outlook says a new social contract may be needed.", "refs": ["social_contract.safety-net.what.p1", "economy.public_finances.p1"] },
+        { "text": "We infer a net designed for temporary job loss copes poorly with permanent displacement.", "refs": ["social_contract.safety-net.who.p2"] }
+      ],
+      "time": [
+        { "text": "We infer many gain time without security, as unemployment rises and re-employment is precarious.", "refs": ["social_contract.time.what.p1"] }
+      ],
+      "say": [
+        { "text": "Public opinion splits between winners and the unemployed, with mass anti-AI protests and AI the decisive political issue.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "We infer dependence on foreign AI and fiscal strain limit what any government can deliver.", "refs": ["social_contract.say.what.p2", "social_contract.say.why.p1"] }
+      ],
+      "progress": [
+        { "text": "Better healthcare and expert advice reach many citizens.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "But a minority of skilled professionals and asset owners monopolise the wealth, and much profit leaves the UK.", "refs": ["social_contract.progress.what.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "We infer every promise weakens for most households except access to AI's products, with the young and displaced professionals losing most and a skilled, asset-owning minority gaining.", "refs": ["social_contract.effort.typical", "social_contract.progress.what.p1", "social_contract.effort.who.p1", "social_contract.progress.who.p3"] }
+    ],
+    "inference_notes": [
+      { "text": "Unemployment, entry-level collapse, falling wages, profit leakage, fiscal strain and political polarisation are all cited; essentials, time and group differences on the safety net are mostly ours.", "refs": ["premise.summary.p1", "economy.public_finances.p1", "social_contract.essentials.what.p1"] },
+      { "text": "We split professionals into displaced workers and a skilled-expert subgroup, because the source does.", "refs": ["source.reading.p1", "economy.labour.p3"] },
+      { "text": "Table 7 says growth is 'reduced', while the narrative says gains are 'almost entirely' cancelled; we read a slight rise in GDP against trend.", "refs": ["economy.wages.p1", "economy.growth.p2"] }
+    ]
+  }
+}
