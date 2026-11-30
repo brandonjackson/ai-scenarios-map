@@ -1,0 +1,564 @@
+{
+  "id": "dsit-steady",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "sha256": "2849d0537c00f2758553a5e49f16ea9b2e0015c546429eddf494c5970ef35583" }],
+  "baseline": "the time of writing (late 2023, UK)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of Annex C, the GO-Science 'AI 2030 Scenarios' report (dated January 2024, published as an annex on GOV.UK in April 2025): summary, methodology, evidence chapter, all five narratives, public engagement and conclusions. Bibliography skipped. This overview follows the full narrative in section 5.8, 'AI Disappoints'; the one-line summaries in sections 1.4 and 5.2 differ slightly in wording but not substance.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The text is unpaginated web text, so locators are the report's section numbers (e.g. §5.8).", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The source sets out five scenarios for AI up to 2030: Unpredictable Advanced AI, AI Disrupts the Workforce, AI 'Wild West', Advanced AI on a Knife's Edge and AI Disappoints.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§1.1", "quote": "GO-Science has developed five scenarios for developments in AI between now and 2030.", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The set was built from five critical uncertainties (capability; ownership, access and constraints; safety; level and distribution of use; geopolitics); 32 combinations of extremes were cut to 13 by morphological analysis, and experts voted for the final five.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§3.2", "quote": "The result was a shortlist of 13 possible scenarios, which were then voted on by experts", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "Unpredictable Advanced AI; AI Disrupts the Workforce (dsit-rapid); AI 'Wild West'; Advanced AI on a Knife's Edge. Built by combining extremes of five critical uncertainties.", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as planning tools to stress-test policy, not predictions.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§1.2", "quote": "Scenarios are a tool to help policy makers explore uncertainty and identify a resilient course of action", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "All five are deliberately challenging: benign futures were left out of the set.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§1.2", "quote": "we have deliberately avoided including any scenarios that are largely benign or favourable.", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors give no likelihood; they call each scenario plausible, not a prediction.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§2.1", "quote": "The scenarios are not predictions. Each scenario explores the events leading up to a plausible future in 2030.", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p2", "text": "They expect the real future to mix elements of all five.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§3.1", "quote": "The real future is likely to contain elements of all five the scenarios to varying degrees.", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p3", "text": "Public participants were split on plausibility: some thought it realistic given past hypes, others expected society to push AI forward. They preferred this scenario to the others.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§6.3", "quote": "Participants were conflicted on the plausibility of this scenario", "kind": "survey" },
+            { "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§6.3", "quote": "This scenario was preferred by participants", "kind": "survey" }] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "Global events are described, but the focus is the UK.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§1.2", "quote": "Events at a global level are described, but the focus is on implications for the UK.", "kind": "framing" }] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United Kingdom, within a global context", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario runs from the time of writing to 2030, with turning points in 2025 and a described state in 2030.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§1.2", "quote": "We have developed five scenarios, exploring developments in AI up to 2030.", "kind": "framing" }] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.events.p2"] },
+          "window": { "value": "by 2030", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.events.p2", "timeline.events.p6"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Early 2020s: excitement over generative AI.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "In the early 2020s society was excited over the basic capabilities of Frontier generative AI systems.", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "2025: an 'AI bust' causes a brief financial crisis as high-profile systems are delayed by accuracy problems; many start-ups fail and the market consolidates towards big tech.", "basis": "cited", "evidence": [
+            { "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "causes a brief financial crisis from rapid disinvestment when a number of high-profile AI systems are delayed in their rollout", "kind": "scenario" },
+            { "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Many start-ups go bust and there is market consolidation towards big tech firms.", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "2025: media deride AI companies for over-promising, feeding disinvestment and low use.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "AI companies are widely derided in the media for over-promising on system capability", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "Late 2020s: slow capability growth gives safety researchers room for breakthroughs.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "By the late 2020s there has been some progress in the technical safety of AI systems", "kind": "scenario" }] },
+          { "id": "timeline.events.p5", "text": "Late 2020s: the public is disillusioned and more concerned with climate change.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "By the late 2020s the lack of advancements in AI leads to a disillusioned public", "kind": "scenario" }] },
+          { "id": "timeline.events.p6", "text": "By 2030: better-performing AI is quietly being embedded in software and services again.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "By 2030, AI systems with improved performance are becoming more embedded in software and services again", "kind": "scenario" }] },
+          { "id": "timeline.events.p7", "text": "Beyond 2030: breakthroughs may come, but the disappointment lingers.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "AI breakthroughs could be on the horizon in the 2030s, but the disappointments of the 2020s will not be forgotten easily.", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI improves only somewhat: the frontier is just moving beyond advanced generative AI, with narrow tools rolled out slowly for specific problems such as healthcare.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "the Frontier is only just moving beyond advanced generative AI and incremental roll out of narrow tools to solve specific problems", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Many businesses struggle to use AI effectively.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Many businesses have also struggled with barriers to effective AI use.", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Investors are disappointed and look elsewhere.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§1.4, §5.2, §5.8, §6.3", "quote": "Investors are disappointed and looking for the next big development.", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "Uptake is mixed: some benefit, some fall victim to misuse, most are indifferent.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "There is mixed uptake, with some benefiting, and others falling victim to malicious use, but most feel indifferent towards AI.", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Text production improves, but systems still make mistakes where accuracy matters.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Cognitive based tasks like text production are improving but in cases where factual accuracy is important there are still risks that systems will make mistakes.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "Systems struggle with multi-step tasks and usually need close human oversight.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "AI systems also struggle to complete multi-step tasks like complex reasoning or high-quality video generation, and they usually require close human oversight.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "Semi-autonomous agents exist but only for those who overcome implementation barriers.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "semi-autonomous AI agents are in use but only by those who have overcome practical implementation barriers", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p4", "text": "Most AI in use is simple machine learning, often not branded as AI.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "The AI systems and models that are in use are mostly simple machine learning algorithms", "kind": "scenario" }] }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2", "premise.summary.p1"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["figures.figures.p2", "premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Low capability brings disillusionment, less investment and limited business use.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Lower-than-expected capability of AI systems has led to disillusionment, a slow-down in investment and limited use by the business community.", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Firms' data structures and skills were not ready for AI.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "existing data structures were not set up to get the most out of AI systems, and they did not have the skills to adequately resolve these issues", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "Use is low; highest among the higher-skilled and in bigger or tech-savvy firms.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Levels of AI use are relatively low, with the highest levels of use amongst higher skilled people, and in bigger or more tech-savvy businesses.", "kind": "scenario" }] },
+          { "id": "premise.adoption.p4", "text": "Some firms hide their use of AI to protect sales.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Some companies marketing AI-based products avoid disclosing their use of AI, in case it impacts sales.", "kind": "scenario" }] }
+        ],
+        "values": { "pace": { "value": "slow", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Big labs still lead, but accuracy and quality problems slow them.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Big labs still lead the industry, but progress is slowed by stubborn problems around system accuracy and output quality.", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "A shortage of high-quality data adds to the delay.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Challenges stemming from a shortage of high-quality data contribute to this delay.", "kind": "scenario" }] },
+          { "id": "premise.provision.p3", "text": "Open-source developers use the pause to catch up.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "These setbacks allow space in the market for open source developers to catch up.", "kind": "scenario" }] },
+          { "id": "premise.provision.p4", "text": "Deep-tech investors move to fusion energy and quantum computing.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "drives away deep-tech investors who shift their focus and resources to fusion energy and quantum computing", "kind": "scenario" }] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1", "timeline.events.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenario is written 'policy off': no new UK government interventions.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§2.1", "quote": "we have intentionally avoided introducing new government interventions in the scenarios.", "kind": "framing" }] },
+          { "id": "premise.policy.p2", "text": "Inside the story, misuse cases prompt public calls for better regulation and safety.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Several high-profile misuse cases provoke mistrust of AI and a public call for improved regulation and safety.", "kind": "scenario" }] },
+          { "id": "premise.policy.p3", "text": "The authors' recommendations (outside the story): remove barriers to adoption, including skills.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "policy makers seeking to boost productivity may need to focus on helping to remove barriers to adopting the technology, including skills.", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "They also suggest keeping UK AI skills and infrastructure through the slowdown.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "policymakers should consider whether there could be long-term, strategic benefits from maintaining UK AI skills and infrastructure", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "AI over-promises and under-delivers, with only marginal productivity gains.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "AI systems have over-promised and under-delivered across business sectors, with only marginal improvements in productivity.", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "The authors note long-term productivity stagnation is hurting living standards and public finances.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Policy makers are looking to Frontier AI as a potential solution to long-term stagnating productivity, which is adversely impacting living standards and the public finances.", "kind": "commentary" }] },
+          { "id": "economy.growth.p3", "text": "Accepting AI is no silver bullet, businesses and governments invest more in human capital and other technologies.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "As businesses and governments begin to accept that AI is not the silver bullet for ongoing productivity stagnation, more begins to be invested in human capital and other technologies.", "kind": "scenario" }] },
+          { "id": "economy.growth.p4", "text": "Output ends slightly above the 2023 trend: a brief dip in the 2025 bust, then marginal gains.", "basis": "inferred", "reasoning": "Marginal productivity gains lift output a little; the 2025 crisis is described as brief. Size is our judgement.", "rests_on": ["economy.growth.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.growth.p4"] },
+          "productivity": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Most jobs are untouched by AI, which is too unreliable for complex tasks.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Most jobs remain uninfluenced by AI, as systems are unreliable and incapable of preforming complex tasks.", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Those with the right skills benefit; many struggle to use temperamental tools.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Those with the right skills enjoy the benefits of AI but many struggle to learn how to effectively use the temperamental AI tools on offer.", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "The UK has a shortage of AI and other technical skills.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "is a skills shortage, both in AI and other technical skills", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Workers at failed AI start-ups lose jobs in the 2025 bust, a small group.", "basis": "inferred", "reasoning": "Start-up failures shed their staff; AI start-ups are a small share of employment.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.labour.p5", "text": "Hours and participation are unchanged; AI tools assist under close oversight rather than replace.", "basis": "inferred", "reasoning": "Systems need close human oversight and touch few jobs, so work patterns stay as at baseline.", "rests_on": ["premise.capabilities.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p1", "economy.labour.p4"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-augmentation", "basis": "inferred", "rests_on": ["economy.labour.p5"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Typical real pay is flat: without an AI productivity boost, the stagnation of the baseline continues.", "basis": "inferred", "reasoning": "Wages track productivity, which improves only marginally.", "rests_on": ["economy.growth.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.wages.p2", "text": "Unequal access to training reinforces the divide in who benefits.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "this is only reinforced by inequitable access to training", "kind": "scenario" }] },
+          { "id": "economy.wages.p3", "text": "A modest premium opens for AI, data and engineering skills, widening pay gaps slightly.", "basis": "inferred", "reasoning": "Skills shortage plus benefits accruing to the skilled; we assume this shows up in pay.", "rests_on": ["economy.labour.p2", "economy.labour.p3", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.wages.p4", "text": "Labour's share is unchanged: AI neither replaces workers nor generates large profits.", "basis": "inferred", "reasoning": "Little substitution and marginal gains leave factor shares as they were.", "rests_on": ["economy.labour.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p4"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "AI's usefulness was overestimated; parts of the population see few changes.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "The usefulness and impact of AI was overestimated, with parts of the population experiencing few AI-driven lifestyle changes", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Public participants saw wasted resources as the main risk.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§6.3", "quote": "The main risk identified was wasting resources in the process of developing and purchasing AI", "kind": "survey" }] },
+          { "id": "economy.gains.p3", "text": "The small gains go to big tech (through consolidation), higher-skilled workers and large tech-savvy firms; AI investors lose and fusion and quantum attract capital.", "basis": "inferred", "reasoning": "Combines consolidation, skill-biased use and investor flight.", "rests_on": ["timeline.events.p2", "premise.adoption.p3", "premise.provision.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "inferred", "rests_on": ["economy.gains.p3"] },
+          "main_winners": { "value": "Big tech labs after consolidation; higher-skilled AI users; large tech-savvy firms", "basis": "inferred", "rests_on": ["economy.gains.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Less visible AI in online services gets less scrutiny.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "There is also more limited scrutiny of this less overt use of AI in online services", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "The media quickly expose biased AI decisions.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Ongoing cases of biased AI decision making are quickly reported by the media", "kind": "scenario" }] },
+          { "id": "economy.power.p3", "text": "No capture of the state: the AI industry is weakened by disinvestment and ridicule, and power stays where it was.", "basis": "inferred", "reasoning": "A busted, derided industry has little leverage; nothing in the source suggests capture.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Compute demand grows slowly, partly offset by efficiency; AI's environmental impact is marginal.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "compute demands continue to increase but at a relatively slow rate, and efficiency improvements offset this somewhat", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "No AI effect on the household basket: no automation-driven price falls and no data-centre pressure on power prices.", "basis": "inferred", "reasoning": "Marginal productivity gains and slow compute growth leave prices as at baseline.", "rests_on": ["economy.growth.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "AI, data and software engineering skills; high-quality training data", "basis": "cited", "rests_on": ["economy.labour.p3", "premise.provision.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "No AI dividend for the Treasury and no AI-driven welfare bill: the public finances stay as constrained as at baseline.", "basis": "inferred", "reasoning": "Stagnation continues and job displacement is limited, so neither revenue nor spending moves much.", "rests_on": ["economy.growth.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets are volatile: the 2025 bust causes a brief crisis and capital moves out of AI towards fusion and quantum.", "basis": "inferred", "reasoning": "Restates the cited bust and investor shift as market dynamics.", "rests_on": ["timeline.events.p2", "premise.provision.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "cited", "rests_on": ["timeline.events.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "International collaboration grows in the late 2020s, driven by worsening climate effects.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Towards the late 2020s there is a growing willingness to collaborate internationally, especially as the effects of climate change worsen", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "The UK's skills shortage may require skilled migration and could affect international relations.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "This could lead to an urgent need for the UK to attract skilled migrants and could potentially impact on international relations.", "kind": "scenario" }] },
+          { "id": "economy.international.p3", "text": "The authors suggest a slowdown could make global agreement on AI regulation easier.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "a slowdown in development of AI could make it easier to reach a global consensus on how to regulate the technology", "kind": "commentary" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "AI reaches households mainly through services and online platforms (inaccurate decisions, misuse, addictive feeds) and, for the skilled, through work; jobs, wages and prices barely move.", "basis": "inferred", "reasoning": "The scenario's harms run through misuse, inaccuracy and hidden online use while labour and prices are unchanged.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2", "social_contract.time.what.p1", "economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "public and online services (misuse, inaccurate decisions); skills at work for the few", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work carries on much as before: most jobs are untouched, and effort pays off as it did at baseline. A small edge goes to those with AI and data skills.", "basis": "inferred", "reasoning": "Follows from unchanged jobs and a modest skill premium.", "rests_on": ["economy.labour.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.what.p2", "text": "Firms and government put more into human capital.", "basis": "inferred", "reasoning": "Restates the cited shift in investment as it bears on the return to skills.", "rests_on": ["economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Unreliable AI needs close oversight, so it complements skilled workers instead of replacing anyone; unequal training decides who gets the small benefit.", "basis": "inferred", "reasoning": "Capability limits plus skill-biased access.", "rests_on": ["premise.capabilities.p2", "economy.labour.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Entry routes stay open; those who joined AI start-ups lose out in the 2025 bust.", "basis": "inferred", "reasoning": "Unchanged labour market apart from start-up failures.", "rests_on": ["economy.labour.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] The higher-skilled use AI most and enjoy its benefits; AI and data skills are in short supply.", "basis": "inferred", "reasoning": "Higher-skilled adoption is the highest; skills shortage.", "rests_on": ["premise.adoption.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Physical-task automation stays low; no change.", "basis": "inferred", "reasoning": "Physical adoption is low.", "rests_on": ["figures.figures.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Jobs are safe, but low use and unequal training leave them without the small AI premium.", "basis": "inferred", "reasoning": "Lower-skilled adoption is low; training is inequitable.", "rests_on": ["figures.figures.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] No change; jobs are not threatened.", "basis": "inferred", "reasoning": "Most jobs untouched.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Investors in AI start-ups lose; big tech consolidates.", "basis": "inferred", "reasoning": "Bust and consolidation.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "The 2025 bust is the only jolt; by the late 2020s investment shifts towards people and other technologies.", "basis": "inferred", "reasoning": "Orders the bust before the investment shift.", "rests_on": ["timeline.events.p2", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "AI brings no relief on the cost of living; essentials stay as hard to afford as at baseline, with stagnation still weighing on living standards.", "basis": "inferred", "reasoning": "No AI price effects, flat pay, continued stagnation.", "rests_on": ["economy.prices.p2", "economy.wages.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.what.p2", "text": "Fusion progress is not a game-changer by 2030, so energy costs are not transformed.", "basis": "inferred", "reasoning": "We assume modest fusion progress leaves household energy prices unaffected by 2030.", "rests_on": ["other.other.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Marginal productivity gains mean neither cheaper goods nor higher pay.", "basis": "inferred", "reasoning": "Both channels that could move affordability are flat.", "rests_on": ["economy.growth.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] No change from baseline.", "basis": "inferred", "reasoning": "No price or pay mechanism.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] No change; any skill premium is small.", "basis": "inferred", "reasoning": "Slight pay edge only.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] No change from baseline.", "basis": "inferred", "reasoning": "No price or pay mechanism.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] No change; still most exposed to living costs that stagnation keeps high.", "basis": "inferred", "reasoning": "Baseline pressure continues.", "rests_on": ["economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] No change from baseline.", "basis": "inferred", "reasoning": "No price or pension mechanism.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] No change from AI.", "basis": "inferred", "reasoning": "No price mechanism.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Flat throughout the window.", "basis": "inferred", "reasoning": "No dated price event in the scenario.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Malicious AI misuse targets vulnerable groups.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "there are notable cases of malicious AI misuse that target vulnerable groups in society", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Inaccurate AI causes harm, with some people subject to unsound decisions.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "To some degree, harm is also caused by the inaccuracy of AI systems", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "With little job displacement, AI puts no new strain on the safety net; it is neither strengthened nor cut.", "basis": "inferred", "reasoning": "Unchanged employment and public finances.", "rests_on": ["economy.labour.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "The net is untouched because jobs are; the new risk is unreliable or abused AI where it is used on people who depend on services.", "basis": "inferred", "reasoning": "Combines the unchanged labour market with cited misuse and inaccuracy.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] No change.", "basis": "inferred", "reasoning": "No displacement.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] No change.", "basis": "inferred", "reasoning": "No displacement.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] No change.", "basis": "inferred", "reasoning": "No displacement.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Benefit claimants and vulnerable groups face targeted misuse and unsound automated decisions.", "basis": "inferred", "reasoning": "Misuse targets the vulnerable; we assume inaccurate AI is used in services they depend on.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Older people are a likely target for AI-enabled fraud.", "basis": "inferred", "reasoning": "We assume older people are among the vulnerable groups targeted.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] No change.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Misuse and inaccuracy harms build through the late 2020s alongside slow uptake.", "basis": "inferred", "reasoning": "Misuse cases are described as ongoing by the late 2020s.", "rests_on": ["premise.policy.p2", "timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p3"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Hidden AI in online services worsens online addiction and polarisation.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "including worsening online addictions and polarisation", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p2", "text": "Otherwise daily life and working time change little; AI frees no time.", "basis": "inferred", "reasoning": "Few AI-driven lifestyle changes and unchanged hours.", "rests_on": ["economy.gains.p1", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "AI is too unreliable to take over tasks and free time, while unscrutinised use in online services pulls attention.", "basis": "inferred", "reasoning": "Capability limits plus limited scrutiny of online AI.", "rests_on": ["premise.capabilities.p2", "economy.power.p1", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Heavy users of online services, they bear more of the addiction effect.", "basis": "inferred", "reasoning": "We assume younger people use AI-driven online services most.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Little change.", "basis": "inferred", "reasoning": "No change in hours.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "No change in hours.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little change.", "basis": "inferred", "reasoning": "No change in hours or income.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No mechanism in the source.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change.", "basis": "inferred", "reasoning": "No mechanism in the source.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Addiction effects grow as AI is quietly re-embedded in online services by 2030.", "basis": "inferred", "reasoning": "Ties the cited harm to the re-embedding at the end of the window.", "rests_on": ["timeline.events.p6", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "The public mistrusts AI and calls for regulation; the media expose biased decisions. But hidden AI escapes scrutiny and polarisation worsens.", "basis": "inferred", "reasoning": "Combines cited public pressure and media scrutiny with cited limited scrutiny and polarisation.", "rests_on": ["premise.policy.p2", "economy.power.p2", "economy.power.p1", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.what.p2", "text": "How people hit by unsound AI decisions can get them reported and fixed is left open.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "How can those affected by unsound decisions report them and ensure AI systems are changed in response?", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "A weakened AI industry holds no special power, and international cooperation grows; voice is eroded only at the margins by opaque use and polarisation.", "basis": "inferred", "reasoning": "No capture, growing cooperation, cited opacity.", "rests_on": ["economy.power.p3", "economy.international.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] More exposed to polarising online services.", "basis": "inferred", "reasoning": "Same assumption as for online addiction.", "rests_on": ["social_contract.time.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Little change.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Least able to contest unsound automated decisions about them.", "basis": "inferred", "reasoning": "Builds on our assumption that they meet inaccurate AI in services.", "rests_on": ["social_contract.say.what.p2", "social_contract.safety-net.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] AI firms lose standing after the bust and media ridicule.", "basis": "inferred", "reasoning": "Disinvestment and derision.", "rests_on": ["timeline.events.p3", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Mistrust builds from the 2025 bust; calls for regulation and international cooperation grow in the late 2020s.", "basis": "inferred", "reasoning": "Orders the cited events.", "rests_on": ["timeline.events.p3", "premise.policy.p2", "economy.international.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI fails to deliver reliable tools for the environment and sustainability.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "the failure to deliver reliable AI systems that can be effectively used to protect the environment and improve sustainability is also a disappointment", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "The benefits that do arrive are narrow tools in areas such as healthcare, used mostly by the skilled and by large firms.", "basis": "inferred", "reasoning": "Combines incremental narrow tools with skill-biased use.", "rests_on": ["premise.summary.p1", "premise.adoption.p3", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Low capability and investor flight leave little progress to share; unequal skills and training decide who gets it.", "basis": "inferred", "reasoning": "Small gains, skill-biased access.", "rests_on": ["premise.adoption.p1", "premise.provision.p4", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Little change.", "basis": "inferred", "reasoning": "Few AI-driven lifestyle changes.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] The skilled get most of AI's modest benefits.", "basis": "inferred", "reasoning": "Those with the right skills benefit.", "rests_on": ["economy.labour.p2", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "Low physical adoption.", "rests_on": ["figures.figures.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Lower-skilled use stays low, so they gain least.", "basis": "inferred", "reasoning": "Low adoption and unequal training.", "rests_on": ["figures.figures.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Possibly some gain from narrow healthcare tools.", "basis": "inferred", "reasoning": "We assume older people use healthcare most.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] AI investors lose; big tech consolidates.", "basis": "inferred", "reasoning": "Bust and consolidation.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Little arrives before 2030; the authors leave open larger benefits in the 2030s.", "basis": "inferred", "reasoning": "Cited possibility of later breakthroughs.", "rests_on": ["timeline.events.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The outcome rests on accuracy problems persisting, a shortage of high-quality data, firms' implementation barriers and no new policy.", "basis": "inferred", "reasoning": "These are the scenario's own brakes.", "rests_on": ["premise.provision.p1", "premise.provision.p2", "premise.adoption.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+        { "id": "conditions.conditions.p2", "text": "Falling investment may reinforce the slowdown, a loop the source poses as a question.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Might a slowing of AI development cause a drop in investment, which could reinforce the slowing of development?", "kind": "scenario" }] },
+        { "id": "conditions.conditions.p3", "text": "The authors see possible larger, beneficial developments after 2030.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "There is a possibility of several disappointing years for AI development, but more significant and beneficial developments beyond 2030.", "kind": "commentary" }] },
+        { "id": "conditions.conditions.p4", "text": "If accuracy were fixed and narrow systems became cheap to deploy, the world could tip towards the 'AI Disrupts the Workforce' sibling.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§1.4, §5.2, §6.3", "quote": "Capable narrow AI systems controlled by tech firms are deployed across business sectors.", "kind": "sibling" }] }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Quantum computing and fusion make progress, not game-changing, but enough to draw investors.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "there are developments in other emerging technologies, including quantum computing and fusion energy", "kind": "scenario" }] },
+        { "id": "other.other.p2", "text": "AI misuse is lower in scale and severity than in the other scenarios.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "The scale and severity of AI misuse is relatively low in this scenario compared to others.", "kind": "commentary" }] },
+        { "id": "other.other.p3", "text": "Public attention turns to climate change.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "who are more concerned with the adverse impacts of climate change", "kind": "scenario" }] },
+        { "id": "other.other.p4", "text": "AI researchers despair at the funding U-turn, seeing the problems as fixable.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Many AI researchers despair at this rapid U-turn", "kind": "scenario" }] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Slider scores (1-5): capability 1, access 1, safety 4, use 2, global cooperation 3.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§1.4, §5.2, §5.8", "quote": "AI Disappoints | 1 | 1 | 4 | 2 | 3", "kind": "scenario" }] },
+          { "id": "figures.figures.p2", "text": "Adoption in 2030 (low-high): higher-skilled medium, lower-skilled low; large firms medium, start-ups medium, other SMEs low, public sector low; cognitive tasks medium, physical tasks low; UK and rest of world low.", "basis": "cited", "evidence": [{ "source": "go-science-ai-2030-scenarios-annex-c-2025", "file": "fulltext.txt", "locator": "§5.8", "quote": "Medium | Low | Medium | Medium | Low | Low | Medium | Low | Low | Low", "kind": "scenario" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Capability slider", "value": 1, "unit": "score 1-5", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "Access slider (1 = controlled)", "value": 1, "unit": "score 1-5", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "Safety slider", "value": 4, "unit": "score 1-5", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "Use slider", "value": 2, "unit": "score 1-5", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "Global cooperation slider", "value": 3, "unit": "score 1-5", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "AI adoption, higher-skilled people", "value": "Medium", "unit": "adoption level", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "AI adoption, lower-skilled people", "value": "Low", "unit": "adoption level", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "AI adoption, large firms", "value": "Medium", "unit": "adoption level", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "AI adoption, public sector", "value": "Low", "unit": "adoption level", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "Automation of cognitive tasks", "value": "Medium", "unit": "adoption level", "year": 2030, "locator": "§5.8", "basis": "cited" },
+          { "label": "Automation of physical-world tasks", "value": "Low", "unit": "adoption level", "year": 2030, "locator": "§5.8", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI improves only somewhat by 2030: the frontier is just moving beyond advanced generative AI, systems still make mistakes and need close human oversight, and many businesses struggle to use them.", "refs": ["premise.summary.p1", "premise.capabilities.p1", "premise.capabilities.p2", "premise.summary.p2"] },
+      { "text": "A 2025 'AI bust' causes a brief financial crisis, start-ups fail, the market consolidates towards big tech, and investors move to fusion and quantum computing.", "refs": ["timeline.events.p2", "premise.provision.p4"] },
+      { "text": "Productivity improves only marginally and most jobs are untouched.", "refs": ["economy.growth.p1", "economy.labour.p1"] },
+      { "text": "Most people feel indifferent; some benefit, while others fall victim to misuse, and quieter AI in online services worsens addiction and polarisation.", "refs": ["premise.summary.p4", "social_contract.time.what.p1"] },
+      { "text": "The scenario is written without new government policy, as a stress test for UK policymakers.", "refs": ["premise.policy.p1", "source.framing.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "AI over-promises and under-delivers, with only marginal productivity gains, so the long-term stagnation the authors describe continues.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "Businesses and governments turn to human capital and other technologies.", "refs": ["economy.growth.p3"] },
+        { "text": "We judge output ends only slightly above trend after a brief dip in 2025.", "refs": ["economy.growth.p4"] }
+      ],
+      "labour": [
+        { "text": "Most jobs are untouched because AI is unreliable at complex tasks.", "refs": ["economy.labour.p1"] },
+        { "text": "Those with the right skills benefit, many struggle with temperamental tools, and the UK is short of AI and technical skills.", "refs": ["economy.labour.p2", "economy.labour.p3"] },
+        { "text": "We infer hours are unchanged and AI mostly assists under oversight; only staff of failed start-ups lose work.", "refs": ["economy.labour.p5", "economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "Unequal access to training reinforces who benefits.", "refs": ["economy.wages.p2"] },
+        { "text": "We infer typical real pay stays flat, a small premium for AI and data skills widens gaps slightly, and labour's share is unchanged.", "refs": ["economy.wages.p1", "economy.wages.p3", "economy.wages.p4"] }
+      ],
+      "gains": [
+        { "text": "AI's usefulness was overestimated, and public participants saw wasted resources as the main risk.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "We infer the small gains go to big tech after consolidation, the higher-skilled and large tech-savvy firms.", "refs": ["economy.gains.p3"] }
+      ],
+      "power": [
+        { "text": "The media quickly expose biased AI decisions, but less visible AI in online services escapes scrutiny.", "refs": ["economy.power.p2", "economy.power.p1"] },
+        { "text": "We see no capture of the state by a weakened, derided industry.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Compute demand grows slowly and efficiency offsets some of it.", "refs": ["economy.prices.p1"] },
+        { "text": "We infer AI neither lowers nor raises the household basket; skills and high-quality data are what is scarce.", "refs": ["economy.prices.p2", "economy.prices.scarce"] }
+      ],
+      "public_finances": [
+        { "text": "We infer the public finances stay as constrained as at baseline: no AI dividend and no AI-driven welfare bill.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "Willingness to collaborate internationally grows in the late 2020s as climate effects worsen.", "refs": ["economy.international.p1"] },
+        { "text": "A UK skills shortage may require skilled migration, and the authors think a slowdown could ease global agreement on AI rules.", "refs": ["economy.international.p2", "economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "AI reaches households mainly through services and online platforms rather than jobs, wages or prices.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work carries on much as before, with a small edge for those with AI and data skills.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Unequal training means lower-skilled and low-income workers miss that edge, though their jobs are safe.", "refs": ["social_contract.effort.who.p4", "social_contract.effort.why.p1"] },
+        { "text": "The 2025 bust hits those who joined AI start-ups.", "refs": ["social_contract.effort.who.p1"] }
+      ],
+      "essentials": [
+        { "text": "AI brings no relief on living costs; essentials stay as hard to afford as at baseline.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We assume fusion progress does not change energy costs by 2030.", "refs": ["social_contract.essentials.what.p2"] }
+      ],
+      "safety-net": [
+        { "text": "Malicious misuse targets vulnerable groups, and inaccurate AI subjects some people to unsound decisions.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"] },
+        { "text": "With little displacement, the net itself faces no new strain.", "refs": ["social_contract.safety-net.what.p3"] },
+        { "text": "We assume low-income and older people bear most of the misuse and inaccuracy.", "refs": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "Hidden AI in online services worsens addiction and polarisation.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "Otherwise working time and daily life change little, and we assume younger heavy users bear more of the addiction effect.", "refs": ["social_contract.time.what.p2", "social_contract.time.who.p1"] }
+      ],
+      "say": [
+        { "text": "The scenario leaves open how people hit by unsound AI decisions can get them fixed.", "refs": ["social_contract.say.what.p2"] },
+        { "text": "Public mistrust brings calls for regulation and media scrutiny, but hidden AI escapes oversight and polarisation grows.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "We judge voice is eroded only at the margins, most for those least able to contest automated decisions.", "refs": ["social_contract.say.why.p1", "social_contract.say.who.p4"] }
+      ],
+      "progress": [
+        { "text": "AI fails to deliver reliable tools for the environment and sustainability.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "What benefits arrive are narrow tools, such as in healthcare, used mostly by the skilled and large firms.", "refs": ["social_contract.progress.what.p2"] },
+        { "text": "Larger benefits may come in the 2030s.", "refs": ["social_contract.progress.when.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Households are largely where they started on every promise: the shocks are financial and reputational, not social, and the only consistent tilt is a small advantage to the AI-skilled and a small extra exposure for the vulnerable to misuse and unsound decisions.", "refs": ["social_contract.effort.typical", "social_contract.essentials.typical", "economy.wages.p3", "social_contract.safety-net.who.p4"] }
+    ],
+    "inference_notes": [
+      { "text": "Capability limits, the 2025 bust, investor flight, marginal productivity, untouched jobs, misuse and online harms are cited from the narrative.", "refs": ["premise.capabilities.p2", "timeline.events.p2", "premise.provision.p4", "economy.growth.p1", "economy.labour.p1", "social_contract.safety-net.what.p1", "social_contract.time.what.p1"] },
+      { "text": "Wages, prices, public finances and most household outcomes are our inferences from that 'nothing much changes' picture; which groups bear misuse and online harms rests on assumptions.", "refs": ["economy.wages.p1", "economy.prices.p2", "economy.public_finances.p1", "social_contract.safety-net.who.p4", "social_contract.time.who.p1"] },
+      { "text": "The source's summaries in sections 1.4 and 5.2 describe capability slightly differently from the full narrative; we follow section 5.8.", "refs": ["source.reading.p1"] }
+    ]
+  }
+}
