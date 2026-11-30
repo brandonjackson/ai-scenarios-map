@@ -1,0 +1,522 @@
+{
+  "id": "cedefop-unleashed",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "sha256": "3b1a89b6244333ab7be91b250a3bbd86fd4dbfe83682a3deb0083a03b21f36a4" }],
+  "baseline": "the time of writing (2024-25)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [{ "id": "ai-skilled", "name": "The small number of highly AI-skilled workers firms still recruit and train", "splits": "professionals" }],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text: executive summary, method chapters 1-2, chapter 6 (Scenario D assumptions and semi-Delphi results), the sibling chapters 3-5, chapter 7 (consolidated scenarios) and chapter 8. Annex tables (trends, evolution paths, scenario overview, questionnaire) and references were not read in detail.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Followed the consolidated scenario in section 7.4 as the final version. It softens the chapter 6 assumption that AI ends formal education and replaces teachers, after the survey rejected it. Locators are printed page numbers.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of four scenarios built by morphological analysis of trends into four evolution paths.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "four distinct evolution paths emerged, which resulted in", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The four scenarios centre on AI use and how it interacts with other trends.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "The four scenarios are centred around the trend of AI use and its interplay with several other trends", "kind": "framing" }] },
+          { "id": "source.set.p3", "text": "The outlines were tested in a semi-Delphi survey of 132 respondents.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "A total of 132 respondents from various sectors completed the survey", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "Siblings: A 'a future of opportunities' (cedefop-opportunities), B 'left alone to ride the tide' (cedefop-ride-tide), C 'staying afloat' (cedefop-afloat). D is the dystopian case.", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors call the scenarios exploratory, not predictive, meant to find areas needing attention.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "These scenarios are not predictive but rather exploratory, aiming to identify areas that require attention", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The survey asked experts about the likelihood and features of the scenarios.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "The survey aimed to gather expert opinions on the likelihood and characteristics of the four distinct scenarios", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p2", "text": "The report gives agreement rates for single assumptions but no probability or ranking for the scenario as a whole.", "basis": "inferred", "reasoning": "Chapters 6 and 7 report support for individual statements only.", "rests_on": ["source.authors_likelihood.p1", "source.framing.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "inferred", "rests_on": ["source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The setting is the European Union, within a global economy dominated by AI owners.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 79", "quote": "the EU can build a future-ready workforce capable of thriving in an AI-driven world", "kind": "commentary" }] }
+        ],
+        "values": {
+          "scope": { "value": "region", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "European Union", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The study looks ahead to 2040, and each scenario is written as a picture of that year.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "create a shared and comprehensive vision for continuing skills development by 2040", "kind": "framing" }] }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "by 2040", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "No dated events lie between today and 2040; the scenario describes the state reached by 2040, about 15 years out.", "basis": "inferred", "reasoning": "Section 7.4 describes conditions; chapter 6 refers to a 15-year span.", "rests_on": ["timeline.horizon.p1", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "A few major players own AI and dominate the global economy.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 76", "quote": "A few major players own and control AI technologies and have emerged as the dominant force in the global economy.", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Most human jobs are replaced by AI.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "The entire workforce faces pressure from AI technologies: most human jobs are replaced by AI", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Democracy is undermined and extremist movements emerge.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 76", "quote": "Democracy is increasingly undermined and extremist movements, fuelled by anger and frustration, begin to emerge", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Tasks relying on technical skills are fully automated; human-centric tasks become more sought after.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "tasks relying on technical skills are fully automated, while tasks and jobs relying on human-centric skills become more sought after", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "Remaining human work includes domestic service and training machines.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "personal service jobs such as domestic staff in private households and/or jobs training machines", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "AI does most cognitive work except human-centric skills. Physical reach is partial: automation is pervasive, yet personal services stay human.", "basis": "inferred", "reasoning": "Technical tasks fully automated across all skill levels; personal service jobs remain, implying robotics covers only some tasks.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Firms adopt AI swiftly despite high energy use and waste.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 76", "quote": "companies focus on technology-driven growth and prioritise the adoption of swift AI/technological advancements and upgrades despite high levels of energy consumption", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Jobs change extremely quickly across all sectors and skill levels; we read this as fast adoption.", "basis": "inferred", "reasoning": "Swift, economy-wide adoption within 15 years fits 'fast'.", "rests_on": ["premise.adoption.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AI is owned and controlled by a few players.", "basis": "inferred", "reasoning": "Restates the cited ownership by a few major players.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.summary.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "No regulation protecting citizens' rights against AI is enacted.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "pp. 57, 76", "quote": "No regulation safeguarding citizens’ rights in light of AI developments is implemented.", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "Some policymakers welcome job replacement as a response to demographic decline.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 76", "quote": "some policymakers view the replacement of human jobs by AI/machines as a counterbalancing factor to the rising demographic challenges", "kind": "scenario" }] },
+          { "id": "premise.policy.p3", "text": "The authors' findings stress policies on job displacement, worker protection and equitable sharing of AI's benefits.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 67", "quote": "ensure that the benefits of AI are shared equitably, and its negative consequences are mitigated", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "The world arises from the absence of policy: governments fail or decline to regulate.", "basis": "inferred", "reasoning": "Every policy statement in the scenario is an absence or failure; recommendations are separate.", "rests_on": ["premise.policy.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p4"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "AI owners use AI to drive growth and expand market shares.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 76", "quote": "They harness the power of AI to drive growth and expand their market shares", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "No figures are given. Replacing most human work with AI implies large productivity gains and higher output, captured by AI owners; weak household demand may limit it.", "basis": "inferred", "reasoning": "Output per worker soars when machines do most tasks; the demand constraint is our addition.", "rests_on": ["economy.growth.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Large segments of the population are pushed out of the labour market.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "In turn, large segments of the population are completely pushed out of the labour market", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Firms rely on gig and other non-standard workers and see no reason to train a disposable workforce.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "they see little incentive to develop the skills of a disposable human labour force", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "Recruitment is limited to highly AI-skilled people.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "recruitment is limited to highly AI-skilled individuals", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "A quarter of respondents expected fewer hours rather than dismissals.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 62", "quote": "will result in people working fewer hours rather than people being fired", "kind": "survey" }] },
+          { "id": "economy.labour.p5", "text": "Human-centric skills rise in importance because they are hardest for AI to replace within 15 years.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "lead to a sharp increase in the importance of human-centric skills across almost all jobs", "kind": "scenario" }] },
+          { "id": "economy.labour.p6", "text": "Employment collapses and unemployment soars, a change of kind; hours fall for those still in precarious work.", "basis": "inferred", "reasoning": "Most jobs replaced and large groups pushed out; fragmentary gig work implies fewer paid hours.", "rests_on": ["premise.summary.p2", "economy.labour.p1", "economy.labour.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["premise.summary.p2", "economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "hours": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["premise.summary.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The executive summary describes remaining jobs as precarious, low-paying and lacking benefits.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 9; back cover", "quote": "with those that remain often precarious, low-paying and lacking in benefits", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Typical pay falls sharply as most compete for few jobs, AI-skilled pay holds or rises, and labour's share of income collapses towards AI owners.", "basis": "inferred", "reasoning": "Excess labour supply drives down pay; scarce AI skills and capital ownership take the gains.", "rests_on": ["economy.wages.p1", "economy.labour.p3", "social_contract.effort.what.p2", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Unchecked AI concentrates power and wealth and widens inequality.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 11", "quote": "unchecked AI advancement can lead to a concentration of power and wealth, exacerbating social and economic inequalities", "kind": "commentary" }] },
+          { "id": "economy.gains.p2", "text": "Small and medium-sized firms may be pushed out, unable to keep up.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 66", "quote": "this also affects small and medium-sized enterprises, which may lack the resources and capacity to keep up with advancements in new technologies", "kind": "survey" }] },
+          { "id": "economy.gains.p3", "text": "Corporations put profits over people, fuelling disillusionment and unrest.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 76", "quote": "corporations are free to prioritise profits over people, leading to widespread disillusionment and social unrest", "kind": "scenario" }] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1", "premise.summary.p1"] },
+          "main_winners": { "value": "the few players owning and controlling AI; a small AI-skilled workforce", "basis": "cited", "rests_on": ["premise.summary.p1", "economy.labour.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "AI owners extend their influence over unprepared or unwilling policymakers.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 76", "quote": "progressively exerting their influence over policymakers who are caught unprepared or unwilling to address the resulting legal and ethical impacts", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "Chapter 6 has authoritarian powers rising at the service of AI owners.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "This results in the rise of authoritarian powers at the service of (or controlled by) the few owning and controlling AI", "kind": "scenario" }] },
+          { "id": "economy.power.p3", "text": "Policymakers cannot support equal access to jobs and training without the AI owners.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "Policymakers are unable to support equal access to employment and skills development opportunities without the support of those owning and controlling the technologies", "kind": "scenario" }] },
+          { "id": "economy.power.p4", "text": "AI owners exert full dominance over public institutions.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 60", "quote": "those owning and controlling these technologies exert their full dominance over public institutions", "kind": "scenario" }] }
+        ],
+        "values": { "state_capture": { "value": "captured", "basis": "cited", "rests_on": ["economy.power.p2", "economy.power.p4"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Prices are not discussed. Heavy AI energy demand would push power prices up, while automation may cheapen some goods; for a household with collapsing income, the basket's price matters less than income. We judge prices mixed.", "basis": "inferred", "reasoning": "Cited high energy use; cheaper automated goods are our assumption.", "rests_on": ["premise.adoption.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "jobs, energy, human-centric work opportunities", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.labour.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Public finances are not discussed. With most wages gone the labour tax base shrinks, while unemployment and poverty raise needs; a captured state is unlikely to tax AI owners. We judge finances strained, with no clear response.", "basis": "inferred", "reasoning": "Labour taxes fall with employment; the state depends on AI owners; size and response are our judgement.", "rests_on": ["economy.labour.p6", "economy.power.p3", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are not discussed. Social unrest and political instability suggest volatility, which we assume.", "basis": "inferred", "reasoning": "Unrest and extremism threaten stability of societies; the market link is ours.", "rests_on": ["economy.gains.p3", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "High-skilled workers concentrate in AI-advanced nations, causing brain drain elsewhere.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "high-skilled workers concentrated in nations with AI-advanced economies", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "Irregular migration into the EU rises, causing social tensions.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 58", "quote": "This in turn leads to social tensions and dissatisfaction in local populations.", "kind": "scenario" }] },
+          { "id": "economy.international.p3", "text": "International competition for talent shrinks to sectors AI cannot yet replace.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "pp. 58, 120", "quote": "International competition for talent loses ground, as demand for human jobs is reduced", "kind": "scenario" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households are hit through job loss and precarious work, falling pay, a state unable to protect them, and loss of political voice; jobs matter most.", "basis": "inferred", "reasoning": "Every mechanism in the scenario runs through employment and the captured state.", "rests_on": ["economy.labour.p6", "economy.wages.p2", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs, wages, social protection, voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "People face frequent, involuntary career changes beyond their control.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "pp. 59, 77", "quote": "experience frequent and involuntary career changes due to circumstances beyond their control", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p2", "text": "People compete with each other and with machines for fewer jobs.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "Competing with many others and with machines for a reduced number of jobs", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p3", "text": "Company training goes only to a small AI-skilled minority.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "Company-supported skills development is therefore limited to developing the AI-related skills of a small number of their workforce", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p4", "text": "Automated, unchecked hiring processes allow discrimination and data misuse.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "no checks and limitations are in place to counterbalance biases in access to opportunities", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Replacement removes most jobs, so effort no longer secures work; only AI skills and human-centric niches still pay.", "basis": "inferred", "reasoning": "Rests on the labour answers.", "rests_on": ["economy.labour.p6", "economy.labour.p3", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hiring limited to the highly AI-skilled and no firm training make first jobs very hard to get.", "basis": "inferred", "reasoning": "Cited recruitment limits and absent training.", "rests_on": ["economy.labour.p3", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Technical skills are fully automated; mid-career office workers lose the most standing.", "basis": "inferred", "reasoning": "Technical-skill tasks fully automated; their starting position was highest among workers.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Personal services remain human but on non-standard, precarious terms.", "basis": "inferred", "reasoning": "Cited domestic service jobs and non-standard contracts.", "rests_on": ["premise.capabilities.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Pushed out of work into unemployment and poverty.", "basis": "inferred", "reasoning": "Large segments pushed out.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers face the same collapse; retirees are outside the labour market.", "basis": "inferred", "reasoning": "Disruption across all levels; retirees unaffected by job loss.", "rests_on": ["premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Few AI owners thrive; smaller firms may be pushed out.", "basis": "inferred", "reasoning": "Cited concentration and SME exit.", "rests_on": ["premise.summary.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[ai-skilled] The only group firms recruit and train; their effort is rewarded.", "basis": "inferred", "reasoning": "Cited recruitment and training focus.", "rests_on": ["economy.labour.p3", "social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "ai-skilled", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "ai-skilled": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Unemployment, poverty and social exclusion spread.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 58", "quote": "experience unemployment, poverty and social exclusion. Dissatisfaction among citizens grows.", "kind": "scenario" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "People put their own survival ahead of environmental concerns.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "pp. 58, 76", "quote": "they prioritise their own survival over environmental concerns", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Collapsing wage income, not prices, puts essentials out of reach; dear energy may add to it.", "basis": "inferred", "reasoning": "Rests on labour, wage and price answers.", "rests_on": ["economy.wages.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Without first jobs, independent living is hard to afford.", "basis": "inferred", "reasoning": "Follows the effort loss.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Loss of well-paid jobs brings a steep fall in living standards.", "basis": "inferred", "reasoning": "Follows the effort loss.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Low-paid precarious work barely covers essentials.", "basis": "inferred", "reasoning": "Remaining jobs low-paying.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Poverty deepens with no adequate safety net.", "basis": "inferred", "reasoning": "Cited poverty; weak state.", "rests_on": ["social_contract.essentials.what.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees depend on pensions from a strained state.", "basis": "inferred", "reasoning": "Fiscal strain is assumed.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected or better off.", "basis": "inferred", "reasoning": "Wealth concentrates.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p7", "text": "[ai-skilled] Secure incomes keep essentials affordable.", "basis": "inferred", "reasoning": "Recruited and trained.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1", "social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "ai-skilled", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.gains.p1", "social_contract.essentials.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "ai-skilled": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Unions lose the power to safeguard workers' rights.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "the loss of unionised jobs, trade unions no longer have the power to exert their influence", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Workers are left alone to bear responsibility for their skills.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "They struggle to adapt to disruptions and are left alone and unsupported to bear responsibility for their own skills development.", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Only 11% of respondents thought AI's benefits would be redistributed to improve social welfare.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 62", "quote": "only 11% think the economic benefits of AI will be equitably redistributed and contribute to social welfare improvements", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Mass, permanent job loss meets a shrinking tax base and a state dependent on AI owners, so support cannot match need.", "basis": "inferred", "reasoning": "Rests on labour, fiscal and power answers.", "rests_on": ["economy.labour.p6", "economy.public_finances.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Never covered by employment-based insurance.", "basis": "inferred", "reasoning": "No standard jobs to build entitlements; assumed.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Lose job-linked protection with their jobs.", "basis": "inferred", "reasoning": "Non-standard contracts lack benefits.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Non-standard contracts with no benefits or job security.", "basis": "inferred", "reasoning": "Cited precarious remaining jobs.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Most need support from a state least able to give it.", "basis": "inferred", "reasoning": "Poverty plus captured, strained state.", "rests_on": ["social_contract.safety-net.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions under strain as revenue falls.", "basis": "inferred", "reasoning": "Fiscal strain assumed.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "Not reliant on the net.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[ai-skilled] Employer training and secure posts substitute for the net.", "basis": "inferred", "reasoning": "Firms invest in them.", "rests_on": ["social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "ai-skilled", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "ai-skilled": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "People lose the ability to pursue purpose-driven careers.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "individuals increasingly lose the ability to pursue purpose-driven careers", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p2", "text": "Some respondents expected people to seek purpose in volunteering, community and family.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 62", "quote": "pervasive job losses may lead to more people seeking purpose through activities like volunteering, community engagement and spending time with loved ones", "kind": "survey" }] },
+          { "id": "social_contract.time.what.p3", "text": "Job quality, autonomy and workplace well-being lose ground.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 77", "quote": "aspects of workplace well-being and good-quality jobs", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Job loss frees time but under insecurity; precarious gig work and constant self-funded reskilling consume what remains. Free time is plentiful but not chosen.", "basis": "inferred", "reasoning": "Fewer paid hours, insecurity and survival pressure; we judge the net effect on time for what matters negative.", "rests_on": ["economy.labour.p6", "social_contract.safety-net.what.p2", "social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Idle time without a career path.", "basis": "inferred", "reasoning": "Few entry jobs.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lost meaningful work; involuntary career churn.", "basis": "inferred", "reasoning": "Purpose-driven careers lost.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Gig hours at others' call; little autonomy.", "basis": "inferred", "reasoning": "Non-standard contracts, lost autonomy.", "rests_on": ["social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Survival crowds out family and community time.", "basis": "inferred", "reasoning": "People prioritise survival.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees may turn to volunteering and family.", "basis": "inferred", "reasoning": "Survey minority view on seeking purpose outside work.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] No described change.", "basis": "inferred", "reasoning": "Nothing in the source.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[ai-skilled] Secure but demanding roles focused on fast adaptation.", "basis": "inferred", "reasoning": "Employers value quick adaptation over well-being.", "rests_on": ["social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "ai-skilled": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Citizens are disempowered, though some anti-technology movements arise.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 76", "quote": "While citizens are left disempowered, some bottom-up anti-technology movements arise.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p2", "text": "Weak social dialogue leaves workers and vulnerable groups without a strong voice.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "the erosion of traditional industrial relations and collective bargaining has severely weakened social dialogue, leaving workers and vulnerable groups without a strong voice", "kind": "commentary" }] },
+          { "id": "social_contract.say.what.p3", "text": "Manipulative algorithms are seen as a threat to democracy.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 60", "quote": "The manipulation of algorithms to influence user satisfaction, engagement, political views and awareness is also seen as a significant threat to democracy", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "AI owners capture the state, unions collapse with standard jobs, and manipulated information erodes trust.", "basis": "inferred", "reasoning": "Rests on power answers and cited algorithmic manipulation.", "rests_on": ["economy.power.p4", "social_contract.safety-net.what.p1", "social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Disillusioned; some join anti-technology or extremist movements.", "basis": "inferred", "reasoning": "Cited movements; age link assumed.", "rests_on": ["social_contract.say.what.p1", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose workplace voice and political influence.", "basis": "inferred", "reasoning": "Unions powerless; citizens disempowered.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Gig workers lack any collective representation.", "basis": "inferred", "reasoning": "Task-based contracts are non-unionised.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Vulnerable groups left without a strong voice.", "basis": "inferred", "reasoning": "Cited directly for vulnerable groups.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Disempowered as citizens like everyone else.", "basis": "inferred", "reasoning": "General disempowerment.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] AI owners dominate policymakers and public institutions.", "basis": "inferred", "reasoning": "Cited capture.", "rests_on": ["economy.power.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.say.who.p7", "text": "[ai-skilled] Valued at work but share citizens' loss of political voice.", "basis": "inferred", "reasoning": "Capture affects all non-owners.", "rests_on": ["economy.power.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.why.p1", "premise.summary.p3"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "ai-skilled", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "ai-skilled": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI transforms skills development and blurs formal and non-formal learning.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 78", "quote": "AI advances radically transform skills development across all segments, dissolving traditional boundaries between formal and non-formal provision.", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Human teachers and guidance professionals are not completely replaced.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 78", "quote": "the human roles of teachers, trainers and career guidance professionals are not completely replaced", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p3", "text": "AI-heavy learning risks isolation, anxiety and health problems for the marginalised.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 67", "quote": "with risks of increased isolation, anxiety and health issues", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "AI's gains flow to the few who own it; others get AI-powered learning tools but not the income or ownership that progress brings.", "basis": "inferred", "reasoning": "Rests on gains and power answers and cited learning effects.", "rests_on": ["economy.gains.p1", "social_contract.safety-net.what.p3", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Access to AI learning tools, but no jobs to use them in.", "basis": "inferred", "reasoning": "Tools spread, jobs vanish.", "rests_on": ["social_contract.progress.what.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Displaced by the progress they once used.", "basis": "inferred", "reasoning": "Technical work automated.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Little share in gains; precarious service work.", "basis": "inferred", "reasoning": "Low-paid remaining jobs.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Marginalised further; AI learning brings isolation risks.", "basis": "inferred", "reasoning": "Cited risks for marginalised groups.", "rests_on": ["social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Little share; pensions strained.", "basis": "inferred", "reasoning": "Concentration and fiscal strain.", "rests_on": ["economy.gains.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture the wealth AI creates.", "basis": "inferred", "reasoning": "Cited concentration of wealth.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p7", "text": "[ai-skilled] Share in progress through scarce skills and firm investment.", "basis": "inferred", "reasoning": "Recruited and trained.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "ai-skilled", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "ai-skilled": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "Most respondents (63%) agreed AI owners could come to rule the democratic stage.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 60", "quote": "43% somewhat agree and 20% strongly agree", "kind": "survey" }] },
+        { "id": "conditions.conditions.p2", "text": "55% thought it could fuel bottom-up movements that counteract AI's harm to democracy.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 60", "quote": "55% of respondents also note that this could fuel bottom-up", "kind": "survey" }] },
+        { "id": "conditions.conditions.p3", "text": "The outcome rests on concentrated AI ownership, no regulation and AI capable of replacing most technical work. Effective regulation, or a backlash that restores collective bargaining, would move it towards B or A.", "basis": "inferred", "reasoning": "Capture and absence of regulation are what turn replacement into dispossession.", "rests_on": ["premise.policy.p1", "premise.summary.p1", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Weak regulation and oversight threaten democracy and worsen environmental damage.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 10", "quote": "Insufficient regulations and oversight have created a power imbalance, threatening democracy and exacerbating environmental degradation.", "kind": "scenario" }] },
+        { "id": "other.other.p2", "text": "The survey rejected the original assumption that AI ends formal education; the consolidated text keeps human teachers.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 63", "quote": "Findings strongly reject the idea that AI tutors and AI-powered tools will have replaced teachers and trainers", "kind": "survey" }] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "72% agreed human-centric skills become more important.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 61", "quote": "54% somewhat agree and 18% strongly agree", "kind": "survey" }] },
+          { "id": "figures.figures.p2", "text": "Over 40% expected firms to train only a limited share of high-skilled staff.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 61", "quote": "over 40% of respondents believe that companies will invest in the skills", "kind": "survey" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Agree AI owners rule the democratic stage", "value": 63, "unit": "% of respondents", "year": 2024, "locator": "p. 60", "basis": "cited" },
+          { "label": "Expect bottom-up anti-technology movements", "value": 55, "unit": "% of respondents", "year": 2024, "locator": "p. 60", "basis": "cited" },
+          { "label": "Agree human-centric skills grow in importance", "value": 72, "unit": "% of respondents", "year": 2024, "locator": "p. 61", "basis": "cited" },
+          { "label": "Expect firms to train only a limited high-skilled share", "value": "over 40", "unit": "% of respondents", "year": 2024, "locator": "p. 61", "basis": "cited" },
+          { "label": "Expect AI benefits to be equitably redistributed", "value": 11, "unit": "% of respondents", "year": 2024, "locator": "p. 62", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "By 2040 a few major players own AI and dominate the global economy, and most human jobs are replaced by AI.", "refs": ["premise.summary.p1", "premise.summary.p2"] },
+      { "text": "AI owners extend their influence over policymakers, no regulation protects citizens, and democracy is undermined as extremist movements emerge.", "refs": ["economy.power.p1", "premise.policy.p1", "premise.summary.p3"] },
+      { "text": "Remaining work is non-standard and precarious, and workers are left alone to reskill.", "refs": ["economy.labour.p2", "economy.wages.p1", "social_contract.safety-net.what.p2"] },
+      { "text": "For households every promise breaks, apart from a small AI-skilled group and the owners themselves.", "refs": ["social_contract.effort.typical", "social_contract.effort.best_off", "social_contract.progress.who.p6"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "AI owners use AI to drive growth and expand their market shares.", "refs": ["economy.growth.p1"] },
+        { "text": "We infer large productivity gains, with output growth held back by weak household demand.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "Large parts of the population are pushed out of work, hiring is limited to the highly AI-skilled, and firms see no reason to train a disposable workforce.", "refs": ["economy.labour.p1", "economy.labour.p3", "economy.labour.p2"] },
+        { "text": "Human-centric skills rise in importance as the hardest for AI to replace.", "refs": ["economy.labour.p5"] },
+        { "text": "A quarter of survey respondents expected fewer hours rather than dismissals.", "refs": ["economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "Remaining jobs are often precarious, low-paying and without benefits.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer typical pay falls sharply and labour's share collapses towards AI owners.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "Unchecked AI concentrates power and wealth, corporations put profits over people, and smaller firms may be pushed out.", "refs": ["economy.gains.p1", "economy.gains.p3", "economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "AI owners come to dominate public institutions and authoritarian powers rise at their service; policymakers cannot act without them.", "refs": ["economy.power.p4", "economy.power.p2", "economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Prices are not discussed; we judge them mixed, with dear energy and possibly cheaper automated goods.", "refs": ["economy.prices.p1"] }
+      ],
+      "public_finances": [
+        { "text": "Public finances are not discussed; we infer a shrinking labour tax base and rising needs strain a state that will not tax AI owners.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "High-skilled workers concentrate in AI-advanced nations, irregular migration into the EU rises and causes social tension, and talent competition shrinks.", "refs": ["economy.international.p1", "economy.international.p2", "economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Job loss, falling pay, a state unable to protect, and lost voice are the channels; jobs matter most.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "People compete with each other and with machines for fewer jobs, facing frequent involuntary career changes, while unchecked automated hiring allows discrimination.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.what.p1", "social_contract.effort.what.p4"] },
+        { "text": "Company training goes only to a small AI-skilled minority.", "refs": ["social_contract.effort.what.p3"] },
+        { "text": "We judge mid-career professionals lose most, as their technical work is fully automated.", "refs": ["social_contract.effort.who.p2"] }
+      ],
+      "essentials": [
+        { "text": "Unemployment, poverty and exclusion spread, and people put survival first.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p2"] },
+        { "text": "We infer collapsing incomes rather than prices put essentials out of reach.", "refs": ["social_contract.essentials.why.p1"] }
+      ],
+      "safety-net": [
+        { "text": "Unions lose their power, workers are left alone, and only 11% of experts thought AI's gains would fund social welfare.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2", "social_contract.safety-net.what.p3"] },
+        { "text": "We infer a large fall in protection, worst for low-income households.", "refs": ["social_contract.safety-net.why.p1", "social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "People lose the chance of purpose-driven careers and good-quality jobs; some respondents expected purpose to be sought in volunteering and family.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p3", "social_contract.time.what.p2"] },
+        { "text": "We judge free time rises but is insecure and unchosen.", "refs": ["social_contract.time.why.p1"] }
+      ],
+      "say": [
+        { "text": "Citizens are disempowered and workers lack a strong voice, though anti-technology movements arise; algorithmic manipulation threatens democracy.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2", "social_contract.say.what.p3"] }
+      ],
+      "progress": [
+        { "text": "AI transforms learning but human teachers remain, and AI-heavy learning risks isolation and anxiety for the marginalised.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2", "social_contract.progress.what.p3"] },
+        { "text": "We infer AI's wealth flows to its owners, not to households.", "refs": ["social_contract.progress.why.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "All six promises fall sharply for non-owners; the line runs between AI owners and a small AI-skilled group on one side and everyone else on the other.", "refs": ["social_contract.effort.typical", "social_contract.say.typical", "social_contract.progress.who.p6", "social_contract.effort.who.p7"] }
+    ],
+    "inference_notes": [
+      { "text": "Job replacement, concentrated ownership, state capture and lost voice are strongly cited; pay, prices, finances and group rankings are mostly our inference.", "refs": ["premise.summary.p2", "economy.power.p4", "economy.wages.p2", "economy.public_finances.p1"] },
+      { "text": "Survey results softened the original assumptions on education, and many respondents expected counter-movements.", "refs": ["other.other.p2", "conditions.conditions.p2"] }
+    ]
+  }
+}

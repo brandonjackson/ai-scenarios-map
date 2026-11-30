@@ -1,0 +1,514 @@
+{
+  "id": "cedefop-opportunities",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "sha256": "3b1a89b6244333ab7be91b250a3bbd86fd4dbfe83682a3deb0083a03b21f36a4" }],
+  "baseline": "the time of writing (2024-25)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text: executive summary, method chapters 1-2, chapter 3 (Scenario A assumptions and semi-Delphi results), the sibling chapters 4-6, chapter 7 (consolidated scenarios) and chapter 8. Annex tables (trends, evolution paths, scenario overview, questionnaire) and references were not read in detail.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Followed the consolidated scenario in section 7.1 as the final version. Chapter 3 assumptions and survey findings are cited where 7.1 is silent or where the survey revised them. The executive summary repeats 7.1 almost word for word. Locators are printed page numbers.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of four scenarios built by morphological analysis of trends into four evolution paths.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "four distinct evolution paths emerged, which resulted in", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The four scenarios centre on AI use and how it interacts with other trends.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "The four scenarios are centred around the trend of AI use and its interplay with several other trends", "kind": "framing" }] },
+          { "id": "source.set.p3", "text": "The outlines were tested in a semi-Delphi survey of 132 respondents.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "A total of 132 respondents from various sectors completed the survey", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "Siblings: B 'left alone to ride the tide' (cedefop-ride-tide), C 'staying afloat' (cedefop-afloat), D 'AI unleashed' (cedefop-unleashed). A is the most positive.", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors call the scenarios exploratory, not predictive, meant to find areas needing attention.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "These scenarios are not predictive but rather exploratory, aiming to identify areas that require attention", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The survey asked experts about the likelihood and features of the scenarios.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "The survey aimed to gather expert opinions on the likelihood and characteristics of the four distinct scenarios", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p2", "text": "The report gives agreement rates for single assumptions but no probability or ranking for the scenario as a whole.", "basis": "inferred", "reasoning": "Chapters 3 and 7 report support for individual statements only; no overall likelihood is given anywhere.", "rests_on": ["source.authors_likelihood.p1", "source.framing.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "inferred", "rests_on": ["source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The setting is the European Union.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 79", "quote": "the EU can build a future-ready workforce capable of thriving in an AI-driven world", "kind": "commentary" }] }
+        ],
+        "values": {
+          "scope": { "value": "region", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "European Union", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The study looks ahead to 2040, and each scenario is written as a picture of that year.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "create a shared and comprehensive vision for continuing skills development by 2040", "kind": "framing" }] }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "by 2040", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "No dated events lie between today and 2040; the scenario describes the state reached by 2040.", "basis": "inferred", "reasoning": "Section 7.1 opens 'It is 2040' and describes conditions, not a sequence of dated steps.", "rests_on": ["timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "By 2040 the EU labour force shrinks, yet AI and technology fuel a booming economy that creates jobs.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "pp. 9, 69", "quote": "However, the economy is booming and creating new jobs, fuelled by technological innovations and the impact of AI.", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Skills shortages deepen and employers compete fiercely for talent.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "skills shortages increase, recruitment challenges deepen further and the competition for talent becomes fiercer than ever", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Most workers and organisations benefit from AI.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "Most workers and organisations benefit from AI advancements.", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI replaces repetitive and low-skilled tasks and creates demand for higher-level skills and jobs.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 29", "quote": "allows for the replacement of repetitive and low-skilled tasks, but, at the same time, it creates demand for higher-level skills and jobs", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "AI builds immersive virtual and augmented reality learning environments.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 70", "quote": "AI elevates learning experiences through the development of immersive augmented and virtual reality environments", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "AI is a broad assistant to human work but does not match human-centric skills. The source does not discuss robotics; we assume automation reaches some physical routine tasks.", "basis": "inferred", "reasoning": "Routine tasks are automated while human-centric skills take centre stage, which fits broad assistance. Physical reach is assumed from 'automation of repetitive tasks'; the source names no robotics.", "rests_on": ["premise.capabilities.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "AI's benefits reach organisations of every type and size.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 29", "quote": "The benefits of AI cut across all types and sizes of organisations", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Business disruption is moderate, so workplace changes stay manageable.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 30", "quote": "The moderate rate of business disruption also means that changes in tasks and skills needs in workplaces are manageable", "kind": "scenario" }] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p1", "premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The source does not say who supplies AI. Because benefits reach firms of all sizes, we assume access is not concentrated.", "basis": "inferred", "reasoning": "Wide access across organisation sizes fits a competitive market; no provider structure is described, so this is assumed.", "rests_on": ["premise.adoption.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Inclusiveness in education and training becomes much more important.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 30", "quote": "The importance of inclusiveness in education and training rises substantially", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "Shortages call for more cooperation between employers, learning providers and policymakers.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 31", "quote": "Skills shortages continue to grow, calling for increased cooperation between employers, learning providers and policymakers", "kind": "scenario" }] },
+          { "id": "premise.policy.p3", "text": "The authors say the good outcome holds only if inclusivity and sustainability are prioritised.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 79", "quote": "provided inclusivity and sustainability are prioritised", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "The tight labour market comes from demography and AI without new policy, but the inclusive outcome depends on deliberate policy.", "basis": "inferred", "reasoning": "The jobs boom is driven by AI and a shrinking workforce; the authors attach conditions on inclusion and the digital divide to the good result.", "rests_on": ["premise.summary.p1", "premise.policy.p3", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stance": { "value": "mixed", "basis": "inferred", "rests_on": ["premise.policy.p4"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "The EU labour market expands and creates jobs, driven by AI.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 29", "quote": "the EU labour market still expands and creates more jobs, driven by technological transformation and the impact of AI", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "With a shrinking workforce, a booming economy implies large output gains per worker; the gains show up across sectors and firm sizes.", "basis": "inferred", "reasoning": "Output rises while the labour force falls, so productivity must rise; benefits reach all organisation types.", "rests_on": ["premise.summary.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["premise.summary.p1"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Automation takes over repetitive and low-skilled tasks and frees workers for more fulfilling careers.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "The technological advancements increasingly enable the automation of repetitive and low-skilled tasks and free up workers to pursue more fulfilling careers.", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Affected workers upskill and reskill rather than being displaced.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "Rather than displacing workers, this shift creates opportunities for those in the occupations affected to upskill and reskill", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "The labour market is very tight.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "The labour market is very tight.", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Human-centric skills take centre stage.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "human-centric skills have taken centre stage", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "The survey tempered the tightening: automation, longer working lives and migration may keep the labour market close to today's.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 37", "quote": "the consolidated scenario suggests a future that is not drastically different from the current landscape", "kind": "survey" }] },
+          { "id": "economy.labour.p6", "text": "Employment rises slightly, capped by the shrinking labour force; unemployment falls. Hours are not discussed; we assume they stay roughly as now.", "basis": "inferred", "reasoning": "Jobs are created faster than workers appear, so unemployment falls and participation is drawn up; hours are assumed unchanged because the source is silent.", "rests_on": ["economy.growth.p1", "economy.labour.p3", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "unemployment": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p3", "economy.labour.p6"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["economy.labour.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The source gives no wage figures. Employers competing for scarce workers would push up typical real pay, and labour's share with it.", "basis": "inferred", "reasoning": "A very tight labour market and fierce competition for talent raise the price of labour; this standard mechanism is our addition.", "rests_on": ["economy.labour.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.wages.p2", "text": "The authors describe declining inequalities, but only if the digital divide is managed.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "a thriving economy and declining inequalities, but only if the digital divide is managed", "kind": "commentary" }] },
+          { "id": "economy.wages.p3", "text": "Survey respondents expected low value-added and routine sectors to feel less pressure to retain workers.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "companies in sectors with a lower value added and/or the prevalence of routine types of jobs may not feel the pressure", "kind": "survey" }] }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p2", "economy.wages.p3"] },
+          "labour_share": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Most workers benefit, along with changes in skills development.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "Most workers benefit from these trends and from changes in the skills development landscape.", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Employers turn to untapped talent such as disadvantaged groups.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 29", "quote": "employers turn to previously untapped talent sources, such as disadvantaged groups", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "Gains are broadly shared: adopting firms grow, and scarce workers capture much of the rest through pay and choice.", "basis": "inferred", "reasoning": "Scarcity of labour hands bargaining power to workers, while AI benefits reach all firm sizes.", "rests_on": ["economy.gains.p1", "economy.wages.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p3"] },
+          "main_winners": { "value": "workers with in-demand and human-centric skills; adopting firms of all sizes", "basis": "inferred", "rests_on": ["economy.gains.p3", "economy.labour.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Social dialogue is strengthened through collaboration of unions, employers and governments.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "In Scenario A, social dialogue is strengthened through collaborative efforts between trade unions, employers’ organisations and governments", "kind": "commentary" }] },
+          { "id": "economy.power.p2", "text": "No AI owner shapes the state; tripartite institutions keep working and the state retains capacity to act.", "basis": "inferred", "reasoning": "The scenario shows strengthened tripartite dialogue and no concentration of AI power.", "rests_on": ["economy.power.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The source says nothing on prices. Skilled labour is the scarce input; we assume the household price level is broadly unchanged.", "basis": "inferred", "reasoning": "Scarcity of talent is explicit; productivity gains may offset wage pressure on prices, which we assume net out.", "rests_on": ["premise.summary.p2", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "skilled workers and talent", "basis": "cited", "rests_on": ["premise.summary.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The source is silent on public finances. Strong growth, high employment and rising pay would lift tax revenue, while ageing raises spending pressure; we judge the position somewhat stronger.", "basis": "inferred", "reasoning": "A booming economy with near-full employment widens the tax base; ageing pressure on pensions and care is our addition.", "rests_on": ["premise.summary.p1", "economy.labour.p6", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are not discussed; nothing in a broad, manageable boom points to a crisis, so we assume stability.", "basis": "inferred", "reasoning": "Moderate disruption and broad gains give no trigger for a correction; this is assumed.", "rests_on": ["premise.adoption.p2", "economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Employers feel pressure across borders and international competition for talent intensifies.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 29", "quote": "The pressure on employers is felt across borders, and the international competition for talent intensifies.", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "Workers sell services to several employers, even in other countries.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 70", "quote": "provide their services to different employers and even across different countries", "kind": "scenario" }] },
+          { "id": "economy.international.p3", "text": "Irregular migration into the EU slows.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 29", "quote": "the slowing of irregular migration flows", "kind": "scenario" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this economy mainly through jobs and pay in a tight labour market, and through better, AI-supported learning and guidance; prices and taxes matter less.", "basis": "inferred", "reasoning": "The scenario's mechanisms are labour scarcity and skills development; it says little on prices or transfers.", "rests_on": ["economy.labour.p3", "economy.wages.p1", "social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs, wages, learning and guidance services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Abundant jobs and AI-supported guidance give people more scope to shape their careers.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "The abundance of jobs and advanced technology adoption in learning and counselling environments offer greater opportunities for shaping people’s career pathways", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Voluntary job changes rise as people chase better opportunities.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 30", "quote": "The pace of voluntary job changes increases as people pursue better career opportunities.", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p3", "text": "Survey respondents cautioned that only some workers will use this to self-direct their careers.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 36", "quote": "While workers will be better off generally, benefiting from persistent skills shortages, only some will take advantage of this", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "A shrinking workforce meets AI-driven job creation, so employers compete for workers and reward skills and reskilling.", "basis": "inferred", "reasoning": "Labour scarcity raises the return to effort and training; augmentation means reskilling leads to higher-value roles.", "rests_on": ["economy.labour.p2", "economy.labour.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Employers short of talent hire and train newcomers readily; first jobs come easier and purpose-driven paths open.", "basis": "inferred", "reasoning": "Tight markets ease entry; this is our application to young people.", "rests_on": ["economy.labour.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Human-centric skills are in demand; skilled staff gain choice, flexible work and better offers.", "basis": "inferred", "reasoning": "Human-centric skills take centre stage and retention effort concentrates on specialised skills.", "rests_on": ["economy.labour.p4", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Routine and low-skilled tasks are automated; workers must reskill, and low value-added sectors feel less pressure to retain them.", "basis": "inferred", "reasoning": "Automation targets routine tasks; survey notes weaker retention pressure in routine sectors.", "rests_on": ["economy.labour.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Disadvantaged groups are recruited as untapped talent, though the survey expects only moderate gains in inclusive hiring.", "basis": "inferred", "reasoning": "Employers turn to disadvantaged groups; survey moderates the scale.", "rests_on": ["economy.gains.p2", "social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Scarce labour keeps older workers in demand, but those with weak digital skills may struggle with digitally delivered retraining.", "basis": "inferred", "reasoning": "Labour scarcity favours retention; digital-literacy barriers are cited for learning, and their link to age is our assumption.", "rests_on": ["economy.labour.p3", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Firms gain from AI but pay more to attract and keep scarce talent.", "basis": "inferred", "reasoning": "Employers must attend to loyalty and retention as skills dwindle.", "rests_on": ["premise.adoption.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["economy.wages.p2", "economy.gains.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The source says nothing about housing, food, energy or care costs. Rising real pay would make essentials somewhat easier to afford for most households.", "basis": "inferred", "reasoning": "Wages rise against an assumed stable price level; the cost of living itself is not described.", "rests_on": ["economy.wages.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Affordability follows pay in a tight labour market; we add that labour-intensive care may grow dearer as workers become scarce in an ageing society.", "basis": "inferred", "reasoning": "Labour scarcity raises costs of services that cannot be automated (cost disease); this link is our addition.", "rests_on": ["economy.wages.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Better job offers raise incomes against costs.", "basis": "inferred", "reasoning": "Follows the effort channel.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Higher pay for scarce skills eases the cost of living.", "basis": "inferred", "reasoning": "Follows the wage channel.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Pay rises with labour scarcity but less in routine, low value-added sectors.", "basis": "inferred", "reasoning": "Weaker retention pressure in routine sectors.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] More people move into work, which lifts household incomes.", "basis": "inferred", "reasoning": "Employers recruit disadvantaged groups.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on fixed incomes gain little from pay rises and face dearer care if care workers are scarce.", "basis": "inferred", "reasoning": "Care cost pressure from labour scarcity is our assumption.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Little change to affordability.", "basis": "inferred", "reasoning": "Owners are not budget-constrained on essentials.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Trade unions extend support to workers outside traditional contracts.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "motivates trade unions to expand their support to workers who are not covered by traditional employment contracts", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Education and training become more flexible, accessible and responsive, easing transitions.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 70", "quote": "the education and training system becomes more flexible, accessible and responsive", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Benefits and pensions are not described. Few people need unemployment support when jobs are plentiful, and retraining is easier to reach.", "basis": "inferred", "reasoning": "Low unemployment lightens demand on the net; accessible training acts as a transition support.", "rests_on": ["economy.labour.p6", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Strong revenue and low unemployment keep the net affordable; strengthened social dialogue extends cover to non-standard work.", "basis": "inferred", "reasoning": "Rests on fiscal and power answers.", "rests_on": ["economy.public_finances.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Young people in flexible work gain union cover and accessible training.", "basis": "inferred", "reasoning": "Unions reach non-standard workers.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Little need for the net; retraining is easy to find.", "basis": "inferred", "reasoning": "Low unemployment and flexible training.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Reskilling routes out of automated routine tasks become easier to use.", "basis": "inferred", "reasoning": "Accessible training supports moves to higher-value roles.", "rests_on": ["economy.labour.p2", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Inclusive training and active recruitment pull benefit recipients into work.", "basis": "inferred", "reasoning": "Inclusiveness rises and employers recruit disadvantaged groups.", "rests_on": ["premise.policy.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions are not discussed; ageing may strain them, so we judge little change.", "basis": "inferred", "reasoning": "Ageing pressure is our addition.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "Owners rarely rely on the net.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p3"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "More people pursue purpose-driven careers seeking satisfying, meaningful work.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "pp. 30, 69", "quote": "seeking higher satisfaction and more meaningful work", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p2", "text": "Automation frees workers from routine tasks.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 11", "quote": "automation is leveraged to liberate workers from routine tasks", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p3", "text": "Digital learning raises worries about screen time and well-being.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 70", "quote": "concerns around excessive screen time and its potential negative effects on people’s well-being", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Worker bargaining power lets people choose flexible, meaningful work; automation removes drudgery. Continuous digital learning adds screen time.", "basis": "inferred", "reasoning": "Tight labour markets give workers leverage over conditions; flexible arrangements are cited.", "rests_on": ["economy.labour.p3", "economy.international.p2", "social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Purpose-driven and flexible careers become a real option.", "basis": "inferred", "reasoning": "Job abundance widens choice.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Flexible multi-employer work and meaningful roles; more screen-based learning.", "basis": "inferred", "reasoning": "Flexible arrangements and digital learning.", "rests_on": ["economy.international.p2", "social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Less routine drudgery, but in-person jobs offer less flexibility over place and time.", "basis": "inferred", "reasoning": "Physical presence limits flexible arrangements; our assumption.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Moving into work brings income but less free time; quality of jobs is improving.", "basis": "inferred", "reasoning": "Recruitment into work trades time for income.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Little described change; may be drawn into longer working lives.", "basis": "inferred", "reasoning": "Labour scarcity favours longer careers; assumed.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] No described change.", "basis": "inferred", "reasoning": "Nothing in the source.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Unions, employers and governments work together through strengthened social dialogue, with unions reaching non-standard workers.", "basis": "inferred", "reasoning": "Restates the cited power and safety-net passages as households' voice at work.", "rests_on": ["economy.power.p1", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.say.what.p2", "text": "Sustainability becomes the core of most policy areas, suggesting governments respond to public concern.", "basis": "inferred", "reasoning": "Policy follows public recognition of climate impact.", "rests_on": ["other.other.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Labour scarcity gives workers leverage, and no AI owner captures the state, so collective institutions gain weight.", "basis": "inferred", "reasoning": "Bargaining power plus absence of capture.", "rests_on": ["economy.labour.p3", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Young flexible workers gain representation they lacked.", "basis": "inferred", "reasoning": "Unions extend to non-standard contracts.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Scarce skills give strong individual voice at work.", "basis": "inferred", "reasoning": "Retention pressure in specialised roles.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Gain through stronger tripartite dialogue, less through individual leverage.", "basis": "inferred", "reasoning": "Routine sectors feel less retention pressure.", "rests_on": ["economy.power.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Inclusion becomes a stated priority in skills policy.", "basis": "inferred", "reasoning": "Inclusiveness rises substantially.", "rests_on": ["premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p5", "text": "[older] No described change in voice.", "basis": "inferred", "reasoning": "Nothing specific in the source.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Share influence through dialogue rather than dominating it.", "basis": "inferred", "reasoning": "Tripartite collaboration.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI creates opportunities for growth, social mobility and sustainability.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 11", "quote": "In Scenario A, AI is leveraged to create new opportunities for economic growth, social mobility and environmental sustainability", "kind": "commentary" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Personalised digital learning greatly helps people from disadvantaged backgrounds.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 71", "quote": "which greatly helps individuals from disadvantaged backgrounds", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p3", "text": "People with weak digital literacy or poor infrastructure may need extra support to benefit.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 70", "quote": "People with limited digital literacy or those residing in areas with inadequate digital infrastructure may need more support", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p4", "text": "Human guidance counsellors become more vital than ever amid abundant choice.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 71", "quote": "making the roles of guidance and counselling professionals more vital than ever", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Broad diffusion of AI and worker bargaining power spread the gains; AI-personalised learning extends access, limited by the digital divide.", "basis": "inferred", "reasoning": "Rests on gains and wage answers plus the cited learning effects.", "rests_on": ["economy.gains.p3", "economy.wages.p2", "social_contract.progress.what.p2", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Digitally fluent newcomers get the most from adaptive learning and job abundance.", "basis": "inferred", "reasoning": "Digital fluency of the young is our assumption.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Augmented by AI and rewarded for human-centric skills.", "basis": "inferred", "reasoning": "Augmentation mode.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain via reskilling into higher-value roles.", "basis": "inferred", "reasoning": "Upskilling opportunities.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Personalised learning greatly helps the disadvantaged, if they have digital access.", "basis": "inferred", "reasoning": "Cited help, conditional on infrastructure.", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Those with limited digital literacy gain least from digitally delivered progress.", "basis": "inferred", "reasoning": "Link between age and digital literacy is assumed.", "rests_on": ["social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Share in the boom through growing firms.", "basis": "inferred", "reasoning": "Firms of all sizes benefit.", "rests_on": ["premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "Survey respondents noted employers may prefer automation or outsourcing to inclusive hiring when short of skills.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 31", "quote": "employers are always likely to prioritise alternative solutions, such as automation or outsourcing, to address skills shortages", "kind": "survey" }] },
+        { "id": "conditions.conditions.p2", "text": "A minority (28%) expected AI to replace human-centric skills too.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "AI capabilities will develop so quickly that they will increasingly be able to replace human-centric skills as well", "kind": "survey" }] },
+        { "id": "conditions.conditions.p3", "text": "The outcome rests on AI augmenting rather than replacing workers, on a shrinking workforce keeping labour scarce, and on policy managing the digital divide. If AI also replaces human-centric skills, or firms automate rather than include, the world tips towards B or D.", "basis": "inferred", "reasoning": "Labour scarcity drives every gain here; removing it through replacement leads to the siblings' mechanisms.", "rests_on": ["conditions.conditions.p1", "conditions.conditions.p2", "economy.wages.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Technology does not solve the climate crisis.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "This does not solve the climate change crisis.", "kind": "scenario" }] },
+        { "id": "other.other.p2", "text": "Sustainability becomes the core of most policy areas.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 69", "quote": "Sustainable considerations become the core of most policy areas", "kind": "scenario" }] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "82% of respondents saw a positive link between skills shortages and inclusive hiring.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 31", "quote": "positive link between skills shortages and growing inclusiveness and diversity in hiring", "kind": "survey" }] },
+          { "id": "figures.figures.p2", "text": "88% agreed human-centric skills stay indispensable.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 33", "quote": "88% of respondents support this statement", "kind": "survey" }] },
+          { "id": "figures.figures.p3", "text": "84% expected employers to prioritise retention; 85% expected tighter labour markets.", "basis": "cited", "evidence": [{ "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "84% of respondents support this statement, although", "kind": "survey" }, { "source": "cedefop-preparing-2040-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "85% of respondents agree with this assumption", "kind": "survey" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Survey respondents (all scenarios)", "value": 132, "unit": "respondents", "year": 2024, "locator": "p. 27", "basis": "cited" },
+          { "label": "Agree skills shortages raise inclusive hiring", "value": 82, "unit": "% of respondents", "year": 2024, "locator": "p. 31", "basis": "cited" },
+          { "label": "Agree human-centric skills stay indispensable", "value": 88, "unit": "% of respondents", "year": 2024, "locator": "p. 33", "basis": "cited" },
+          { "label": "Agree employers prioritise retention", "value": 84, "unit": "% of respondents", "year": 2024, "locator": "p. 34", "basis": "cited" },
+          { "label": "Agree EU labour markets tighter by 2040", "value": 85, "unit": "% of respondents", "year": 2024, "locator": "p. 34", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "By 2040 the EU's labour force is shrinking, yet AI fuels a booming economy that keeps creating jobs.", "refs": ["premise.summary.p1"] },
+      { "text": "Employers compete fiercely for scarce talent, and most workers and organisations benefit from AI.", "refs": ["premise.summary.p2", "premise.summary.p3"] },
+      { "text": "AI automates routine tasks while workers reskill into higher-value roles built on human-centric skills.", "refs": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p4"] },
+      { "text": "Cedefop presents it as the most positive of four exploratory scenarios, good only if inclusion and sustainability are prioritised.", "refs": ["source.framing.p1", "premise.policy.p3"] },
+      { "text": "For households it is a world where scarce labour gives workers leverage, so effort, time and voice all improve.", "refs": ["social_contract.effort.why.p1", "social_contract.time.why.p1", "social_contract.say.why.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The labour market expands and creates jobs, driven by AI.", "refs": ["economy.growth.p1"] },
+        { "text": "Because output booms while the workforce shrinks, productivity per worker must rise substantially, with gains spread across firms of all sizes.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "Automation takes over repetitive tasks, but affected workers upskill instead of being displaced, and the labour market is very tight.", "refs": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p3"] },
+        { "text": "Survey respondents tempered this, expecting automation, longer working lives and migration to keep the market close to today's.", "refs": ["economy.labour.p5"] },
+        { "text": "We read this as slightly higher employment and falling unemployment.", "refs": ["economy.labour.p6"] }
+      ],
+      "wages": [
+        { "text": "The authors describe declining inequalities, conditional on managing the digital divide.", "refs": ["economy.wages.p2"] },
+        { "text": "The source gives no pay figures; we infer that competition for scarce workers lifts typical real pay and labour's share.", "refs": ["economy.wages.p1"] },
+        { "text": "Routine, low value-added sectors feel less pressure to retain workers, limiting gains there.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Most workers benefit, and employers recruit previously untapped disadvantaged groups.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "We judge the gains broadly shared between adopting firms and scarce workers.", "refs": ["economy.gains.p3"] }
+      ],
+      "power": [
+        { "text": "Social dialogue between unions, employers and governments is strengthened.", "refs": ["economy.power.p1"] },
+        { "text": "No AI owner shapes the state.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Skilled labour is the scarce input; the source is silent on prices, and we assume the household price level is broadly unchanged.", "refs": ["economy.prices.p1"] }
+      ],
+      "public_finances": [
+        { "text": "Public finances are not discussed; we infer growth and employment lift revenue while ageing adds some spending pressure, leaving the state somewhat stronger.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "International competition for talent intensifies, workers serve employers in other countries, and irregular migration into the EU slows.", "refs": ["economy.international.p1", "economy.international.p2", "economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Jobs and pay in a tight labour market, plus AI-supported learning and guidance, are the main channels.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Abundant jobs and AI-supported guidance give people more scope to shape careers, and voluntary job changes rise.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2"] },
+        { "text": "Survey respondents cautioned that only some will use this freedom.", "refs": ["social_contract.effort.what.p3"] },
+        { "text": "We judge entrants gain most from employers hungry for talent, while in-person workers in routine roles gain least as their tasks are automated.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "The source says nothing about the cost of living; we infer rising pay makes essentials slightly easier to afford.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We assume retirees gain least, since scarce care workers may make care dearer.", "refs": ["social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Unions extend support to workers without traditional contracts, and training becomes more accessible.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"] },
+        { "text": "With few people out of work, we infer the net is lightly loaded and affordable; pensions are not discussed.", "refs": ["social_contract.safety-net.what.p3", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "More people pursue meaningful, purpose-driven careers as automation frees them from routine tasks.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "Digital learning raises worries about screen time.", "refs": ["social_contract.time.what.p3"] },
+        { "text": "We judge professionals gain most through flexible work.", "refs": ["social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "We read strengthened social dialogue and union outreach as more voice for workers, especially young people in flexible work.", "refs": ["social_contract.say.what.p1", "social_contract.say.who.p1"] }
+      ],
+      "progress": [
+        { "text": "AI creates opportunities for growth and social mobility, and personalised learning greatly helps the disadvantaged.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "People with weak digital literacy or poor infrastructure need extra support to share in it.", "refs": ["social_contract.progress.what.p3"] },
+        { "text": "We judge outcomes converge, with older people gaining least.", "refs": ["social_contract.progress.gap", "social_contract.progress.who.p5"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise improves or holds, because labour scarcity hands workers leverage; the weak spots are older people and routine in-person workers.", "refs": ["social_contract.effort.why.p1", "social_contract.essentials.who.p5", "social_contract.effort.who.p3"] }
+    ],
+    "inference_notes": [
+      { "text": "The boom, tight labour market, augmentation and skills developments are cited; pay, prices, public finances and most household effects are our inference.", "refs": ["premise.summary.p1", "economy.wages.p1", "economy.public_finances.p1"] },
+      { "text": "The consolidated text keeps a very tight labour market even though the survey chapter concludes tightening may not happen.", "refs": ["economy.labour.p3", "economy.labour.p5"] }
+    ]
+  }
+}
