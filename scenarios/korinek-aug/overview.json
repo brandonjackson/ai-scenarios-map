@@ -1,0 +1,550 @@
+{
+  "id": "korinek-aug",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "sha256": "6e65fc6d06d5e9dd7150e19f382cfd43a4e9a3d43bba9982a7c041a9fa2f29bc" }],
+  "baseline": "the time of writing (2023)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the four-page IMF Finance & Development article (December 2023, pp. 30-33). This overview follows Scenario I (traditional, business as usual). Charts 1 and 2 are images not in the text layer, so their curves were not read. Locators are printed page numbers. The text layer interleaves two columns, so some quotes are short single-line fragments.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The article sets out three technological scenarios for economic policymakers.", "basis": "cited", "evidence": [{ "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "Following are three technological scenarios spanning a wide range of possible outcomes that economic policymakers should pay attention to", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The set is built on two views of the brain (unbounded versus finite task complexity) plus the timing of AGI. Scenario I follows the unbounded view; Scenarios II and III (sibling korinek-agi) follow the finite view with AGI in 20 or five years.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "This view is encapsulated by panel 1 of Chart 1.", "kind": "scenario" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "This would correspond to the perspective of finite brainpower", "kind": "sibling" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "Scenario III (aggressive, AGI in five years)", "kind": "sibling" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "korinek-agi (Scenario II, AGI in 20 years; Scenario III, AGI in five years); set built from unbounded vs finite human task complexity and AGI timing", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author presents the scenarios as a planning portfolio to stress-test policy frameworks, not as predictions.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "stress-test how our economic and financial policy frameworks would perform in each scenario", "kind": "commentary" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "the future is likely to surprise us.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The author puts each of the three scenarios at more than a 10 percent probability.", "basis": "cited", "evidence": [{ "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "I estimate that each of these scenarios has a greater than 10 percent probability", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "No country or region is named. The scenario is a generic macroeconomy addressed to policymakers in general.", "basis": "inferred", "reasoning": "The article names no place and analyses one stylised economy, so the geography is unspecified.", "rests_on": ["source.set.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "scope": { "value": "unspecified", "basis": "inferred", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "Not specified; a stylised economy, read as a typical advanced economy", "basis": "inferred", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "A macro model (Korinek and Suh 2023) traces paths of output and wages over time for each scenario.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "Korinek and Suh (2023) analyze the implications of the scenarios described for output and wages", "kind": "framing" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "in which the path of output for each", "kind": "framing" }
+          ] },
+          { "id": "timeline.horizon.p2", "text": "Scenario I has no end date. We take its window as the coming two decades, the span the sibling scenarios cover.", "basis": "inferred", "reasoning": "The set is compared over the 20-year horizon of Scenario II; Scenario I is the business-as-usual path over the same span. Adds the assumption that the same window applies.", "rests_on": ["timeline.horizon.p1", "source.set.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "the coming two decades or so (from 2023)", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Wages rise at first in all three scenarios, and keep rising for as long as labour stays scarce.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "Second, wages initially rise in all three", "kind": "framing" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "only as long as labor is scarce", "kind": "framing" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Scenario I has no phases or turning points: automation and reallocation continue steadily through the window.", "basis": "inferred", "reasoning": "Labour never stops being scarce in Scenario I, so the wage turning point of the AGI scenarios never arrives.", "rests_on": ["timeline.events.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI raises productivity and automates a range of cognitive tasks, but displaced workers move into new jobs that are on average more productive.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "Advances in AI boost productivity and automate a range of cognitive work tasks", "kind": "scenario" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "new opportunities for affected workers to move into new jobs that are, on average, more productive than those from which they were displaced", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p2", "text": "It rests on the view that the human brain can take on ever more complex tasks, as workers have done since the Industrial Revolution.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 31", "quote": "more complex tasks are unbounded", "kind": "framing" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 31", "quote": "humans have automated simple tasks (both mechanical and cognitive) and reallocated", "kind": "framing" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 31", "quote": "Straightforward extrapolation would suggest that this process will continue as AI advances", "kind": "framing" }
+          ] },
+          { "id": "premise.summary.p3", "text": "The result is a familiar world: growth on its past trend, rising wages, and the usual churn of jobs, with no turning point for labour.", "basis": "inferred", "reasoning": "Combines the scenario definition with the model results for Scenario I (trend growth, wages rising while labour is scarce).", "rests_on": ["premise.summary.p1", "economy.growth.p1", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI automates a growing range of cognitive tasks but never reaches the most complex tasks humans can do, which keep moving outward.", "basis": "inferred", "reasoning": "Under the unbounded-brain view humans always have more complex tasks to move into, so AI stays behind the human frontier.", "rests_on": ["premise.summary.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "premise.capabilities.p2", "text": "Physical work is not discussed. We assume mechanical automation continues at its historical pace, covering some tasks.", "basis": "inferred", "reasoning": "The framing says past automation covered mechanical as well as cognitive tasks; adds the assumption that this continues unchanged.", "rests_on": ["premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption proceeds at the pace of past technologies: steady enough to keep growth on trend, slowed by organisational frictions and regulation.", "basis": "inferred", "reasoning": "Trend growth implies trend-like diffusion; the frictions the author lists for AGI rollout apply here too. Adds the assumption that they apply to Scenario I.", "rests_on": ["economy.growth.p1", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The underlying model assumes an efficient, competitive economy. Who supplies AI is not discussed.", "basis": "cited", "evidence": [{ "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "chart is cast in an efficient", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "We read supply as competitive, with chip supply as the main constraint.", "basis": "inferred", "reasoning": "Follows the model's efficient-market assumption; chips are named as a capital bottleneck and an indicator of AI investment. Adds the assumption that no provider gains market power.", "rests_on": ["premise.provision.p1", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "No new policy is part of the scenario. The author recommends stress-testing institutions, reforming taxation, expanding safety nets and small basic incomes that can be scaled up.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "as reforming systems of taxation and expanding", "kind": "commentary" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "small basic incomes that can be scaled up", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Growth continues along the trajectory of past decades.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "First, whereas growth continues along the", "kind": "scenario" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "we are used to from past decades in the", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "AI's productivity gains are what keep growth on trend; they show up as workers moving into more productive jobs.", "basis": "inferred", "reasoning": "The scenario has AI boost productivity and move workers to more productive jobs, and the model shows trend growth, so AI sustains rather than lifts the trend.", "rests_on": ["premise.summary.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Cognitive tasks are automated, but displaced workers find new, on average more productive jobs, as in past waves of automation.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "new opportunities for affected workers to move into new jobs that are, on average, more productive than those from which they were displaced", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Employment and hours hold steady. Unemployment stays near normal, with transitional spells for those whose tasks are automated.", "basis": "inferred", "reasoning": "Reallocation into new jobs keeps labour in demand; switching jobs takes time. Adds the assumption that transitions are no slower than in past automation waves.", "rests_on": ["economy.labour.p1", "timeline.events.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.labour.p3", "text": "AI replaces tasks but not workers: people are redeployed to more complex work that AI complements.", "basis": "inferred", "reasoning": "Tasks are automated (replacement) while workers move up the complexity distribution (augmentation of what remains), a mix of both.", "rests_on": ["economy.labour.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "mode": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.labour.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "In the model, wages rise as long as labour stays scarce. In Scenario I labour stays scarce, so wages keep rising.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "Second, wages initially rise in all three", "kind": "scenario" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "only as long as labor is scarce", "kind": "framing" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Real wages rise with productivity. Workers who move into complex tasks gain more than those still in automatable work, so the wage spread shifts in mixed ways.", "basis": "inferred", "reasoning": "Productivity-led growth with scarce labour lifts real pay; reallocation rewards complex-task skills while displaced workers may lose firm-specific pay. Adds the assumption that these effects roughly offset.", "rests_on": ["economy.wages.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p3", "text": "Labour's share of income stays roughly stable, as in past decades.", "basis": "inferred", "reasoning": "A competitive model in which labour stays scarce and growth stays on trend gives no force for a large shift in factor shares. Adds the assumption of historical stability.", "rests_on": ["economy.wages.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains are broadly shared: workers through rising wages and better jobs, consumers through cheaper cognitive services, capital through normal returns.", "basis": "inferred", "reasoning": "With labour scarce and markets competitive, productivity gains pass to wages and prices rather than pooling with AI owners.", "rests_on": ["economy.wages.p1", "economy.wages.p3", "premise.provision.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "workers who move into more productive jobs; consumers", "basis": "inferred", "rests_on": ["economy.gains.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Power is not discussed. With labour still scarce and gains broad, we see no shift of power to AI owners.", "basis": "inferred", "reasoning": "Labour keeps its economic leverage when it stays scarce. Adds the assumption that politics follows that leverage.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Cognitive services that AI automates get cheaper. The general price level changes little relative to rising wages. Human skill at complex tasks and AI chips stay scarce.", "basis": "inferred", "reasoning": "Automation lowers the cost of the tasks it takes over; trend growth implies no break in overall prices. Chips are named as a supply bottleneck. Adds the assumption of ordinary monetary policy.", "rests_on": ["premise.summary.p1", "economy.growth.p1", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "complex-task human skills; AI chips", "basis": "inferred", "rests_on": ["economy.prices.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The scenarios differ on growth, wages, returns to capital, fiscal sustainability, inequality and political stability, and call for reform of safety nets and taxation.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "markedly different economic outcomes across a wide range of indicators, including economic growth, wages and returns to capital", "kind": "framing" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "they call for reforms to our social safety nets and systems of taxation", "kind": "commentary" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "In Scenario I the wage-based tax base grows with pay, and spending pressure rises only slightly, for retraining and transitional support. Public finances need no special response.", "basis": "inferred", "reasoning": "Rising wages and stable employment keep income and payroll taxes growing; job churn adds modest support costs. Adds the assumption of current tax systems.", "rests_on": ["economy.wages.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are not described for this scenario. Trend growth with no labour shock gives no reason for instability.", "basis": "inferred", "reasoning": "Without a break in growth or incomes, there is no shock to asset valuations or credit. Adds the assumption of no AI investment bubble.", "rests_on": ["economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The author says the scenarios affect industrial and development strategies, but gives no detail.", "basis": "cited", "evidence": [{ "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "financial regulation, and industrial and development strategies", "kind": "commentary" }] },
+          { "id": "economy.international.p2", "text": "Trade, capital flows, migration and gaps between countries are not addressed for Scenario I.", "basis": "undetermined", "reason": "The article models one stylised economy and says nothing on cross-country effects." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this economy mainly through jobs and wages: task automation, moves to new jobs, and rising real pay. Prices of cognitive services matter less.", "basis": "inferred", "reasoning": "The scenario's mechanisms run through labour reallocation and wages; no fiscal or asset shock is described.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs (reallocation) and wages", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work keeps paying. People whose tasks are automated must move jobs, but the new jobs are on average more productive and pay rises while labour is scarce.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "new opportunities for affected workers to move into new jobs that are, on average, more productive than those from which they were displaced", "kind": "scenario" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "Second, wages initially rise in all three", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Labour stays scarce because humans can always move to more complex tasks, so effort spent on new skills is rewarded.", "basis": "inferred", "reasoning": "The unbounded-brain premise keeps a frontier of human-only tasks; scarce labour earns rising competitive wages.", "rests_on": ["premise.summary.p2", "economy.wages.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Start careers aimed at the new, more complex tasks without sunk skills in automated ones; rising pay rewards them.", "basis": "inferred", "reasoning": "Reallocation is cheapest for those not yet invested in automated tasks. Adds that assumption.", "rests_on": ["economy.labour.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Cognitive tasks they do are the ones automated; many must retrain and switch jobs, though new jobs are more productive on average.", "basis": "inferred", "reasoning": "The scenario automates cognitive work, which concentrates displacement in office and knowledge jobs.", "rests_on": ["premise.summary.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Little directly automated; pay rises with general wage growth.", "basis": "inferred", "reasoning": "The scenario centres on cognitive tasks; scarce labour lifts wages across the board. Adds the assumption that physical automation stays at historical pace.", "rests_on": ["premise.capabilities.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Rising wages make work pay a little more; routine cognitive jobs some hold may be automated.", "basis": "inferred", "reasoning": "General wage growth plus automation of simpler cognitive tasks. Adds the assumption that some low-paid jobs are routine cognitive work.", "rests_on": ["economy.wages.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers find switching harder; retirees are largely unaffected.", "basis": "inferred", "reasoning": "Reallocation favours those with long careers ahead. Adds that behavioural assumption.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Earn normal returns; no special gain from effort's reward shifting.", "basis": "inferred", "reasoning": "With labour scarce, gains go mostly to wages.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Steady through the window: no turning point, just continued churn.", "basis": "inferred", "reasoning": "Scenario I has no phase in which labour stops being scarce.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1", "social_contract.effort.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials stay about as affordable as now, a little more so as real wages rise. Housing, energy and care are not discussed.", "basis": "inferred", "reasoning": "Rising real wages against a stable price level improve affordability; the article is silent on specific essentials.", "rests_on": ["economy.wages.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Driven by wage growth and modestly cheaper cognitive services, not by any change in the supply of housing, energy or care.", "basis": "inferred", "reasoning": "These are the only price and income mechanisms the scenario contains.", "rests_on": ["economy.wages.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Rising starting pay improves affordability.", "basis": "inferred", "reasoning": "Wages rise while labour is scarce.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Pay mostly rises; a job switch can bring a temporary squeeze.", "basis": "inferred", "reasoning": "Displacement spells interrupt income before the new, more productive job.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Wage growth lifts affordability a little.", "basis": "inferred", "reasoning": "General wage growth.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gains a little from wages; benefit levels are not discussed.", "basis": "inferred", "reasoning": "Wage growth helps those in work; the article says nothing on benefits in this scenario.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees gain least: their income does not track wage growth.", "basis": "inferred", "reasoning": "The scenario's gains come through wages. Adds the assumption that pensions follow prices rather than wages.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected; essentials were already within reach.", "basis": "inferred", "reasoning": "No asset-price or capital-income shock is described.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Improves gradually across the window.", "basis": "inferred", "reasoning": "Wages rise steadily with trend growth.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net carries on as now. It mostly handles transitional job loss and retraining, which it was built for.", "basis": "inferred", "reasoning": "Job losses are temporary because displaced workers find new jobs; finances are stable.", "rests_on": ["economy.labour.p2", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.what.p2", "text": "The author argues safety nets and taxation should be stress-tested and reformed across the scenarios.", "basis": "cited", "evidence": [{ "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "they call for reforms to our social safety nets and systems of taxation", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "A growing wage tax base and only transitional unemployment leave the system funded and fit for purpose.", "basis": "inferred", "reasoning": "Follows from stable public finances and normal unemployment.", "rests_on": ["economy.public_finances.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Rarely need it; little change.", "basis": "inferred", "reasoning": "New jobs are available.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Lean on unemployment support and retraining more often as cognitive tasks are automated.", "basis": "inferred", "reasoning": "Displacement concentrates in cognitive jobs; existing support was designed for knowledge workers less often.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "Little direct automation of their work.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Benefits continue as now on stable public finances.", "basis": "inferred", "reasoning": "No fiscal strain arises.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions are secure; a growing wage base funds them.", "basis": "inferred", "reasoning": "Rising wages raise contributions. Adds the assumption of wage-funded pensions.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "No change in taxes on capital is described.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "No change over the window.", "basis": "inferred", "reasoning": "No phase of permanent job loss arrives.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Working time and rest look much as now. The article says nothing on hours, leisure or community.", "basis": "inferred", "reasoning": "Employment and hours hold steady; no mechanism changes time use.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Labour stays scarce and in demand, so work keeps its place in people's time.", "basis": "inferred", "reasoning": "Scarce labour sustains employment at normal hours.", "rests_on": ["economy.wages.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Little change.", "basis": "inferred", "reasoning": "No mechanism alters their hours.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Retraining and job moves take time; otherwise little change.", "basis": "inferred", "reasoning": "Displacement brings transition time costs.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "No mechanism alters their hours.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little change.", "basis": "inferred", "reasoning": "No mechanism alters their hours.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No mechanism alters their time use.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change.", "basis": "inferred", "reasoning": "No mechanism alters their time use.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "No change over the window.", "basis": "inferred", "reasoning": "No phase change in labour demand.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Democratic voice is unchanged. Political stability is listed as an outcome that differs across scenarios, but nothing here threatens it.", "basis": "inferred", "reasoning": "Broadly shared gains and scarce labour leave the balance of economic power, and so of voice, as it is.", "rests_on": ["economy.power.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Workers keep economic leverage because their labour stays scarce, and no group captures AI's gains.", "basis": "inferred", "reasoning": "Economic leverage underpins political voice. Adds that assumption.", "rests_on": ["economy.power.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No shift in power is described.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Unchanged.", "basis": "inferred", "reasoning": "No shift in power is described.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No shift in power is described.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "No shift in power is described.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No shift in power is described.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No shift in power is described.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "No change over the window.", "basis": "inferred", "reasoning": "No phase change in economic power.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains are shared much as past technology's were: through better jobs, rising pay and cheaper cognitive services.", "basis": "inferred", "reasoning": "With labour scarce and markets competitive, productivity gains reach households as wages and prices.", "rests_on": ["economy.gains.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Reallocation to more productive jobs passes productivity gains to workers rather than leaving them with AI's owners.", "basis": "inferred", "reasoning": "Scarce labour captures a stable share of rising output.", "rests_on": ["economy.labour.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain most: they build careers in the new, more productive jobs.", "basis": "inferred", "reasoning": "As in effort, entrants avoid displacement costs. Assumed.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain overall, net of transition costs.", "basis": "inferred", "reasoning": "New jobs are more productive on average.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain through rising wages and cheaper services.", "basis": "inferred", "reasoning": "General wage growth.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain a little through wages and cheaper services.", "basis": "inferred", "reasoning": "General wage growth and slight price falls.", "rests_on": ["economy.wages.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain mainly as consumers, since gains flow through wages.", "basis": "inferred", "reasoning": "Retirees do not share in wage growth. Adds the assumption that pensions track prices.", "rests_on": ["social_contract.essentials.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Normal returns; their share of gains does not rise.", "basis": "inferred", "reasoning": "Labour share is stable.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Gains accrue steadily across the window.", "basis": "inferred", "reasoning": "Trend growth with no turning point.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The scenario holds only if the human brain's capacity for complex tasks is unbounded. If it is finite, the world moves to the AGI scenarios, in 20 years or in five.", "basis": "cited", "evidence": [
+          { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "This view is encapsulated by panel 1 of Chart 1.", "kind": "scenario" },
+          { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "This would correspond to the perspective of finite brainpower", "kind": "sibling" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "Frictions could slow AI rollout: organisational frictions, regulation, capital constraints such as chip bottlenecks, and societal choices. Society may keep humans in roles such as priests and judges.", "basis": "cited", "evidence": [
+          { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "from organizational frictions,", "kind": "commentary" },
+          { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "such as chip supply chain bottlenecks", "kind": "commentary" },
+          { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "certain functions—for example, as priests, judges,", "kind": "commentary" }
+        ] },
+        { "id": "conditions.conditions.p3", "text": "Policymakers can tell which scenario is unfolding from benchmarks, AI investment, adoption, and productivity and labour-market data.", "basis": "cited", "evidence": [
+          { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 33", "quote": "and computer chips, capture how much of our", "kind": "commentary" }
+        ] }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "The article notes uncertainty about the ratio of benefit to harm from AI, but this scenario raises no safety, geopolitical or information-ecosystem issues.", "basis": "inferred", "reasoning": "Scenario I is defined only by its labour-market mechanism; nothing else is described.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Each scenario has a greater than 10 percent probability in the author's estimate. Training compute for frontier AI doubled every six months over the past decade.", "basis": "cited", "evidence": [
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 32", "quote": "I estimate that each of these scenarios has a greater than 10 percent probability", "kind": "framing" },
+            { "source": "korinek-agi-scenario-planning-2023", "file": "fulltext.txt", "locator": "p. 31", "quote": "doubled every six months over the past decade.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "Author's probability for each scenario", "value": ">10", "unit": "percent", "year": 2023, "locator": "p. 32", "basis": "cited" },
+          { "label": "Doubling time of frontier AI training compute", "value": 6, "unit": "months", "year": 2023, "locator": "p. 31", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In Korinek's business-as-usual scenario, AI raises productivity and automates a range of cognitive tasks, but displaced workers move into new jobs that are on average more productive.", "refs": ["premise.summary.p1"] },
+      { "text": "It rests on the view that the human brain can always take on more complex tasks, as workers have done since the Industrial Revolution.", "refs": ["premise.summary.p2"] },
+      { "text": "Growth continues on its past trend, and wages keep rising because labour stays scarce.", "refs": ["economy.growth.p1", "economy.wages.p1"] },
+      { "text": "It is one of three planning scenarios, each put at over 10 percent likely, meant for stress-testing policy rather than prediction.", "refs": ["source.set.p1", "source.authors_likelihood.p1", "source.framing.p1"] },
+      { "text": "For households the result is a familiar world of job churn and rising pay, with no turning point for labour.", "refs": ["premise.summary.p3"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Output grows along the trajectory of past decades.", "refs": ["economy.growth.p1"] },
+        { "text": "AI's productivity gains sustain that trend rather than lift it, showing up as workers moving into more productive jobs.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "Cognitive tasks are automated, but affected workers find new, on average more productive jobs.", "refs": ["economy.labour.p1"] },
+        { "text": "We read employment, hours and unemployment as holding steady, with transitional spells for displaced workers; AI replaces tasks, not workers.", "refs": ["economy.labour.p2", "economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "In the model, wages rise as long as labour is scarce, and in this scenario it stays scarce.", "refs": ["economy.wages.p1"] },
+        { "text": "We judge the wage spread to shift in mixed ways and labour's share to stay roughly stable.", "refs": ["economy.wages.p2", "economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "We read gains as broadly shared, reaching workers through wages and better jobs and consumers through cheaper cognitive services.", "refs": ["economy.gains.p1"] }
+      ],
+      "power": [
+        { "text": "Power is not discussed; with labour still scarce we see no shift of power to AI owners.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "We expect automated cognitive services to get cheaper and the general price level to change little, with complex-task skills and chips staying scarce.", "refs": ["economy.prices.p1"] }
+      ],
+      "public_finances": [
+        { "text": "The author lists fiscal sustainability among the outcomes that differ across scenarios and calls for reforms to taxation and safety nets.", "refs": ["economy.public_finances.p1"] },
+        { "text": "In this scenario we see a growing wage tax base and only slight new spending pressure, so no special fiscal response is needed.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "The author says the scenarios bear on development strategies but gives no detail, and cross-country effects are not addressed.", "refs": ["economy.international.p1", "economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this economy mainly through jobs and wages: automation of tasks, moves to new jobs, and rising real pay.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work keeps paying: displaced workers move into more productive jobs and pay rises while labour is scarce.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Mid-career professionals bear most of the disruption, since their cognitive tasks are the ones automated.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.worst_off"] },
+        { "text": "Entrants, with no sunk skills in automated tasks, gain most in our reading.", "refs": ["social_contract.effort.who.p1"] }
+      ],
+      "essentials": [
+        { "text": "We read essentials as staying about as affordable as now, a little more so as real wages rise; housing, energy and care are not discussed.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Retirees gain least, since the gains come through wages.", "refs": ["social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "The author argues safety nets should be stress-tested and reformed across all three scenarios.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "In this scenario we see the net carrying on as now, handling transitional job loss on stable finances.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] }
+      ],
+      "time": [
+        { "text": "Working time looks much as now; the article says nothing on hours or leisure, and only displaced professionals lose time to retraining.", "refs": ["social_contract.time.what.p1", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "We see democratic voice unchanged, since workers keep their economic leverage and no group captures AI's gains.", "refs": ["social_contract.say.what.p1", "social_contract.say.why.p1"] }
+      ],
+      "progress": [
+        { "text": "AI's gains are shared much as past technology's were, through better jobs, rising pay and cheaper services.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.why.p1"] },
+        { "text": "Retirees gain least, mainly as consumers; entrants gain most.", "refs": ["social_contract.progress.who.p5", "social_contract.progress.who.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise holds or improves modestly; the only strain is transitional, falling on mid-career cognitive workers, and the main dividing line is between people in work, who share in rising wages, and retirees, who do not.", "refs": ["social_contract.effort.worst_off", "social_contract.essentials.who.p5", "social_contract.progress.what.p1"] }
+    ],
+    "inference_notes": [
+      { "text": "Cited: the scenario definition, trend growth, rising wages while labour is scarce, the probability estimate and the author's policy advice.", "refs": ["premise.summary.p1", "economy.growth.p1", "economy.wages.p1", "source.authors_likelihood.p1", "premise.policy.p1"] },
+      { "text": "Mostly ours: the household detail, prices, public finances and power, all inferred from the trend-growth, scarce-labour mechanism and often assumed.", "refs": ["economy.prices.p1", "economy.public_finances.p2", "economy.power.p1"] },
+      { "text": "Charts 1 and 2 were not readable in the text, so no model numbers for wages or output are available.", "refs": ["source.reading.p1"] }
+    ]
+  }
+}
