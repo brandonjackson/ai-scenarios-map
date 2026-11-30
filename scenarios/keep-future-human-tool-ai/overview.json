@@ -1,0 +1,640 @@
+{
+  "id": "keep-future-human-tool-ai",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "keep-the-future-human-2025", "file": "fulltext.txt", "sha256": "62d68d272b91d3c65a3d57f1e55f95ffe5153ffb1dc63ef704998bcb8c510aa2" }],
+  "baseline": "the time of writing (early 2025)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full essay (executive summary, all chapters, 'The choice before us') and Appendix B; skimmed Appendixes A, C and D (technical compute accounting, liability and safety-standard details) and skipped acknowledgments. This overview follows 'How to not build AGI' and 'Engineering the future: What we should do instead' as the scenario, with the executive summary and 'The choice before us' where they add to it.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are the page numbers printed in the PDF running header (p. 2 to p. 62). Many pages have a margin column of notes; quotes from notes are marked commentary.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The essay contrasts two paths: the current race to autonomous, general, superhuman AI (sibling keep-future-human) and this world, where governments close the 'Gates' to AGI and build controllable Tool AI. The set is built as an argument, not from scenario axes.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "we should keep the future human by closing the \"gates\" to smarter-than-human, autonomous, general-purpose AI", "kind": "framing" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "driven by economic incentives of a few huge technology companies seeking to automate large swathes of current economic activity and human labor", "kind": "sibling" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "keep-future-human (the unchecked AGI race)", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author presents this world as what we should build instead: a prescription, set out with concrete policy provisions.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 47", "quote": "That we can get (almost) everything humanity wants without AGI, with Tool AI.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No probability is given. The author calls the plan doable but says the missing ingredient is political and social will, and that in-Gate systems are only 'probably' manageable; 'we could also fail'.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "The key missing ingredient is political and social will to take control of the AI development process.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "Global, built around a US lead and a US-China agreement with an IAEA-like international agency; most domestic examples are American.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 59", "quote": "This agreement creates a new international agency, analogous to the International Atomic Energy Agency", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "world, led by the US and China", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The plan is set over the next decade, with a longer-term choice about whether ever to build controllable AGI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 45", "quote": "Over the next decade, as AI becomes more pervasive and the core technology advances, two key things are likely to happen.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.events.p1"] },
+          "window": { "value": "the next decade from 2025", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Step 1: the US executive asks companies to stop training runs above the cap; within about a year it requires registration of large runs and hardware controls.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 59", "quote": "the US Executive branch asks all companies based in the US", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Step 2: the US, China and other chip-making countries agree a treaty with an international agency; export controls press non-signatories to join.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 59", "quote": "restrict access to high-end hardware by non-signatories", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "Strict liability for the most dangerous systems can start immediately, with regulation following.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 44", "quote": "can be done immediately, without highly detailed standards being", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p4", "text": "Over the decade, regulation and compute caps grow harder to maintain as hardware gets cheaper and algorithms improve.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 45", "quote": "training and operation compute caps will become harder to maintain as hardware becomes cheaper", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p5", "text": "Huge labour displacement is still probable 'over a period of years'.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "but huge labor displacement is still probable", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p6", "text": "Later, humanity may choose, after global dialogue, to build controllable AGI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 45", "quote": "In the yet longer term, there will be choices to make as to what we", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Governments close the Gates to AGI and superintelligence with compute accounting, hard caps on training and inference compute, strict liability and tiered licensing, verified through the few chip makers and an international agency. AI stays at about human level in general capability while narrow and composite tools do much more. A large Tool AI industry delivers medicine, science and education gains, but labour displacement is still large, so the author calls for universal basic income or assets, public AI and loyal assistants.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "we can keep AI’s general capability to approximately human level while still reaping the", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "General AI is held near human level; narrow systems can be superhuman at their tasks; composite systems are general and capable under human control. Tool AI enhances rather than replaces experts.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "When properly governed, it can make human experts and institutions more effective rather than replacing them.", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "Still, human intellectual labour is easy to replace with human-competitive general AI, and high-skill tasks may be as exposed as low-skill ones.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "high-skill tasks such as quality writing,", "kind": "commentary" }
+          ] },
+          { "id": "premise.capabilities.p3", "text": "Physical capability is limited to narrow systems such as self-driving cars; general robotics is not discussed.", "basis": "inferred", "reasoning": "The source's in-Gate examples of physical AI are narrow; without AGI designing robots, the sibling's robotics wave does not arrive.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.summary.p1"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption of tools is fast: the author expects a rapid version of past automation, sudden and without much time to adapt.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "If we close the Gate to AGI, many fewer jobs will be wholesale", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Hardware stays in a few firms' hands and is the enforcement point. Software shifts to smaller, more specialised models with plenty of room for startups, alongside public and nonprofit AI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 49", "quote": "room – more probably – for all those money-making Silicon Valley", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 54", "quote": "New models of public AI development and ownership would help.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The world depends on deliberate policy: compute caps, strict liability, a licensing regulator and an international treaty.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "we should implement hard caps on AI computation, both for training and for operation", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "should face strict liability for harms, while safe harbors from this liability would encourage development of more limited and controllable systems", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "Social policies are also recommended: universal basic income or assets, data royalties, a sovereign wealth fund holding AI shares, public AI and fiduciary AI assistants. None emerges by default.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 55", "quote": "none will emerge by default: they must be deliberately engineered", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Little is lost by capping AI: the author cites Michael Webb that even today's models could power 20 or 30 years of incredible growth, and Tool AI remains an enormous industry.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 49", "quote": "The answer: we may lose surprisingly little.", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 49", "quote": "to power 20 or 30 years of incredible", "kind": "commentary" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Automation raises productivity; citing Korinek, the author says closing the Gates gets the productivity without the vanished wages.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "we get the productivity without the", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Many fewer jobs are wholly replaced than under AGI, but huge labour displacement is still probable over a period of years.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "If we close the Gate to AGI, many fewer jobs will be wholesale", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "but huge labor displacement is still probable", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "As in past automation, workers sort into those running the automated work at higher pay and those whose labour is worth less; high-skill writing, legal and medical tasks may be as exposed as low-skill ones.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "enabled by those tasks cheaper and more abundant, while sorting", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "interpreting law, or giving medical", "kind": "commentary" }
+          ] },
+          { "id": "economy.labour.p3", "text": "The author calls for a cultural shift to value and reward human-centric work that is hard to automate. We infer employment falls moderately, with augmentation and replacement mixed, and work shifts toward in-person and human-centric roles.", "basis": "inferred", "reasoning": "Tool AI is designed to augment, but the source still expects huge displacement; the recommended shift to human-centric labour, if it happens, absorbs some of it. Size is our judgement.", "rests_on": ["economy.labour.p1", "premise.capabilities.p1", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "hours": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.labour.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Automation tends to increase inequality as well as productivity; displaced workers' wages fall while those running automated work earn more.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "tends to increase inequality and general productivity", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "The median wage is mixed: closing the Gates avoids the wage collapse, productivity gains lift pay for many, but displaced workers flooding other sectors can push labour prices down unless human-centric work is revalued. Labour's share slips.", "basis": "inferred", "reasoning": "Combines the cited productivity gain without vanished wages with the cited risk of labour prices dropping as displaced workers move. The net is our judgement.", "rests_on": ["economy.growth.p2", "economy.wages.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains are spread by design, if the policies are enacted: data providers paid for training data, a sovereign wealth fund paying dividends to the public, and public or nonprofit AI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 54", "quote": "distribute the economic rewards more broadly", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 54", "quote": "holds stock in the companies, and pays dividends to the populace", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Capped compute and smaller specialised models leave room for many firms, so gains spread across adopting firms, startups, chip makers and, via the policies, citizens. Distribution is mixed: the policies face headwinds from incumbents.", "basis": "inferred", "reasoning": "Caps remove the winner-take-all scale advantage; the source warns incumbents resist redistribution.", "rests_on": ["premise.provision.p1", "economy.gains.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "adopting firms and AI startups, chip makers, and citizens via data royalties and public funds", "basis": "inferred", "rests_on": ["economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "States reassert control over AI through compute governance. Efforts to spread power face headwinds from incumbents, and current institutions are slow, often captured by special interests and distrusted.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 55", "quote": "Approaches to mitigate power concentration can face significant", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 55", "quote": "they are slow to respond, often captured by special interests, and increasingly distrusted by the public.", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "Compute governance gives the state much control over computation, close to nationalising it, which the author prefers to merging AI firms with the state.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 41", "quote": "looks a lot like a nationalization of com-", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "cited", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Automation makes some goods and services cheaper through efficiency and others dearer through cost disease; for those on the losing side of inequality it is unclear which wins.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "and increase the cost of others (via cost disease)", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Frontier compute is scarce by law; chips and specialised hardware remain in heavy demand for smaller models.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 49", "quote": "With AI progress redirected, Tool AI would still be an enormous", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "moderate", "basis": "cited", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "frontier compute (capped); labour-intensive services subject to cost disease; trusted information", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.prices.p2", "other.other.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Governments able to tax AI companies could invest receipts in a sovereign wealth fund; only some governments can.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 54", "quote": "could invest a fraction of receipts into a sovereign wealth fund that", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Spending rises for universal income or assets and for public AI, compute-security and science programmes; revenue rises with growth and AI taxes. The position is strained during the displacement years, met mainly by taxing AI firms.", "basis": "inferred", "reasoning": "The recommended programmes cost money and displacement lowers labour tax receipts, while growth and AI taxation add revenue. Net size is not in the source.", "rests_on": ["economy.public_finances.p1", "economy.labour.p1", "economy.growth.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "tax-more", "basis": "inferred", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are not discussed. Capping compute removes the runaway hyper-capitalism the author fears under AGI, but the end of the race to ever-larger models could reprice AI firms.", "basis": "inferred", "reasoning": "The sibling's financial instability rests on AGI-run firms; caps remove that, while we assume (not stated) that valuations built on the AGI race fall.", "rests_on": ["premise.policy.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The US and China agree caps, an international agency verifies compute, and signatories' export controls restrict high-end chips for non-signatories, who are pressed to join and offered technical help.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 59", "quote": "restrict access to high-end hardware by non-signatories", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p2", "text": "Instead of an AGI Manhattan project, the US runs an Apollo project for controllable, secure AI and AI-driven science.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 53", "quote": "government could launch an Apollo project for controllable, secure,", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p3", "text": "Only some governments can tax AI firms, so countries without AI firms benefit less unless a universal fund is created.", "basis": "inferred", "reasoning": "The source notes only some governments can tax AI firms and floats a universal fund as a more radical idea.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households are reached through jobs (displacement and revaluation of human-centric work), transfers (basic income, dividends, data royalties), prices (cheaper automated goods, dearer services), and public AI services and voice.", "basis": "inferred", "reasoning": "These are the channels the source discusses for Tool AI.", "rests_on": ["economy.labour.p1", "economy.gains.p1", "economy.prices.p1", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs; transfers and dividends; prices; public AI services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stays central but is shaken: many fewer jobs are wholly replaced than under AGI, yet huge displacement over several years is still probable.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "but huge labor displacement is still probable", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "The author calls for a cultural shift toward valuing and rewarding human-centric labour that is harder to automate.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "basic assets or income, and also engineer a cultural shift toward", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Tool AI augments experts but also automates tasks; the sorting of workers into winners and losers drives the change.", "basis": "inferred", "reasoning": "Labour and wage mechanisms combined.", "rests_on": ["economy.labour.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Find routine entry tasks automated; those who learn to run AI tools can still progress.", "basis": "inferred", "reasoning": "Entry work is task-heavy; the source says some move into the automated version at higher pay.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Most exposed: writing, legal and medical tasks may be as vulnerable as lower-skill work.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "high-skill tasks such as quality writing,", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Gain if human-centric work is revalued as recommended; physical work is not automated by general robots here.", "basis": "inferred", "reasoning": "Rests on the recommended cultural shift and the absence of general robotics.", "rests_on": ["social_contract.effort.what.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Face competition from displaced office workers for in-person jobs, pushing down pay unless revaluation happens.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "(rather than seeing labor prices to drop due to the rise in available la-", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers in exposed office roles may retire early; retirees are little affected.", "basis": "inferred", "reasoning": "We assume early retirement is a common response to displacement late in a career.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain from productivity, within limits set by caps and liability.", "basis": "inferred", "reasoning": "Productivity gains accrue partly to firms.", "rests_on": ["economy.growth.p2", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Displacement is concentrated in the first several years as tools spread; revaluation of human-centric work takes longer.", "basis": "inferred", "reasoning": "The source puts displacement 'over a period of years'; a cultural shift is slower (assumed).", "rests_on": ["timeline.events.p5", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Automated goods and services get cheaper while labour-intensive services get dearer through cost disease; for those on the losing side, it is deeply unclear whether they end up better off.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "and increase the cost of others (via cost disease)", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Efficiency gains where AI automates, and Baumol cost disease where human work remains, pull prices in opposite directions.", "basis": "inferred", "reasoning": "Restates the cited mechanism in price terms.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Benefit from cheaper digital goods; housing is not addressed.", "basis": "inferred", "reasoning": "Young households spend less on care; the source says nothing on housing.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Displaced professionals face the same bills on lower pay.", "basis": "inferred", "reasoning": "Follows their wage exposure.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Gain: cost disease raises the price of their services, and automated goods get cheaper.", "basis": "inferred", "reasoning": "Under cost disease, wages in labour-intensive services rise with economy-wide productivity.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Helped by basic income if enacted; hurt by dearer care and services.", "basis": "inferred", "reasoning": "Combines the transfer and cost-disease channels.", "rests_on": ["social_contract.safety-net.what.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Lose most: heavy users of care and health services, which cost disease makes dearer, often on fixed incomes.", "basis": "inferred", "reasoning": "We assume older households spend more on care and health.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Little affected.", "basis": "inferred", "reasoning": "Essentials are a small share of their spending.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Cheaper automated goods arrive quickly; cost disease in services builds over the decade.", "basis": "inferred", "reasoning": "Wage pressures in labour-intensive services accumulate with productivity growth elsewhere.", "rests_on": ["economy.prices.p1", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3", "social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "To avoid widespread suffering the author says some form of universal basic assets or income will likely be necessary, alongside data royalties and public dividends.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "it will likely be necessary to implement both some form of universal", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Displacement creates the need; taxing AI firms and a sovereign wealth fund supply the means.", "basis": "inferred", "reasoning": "Links the labour and public-finance passages.", "rests_on": ["economy.labour.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] A universal floor covers those without contribution records.", "basis": "inferred", "reasoning": "Universal schemes do not depend on work history.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Gain least: a flat basic income replaces a small share of lost professional pay.", "basis": "inferred", "reasoning": "We assume a flat universal payment well below professional salaries.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Gain a floor while remaining mostly in work.", "basis": "inferred", "reasoning": "Universal payments go to all.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain most relative to where they start: an unconditional income or dividend adds most to low incomes.", "basis": "inferred", "reasoning": "A flat payment is a larger share of a small income.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions continue; dividends add a little.", "basis": "inferred", "reasoning": "The source does not discuss pensions.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Pay more through AI taxes; need no net.", "basis": "inferred", "reasoning": "The funding comes from taxing AI firms.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "The net must be in place during the displacement years; none of it emerges by default, so timing depends on politics.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 55", "quote": "none will emerge by default: they must be deliberately engineered", "kind": "commentary" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "AI automates tasks none of us wants to do, while humans stay centrally involved in decisions.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "automate tasks none of us wants to do", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 48", "quote": "humans should be deeply and centrally involved in what the system", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "But in-Gate AI is almost certainly put to work in the attention economy, with addictive AI-generated content tailored to each person.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 52", "quote": "It is all but certain that more AI will be put into the service of both.", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Automation of drudgery frees time; attention capture and displacement-driven insecurity take some back. Loyal AI assistants and privacy rules are the proposed counter.", "basis": "inferred", "reasoning": "Balances the two cited forces.", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Most exposed to addictive AI-generated content and AI-mediated online life.", "basis": "inferred", "reasoning": "We assume the young are the heaviest users of AI feeds.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Shed drudgery if they stay in work; displaced ones gain unwanted time.", "basis": "inferred", "reasoning": "Both channels apply.", "rests_on": ["social_contract.time.what.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change in hours; human-centric work keeps its meaning.", "basis": "inferred", "reasoning": "Their work is least automated.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] A basic income could buy time, if enacted.", "basis": "inferred", "reasoning": "Unconditional income loosens the need to work long hours.", "rests_on": ["social_contract.safety-net.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Gain help with chores and admin from trustworthy assistants.", "basis": "inferred", "reasoning": "We assume older people value help with tasks they find burdensome.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Gain freed time like others.", "basis": "inferred", "reasoning": "General automation of drudgery.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Attention-economy harms grow as AI helpers replace search and feeds; regulation and loyal assistants may lessen them later.", "basis": "inferred", "reasoning": "Follows the source's description of the trend and its proposed remedies.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Closing the Gates is itself a collective choice taken back from a few CEOs. AI then helps rebuild discourse: provenance systems, coordination tools, 'talking to a city', and credibly neutral mediation.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 56", "quote": "AI could enable entirely new forms of", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "Loyal AI assistants with a fiduciary duty to users are made widely available through public, nonprofit or certified channels.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 54", "quote": "be through well-designed AI assistants that operate with genuine", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p3", "text": "Risks remain: impersonation, scams and deepfakes, and disruption of public debate and political choice.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 50", "quote": "people, these risks include much more effective scams, spam, and", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "States regain control over AI's direction, and public-interest AI tools strengthen institutions; incumbents' resistance limits how far power is spread.", "basis": "inferred", "reasoning": "Links the power mechanism to voice.", "rests_on": ["economy.power.p1", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Gain new channels for participation, but face manipulation in AI-mediated media.", "basis": "inferred", "reasoning": "Both the tools and the risks apply.", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Keep expert standing, since Tool AI makes experts more effective rather than replacing them.", "basis": "inferred", "reasoning": "Follows the premise on expertise.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Gain from tools that synthesise residents' views directly.", "basis": "inferred", "reasoning": "Large-scale listening tools reach those outside formal channels.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Gain most: publicly provided loyal assistants help those who negotiate alone with corporate and bureaucratic machines.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 55", "quote": "use case and risk level, and widely available to all through public,", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.who.p5", "text": "[older] Most exposed to AI scams and impersonation.", "basis": "inferred", "reasoning": "We assume older people are more often targeted by scams.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Lose some power over AI's direction to regulators and treaties.", "basis": "inferred", "reasoning": "Caps and liability constrain AI firms.", "rests_on": ["premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "The political decision comes first; civic AI tools must be built deliberately, since they will not arise from markets alone.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 56", "quote": "doing this work, but the tools to do so will not come into being by", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.who.p4", "social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Tool AI revolutionises medicine and science by empowering human researchers, but cures arrive later than AGI promised.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 50", "quote": "it will take longer to get immortality and the cure to all diseases. This is a real cost.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "Ownership is spread through data royalties, a sovereign wealth fund paying dividends, and public AI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 54", "quote": "holds stock in the companies, and pays dividends to the populace", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Growth from Tool AI plus deliberate redistribution spread both access and ownership.", "basis": "inferred", "reasoning": "Growth and gains mechanisms combined.", "rests_on": ["economy.growth.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain education tools and a long life ahead in a human-run world.", "basis": "inferred", "reasoning": "Tool AI is said to enhance education.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain as consumers and through dividends, but lose some earnings to automation: the smallest net gain.", "basis": "inferred", "reasoning": "Offsetting effects of wage exposure and shared gains.", "rests_on": ["social_contract.effort.who.p2", "social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain access and dividends.", "basis": "inferred", "reasoning": "Shared gains apply.", "rests_on": ["social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most relative to their start, through dividends and public AI services.", "basis": "inferred", "reasoning": "Flat dividends and free public services are worth more to low incomes.", "rests_on": ["social_contract.progress.what.p2", "social_contract.say.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain from medical advances, though slower than AGI promised.", "basis": "inferred", "reasoning": "We assume health gains matter most to older people.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Still gain from an enormous AI industry, but share more through taxes and public stakes.", "basis": "inferred", "reasoning": "Industry size cited; redistribution cited.", "rests_on": ["economy.prices.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Benefits build over the decade as tools spread; redistribution arrives only as policies are enacted.", "basis": "inferred", "reasoning": "Follows the timeline and the conditionality of the policies.", "rests_on": ["timeline.horizon.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4", "social_contract.progress.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "It needs political will: at least the US and China must decide not to build superintelligence and accept verified compute caps.", "basis": "cited", "evidence": [
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "The key missing ingredient is political and social will to take control of the AI development process.", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "Caps get harder to hold as hardware cheapens and algorithms improve; if they fail, the world slides back toward the AGI race.", "basis": "cited", "evidence": [
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 45", "quote": "training and operation compute caps will become harder to maintain as hardware becomes cheaper", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p3", "text": "The broad sharing of gains depends on redistribution policies that face incumbent headwinds; without them the world keeps Tool AI but with concentrated gains.", "basis": "cited", "evidence": [
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 55", "quote": "Approaches to mitigate power concentration can face significant", "kind": "scenario" }
+        ] }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Other dynamics: misuse of capable, loyal tools by bad actors, needing release restrictions; impersonation and deepfakes, met by provenance and watermarking; privacy push-back against compute monitoring; inappropriate automation of life-and-death and judicial decisions.", "basis": "cited", "evidence": [
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 41", "quote": "A computation-based Gate closure does have drawbacks as well.", "kind": "scenario" },
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 52", "quote": "The upshot of this discussion is that of hope: in-Gate tool-based", "kind": "scenario" }
+        ] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Proposed caps: total compute per AI output starting at 10^27 FLOP and compute rate at 10^20 FLOP/s; reporting above 10^25 FLOP or 10^18 FLOP/s.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 59", "quote": "Here is one example of how a gate closure could work, given a limit of", "kind": "scenario" }
+          ] },
+          { "id": "figures.figures.p2", "text": "Webb (quoted): today's models could power 20 or 30 years of incredible growth.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 49", "quote": "to power 20 or 30 years of incredible", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "Training compute cap", "value": "1e27", "unit": "FLOP", "year": 2025, "locator": "p. 43", "basis": "cited" },
+          { "label": "Inference compute-rate cap", "value": "1e20", "unit": "FLOP/s", "year": 2025, "locator": "p. 43", "basis": "cited" },
+          { "label": "Reporting threshold", "value": "1e25 FLOP or 1e18 FLOP/s", "unit": "compute", "year": 2025, "locator": "p. 43", "basis": "cited" },
+          { "label": "Years of growth possible from current models (Webb)", "value": "20-30", "unit": "years", "year": 2025, "locator": "p. 49", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Governments close the Gates to AGI and superintelligence with compute accounting, hard compute caps, strict liability and tiered licensing, enforced through the few chip makers and an international agency.", "refs": ["premise.summary.p1", "premise.policy.p1", "timeline.events.p2"] },
+      { "text": "General AI stays near human level while a large Tool AI industry makes experts more effective in medicine, science and education.", "refs": ["premise.capabilities.p1", "economy.prices.p2"] },
+      { "text": "Huge labour displacement is still probable, so the author calls for universal basic income or assets, data royalties, a sovereign wealth fund and public, loyal AI.", "refs": ["economy.labour.p1", "premise.policy.p2"] },
+      { "text": "The author gives no probability and says the missing ingredient is political will.", "refs": ["source.authors_likelihood.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The author argues little is lost by capping AI, citing a view that today's models could power 20 or 30 years of incredible growth.", "refs": ["economy.growth.p1"] },
+        { "text": "Closing the Gates is meant to keep the productivity gains without wages vanishing.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "Many fewer jobs are wholly replaced than under AGI, but huge displacement is still probable over a period of years.", "refs": ["economy.labour.p1"] },
+        { "text": "Workers sort into those running automated work at higher pay and those whose labour is worth less, and high-skill writing, legal and medical tasks are exposed.", "refs": ["economy.labour.p2"] },
+        { "text": "We infer a moderate fall in employment, with augmentation and replacement mixed.", "refs": ["economy.labour.p3", "economy.labour.employment"] }
+      ],
+      "wages": [
+        { "text": "Automation raises inequality along with productivity.", "refs": ["economy.wages.p1"] },
+        { "text": "We judge the median wage mixed: productivity lifts pay, but displaced workers crowding into other jobs push it down unless human-centric work is revalued.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "Gains are spread by design through data royalties, public dividends and public AI.", "refs": ["economy.gains.p1"] },
+        { "text": "We infer a mixed distribution, since capped compute leaves room for many firms but redistribution faces incumbent resistance.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "States reassert control over computation, close to nationalising it, but efforts to spread power face incumbents and slow, distrusted institutions.", "refs": ["economy.power.p1", "economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Automated goods get cheaper while labour-intensive services get dearer through cost disease.", "refs": ["economy.prices.p1"] },
+        { "text": "Frontier compute is scarce by law, but the hardware industry stays enormous.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Governments able to tax AI firms can invest the receipts in a sovereign wealth fund.", "refs": ["economy.public_finances.p1"] },
+        { "text": "We infer strain during the displacement years from basic income and public AI programmes, met mainly by taxing AI firms.", "refs": ["economy.public_finances.p2", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "A US-China agreement creates an IAEA-like agency, and export controls press non-signatories to join.", "refs": ["economy.international.p1"] },
+        { "text": "The US runs an Apollo project for secure, controllable AI instead of an AGI Manhattan project.", "refs": ["economy.international.p2"] },
+        { "text": "We infer countries without AI firms benefit less unless a universal fund is created.", "refs": ["economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households are reached through jobs, transfers and dividends, prices and public AI services.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stays central but huge displacement over several years is still probable.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Professionals are most exposed, since high-skill writing, legal and medical tasks may be as vulnerable as lower-skill ones.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.worst_off"] },
+        { "text": "The author calls for a cultural shift to reward human-centric work.", "refs": ["social_contract.effort.what.p2"] },
+        { "text": "We infer in-person workers gain if that shift happens.", "refs": ["social_contract.effort.who.p3", "social_contract.effort.best_off"] }
+      ],
+      "essentials": [
+        { "text": "Automated goods get cheaper and labour-intensive services dearer, and the author says it is deeply unclear which wins for those on the losing side.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer older people, heavy users of care, lose slightly, while in-person workers gain as cost disease raises the value of their work.", "refs": ["social_contract.essentials.who.p5", "social_contract.essentials.who.p3"] }
+      ],
+      "safety-net": [
+        { "text": "The author says some form of universal basic income or assets will likely be necessary.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "Such policies will not emerge by default.", "refs": ["social_contract.safety-net.when.p1"] },
+        { "text": "We infer the net strengthens, most for low-income households and least for displaced professionals, whose lost pay a flat income barely replaces.", "refs": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p2", "social_contract.safety-net.typical"] }
+      ],
+      "time": [
+        { "text": "AI automates tasks no one wants to do while humans stay in charge of decisions.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "But AI is almost certainly put to work in the attention economy.", "refs": ["social_contract.time.what.p2"] },
+        { "text": "We infer the net is mixed, with the young most exposed to addictive AI content.", "refs": ["social_contract.time.why.p1", "social_contract.time.who.p1"] }
+      ],
+      "say": [
+        { "text": "Closing the Gates is a collective choice, and AI helps rebuild discourse through provenance, coordination and mediation tools, and loyal assistants.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "Scams, impersonation and deepfakes remain risks.", "refs": ["social_contract.say.what.p3"] },
+        { "text": "We infer voice rises moderately, most for low-income households served by public assistants.", "refs": ["social_contract.say.why.p1", "social_contract.say.who.p4"] }
+      ],
+      "progress": [
+        { "text": "Tool AI advances medicine and science, though cures arrive later than AGI promised.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Ownership is spread through data royalties, public dividends and public AI.", "refs": ["social_contract.progress.what.p2"] },
+        { "text": "We infer broad gains, largest for low-income households and smallest for professionals.", "refs": ["social_contract.progress.who.p4", "social_contract.progress.who.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "Most promises hold or improve, but only if the recommended policies are enacted; the costs fall unusually on professionals, while low-income and in-person households gain most.", "refs": ["premise.policy.p2", "social_contract.effort.worst_off", "social_contract.safety-net.best_off", "social_contract.progress.best_off", "social_contract.effort.best_off"] }
+    ],
+    "inference_notes": [
+      { "text": "Gate-closure measures, continued labour displacement, cost disease and the redistribution proposals are cited.", "refs": ["premise.policy.p1", "economy.labour.p1", "economy.prices.p1", "premise.policy.p2"] },
+      { "text": "Group-level effects, public finances and finance are ours and mostly assumed; the source does not say whether its social policies are enacted in the scenario.", "refs": ["economy.public_finances.p2", "economy.finance.p1", "social_contract.safety-net.typical"] },
+      { "text": "The essay is a prescription, so the world mixes the author's recommendations with his expectations.", "refs": ["source.framing.p1"] }
+    ]
+  }
+}
