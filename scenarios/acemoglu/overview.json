@@ -1,0 +1,668 @@
+{
+  "id": "acemoglu",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "sha256": "f0f857179531e81b4fef03e12aba599a4931a4273178988ffdb324aa88b2d1e7" }],
+  "baseline": "the paper's counterfactual US economy without the current suite of AI advances, ten years on from 2024",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "low-education-women", "name": "Low-education women (high school or less), especially native-born white women", "splits": "low-income" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full NBER Working Paper 32487 (May 2024), pages 1 to 45, skipping the reference list and appendix. Followed this version throughout. Locators are printed page numbers; the abstract is unpaginated and cited as 'abstract'.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Figures 1 to 3 survive only as axis labels in the text file, so their content is taken from the surrounding text and Table 1, which is legible.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A single scenario. The paper lists four possible medium-run macro effects of AI and sets aside the revolutionary one, so there are no siblings.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 42", "quote": "While this is a possibility that cannot be completely ruled out, there is so far no evidence of such revolutionary effects", "kind": "commentary" }] }
+        ],
+        "values": { "siblings": { "value": "none", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "A model result: a task-based model fed with published estimates of task exposure and cost savings, used to bound AI's ten-year effects.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 6", "quote": "if we take this framework and existing estimates seriously, it is difficult to arrive at very large macroeconomic gains", "kind": "commentary" }] },
+          { "id": "source.framing.p2", "text": "The author repeatedly warns that the numbers are only suggestive.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 23", "quote": "should be interpreted with great caution as suggestive numbers", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "model-result", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The estimates are presented as upper bounds: slow business adoption and J-curve adjustment costs would make the true gains smaller.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 30", "quote": "even the 0.66% increase in TFP within the next 10 years due to AI is likely to be an upper bound", "kind": "commentary" }] },
+          { "id": "source.authors_likelihood.p2", "text": "Of the two TFP estimates, the author judges the one that allows for hard-to-learn tasks the more reasonable.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 33", "quote": "I view this estimate to be more reasonable", "kind": "commentary" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The United States, because that is where the evidence is.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "I focus on the US economy because much of the existing evidence on microeconomic effects of AI", "kind": "framing" }] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The paper estimates medium-term effects over about ten years from 2024, comparing the economy with and without AI rather than tracing a path.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 2", "quote": "especially relevant for the medium-term (about 10-year) macroeconomic effects of AI", "kind": "framing" }] },
+          { "id": "timeline.horizon.p2", "text": "The capital stock is assumed to adjust fully within the ten years.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 40", "quote": "under the assumption that all of the capital stock adjustment will take place within 10 years", "kind": "scenario" }] }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "over the next 10 years (from 2024, to about 2034)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "The starting point is ChatGPT's release on 30 November 2022 and its rapid spread.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "ChatGPT, originally released on November 30, 2022, soon became the fastest spreading tech platform in history", "kind": "framing" }] },
+          { "id": "timeline.events.p2", "text": "No events are dated inside the window. The paper only notes that gains may follow a J-curve, with a long flat start.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 30", "quote": "productivity gains will take a J-shaped pattern", "kind": "commentary" }] }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Over ten years, AI takes over or speeds up a small share of US tasks, mostly easy-to-learn office work such as drafting, summarising and classifying. Total factor productivity rises by at most 0.53-0.66% and GDP by about 0.9-1.6%. Wages rise a little for every education group, but capital gains more than labour, and low-education women lose slightly. AI also creates new 'bad' tasks, such as manipulative social media and cyber attacks, that add to GDP while lowering welfare.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 5", "quote": "increase in TFP and GDP in the next 10 years that can be upper bounded by 0.53% and 0.90%, respectively", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "low-education women may experience small wage declines, overall between-group inequality may increase slightly, and the gap between capital and labor income is likely to widen further", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI performs easy-to-learn cognitive tasks: simple writing, translation, classification, customer service and image recognition.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "large language models taking over simple writing, translation and classification tasks", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "In hard tasks with no clear measure of success, such as diagnosis, AI learns from humans and performs about as well as the average human, so savings are small (assumed 7% of labour costs, against 27% in easy tasks).", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 16", "quote": "there will be a tendency for the performance of AI models to be similar to the average performance of human decision-makers", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "Here I take those productivity gains to be 7%.", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p3", "text": "About 20% of US labour tasks (by wage bill) are exposed, but only 23% of those can be profitably automated within ten years, so 4.6% of tasks are affected. Revolutionary effects such as AI-driven science are excluded as unlikely within the window.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 25", "quote": "23% can be feasibly (and profitably) automated within 10 years", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "because large-scale advances of this sort do not seem likely within the 10-year time frame", "kind": "framing" }
+          ] },
+          { "id": "premise.capabilities.p4", "text": "Physical work is barely touched: the AI considered is language models and computer vision, and its exposure is negatively associated with exposure to robots and manual routine tasks.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "report negative statistical associations between their measure of exposure to AI", "kind": "framing" }] }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"] },
+          "physical": { "value": "little", "basis": "cited", "rests_on": ["premise.capabilities.p4"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Business adoption is slow: few firms had invested in AI by 2019, many exposed tasks sit in small and medium-sized firms, and monopolised AI tools could slow uptake further.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 30", "quote": "less than 1.5% of US businesses had any investment in AI in 2019", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 30", "quote": "If generative AI tools become monopolized in the hands of a few companies, this might further slow down their adoption by small and medium-sized firms", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Users need little investment of their own, so the investment response is modest unless it matches earlier automation waves.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 4", "quote": "generative AI does not seem to require huge investments by users", "kind": "scenario" }] }
+        ],
+        "values": { "pace": { "value": "slow", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.capabilities.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The tech industry steers AI towards automation and monetising personal data through search and social media advertising.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 45", "quote": "monetization of personal data, such as through search or social media digital ads", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "Supply is likely held by a few large providers. The paper treats monopolisation as a possibility, and the five platforms it names earn 1.64% of US GDP.", "basis": "inferred", "reasoning": "The paper's monopolisation warning and its focus on a handful of platform firms point to few providers; it never states market structure, so this is assumed.", "rests_on": ["premise.adoption.p1", "premise.provision.p1", "economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The outcome happens without new policy; governments play no part in the model.", "basis": "inferred", "reasoning": "The estimates take the industry's current direction as given and include no policy change, so the scenario is policy-off by construction.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "premise.policy.p2", "text": "The author recommends redirecting AI towards new tasks and reliable information for workers, which may need new institutions, policies and regulations. This lies outside the scenario.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 45", "quote": "more beneficial outcomes may require new institutions, policies and regulations", "kind": "commentary" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 45", "quote": "rather than prioritizing the development of general human-like conversational tools", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "TFP rises by at most 0.66% over ten years (about 0.064% a year), or 0.53% once hard tasks are allowed for.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 29", "quote": "or annual TFP growth will be higher by around 0.064%", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 33", "quote": "Either way, the TFP gains within the next 10 years appear quite modest.", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "GDP rises 0.93-1.16% if investment grows in step with TFP, and up to 1.4-1.56% with a large investment boom.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 34", "quote": "I obtain a first estimate for GDP growth due to AI of 1.16% over 10 years", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 40", "quote": "This leads to an upper bound GDP impact of 1.4% in column 7", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p3", "text": "The extra GDP from investment adds nothing to welfare, because the investment comes out of consumption.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 4", "quote": "does not additionally contribute to welfare, because the extra investment comes out of consumption", "kind": "scenario" }] },
+          { "id": "economy.growth.p4", "text": "Gains show up in easy-to-learn office tasks, where AI brings weaker workers up to expert level and speeds work: 40% faster writing in one experiment.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 17", "quote": "lower-expertise or less-skilled workers can be brought up to the level of more expert workers at little cost", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 26", "quote": "They estimate that ChatGPT enables, on average, 40% faster completion of the task at hand.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "slight", "figure": { "value": "0.93-1.56", "unit": "% over 10 years", "year": "2034", "locator": "p. 43" }, "basis": "cited", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "slight", "figure": { "value": "0.53-0.66", "unit": "% TFP over 10 years", "year": "2034", "locator": "p. 43" }, "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI takes over mid-level clerical work, text summary and data classification, and complements workers in other subtasks. For the wage estimates the paper treats all exposure as automation.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 2", "quote": "In the case of generative AI, various mid-level clerical functions, text summary, data classification", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 37", "quote": "I ignore the task complementarities and presume that all of the AI exposure quantified so far will take the form of automation", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Labour supply is fixed in the model, so total employment and hours do not change; displaced workers move to other tasks, pushing on other groups through 'ripple effects'.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 8", "quote": "I also assume that all labor is supplied inelastically", "kind": "framing" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 41", "quote": "ripple effects do not change the inequality patterns by much", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Exposure is spread evenly: workers without high school have the least, then postgraduates; college and some-college workers have the most.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 38", "quote": "Workers with less than high school have the lowest exposure, followed by postgraduates", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Few new good tasks for workers appear, because the industry is not aiming at them.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 45", "quote": "This makes it less likely that many new good tasks will be created quickly.", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "Unemployment is not modelled. With fixed labour supply, small displacement spread across groups and slow adoption, any rise is likely slight and temporary.", "basis": "inferred", "reasoning": "Only 4.6% of tasks are affected over a decade and every education group's wage rises, which points to reallocation rather than lasting joblessness; assumes frictional unemployment stays small.", "rests_on": ["economy.labour.p2", "economy.labour.p3", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "hours": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "mode": { "value": "mixed", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Real wages rise slightly for every education group: 0.77% for the average worker over ten years against GDP's 1.4%. No group suffers substantial losses.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 43", "quote": "I do not find substantial negative wage effects for any education group", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 40", "quote": "GDP therefore increases substantially more than average wages", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Task complementarities do little for pay: with the estimated elasticity, they barely raise wages and still cut labour's share.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 13", "quote": "task complementarities or labor-augmenting technological improvements will not raise wages much", "kind": "framing" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 13", "quote": "these technological shifts reduce the labor share, just like automation does", "kind": "framing" }
+          ] },
+          { "id": "economy.wages.p3", "text": "Workers without high school gain most (about 1.3%), but the gap between postgraduates and high school and college graduates widens, and between-group wage dispersion edges up from 0.35 to 0.36.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 38", "quote": "there is a slightly higher wage growth for workers with less than a high school degree—about 1.3% within 10 years", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 38", "quote": "the between-group standard deviation of log wages (weighted by employment) increases slightly, from 0.35 to 0.36", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p4", "text": "Low-education women see real earnings fall.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 42", "quote": "overall (between-group) inequality and reduce the real earnings of low-education women", "kind": "scenario" }] },
+          { "id": "economy.wages.p5", "text": "AI helping low performers does not guarantee less inequality: their tasks get cheaper, high-skill workers move elsewhere, and the skill premium can rise.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 23", "quote": "even a reduced productivity gap between low-skill and high-skill workers in some tasks could lead to greater inequality", "kind": "framing" }] },
+          { "id": "economy.wages.p6", "text": "The capital share of national income rises by about 0.31 percentage points, so labour's share falls.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 40", "quote": "the capital share of national income increases by about 0.31 percentage points", "kind": "scenario" }] }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "slight", "figure": { "value": "0.77", "unit": "% real wage, average worker, over 10 years", "year": "2034", "locator": "p. 39, Table 1" }, "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "slight", "figure": { "value": "0.35 to 0.36", "unit": "between-group SD of log wages", "year": "2034", "locator": "p. 38" }, "basis": "cited", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "slight", "figure": { "value": "-0.31", "unit": "percentage points (capital share +0.31)", "year": "2034", "locator": "p. 40" }, "basis": "cited", "rests_on": ["economy.wages.p6"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Capital gains more than labour; the gap between capital and labour income widens.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "abstract", "quote": "AI is predicted to widen the gap between capital and labor income", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Workers share a little through small wage rises spread evenly across education groups, with the least-educated gaining most and low-education women losing.", "basis": "inferred", "reasoning": "Combines the cited wage results: gains are spread, but labour's share falls, so the split is mixed rather than broad or concentrated.", "rests_on": ["economy.wages.p1", "economy.wages.p3", "economy.wages.p4", "economy.wages.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.gains.p3", "text": "Platforms selling manipulative services gain revenue: social media and digital ad firms already earn about 1.64% of US GDP.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 35", "quote": "comes to 460 billion, or about 1.64% of US GDP", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 34", "quote": "This suggests that while companies can profitably market AI-based social media, the net effect on welfare may be negative.", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p4", "text": "Other rich countries should see similar effects; developing countries are uncertain.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "The impact on other industrialized nations should be similar, whereas the consequences for the developing world are harder to ascertain", "kind": "framing" }] }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "Owners of capital; platforms monetising data and attention; workers without high school gain modestly", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p3", "economy.wages.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The tech industry sets the direction of AI, choosing automation and data monetisation over tools that would raise workers' productivity.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 6", "quote": "this does not seem to be the focus of artificial intelligence research at the moment", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "The paper says nothing about AI owners shaping the state. With gains this small, no large shift in political power is implied, so state capture is taken as none.", "basis": "inferred", "reasoning": "A 1-1.5% GDP gain and a 0.31-point rise in the capital share are too small to remake political power; assumes the state's existing capacity is unchanged, which the paper does not discuss.", "rests_on": ["economy.growth.p2", "economy.wages.p6", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "AI cuts overall costs by about 14.4% in the affected tasks, so goods using those tasks get slightly cheaper and the household basket falls slightly in price relative to incomes.", "basis": "inferred", "reasoning": "Cost savings in competitive markets pass to prices; 14.4% savings on 4.6% of tasks lowers average costs by roughly the TFP gain, about 0.5-0.7%.", "rests_on": ["economy.prices.p2", "premise.capabilities.p3", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.prices.p2", "text": "Labour cost savings average 27%, or 14.4% of total costs once the labour share of 0.535 is applied.", "basis": "cited", "evidence": [
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 28", "quote": "the average labor cost savings are 27% (= 0.27)", "kind": "scenario" },
+            { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 28", "quote": "labor share of 0.535, and thus the average (overall) cost savings from AI are about", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p3", "text": "Hard-to-learn services such as diagnosis, care and teaching see little cost saving, so they become relatively dearer.", "basis": "inferred", "reasoning": "Baumol-style relative price shift: easy tasks get much cheaper while hard ones (the paper's examples include diagnosing, caring and educating) save only about 7% of labour costs.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.prices.p4", "text": "AI's rising energy needs would add to measured GDP but not to welfare.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 4", "quote": "In addition, if AI models continue to increase their energy requirements", "kind": "commentary" }] }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "Human judgement in hard-to-learn tasks (care, diagnosis, teaching); attention; energy for AI", "basis": "inferred", "rests_on": ["economy.prices.p3", "economy.prices.p4", "economy.gains.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The paper does not discuss public finances. GDP about 1-1.5% higher lifts revenue slightly; with no mass unemployment and small wage rises, spending pressure does not change and no fiscal response is needed.", "basis": "inferred", "reasoning": "Tax receipts move roughly with GDP; benefits demand moves with unemployment and wage losses, which are small here. Assumes current tax and benefit rules are unchanged.", "rests_on": ["economy.growth.p2", "economy.labour.p5", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are not discussed. A modest investment response and small productivity gains give no reason for a boom or crash, so markets are taken as stable.", "basis": "inferred", "reasoning": "The model has investment rising roughly in step with modest TFP gains; assumes the gap between hype and these modest gains does not trigger a correction, which the paper does not address.", "rests_on": ["premise.adoption.p2", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Trade, capital flows and migration are not discussed. Other industrialised countries see similar small effects; effects on developing countries are left open.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "The impact on other industrialized nations should be similar, whereas the consequences for the developing world are harder to ascertain", "kind": "framing" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through small real wage changes that differ by education and gender, slightly cheaper goods, a larger share of income going to owners, and the welfare cost of manipulative AI services.", "basis": "inferred", "reasoning": "Draws together the cited wage, capital-share and bad-task channels and the inferred price channel; jobs and public services barely move.", "rests_on": ["economy.wages.p1", "economy.wages.p4", "economy.wages.p6", "economy.prices.p1", "other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "Wages (small, uneven rises); capital income; prices of goods; welfare loss from manipulative AI services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.effort.what.p1", "text": "Work still pays and jobs remain, but the return to effort barely rises: about 0.8% more in real pay over a decade for the average worker. Some office tasks are taken over and workers shift to others.", "basis": "inferred", "reasoning": "Restates the cited wage and employment results as households would feel them.", "rests_on": ["economy.wages.p1", "economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+            { "id": "social_contract.effort.what.p2", "text": "Within exposed jobs, AI brings weaker performers up towards experts, and the top performers gain nothing, so experience counts for a little less in easy tasks.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 27", "quote": "Raymond find that the results are predominantly among the lower-performing, less expert employees", "kind": "scenario" }] }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.effort.why.p1", "text": "Small productivity gains, an elasticity that limits how much complementarities raise pay, and few new tasks for workers keep wage rises small; even spread of exposure stops them turning sharply unequal.", "basis": "inferred", "reasoning": "Links the cited mechanisms to the return on work.", "rests_on": ["economy.growth.p1", "economy.wages.p2", "economy.labour.p4", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.effort.who.p1", "text": "[entrants] No age results. Novices are the less expert workers AI helps most in easy tasks, but many starter office tasks are exposed. Probably a slight net gain.", "basis": "inferred", "reasoning": "Within-task gains go to low performers, often the inexperienced; exposed clerical and drafting tasks are typical first jobs. Assumes these offset.", "rests_on": ["social_contract.effort.what.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.effort.who.p2", "text": "[professionals] College graduates are the most exposed group and gain least in pay, about 0.4%; postgraduates gain about 0.8%.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 38", "quote": "Workers with less than high school have the lowest exposure, followed by postgraduates", "kind": "scenario" }] },
+            { "id": "social_contract.effort.who.p3", "text": "[in-person] Mostly workers with high school or less, who have low exposure; they gain about 0.8-1.3% in real pay, the most of any group.", "basis": "inferred", "reasoning": "Maps Table 1's high-school and less-than-high-school rows to manual and service workers; assumes that mapping.", "rests_on": ["economy.wages.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+            { "id": "social_contract.effort.who.p4", "text": "[low-income] Workers without high school gain about 1.3%, but the low-education women among them lose.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 38", "quote": "there is a slightly higher wage growth for workers with less than a high school degree—about 1.3% within 10 years", "kind": "scenario" }] },
+            { "id": "social_contract.effort.who.p5", "text": "[older] No age results; older workers likely share the average small rise, with expertise in easy tasks counting for a little less.", "basis": "inferred", "reasoning": "Exposure is spread across groups and the paper gives no age split; assumes older workers sit near the average.", "rests_on": ["economy.wages.p1", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.effort.who.p6", "text": "[owners] Gain more than workers as the capital share rises 0.31 points.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 40", "quote": "the capital share of national income increases by about 0.31 percentage points", "kind": "scenario" }] },
+            { "id": "social_contract.effort.who.p7", "text": "[low-education-women] Real earnings fall slightly; the paper's clearest losers.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 6", "quote": "is likely to have a negative effect on the real earnings of low-education women", "kind": "scenario" }] }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "figure": { "value": "0.77", "unit": "% real wage, average worker", "year": "2034", "locator": "p. 39, Table 1" }, "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "worst_off": { "value": "low-education-women", "basis": "cited", "rests_on": ["social_contract.effort.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "cited", "rests_on": ["social_contract.effort.who.p7"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.wages.p3", "economy.gains.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "figure": { "value": "0.40", "unit": "% real wage, bachelor's degree", "year": "2034", "locator": "p. 39, Table 1" }, "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "figure": { "value": "1.32", "unit": "% real wage, less than high school", "year": "2034", "locator": "p. 39, Table 1" }, "basis": "cited", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["social_contract.effort.who.p6"] },
+            "low-education-women": { "direction": "falls", "size": "slight", "basis": "cited", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+
+      "essentials": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.essentials.what.p1", "text": "Essentials stay about as affordable as before, a touch more so: goods and office-based services get slightly cheaper while wages rise slightly. Care, health and education, which rest on hard-to-learn tasks, get relatively dearer.", "basis": "inferred", "reasoning": "Combines the slight fall in the price of AI-touched goods with small real wage gains, and the relative price shift towards hard-task services.", "rests_on": ["economy.prices.p1", "economy.prices.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.essentials.why.p1", "text": "Cost savings of 14.4% in 4.6% of tasks pass slightly into prices; hard tasks save only 7% of labour costs, so labour-heavy essentials gain least. Housing and energy are not discussed.", "basis": "inferred", "reasoning": "Points to the price mechanism in the economy section.", "rests_on": ["economy.prices.p1", "economy.prices.p2", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.essentials.who.p1", "text": "[entrants] Small wage gains and slightly cheaper goods; little change in affordability.", "basis": "inferred", "reasoning": "Average price and wage effects; no group-specific price effects in the source.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p2", "text": "[professionals] Smallest wage rise of any education group, so the least improvement in affordability.", "basis": "inferred", "reasoning": "A 0.4% wage gain against a similar price fall for all.", "rests_on": ["social_contract.effort.who.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p3", "text": "[in-person] Larger wage gains than average make essentials slightly easier to afford.", "basis": "inferred", "reasoning": "Wage gains of 0.8-1.3% plus slightly cheaper goods.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p4", "text": "[low-income] Workers gain slightly; those on benefits gain only from slightly cheaper goods. Care costs, which they rely on, rise relatively.", "basis": "inferred", "reasoning": "Assumes benefits are unchanged in real terms and that low-income households spend more of their budget on care-type services.", "rests_on": ["social_contract.effort.who.p4", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees gain from slightly cheaper goods but face relatively dearer health and care.", "basis": "inferred", "reasoning": "Older households spend more on health and care, the hard-task services that save least; an assumption about spending patterns.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p6", "text": "[owners] Essentials remain well within reach; higher capital income.", "basis": "inferred", "reasoning": "Rising capital share.", "rests_on": ["economy.wages.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+            { "id": "social_contract.essentials.who.p7", "text": "[low-education-women] Falling real earnings make essentials slightly harder to afford.", "basis": "inferred", "reasoning": "The cited real earnings decline already nets out prices.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-education-women", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "low-education-women": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+
+      "safety-net": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.safety-net.what.p1", "text": "The safety net is not discussed and barely tested: there is no wave of job loss, and slightly higher revenue keeps it as it is.", "basis": "inferred", "reasoning": "Follows from unchanged employment and unchanged spending pressure.", "rests_on": ["economy.labour.p5", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.safety-net.why.p1", "text": "Displacement is small and spread across groups, so claims do not rise, while GDP growth gives slightly more revenue.", "basis": "inferred", "reasoning": "Points to the labour and public-finance mechanisms.", "rests_on": ["economy.labour.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.safety-net.who.p1", "text": "[entrants] No change.", "basis": "inferred", "reasoning": "No change in support or in need.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Most exposed, so most likely to need help moving between tasks, but no new support appears.", "basis": "inferred", "reasoning": "Highest exposure among college groups; no policy change in the scenario.", "rests_on": ["economy.labour.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little exposure, so little extra need; support unchanged.", "basis": "inferred", "reasoning": "Low exposure among less-educated workers.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Benefits unchanged; no new pressure on them.", "basis": "inferred", "reasoning": "Unchanged fiscal position; assumes no policy change.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions unchanged; slightly higher revenue gives a little room.", "basis": "inferred", "reasoning": "Revenue rises slightly with GDP; assumes pension rules unchanged.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p6", "text": "[owners] Do not rely on it.", "basis": "inferred", "reasoning": "Rising capital income.", "rests_on": ["economy.wages.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+            { "id": "social_contract.safety-net.who.p7", "text": "[low-education-women] Falling earnings may push some towards support that has not grown to meet them.", "basis": "inferred", "reasoning": "Their real earnings fall while the safety net is unchanged; assumes some drop into eligibility.", "rests_on": ["social_contract.effort.who.p7", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "low-education-women", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "low-education-women": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+
+      "time": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.time.what.p1", "text": "Working hours do not change: time saved on tasks goes into output, not leisure.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 8", "quote": "I also assume that all labor is supplied inelastically", "kind": "framing" }] },
+            { "id": "social_contract.time.what.p2", "text": "Free time is partly captured by addictive AI-powered social media that users would rather nobody used.", "basis": "cited", "evidence": [
+              { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 5", "quote": "deepfakes, misleading digital advertisements, addictive social media or AI-powered malicious computer attacks", "kind": "scenario" },
+              { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 34", "quote": "They ask TikTok and Instagram users how much they would need to be paid to not use the platform for a month.", "kind": "scenario" }
+            ] }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.time.why.p1", "text": "Fixed labour supply keeps hours flat; new 'bad' tasks earn revenue by capturing attention, lowering the value of leisure time.", "basis": "inferred", "reasoning": "Points to the labour assumption and the bad-task mechanism; treats the welfare loss from social media as a loss in the quality of free time.", "rests_on": ["economy.labour.p2", "other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.time.who.p1", "text": "[entrants] The young are most engaged with social media and most affected by others' use, so they lose most free-time quality.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 34", "quote": "college students, who are more likely to be impacted by social media activity even when they do not use it", "kind": "scenario" }] },
+            { "id": "social_contract.time.who.p2", "text": "[professionals] Hours unchanged; faster drafting is absorbed into more output.", "basis": "inferred", "reasoning": "Fixed labour supply.", "rests_on": ["social_contract.time.what.p1", "economy.growth.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+            { "id": "social_contract.time.who.p3", "text": "[in-person] Hours unchanged; little exposure.", "basis": "inferred", "reasoning": "Fixed labour supply and low exposure.", "rests_on": ["social_contract.time.what.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+            { "id": "social_contract.time.who.p4", "text": "[low-income] Hours unchanged; exposed to manipulative ads and media like others.", "basis": "inferred", "reasoning": "No group-specific evidence; assumes average exposure to bad tasks.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.time.who.p5", "text": "[older] Less engaged with social media than students, so least affected.", "basis": "inferred", "reasoning": "The cited study finds students most engaged; assumes older adults use these platforms less.", "rests_on": ["social_contract.time.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.time.who.p6", "text": "[owners] Unaffected in hours; platform owners profit from captured attention.", "basis": "inferred", "reasoning": "Bad-task revenue accrues to platforms.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+            { "id": "social_contract.time.who.p7", "text": "[low-education-women] Hours unchanged; no specific evidence.", "basis": "inferred", "reasoning": "Fixed labour supply.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "entrants", "basis": "cited", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1", "social_contract.time.why.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2", "social_contract.time.why.p1"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3", "social_contract.time.why.p1"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "low-education-women": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p7", "social_contract.time.why.p1"] }
+          }
+        }
+      },
+
+      "say": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.say.what.p1", "text": "The information environment worsens: AI powers deepfakes, misleading ads and manipulation, and these could spread further.", "basis": "cited", "evidence": [
+              { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 5", "quote": "deepfakes, misleading digital advertisements, addictive social media or AI-powered malicious computer attacks", "kind": "scenario" },
+              { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 35", "quote": "This number points to a sizable negative impact on welfare, and could be larger if manipulative uses of generative AI becomes more widespread.", "kind": "scenario" }
+            ] },
+            { "id": "social_contract.say.what.p2", "text": "The direction of AI is set by the industry, not by workers or voters; without new institutions it stays on automation and data monetisation.", "basis": "inferred", "reasoning": "The paper says the industry's priorities shape AI and that better outcomes may need new institutions; in a policy-off world, households have little say over the technology.", "rests_on": ["economy.power.p1", "premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.say.why.p1", "text": "Manipulative tasks are profitable even when they lower welfare, and the industry prioritises them; nothing in the scenario redirects it.", "basis": "inferred", "reasoning": "Points to the bad-task and power mechanisms.", "rests_on": ["economy.gains.p3", "economy.power.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.say.who.p1", "text": "[entrants] Most exposed to AI-powered social media, so most affected by manipulation.", "basis": "inferred", "reasoning": "Extends the cited finding on students' engagement to the information environment.", "rests_on": ["social_contract.time.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p2", "text": "[professionals] Affected like others; no specific evidence.", "basis": "inferred", "reasoning": "No group-specific evidence.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p3", "text": "[in-person] Affected like others; the paper's hoped-for tools for electricians and plumbers do not arrive.", "basis": "inferred", "reasoning": "The author's recommended reorientation towards such workers is outside the scenario.", "rests_on": ["social_contract.say.what.p2", "other.other.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+            { "id": "social_contract.say.who.p4", "text": "[low-income] Affected like others; no specific evidence.", "basis": "inferred", "reasoning": "No group-specific evidence.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p5", "text": "[older] Less engaged with social media, so slightly less affected.", "basis": "inferred", "reasoning": "Assumes lower platform use by older adults.", "rests_on": ["social_contract.time.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p6", "text": "[owners] Tech firms set AI's direction and profit from manipulation.", "basis": "inferred", "reasoning": "Industry priorities set the direction of AI.", "rests_on": ["economy.power.p1", "economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+            { "id": "social_contract.say.who.p7", "text": "[low-education-women] Affected like others; no specific evidence.", "basis": "inferred", "reasoning": "No group-specific evidence.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "low-education-women": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+
+      "progress": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.progress.what.p1", "text": "Progress is real but small and tilted to capital: GDP rises more than wages, and welfare gains are smaller than GDP suggests.", "basis": "cited", "evidence": [
+              { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 40", "quote": "GDP therefore increases substantially more than average wages", "kind": "scenario" },
+              { "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 35", "quote": "suggests caution in interpreting all increases in GDP coming from the use of generative AI as a positive effect on consumer welfare", "kind": "scenario" }
+            ] },
+            { "id": "social_contract.progress.what.p2", "text": "AI does not narrow inequality, contrary to some forecasts.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 42", "quote": "there is no evidence that AI will reduce inequality, as some are forecasting", "kind": "scenario" }] }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.progress.why.p1", "text": "Automation and complementarities with a low task elasticity shift income to capital; investment raises GDP but not consumption; bad tasks add revenue but cut welfare; and good new tasks that would share gains with workers are not being built.", "basis": "inferred", "reasoning": "Points to the wage, growth and gains mechanisms.", "rests_on": ["economy.wages.p2", "economy.growth.p3", "economy.gains.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.progress.who.p1", "text": "[entrants] Share in the small average gain and the welfare loss from social media.", "basis": "inferred", "reasoning": "Average wage gain combined with the bad-task loss concentrated on the young.", "rests_on": ["social_contract.effort.who.p1", "social_contract.time.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.progress.who.p2", "text": "[professionals] College graduates gain least among workers, about 0.4%.", "basis": "inferred", "reasoning": "Table 1's bachelor's row, mapped to professionals.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+            { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain more than average, about 0.8-1.3%.", "basis": "inferred", "reasoning": "Table 1's lower-education rows, mapped to in-person workers.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+            { "id": "social_contract.progress.who.p4", "text": "[low-income] Workers without high school gain about 1.3%; those outside work share only through slightly cheaper goods.", "basis": "inferred", "reasoning": "Cited wage gain plus the inferred price effect.", "rests_on": ["social_contract.effort.who.p4", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+            { "id": "social_contract.progress.who.p5", "text": "[older] Retirees with savings gain from the higher capital share; others share only through prices.", "basis": "inferred", "reasoning": "Assumes older households hold more capital assets.", "rests_on": ["economy.wages.p6", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.progress.who.p6", "text": "[owners] Capture the largest share as the capital share rises.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 6", "quote": "AI will further expand the gap between capital and labor income as a whole", "kind": "scenario" }] },
+            { "id": "social_contract.progress.who.p7", "text": "[low-education-women] Left out: real earnings fall.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 42", "quote": "overall (between-group) inequality and reduce the real earnings of low-education women", "kind": "scenario" }] }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["social_contract.progress.what.p1", "economy.wages.p1"] },
+          "worst_off": { "value": "low-education-women", "basis": "cited", "rests_on": ["social_contract.progress.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "cited", "rests_on": ["social_contract.progress.who.p7"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.gains.p1", "social_contract.progress.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "economy.wages.p6"] },
+            "low-education-women": { "direction": "falls", "size": "slight", "basis": "cited", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The result rests on AI's effects working through task-level cost savings; then Hulten's theorem caps the gains at the share of tasks affected times the average saving.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "abstract; p. 3", "quote": "GDP and aggregate productivity gains can be estimated by what fraction of tasks are impacted and average task-level cost savings", "kind": "framing" }] },
+          { "id": "conditions.conditions.p2", "text": "Only a larger share of affected tasks would change the numbers much; even fast falls in compute costs lift TFP only to about 0.9%.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 29", "quote": "the 10-year TFP gains would be 0.89%, instead of 0.66%", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p3", "text": "Better wage, inequality and productivity outcomes would need AI to create new tasks for middle- and low-pay workers.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 6", "quote": "will likely depend on the creation of new tasks for workers in general and for middle- and low-pay workers in particular", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p4", "text": "Much larger gains would require a fundamental reorientation of the industry, perhaps a change in model architecture.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 45", "quote": "these gains will remain elusive unless there is a", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p5", "text": "A revolutionary AI that transforms science or approaches AGI is excluded; if it came, this scenario would not hold.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 42", "quote": "While this is a possibility that cannot be completely ruled out, there is so far no evidence of such revolutionary effects", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p6", "text": "The wage results borrow ripple effects estimated for earlier automation, which may not carry over to AI.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 36", "quote": "The ripple effects estimated in Acemoglu and Restrepo (2022) may be context-specific", "kind": "commentary" }] }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "New bad tasks (social media, digital ads, IT attack and defence) could add 2% to GDP while cutting welfare by 0.72%.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 5", "quote": "AI may appear to increase GDP by 2%, while in reality reducing welfare by", "kind": "scenario" }] },
+          { "id": "other.other.p2", "text": "The source contradicts itself on size: p. 35 gives the welfare loss as 0.072% of GDP, while the abstract, p. 5 and p. 44 give 0.72%. The arithmetic shown (2% times 0.36) gives 0.72%, so p. 35 looks like a typo.", "basis": "inferred", "reasoning": "Checks the paper's own calculation against its two stated results.", "rests_on": ["other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "other.other.p3", "text": "The author sees much bigger gains from AI that gives reliable information to electricians, plumbers, nurses, teachers and clerical workers, but this is not where the industry is heading.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "Many production workers today, including electricians, repair workers, plumbers, nurses, educators, clerical workers", "kind": "commentary" }] },
+          { "id": "other.other.p4", "text": "Rising energy use by AI would count in GDP without adding to welfare.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 4", "quote": "In addition, if AI models continue to increase their energy requirements", "kind": "commentary" }] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The paper's headline estimates, all over ten years against a no-AI baseline.", "basis": "cited", "evidence": [{ "source": "simple-macroeconomics-ai-2024", "file": "fulltext.txt", "locator": "p. 4", "quote": "This calculation implies that 20% of US labor tasks are exposed to AI.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Share of US labour tasks (wage-bill weighted) exposed to AI", "value": 20, "unit": "%", "year": "2019-2022", "locator": "p. 4", "basis": "cited" },
+            { "label": "Share of exposed tasks profitably automatable within 10 years", "value": 23, "unit": "%", "year": "2034", "locator": "p. 25", "basis": "cited" },
+            { "label": "GDP share of tasks impacted by AI within 10 years", "value": 4.6, "unit": "%", "year": "2034", "locator": "p. 25", "basis": "cited" },
+            { "label": "Average labour cost savings in affected tasks", "value": 27, "unit": "%", "year": "2023", "locator": "p. 28", "basis": "cited" },
+            { "label": "Average overall cost savings in affected tasks", "value": 14.4, "unit": "%", "year": "2023", "locator": "p. 28", "basis": "cited" },
+            { "label": "Labour cost savings assumed for hard tasks", "value": 7, "unit": "%", "year": "2034", "locator": "p. 31", "basis": "cited" },
+            { "label": "Share of exposed tasks that are easy to learn", "value": 72.6, "unit": "%", "year": "2024", "locator": "p. 33", "basis": "cited" },
+            { "label": "TFP gain over 10 years, upper bound", "value": 0.66, "unit": "%", "year": "2034", "locator": "p. 29", "basis": "cited" },
+            { "label": "Annual TFP growth increase", "value": 0.064, "unit": "percentage points a year", "year": "2024-2034", "locator": "p. 29", "basis": "cited" },
+            { "label": "TFP gain over 10 years, allowing for hard tasks", "value": 0.53, "unit": "%", "year": "2034", "locator": "p. 33", "basis": "cited" },
+            { "label": "TFP gain including Peng et al. estimates", "value": 0.89, "unit": "%", "year": "2034", "locator": "p. 29", "basis": "cited" },
+            { "label": "GDP gain over 10 years, modest investment", "value": "0.93-1.16", "unit": "%", "year": "2034", "locator": "p. 34", "basis": "cited" },
+            { "label": "GDP gain over 10 years, large investment boom", "value": "1.4-1.56", "unit": "%", "year": "2034", "locator": "p. 40", "basis": "cited" },
+            { "label": "Rise in capital share of national income", "value": 0.31, "unit": "percentage points", "year": "2034", "locator": "p. 40", "basis": "cited" },
+            { "label": "Real wage change, average worker (easy/hard exposure)", "value": 0.77, "unit": "%", "year": "2034", "locator": "p. 39, Table 1", "basis": "cited" },
+            { "label": "Real wage change, less than high school", "value": 1.32, "unit": "%", "year": "2034", "locator": "p. 39, Table 1", "basis": "cited" },
+            { "label": "Real wage change, high school", "value": 0.79, "unit": "%", "year": "2034", "locator": "p. 39, Table 1", "basis": "cited" },
+            { "label": "Real wage change, some college", "value": 1.12, "unit": "%", "year": "2034", "locator": "p. 39, Table 1", "basis": "cited" },
+            { "label": "Real wage change, bachelor's degree", "value": 0.40, "unit": "%", "year": "2034", "locator": "p. 39, Table 1", "basis": "cited" },
+            { "label": "Real wage change, postgraduate", "value": 0.81, "unit": "%", "year": "2034", "locator": "p. 39, Table 1", "basis": "cited" },
+            { "label": "Between-group SD of log wages", "value": "0.35 to 0.36", "unit": "log points", "year": "2034", "locator": "p. 38", "basis": "cited" },
+            { "label": "Apparent GDP from new bad tasks", "value": 2, "unit": "% of US GDP", "year": "2022", "locator": "p. 35", "basis": "cited" },
+            { "label": "Welfare loss from new bad tasks", "value": "-0.72 (p. 35 says 0.072)", "unit": "% consumption-equivalent", "year": "2022", "locator": "p. 5; p. 35; p. 44", "basis": "cited" },
+            { "label": "US businesses with any AI investment", "value": "<1.5", "unit": "%", "year": "2019", "locator": "p. 30", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "Over the next ten years in the United States, AI takes over or speeds up a small share of tasks, mostly easy-to-learn office work such as drafting, summarising and classifying.", "refs": ["premise.summary.p1", "premise.capabilities.p1", "premise.capabilities.p3"] },
+      { "text": "Productivity rises by at most 0.53-0.66% and GDP by about 0.9-1.6% in total, far below popular forecasts.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+      { "text": "Wages rise slightly for every education group, but capital gains more than labour, and low-education women lose a little.", "refs": ["economy.wages.p1", "economy.wages.p4", "economy.gains.p1"] },
+      { "text": "AI also powers manipulative new services that add to GDP while lowering welfare.", "refs": ["other.other.p1"] },
+      { "text": "For households, this is a world of small changes: the social contract holds but its promise of shared progress weakens slightly.", "refs": ["social_contract.effort.typical", "social_contract.progress.gap", "social_contract.safety-net.typical"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "About 20% of US tasks are exposed to AI, but only 4.6% are profitably affected within ten years, with average cost savings of 14.4%.", "refs": ["figures.figures.p1", "premise.capabilities.p3", "economy.prices.p2"] },
+        { "text": "Multiplying these gives TFP gains of at most 0.66%, or 0.53% once hard-to-learn tasks are allowed for, and GDP gains of 0.93-1.56% depending on investment.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "Extra investment raises GDP but not welfare, because it comes out of consumption.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "AI takes over clerical, summarising and classifying work and helps less expert workers most within those tasks.", "refs": ["economy.labour.p1", "economy.growth.p4"] },
+        { "text": "Labour supply is fixed in the model, so employment and hours do not change; displaced workers move to other tasks.", "refs": ["economy.labour.p2"] },
+        { "text": "Exposure is spread evenly, highest for college-educated workers and lowest for those without high school, and few new tasks for workers appear.", "refs": ["economy.labour.p3", "economy.labour.p4"] },
+        { "text": "We take unemployment as unchanged, since displacement is small and spread out.", "refs": ["economy.labour.p5"] }
+      ],
+      "wages": [
+        { "text": "The average worker's real wage rises about 0.77% over the decade, less than GDP, so labour's share falls as the capital share rises 0.31 points.", "refs": ["economy.wages.p1", "economy.wages.p6"] },
+        { "text": "Workers without high school gain most, about 1.3%, but between-group dispersion still edges up and low-education women lose.", "refs": ["economy.wages.p3", "economy.wages.p4"] },
+        { "text": "The paper shows that AI helping low performers can still raise inequality, because high-skill workers move out of the tasks that get cheaper.", "refs": ["economy.wages.p5"] }
+      ],
+      "gains": [
+        { "text": "Owners of capital gain most, and platforms that monetise attention profit from manipulative services.", "refs": ["economy.gains.p1", "economy.gains.p3"] },
+        { "text": "Workers share a little, which makes the distribution mixed rather than concentrated.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "The tech industry sets AI's direction, favouring automation and data monetisation over tools that make workers more productive.", "refs": ["economy.power.p1", "premise.provision.p1"] },
+        { "text": "The paper is silent on politics; with gains this small we see no capture of the state.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Cost savings in affected tasks should make goods slightly cheaper overall.", "refs": ["economy.prices.p1"] },
+        { "text": "Hard-to-learn services such as care, diagnosis and teaching save little, so they become relatively dearer.", "refs": ["economy.prices.p3"] }
+      ],
+      "public_finances": [
+        { "text": "Public finances are not discussed; we infer slightly higher revenue from higher GDP, no new spending pressure and no fiscal response needed.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "Other industrialised countries should see similar small effects, while the developing world is left open.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through small, uneven wage changes, slightly cheaper goods, more income going to owners, and the welfare cost of manipulative AI services.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work keeps paying, but the reward barely grows: about 0.8% more real pay over a decade for the average worker.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.typical"] },
+        { "text": "Within exposed jobs, AI lifts the weakest performers and does nothing for the best, so expertise counts for a little less.", "refs": ["social_contract.effort.what.p2"] },
+        { "text": "Workers without high school gain most and college graduates least, while low-education women see real earnings fall.", "refs": ["social_contract.effort.who.p4", "social_contract.effort.who.p2", "social_contract.effort.who.p7"] },
+        { "text": "We place manual and service workers as the best off, since they are mostly in the lower-education groups that gain most.", "refs": ["social_contract.effort.who.p3", "social_contract.effort.best_off"] }
+      ],
+      "essentials": [
+        { "text": "The paper says nothing directly about essentials; we infer they become slightly more affordable as goods get cheaper and wages rise a little.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Care, health and education rely on hard-to-learn tasks and become relatively dearer, which weighs on retirees and low-income households.", "refs": ["economy.prices.p3", "social_contract.essentials.who.p4", "social_contract.essentials.who.p5"] },
+        { "text": "Low-education women, whose real earnings fall, find essentials slightly harder to afford.", "refs": ["social_contract.essentials.who.p7"] }
+      ],
+      "safety-net": [
+        { "text": "With no wave of job losses and slightly higher revenue, we infer the safety net is neither strained nor expanded.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] },
+        { "text": "Low-education women may lean on it more as their earnings fall, without it growing to meet them.", "refs": ["social_contract.safety-net.who.p7"] }
+      ],
+      "time": [
+        { "text": "Hours do not change in the model, so time saved on tasks goes into output rather than leisure.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "AI-powered social media that users would rather nobody used captures free time, with college students most affected.", "refs": ["social_contract.time.what.p2", "social_contract.time.who.p1"] },
+        { "text": "We read this as a slight loss in the quality of free time, worst for the young.", "refs": ["social_contract.time.why.p1", "social_contract.time.typical"] }
+      ],
+      "say": [
+        { "text": "AI powers deepfakes, misleading ads and manipulation, which could spread further.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "The industry, not workers or voters, sets AI's direction, and nothing in the scenario changes that, so we infer a slight loss of say, worst for the young.", "refs": ["social_contract.say.what.p2", "social_contract.say.why.p1", "social_contract.say.who.p1"] }
+      ],
+      "progress": [
+        { "text": "Progress is real but small, and GDP rises more than wages, so the gains tilt towards capital.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "AI does not reduce inequality, and the gap between capital and labour income widens.", "refs": ["social_contract.progress.what.p2", "economy.gains.p1"] },
+        { "text": "Low-education women are left out entirely, with falling real earnings.", "refs": ["social_contract.progress.who.p7"] },
+        { "text": "Welfare gains are smaller than GDP suggests, because investment and manipulative services count in GDP but do not make people better off.", "refs": ["economy.growth.p3", "other.other.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise moves only slightly: material promises improve a little for most, while time and say erode a little through manipulative AI.", "refs": ["social_contract.effort.typical", "social_contract.essentials.typical", "social_contract.time.typical", "social_contract.say.typical"] },
+      { "text": "The unusual pattern is that the least-educated workers gain most in pay while college graduates gain least, yet low-education women lose and capital pulls ahead of labour.", "refs": ["economy.wages.p3", "economy.wages.p4", "economy.gains.p1"] }
+    ],
+    "inference_notes": [
+      { "text": "Growth, wage, inequality and capital-share results are strongly cited from the paper's own estimates.", "refs": ["economy.growth.p1", "economy.wages.p1", "economy.wages.p6"] },
+      { "text": "Prices, public finances, financial stability, power and most of the safety-net, essentials, time and say promises are our inferences, many assumed.", "refs": ["economy.prices.p1", "economy.public_finances.p1", "economy.finance.p1", "economy.power.p2"] },
+      { "text": "The paper has no age breakdown, so results for young and older workers are assumed, and its education groups are mapped to our household groups by assumption.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p3", "social_contract.effort.who.p5"] },
+      { "text": "The source contradicts itself on the welfare loss from bad tasks, giving 0.072% on one page and 0.72% elsewhere; the arithmetic supports 0.72%.", "refs": ["other.other.p2"] }
+    ]
+  }
+}
