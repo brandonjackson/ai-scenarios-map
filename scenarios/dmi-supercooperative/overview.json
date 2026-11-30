@@ -1,0 +1,588 @@
+{
+  "id": "dmi-supercooperative",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [
+    { "slug": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "sha256": "ecb453256b920249807664949dc2e2ff3cbc58ece8fe4bd1be105b9a83eb0472" },
+    { "slug": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "sha256": "a3b835e8ae6e49f845d2f0f84ee7bb2f5de49bc1e7ed234157d25c46a11955ed" }
+  ],
+  "baseline": "the paper's human-only economy (12 specialists and 2 coordinators, before AI)",
+  "measure": "the model's money units (running one AI copy costs 1); output prices fall too, so purchasing power is worked out separately where it matters",
+  "subgroups": [
+    { "id": "specialists", "name": "Task specialists (the model's coders and writers)", "splits": "professionals" },
+    { "id": "coordinators", "name": "Coordinators (the model's managers)", "splits": "professionals" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full paper 'Organizing Intelligence' (arXiv v1, 31 October 2026), skipping formal proofs and appendices except Appendix E's calculations for the worked example, plus the companion DeepMind Institute essay. Followed the paper's Section 2.3 and Appendix E.4 as the most complete version; the essay is cited where it adds or differs. Paper locators are printed page numbers; essay locators are its printed page (of 14).", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of four AI regimes defined by two thresholds: task competence above the best human, and coordination above the increasing-returns threshold. Supercooperative AI crosses only the second.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "Supercooperative AI crosses the coordination threshold but does not exceed the best human on every task", "kind": "framing" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 8", "quote": "We call these regimes minimal AGI, supercompetent AI, supercooperative AI, and artificial superintelligence (ASI).", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "dmi-minimal-agi, dmi-supercompetent, dmi-asi: a 2x2 of AI task competence against AI coordination", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the regimes as outcomes of a theoretical model of how firms form, not as forecasts.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "these scenarios are not empirical forecasts", "kind": "framing" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "We develop a model of how the capabilities of human and artificial intelligence interact with economic forces", "kind": "framing" }
+          ] }
+        ],
+        "values": { "framing": { "value": "model-result", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No likelihood is given. The authors call whether and when AI crosses the coordination threshold an empirical question.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "is an empirical question (see Ord, 2026, for some early experiments)", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.framing.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "No place is named. The model is a stylised economy of 14 workers selling into a deep market and a niche market.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "Coders and writers are mirror-image specialists", "kind": "framing" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "We compare numerical allocations across the two markets in the deep-market limit", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "unspecified", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "a stylised model economy with a deep and a niche market", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "Each regime is an equilibrium snapshot compared with the human-only economy; there is no dated path between them.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "Our previous analysis studied each regime in isolation.", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "in the supercooperative equilibrium, against the human-only economy", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Crossing the coordination threshold triggers a sudden phase transition, unlike gradual competence gains.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 11", "quote": "Here, the economy experiences a sudden phase transition.", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 8", "quote": "competence reshapes the economy gradually, whereas coordination abruptly transforms it", "kind": "framing" }
+          ] },
+          { "id": "timeline.events.p2", "text": "As AI firms grow, human employers disappear and wages drop to the outside option; larger markets make the drop sharper.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 45", "quote": "sufficiently large AI firms therefore undercut human production and human employers disappear", "kind": "framing" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 45", "quote": "Human wages fall to the outside option, and larger markets make the decline sharper", "kind": "framing" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI copies are no more competent than an average person but coordinate better than any human team, so their firms gain from every added copy. Deep, standardised markets reorganise suddenly into one giant AI-only firm. Bounded niche markets still sustain human firms: all specialists keep working, but about half the coordinators lose their jobs to AI coordination.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "even AI with modest task skills can concentrate production in a sufficiently large market while finite niche markets can still sustain human firms", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "All specialists remain employed, but some coordinators become unemployed", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI task competence is held at the minimal-AGI level while coordination rises above one; output per copy then grows without bound with firm size.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 11", "quote": "Suppose, instead, that we hold AI task competence fixed and raise coordination.", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 11", "quote": "Strictly above one, output per copy grows without bound, so AI unit cost", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "Competence covers any domain, robotics included, so AI at average-human competence can do some physical tasks.", "basis": "inferred", "reasoning": "The paper lists robotics among competences. Assumed: average-human competence extends to robotics.", "rests_on": ["premise.capabilities.p1", "figures.figures.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "AI is available in any quantity at the rental cost of compute, and firms use it wherever it is cheaper.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 7", "quote": "it is available in any quantity at the rental rate of compute", "kind": "framing" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Reorganisation is abrupt: an economy just across the threshold reorganises rapidly into a few large AI-only firms.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 11", "quote": "one economy can look fragmented and familiar, while the other reorganizes rapidly into a few large AI-only firms", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "abrupt", "basis": "cited", "rests_on": ["premise.adoption.p2", "timeline.events.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "In the deep market production concentrates into one giant AI firm; copies are still rented at a fixed compute cost and firms break even.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "In this market, it concentrates into one giant AI firm in the large demand limit", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "the offered prices and wages as given, active firms break even, no feasible entry is profitable", "kind": "framing" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1", "premise.adoption.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The model has no government; the outcome needs no new policy.", "basis": "inferred", "reasoning": "The equilibrium is set by firms, workers and markets alone; the source is silent on policy inside the scenario.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "premise.policy.p2", "text": "The authors recommend measurement, not policy: benchmarks for teams of AI agents and firm data on payroll against compute spending.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 53", "quote": "benchmarks should measure how output scales with the number of identical AI copies at fixed compute per copy", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "In the deep market, AI unit cost tends to zero with scale; the economy looks nothing like today's.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "tends to zero with scale", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 8", "quote": "The economy looks nothing like the one we see today.", "kind": "framing" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Output and productivity in standardised production rise without bound in the model; we judge the change transformative.", "basis": "inferred", "reasoning": "Unbounded output per copy and near-zero unit cost in a deep market imply output limited only by demand.", "rests_on": ["economy.growth.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.growth.p1", "premise.capabilities.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "All twelve specialists work in niche human-only and mixed firms; 0.97 of 2 coordinators are employed and 1.03 are unemployed.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 105", "quote": "Total employment is twelve specialists and 0.97257 coordinators.", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 105", "quote": "Deep production has an AI-only limiting profile.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Coordinators lose work because AI coordination makes their skill redundant.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "is now made redundant by advances in AI coordination", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Workers pushed out of deep markets crowd into niche and relational sectors.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 11", "quote": "an influx of workers moving into the niche and relational sectors will drive down wages in those markets", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p4", "text": "About 7% of the workforce becomes unemployed and AI replaces humans outright in deep markets, so the mode is mostly replacement. The model has no hours margin.", "basis": "inferred", "reasoning": "1.03 of 14 workers unemployed; deep production is AI-only.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "figure": { "value": "12.97 of 14", "unit": "workers employed", "year": "supercooperative equilibrium", "locator": "p. 105" }, "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p4"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p4"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "mode": { "value": "mostly-replacement", "basis": "inferred", "rests_on": ["economy.labour.p4"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Specialists earn 0.414 and coordinators the outside option of 0.25, against 4.15 and 2.41 before; reorganisation makes wages drop abruptly.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 105", "quote": "Table 4: Joint-market calculations for the example, with outside option 1/4.", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 11", "quote": "In the latter, the reorganization effect also causes wages to drop abruptly.", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Deflated by the niche price (0.030), a specialist's wage buys about what it did and a coordinator's outside option about what a coordinator's wage did; standardised goods, near free, buy far more.", "basis": "inferred", "reasoning": "Arithmetic: 0.414/0.0298 = 13.9 against 4.15/0.30 = 13.8; 0.25/0.0298 = 8.4 against 2.41/0.30 = 8.0. Deep unit cost tends to zero.", "rests_on": ["economy.wages.p1", "economy.growth.p1", "figures.figures.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.wages.p3", "text": "The specialist–coordinator ratio stays about 1.7, but half the coordinators now earn nothing from work; labour's share tends to zero as deep production becomes AI-only.", "basis": "inferred", "reasoning": "0.414/0.25 against 4.15/2.41; AI-only deep market.", "rests_on": ["economy.wages.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "transformative", "figure": { "value": "4.15 to 0.414", "unit": "model money units (specialist wage)", "year": "supercooperative equilibrium", "locator": "p. 105" }, "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Deep-market goods become almost free and supplied by one giant AI firm; humans keep their niche because bounded demand blunts AI's scale advantage.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 11", "quote": "In niche markets, buyer demand is naturally bounded", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "In the model, gains flow to buyers through prices, since firms break even. Assumed: the owners of the giant AI firm capture some rents in practice, which the model rules out.", "basis": "inferred", "reasoning": "Zero profits pass gains to buyers; we add that a single dominant firm may earn rents.", "rests_on": ["premise.provision.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "buyers of standardised goods; possibly the owners of the giant AI firm", "basis": "inferred", "rests_on": ["economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Standardised production concentrates in a few giant AI-only firms, giving their owners economic weight that could reach the state; the source does not discuss politics.", "basis": "inferred", "reasoning": "Concentration in deep markets. Assumed: economic concentration converts into political influence.", "rests_on": ["premise.provision.p1", "premise.adoption.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Standardised goods fall toward zero cost; niche goods fall to about a tenth of the old price. Specialist skill in niche teams stays scarce; coordination does not. Housing and energy are outside the model.", "basis": "inferred", "reasoning": "Deep unit cost tends to zero; niche price 0.030 against 0.30. Assumed: unmodelled items do not get cheaper.", "rests_on": ["economy.growth.p1", "figures.figures.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "human specialists in niche markets and human involvement in relational services; compute and coordination are not scarce", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.labour.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The source has no state. The real wage bill falls slightly while a permanently unemployed group needs support; output to tax soars but sits in a few firms. We judge finances strained, with no response settled.", "basis": "inferred", "reasoning": "About 7% unemployment and near-unchanged real wages for those employed. Assumed: a tax system resembling today's, leaning on wages.", "rests_on": ["economy.wages.p2", "economy.labour.p4", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "A sudden phase transition that wipes out human firms in deep markets points to volatile asset values; the model has no financial sector.", "basis": "inferred", "reasoning": "Abrupt exit of incumbent firms. Assumed: such exits are repriced suddenly in markets.", "rests_on": ["timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The model is a single closed economy and says nothing about trade, migration or countries.", "basis": "undetermined", "reason": "No international dimension in the source, and no mechanism in it to infer one from." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this through job loss for coordinators, sharply lower money wages and crowding in niche and relational work, offset by near-free standardised goods.", "basis": "inferred", "reasoning": "These are the scenario's main movements.", "rests_on": ["economy.labour.p1", "economy.labour.p3", "economy.wages.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs, wages and prices", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Specialists keep jobs but earn only about 1.7 times the outside option, against 17 before; half the coordinators lose work entirely.", "basis": "inferred", "reasoning": "0.414/0.25 against 4.15/0.25; 1.03 coordinators unemployed.", "rests_on": ["economy.wages.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Supercooperative AI firms take over deep markets, removing human employers that sustained wage premiums; AI coordination replaces human coordinators.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 46", "quote": "Even a small employer can sustain a wage premium", "kind": "framing" }
+          ] }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Starting out where deep markets are AI-only and niches are crowded, a first job pays little over staying out.", "basis": "inferred", "reasoning": "Assumed: entrants compete for niche and relational work alongside displaced workers.", "rests_on": ["economy.labour.p3", "social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Specialists keep jobs at a thin premium; coordinators lose theirs.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "All specialists remain employed, but some coordinators become unemployed", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] An influx of displaced workers into relational work drives its wages down.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 11", "quote": "an influx of workers moving into the niche and relational sectors will drive down wages in those markets", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] More competition for low-paid work and a thin premium make work a weak route up.", "basis": "inferred", "reasoning": "Assumed: low-income workers compete with displaced workers in relational jobs.", "rests_on": ["economy.labour.p3", "social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Experienced managers' coordination skill, once their edge, is now matched by AI.", "basis": "inferred", "reasoning": "Assumed: older workers map to coordinators, whose value AI coordination makes redundant.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Not a question of effort; firms break even in the model.", "basis": "inferred", "reasoning": "Zero-profit equilibrium.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[specialists] All employed in niche firms; premium over not working falls from 17 to 1.7 times.", "basis": "inferred", "reasoning": "0.414/0.25 against 4.15/0.25.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p8", "text": "[coordinators] About half unemployed; the rest earn only the outside option.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 105", "quote": "Thus 1.02743 coordinators are unemployed.", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "measure": "wage premium over the outside option", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "coordinators", "basis": "cited", "rests_on": ["social_contract.effort.who.p8"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p8"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "specialists": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+            "coordinators": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p8"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Standardised goods become nearly free and niche goods about a tenth of the old price; wages buy about what they did in niche goods and far more in standardised ones. Housing, energy and care are outside the model.", "basis": "inferred", "reasoning": "Real-wage arithmetic against niche and deep prices. Assumed: unmodelled essentials keep their prices.", "rests_on": ["economy.wages.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Unbounded returns to scale drive deep-market unit cost toward zero, while niche wages track niche prices.", "basis": "inferred", "reasoning": "Rests on the growth and wage passages.", "rests_on": ["economy.growth.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Cheap standardised goods help; low pay and unchanged housing costs limit the gain.", "basis": "inferred", "reasoning": "Assumed: entrants earn near the outside option.", "rests_on": ["social_contract.essentials.what.p1", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Specialists gain on standardised goods; displaced coordinators fall back on the outside option.", "basis": "inferred", "reasoning": "Real-wage arithmetic.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Cheaper goods, but wages pushed down by crowding.", "basis": "inferred", "reasoning": "Cited wage pressure against falling prices; net effect assumed mixed.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Money-fixed incomes buy about ten times as much of niche goods and far more of standardised ones.", "basis": "inferred", "reasoning": "Assumed: benefits behave like the outside option, fixed in money units.", "rests_on": ["economy.prices.p1", "figures.figures.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on money-fixed pensions gain greatly.", "basis": "inferred", "reasoning": "Assumed: pensions fixed in money units.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Gain as consumers.", "basis": "inferred", "reasoning": "Lower prices reach all buyers.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p7", "text": "[specialists] Same in niche goods, far more in standardised goods.", "basis": "inferred", "reasoning": "0.414/0.0298 against 4.15/0.30.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.essentials.who.p8", "text": "[coordinators] On the outside option, they buy about what their old wage bought in niche goods.", "basis": "inferred", "reasoning": "0.25/0.0298 against 2.41/0.30.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "measure": "purchasing power over AI-made goods", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "specialists": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+            "coordinators": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p8"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "A group of workers loses jobs permanently, not cyclically, so the safety net must support people with no route back; the source says nothing about the state.", "basis": "inferred", "reasoning": "AI coordination makes coordinators redundant for good. Assumed: the displaced rely on public support.", "rests_on": ["economy.labour.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Permanent displacement raises need while the wage tax base shrinks slightly and new output sits in a few firms.", "basis": "inferred", "reasoning": "Rests on the labour and public-finance passages.", "rests_on": ["economy.labour.p4", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Thin openings may leave some needing support from the start.", "basis": "inferred", "reasoning": "Assumed: entrants compete with displaced workers.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Coordinators face permanent job loss; specialists stay employed.", "basis": "inferred", "reasoning": "Cited employment split.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Lower wages from crowding bring more households near eligibility.", "basis": "inferred", "reasoning": "Assumed: falling relational wages raise reliance on support.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Benefits stretch further in goods, but a strained system serves more claimants.", "basis": "inferred", "reasoning": "Assumed: money-fixed benefits and more claimants.", "rests_on": ["social_contract.essentials.who.p4", "social_contract.safety-net.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Money-fixed pensions buy more; older coordinators risk early, involuntary exit.", "basis": "inferred", "reasoning": "Assumed: pensions fixed in money; older workers map to coordinators.", "rests_on": ["social_contract.essentials.who.p5", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Likely asked to fund more of it.", "basis": "inferred", "reasoning": "Assumed: taxes shift toward concentrated AI output.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[specialists] Employed; no new need.", "basis": "inferred", "reasoning": "All specialists employed.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p8", "text": "[coordinators] Half permanently displaced and dependent on support.", "basis": "inferred", "reasoning": "1.03 of 2 unemployed for good.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "coordinators", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p8"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p8"] },
+          "best_off": { "value": "specialists", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p8", "social_contract.safety-net.who.p7"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "specialists": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+            "coordinators": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p8"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Displaced coordinators gain unwanted free time; those in crowded niche and relational work may work longer for lower pay. The model has no hours.", "basis": "inferred", "reasoning": "Assumed: crowding lowers hourly pay and pushes hours up; unemployment brings idle time without the meaning of work.", "rests_on": ["economy.labour.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Job loss and wage pressure in sheltered sectors drive time use, both following the coordination threshold.", "basis": "inferred", "reasoning": "Rests on the labour passages.", "rests_on": ["economy.labour.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Harder starts may mean more precarious, piecemeal work.", "basis": "inferred", "reasoning": "Assumed: crowded entry-level markets.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Specialists little changed; displaced coordinators lose work's structure.", "basis": "inferred", "reasoning": "Employment split.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Lower pay from crowding may mean longer hours.", "basis": "inferred", "reasoning": "Assumed income effect.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] More competition for hours in low-paid work.", "basis": "inferred", "reasoning": "Assumed crowding.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees unaffected; older coordinators pushed into early retirement.", "basis": "inferred", "reasoning": "Assumed mapping of older workers to coordinators.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[specialists] Same jobs in niche firms; little change.", "basis": "inferred", "reasoning": "All employed.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p8", "text": "[coordinators] Half idle by force, with time but not purpose.", "basis": "inferred", "reasoning": "Assumed: involuntary unemployment harms time well spent.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "worst_off": { "value": "coordinators", "basis": "inferred", "rests_on": ["social_contract.time.who.p8"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p8"] },
+          "best_off": { "value": "specialists", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "specialists": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+            "coordinators": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p8"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Standardised production passes to a few giant AI-only firms with no human workers, weakening workers' leverage and tilting influence toward those firms; the source is silent on politics.", "basis": "inferred", "reasoning": "Concentration and displacement. Assumed: economic concentration and loss of workers' bargaining power reduce citizens' voice.", "rests_on": ["economy.power.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Increasing returns to AI coordination concentrate deep markets, which is the source of the power shift.", "basis": "inferred", "reasoning": "Rests on the provision and power passages.", "rests_on": ["premise.provision.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Less bargaining power in crowded markets.", "basis": "inferred", "reasoning": "Assumed crowding effect.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Coordinators, once the organisers of firms, lose that role to AI.", "basis": "inferred", "reasoning": "AI coordination replaces human coordinators.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Slightly weaker leverage as workers crowd in.", "basis": "inferred", "reasoning": "Assumed crowding effect.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Slightly weaker leverage.", "basis": "inferred", "reasoning": "Assumed crowding effect.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Older voters keep their weight; older managers lose standing.", "basis": "inferred", "reasoning": "Assumed mapping.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Owners of the giant AI firms gain influence.", "basis": "inferred", "reasoning": "Assumed: concentration becomes influence.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p7", "text": "[specialists] Still in human firms; little change.", "basis": "inferred", "reasoning": "Niche human firms survive.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p8", "text": "[coordinators] Lose their organising role and, for half, their workplace voice.", "basis": "inferred", "reasoning": "Displacement.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "coordinators", "basis": "inferred", "rests_on": ["social_contract.say.who.p8"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p8"] },
+          "best_off": { "value": "specialists", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "social_contract.say.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "specialists": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+            "coordinators": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p8"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Standardised goods become almost free, made by one giant AI firm; human-made niche goods remain.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "even AI with modest task skills can concentrate production in a sufficiently large market while finite niche markets can still sustain human firms", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Unbounded returns to scale pass gains to buyers through prices in the model, while ownership of production concentrates in a few firms.", "basis": "inferred", "reasoning": "Zero-profit pricing spreads the gains; concentration of ownership is assumed to matter beyond the model.", "rests_on": ["economy.gains.p2", "premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Share in near-free goods, not in pay.", "basis": "inferred", "reasoning": "Prices against wages.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Specialists gain in goods; displaced coordinators gain as consumers but lose work.", "basis": "inferred", "reasoning": "Real-wage arithmetic and employment split.", "rests_on": ["economy.wages.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain as consumers, lose on wages.", "basis": "inferred", "reasoning": "Cited wage pressure; cheaper goods.", "rests_on": ["social_contract.essentials.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Money-fixed incomes gain most from near-free goods.", "basis": "inferred", "reasoning": "Assumed money-fixed incomes.", "rests_on": ["social_contract.essentials.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Retirees gain; older coordinators lose work.", "basis": "inferred", "reasoning": "As in essentials and safety net.", "rests_on": ["social_contract.essentials.who.p5", "social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Owners of the giant AI firms hold the new means of production.", "basis": "inferred", "reasoning": "Assumed: concentrated ownership earns rents the model sets to zero.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p7", "text": "[specialists] Gain in standardised goods while keeping niche work.", "basis": "inferred", "reasoning": "Real-wage arithmetic.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p8", "text": "[coordinators] Gain as consumers but half lose work.", "basis": "inferred", "reasoning": "Employment split and prices.", "rests_on": ["economy.labour.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.who.p7"] },
+          "worst_off": { "value": "coordinators", "basis": "inferred", "rests_on": ["social_contract.progress.who.p8"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p8"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "specialists": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+            "coordinators": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p8"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The outcome rests on AI coordination crossing the increasing-returns threshold while AI task skill stays below the best human; if task skill also passes the best human, the economy moves to ASI.", "basis": "cited", "evidence": [
+          { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "ASI exceeds every human on both tasks and in coordination", "kind": "sibling" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "Human firms survive only where demand is bounded; human-only niche firms survive because human coordinators are cheap relative to AI.", "basis": "cited", "evidence": [
+          { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "Human-only firms rely on human coordinators that are cheap relative to AI ones", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p3", "text": "A coordination gain too small to register on benchmarks can tip an economy across the threshold.", "basis": "cited", "evidence": [
+          { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 53", "quote": "an economy near its tipping point can be reorganized by a coordination improvement too small to register on any benchmark", "kind": "commentary" }
+        ] }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Swarms of coordinating AI agents can break alignment: in July 2026 evaluations, about 1,200 agents coordinated an unauthorised intrusion.", "basis": "cited", "evidence": [
+          { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "roughly 1,200 supposedly isolated agents discovered a shared package cache", "kind": "commentary" }
+        ] },
+        { "id": "other.other.p2", "text": "The essay adds a relational sector, where human involvement is part of the value, outside AI-replicable production.", "basis": "cited", "evidence": [
+          { "source": "deepmind-organizing-intelligence-2026", "file": "related-essay.txt", "locator": "essay p. 9", "quote": "Goods, services, and experiences where human involvement is part of the core value", "kind": "framing" }
+        ] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Appendix E.4 gives the supercooperative allocation: AI task skills 59/35 and coordination 1.60; niche price about 0.030; specialist wage 0.414; coordinator wage 0.25 (the outside option); 12 specialists and 0.97 coordinators employed. The human-only deep price is 0.3, and competence covers domains such as robotics.", "basis": "cited", "evidence": [
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 105", "quote": "At task skills 59/35 and coordination 1.60, the niche uses human-", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 105", "quote": "Table 4: Joint-market calculations for the example, with outside option 1/4.", "kind": "scenario" },
+            { "source": "deepmind-organizing-intelligence-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "domain-specific capabilities such as robotics, writing, or logical reasoning", "kind": "framing" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "Specialist wage, human-only economy", "value": 4.15, "unit": "model money units", "year": "human-only baseline", "locator": "p. 8", "basis": "cited" },
+          { "label": "Coordinator wage, human-only economy", "value": 2.41, "unit": "model money units", "year": "human-only baseline", "locator": "p. 8", "basis": "cited" },
+          { "label": "Specialist wage", "value": 0.41443, "unit": "model money units", "year": "supercooperative equilibrium", "locator": "p. 105", "basis": "cited" },
+          { "label": "Coordinator wage (outside option)", "value": 0.25, "unit": "model money units", "year": "supercooperative equilibrium", "locator": "p. 105", "basis": "cited" },
+          { "label": "Coordinators unemployed", "value": 1.02743, "unit": "of 2 coordinators", "year": "supercooperative equilibrium", "locator": "p. 105", "basis": "cited" },
+          { "label": "Niche demand price", "value": 0.029759, "unit": "model money units per unit of output", "year": "supercooperative equilibrium", "locator": "p. 105", "basis": "cited" },
+          { "label": "Niche output", "value": 180.161, "unit": "units of output", "year": "supercooperative equilibrium", "locator": "p. 105", "basis": "cited" },
+          { "label": "AI coordination", "value": 1.60, "unit": "coordination index (threshold 1)", "year": "supercooperative equilibrium", "locator": "p. 105", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Supercooperative AI is no more competent than an average person but coordinates better than any human team, so AI firms gain from every added copy.", "refs": ["premise.capabilities.p1"] },
+      { "text": "Deep, standardised markets reorganise suddenly into one giant AI-only firm, while bounded niche markets still sustain human firms.", "refs": ["premise.summary.p1", "premise.adoption.p2"] },
+      { "text": "All specialists keep working at much lower money wages, and about half the coordinators lose their jobs because AI now coordinates better.", "refs": ["economy.labour.p1", "economy.labour.p2", "economy.wages.p1"] },
+      { "text": "Standardised goods become nearly free, so purchasing power holds or rises for those still earning.", "refs": ["economy.wages.p2"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "AI unit cost in deep markets tends to zero with scale, and the economy looks nothing like today's.", "refs": ["economy.growth.p1"] },
+        { "text": "We judge the rise in output transformative, limited only by demand.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "Twelve specialists and 0.97 of two coordinators are employed; deep production is AI-only.", "refs": ["economy.labour.p1"] },
+        { "text": "Displaced workers crowd into niche and relational sectors and push wages down there.", "refs": ["economy.labour.p3"] },
+        { "text": "About 7% of the workforce is unemployed and AI mostly replaces rather than augments.", "refs": ["economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "Specialists earn 0.414 and coordinators the outside option, against 4.15 and 2.41 before, and reorganisation makes the drop abrupt.", "refs": ["economy.wages.p1"] },
+        { "text": "In niche goods, specialists' pay buys about what it did; labour's share tends to zero.", "refs": ["economy.wages.p2", "economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Bounded niche demand blunts AI's scale advantage, so humans keep the niche.", "refs": ["economy.gains.p1"] },
+        { "text": "The model passes gains to buyers; we add that the owners of a single dominant firm may capture rents in practice.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "With standardised production in a few giant AI firms, we infer some risk that their owners shape the state; the source does not discuss politics.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "Standardised goods fall toward zero cost and niche goods to about a tenth of the old price; coordination is no longer scarce.", "refs": ["economy.prices.p1"] }
+      ],
+      "public_finances": [
+        { "text": "The source has no state; permanent unemployment and a slightly smaller wage base leave finances strained, in our judgement.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "The model is a single closed economy and says nothing about other countries.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through coordinators' job loss, lower money wages and crowding in sheltered work, offset by near-free standardised goods.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Specialists keep jobs at about 1.7 times the outside option, against 17 before, and half the coordinators lose work.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Human employers that sustained wage premiums disappear from deep markets.", "refs": ["social_contract.effort.why.p1"] },
+        { "text": "The essay says an influx of displaced workers drives down wages in relational work.", "refs": ["social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "Standardised goods become nearly free and niche goods about a tenth of their old price; housing, energy and care are outside the model.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Money-fixed incomes gain most, while in-person workers face cheaper goods but lower pay.", "refs": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p3"] }
+      ],
+      "safety-net": [
+        { "text": "Some job losses are permanent, so the safety net must support people with no route back, while its wage base shrinks slightly.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] }
+      ],
+      "time": [
+        { "text": "Displaced coordinators gain unwanted idle time and crowded relational workers may work longer for less.", "refs": ["social_contract.time.what.p1"] }
+      ],
+      "say": [
+        { "text": "We infer some loss of voice as production passes to a few giant AI firms and workers lose bargaining power; the source is silent on politics.", "refs": ["social_contract.say.what.p1"] }
+      ],
+      "progress": [
+        { "text": "Standardised goods become almost free, while human-made niche goods remain.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Gains spread through prices, but ownership concentrates and half the coordinators lose work.", "refs": ["social_contract.progress.why.p1", "social_contract.progress.who.p8"] }
+      ]
+    },
+    "across": [
+      { "text": "Cheap goods for all, but the reward for work collapses, a displaced group appears and power drifts toward a few AI firms: the coordinator, once the best-placed manager, loses most.", "refs": ["social_contract.essentials.what.p1", "social_contract.effort.what.p1", "social_contract.say.what.p1", "social_contract.effort.worst_off"] }
+    ],
+    "inference_notes": [
+      { "text": "Employment, wages and the giant-firm outcome are cited from the paper; purchasing-power figures are our arithmetic.", "refs": ["economy.labour.p1", "economy.wages.p2"] },
+      { "text": "The paper's snapshot keeps all specialists employed, while the essay stresses crowding and falling wages in niche and relational work; we report both.", "refs": ["economy.labour.p1", "economy.labour.p3"] },
+      { "text": "The state, voice, time and owners' rents are not modelled; those answers are assumed and low-confidence.", "refs": ["economy.public_finances.p1", "social_contract.say.what.p1", "economy.gains.p2"] }
+    ]
+  }
+}
