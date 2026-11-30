@@ -1,0 +1,615 @@
+{
+  "id": "cfg-plateau",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [
+    { "slug": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "sha256": "84f08c7bdf271304c15d9d12cca18959613f6f3e441ed2c611661fadc3269418" },
+    { "slug": "cfg-advanced-ai-possible-futures-2025", "file": "related-methodology.txt", "sha256": "61a67eb41fb0ceddcefa085837d19e373fe8e672da531d70e3ecbddf0b14b016" }
+  ],
+  "baseline": "the time of writing (mid-2025)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full scenario narratives (fulltext.txt, all five scenarios and ten endings) and the companion methodology page (related-methodology.txt). Followed Scenario 1, The Plateau: its shared storyline to early 2027 plus Ending A, A Bright Winter (to 2029), which is the ending this catalogue entry names. Ending B, Decentralised Mayhem, is a separate overview (cfg-decentral).", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The PDF prints a page number only on page 1; locators count PDF pages (p. 3 is where Scenario 1 starts). Methodology locators name the section of the web page.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of five scenarios built by morphological analysis with expert consultation, placed on two axes: speed of AI progress and concentration of development. The Plateau is the slow-progress scenario; each scenario branches into two endings.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "expert consultation, morphological analysis, and systematic parameter", "kind": "framing" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "The vertical axis represents the speed of AI progress", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "Big AI (cfg-central), Diplomacy (cfg-diplomacy), Arms Race, Take-off; sibling ending Decentralised Mayhem (cfg-decentral)", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present plausible futures to inform decisions under deep uncertainty, explicitly not a prediction.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "map plausible futures for advanced AI, aimed at informing decisions under deep uncertainty", "kind": "framing" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "Rather than predicting a single outcome", "kind": "framing" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors give no probability for this scenario or ending; they call the set plausible.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "map plausible futures for advanced AI", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "Global, told mainly through the US, Europe and China: a US downturn, Europe catching up on open-source models, and US–China trade tension.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "Europe seizes the moment, building on open-source gains as U.S. investment stalls.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "World, focused on the US and Europe", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "A year-by-year path from mid-2025 to 2029, in half-year phases.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "By 2029, AI feels truly democratised: widely accessible, seamlessly integrated into daily life", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "mid-2025 to 2029", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Mid-2025 to early 2026: reasoning models and specialised agents gain traction; a reignited US–China trade war makes a US recession likely.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "Specialised agents, however, are starting to gain real traction.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "Analysts now say a recession in America is overwhelmingly likely.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "2026: an economic downturn hits; by late 2026 capability progress plateaus while distilled models run locally on phones and laptops.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "were already funded and under construction before the economic downturn hit", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "By late 2026, capabilities progress has further plateaued.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "Mid-2027 to 2028: a last giant training run gives modest gains; AI stocks crash and many start-ups fold; investor optimism cautiously returns over 2028.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "The reaction is swift. AI stocks nosedive", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Over the course of 2028, investor optimism cautiously returns.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p4", "text": "By 2029 AI is widely accessible and treated as an ordinary tool.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "increasingly viewed as just another tool in society’s toolkit", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "A data wall and an investment drought stall frontier AI. Smaller, cheaper models run locally, tailored to languages and communities, and AI becomes less spectacular but more useful.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "AI becomes less spectacular but more useful, more personal.", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p2", "text": "In A Bright Winter, an AI stock crash clears out hype, but open tools stay cheap, people have time to adapt, and the era brings resilience, trust and widespread access.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "what if a slower, decentralised AI era brings resilience, trust, and widespread access?", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Capabilities hit a hard ceiling; truly autonomous agents remain elusive, though specialised agents work in narrow domains such as accounting and coding.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "AI capabilities hit a hard ceiling", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "truly autonomous systems remain elusive", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "accountants rely daily on ﬁnancial AI agents to reconcile ﬁnancial statements", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "Robotics is not mentioned; with general agents failing, AI does little physical work.", "basis": "inferred", "reasoning": "The source never describes physical automation, and the capability ceiling it sets makes widespread robotics implausible within the window. Adds the assumption that silence means little.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption grows steadily but integration takes years, not months; coding agents become routine in software teams and some governments run local models.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "integration into complex business processes takes years, not months", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "coding agents become as routine in software teams as version-control tools once were", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "cited", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Big incumbents survive the crash, but older and smaller open models spread, fine-tuned locally for languages and communities, and keep prices low.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "remain poised to weather the storm", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Existing open-source alternatives keep prices low and features widely accessible.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Localised models tailored to speciﬁc languages, cultures, and communities begin to ﬂourish", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The outcome comes from technical limits and investor retreat, not new policy. Governments act at the margins: Europe raises AI investment and the OECD hosts a voluntary biosecurity framework.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "After the 2025 AI Action Summit, it has stepped up its AI investments.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "agreement builds around a voluntary international biosecurity framework", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "Policy recommendations sit in the full study, not in these narratives; none bears on this scenario's outcome.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "The complete study with methodology, quantitative projections, and policy recommendations", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "A trade-war downturn hits the US, and an AI stock crash follows in 2027–28, likened to the dot-com bust, after which real progress endures.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "Analysts now say a recession in America is overwhelmingly likely.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "the hype fades—but real technological progress endures", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Output dips below trend in the downturn and recovers by 2029; AI adds a slight lift to productivity through augmenting tools, not a step change.", "basis": "inferred", "reasoning": "A recession lowers output for a time; incremental, augmenting adoption raises productivity only modestly. The size is our judgement.", "rests_on": ["economy.growth.p1", "premise.adoption.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI augments rather than replaces: doctors cross-check AI diagnostics and content creators collaborate with AI tools.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "content creators increasingly collaborate with AI tools, rather than being replaced by them", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "diagnostics, learning to cross-check AI recommendations", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Collapsing AI start-ups pivot to consulting or fold, shedding some tech jobs.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Several AI unicorns watch funding rounds collapse.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Employment dips slightly and unemployment rises slightly in the downturn, from the trade war rather than AI; hours are unchanged.", "basis": "inferred", "reasoning": "A recession cuts hiring for a cycle; augmenting AI does not displace workers. Assumes a normal cyclical recovery by 2029.", "rests_on": ["economy.growth.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The source says nothing on pay. With AI augmenting work and no displacement, typical real wages, wage gaps and labour's share stay roughly where they were, with a brief recessionary squeeze.", "basis": "inferred", "reasoning": "Augmentation without replacement leaves relative demand for skills largely intact; the downturn is cyclical. Our judgement.", "rests_on": ["economy.labour.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Users gain cheap, widely available tools; tens of millions use coding assistants, research tools and companions.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "personalised coding assistants, research tools, and digital companions each attract tens of millions of users", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "AI investors and start-ups lose; entrenched incumbents keep their market share; Europe and local developers gain ground.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "remain poised to weather the storm", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "One Member State surges ahead", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p1", "premise.provision.p1"] },
+          "main_winners": { "value": "Consumers and users of cheap open tools; entrenched incumbents; European and local developers", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "No firm gains leverage over the state: the AI arms-race narrative fades and the hype era ends. The state keeps its capacity to act.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "these systems won’t deliver a decisive military edge", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "For the rest, the era of limitless hype is over.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1", "premise.provision.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Open models keep AI services cheap. Energy use is debated but seen as a temporary challenge as efficiency improves.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Most policy analysts view AI’s power consumption as a temporary challenge, not a structural problem.", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "The household basket is unaffected: AI is too limited to cut production costs much, and energy pressure stays temporary.", "basis": "inferred", "reasoning": "Augmenting tools give small cost savings; no essential becomes scarcer. Our judgement.", "rests_on": ["economy.prices.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "Electricity for compute, briefly; AI services become abundant and cheap", "basis": "cited", "rests_on": ["economy.prices.p1", "premise.provision.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Public finances are not discussed. A recession trims revenue for a cycle; AI creates no new spending pressure beyond cybersecurity and digital-literacy efforts.", "basis": "inferred", "reasoning": "Cyclical downturns cut tax receipts and raise benefit claims temporarily; augmenting AI causes no structural displacement. Assumes ordinary automatic stabilisers.", "rests_on": ["economy.growth.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "AI stocks nosedive and unicorn funding collapses, as in the dot-com bust; product-focused start-ups re-emerge in 2028.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "The reaction is swift. AI stocks nosedive", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "A new wave of product-focused AI startups begins to emerge", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "cited", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The US–China trade war raises US data-centre costs; the arms-race framing fades; Europe narrows the gap on open-source models, backed partly by Middle Eastern money.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "the U.S.–China trade war has reignited, and drives up the cost of building data centres in the U.S.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "often backed by private funds from the Middle East", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p2", "text": "Models tuned to local languages and cultures let regions Big Tech neglects build their own tools, narrowing access gaps between countries.", "basis": "inferred", "reasoning": "Cheap local models lower the cost of entry for smaller-language markets. Our extension to country gaps.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through cheap everyday AI tools and services, a cyclical job market, and AI stock losses for those holding them.", "basis": "inferred", "reasoning": "Draws together the channels named above; prices of AI services and the downturn are the only sizeable ones.", "rests_on": ["economy.gains.p1", "economy.labour.p3", "economy.finance.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "Cheap AI tools and services; jobs through a cyclical downturn; asset prices", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stays the organising principle. Skills keep paying because AI is a tool workers use, not a substitute; the main setback is a cyclical downturn.", "basis": "inferred", "reasoning": "Augmentation leaves the return to skills intact; the recession is the only shock to jobs.", "rests_on": ["economy.labour.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "The capability ceiling and slow integration mean AI augments; the trade-war recession and start-up collapse set back hiring for a while.", "basis": "inferred", "reasoning": "Links the premise to the labour passages.", "rests_on": ["premise.capabilities.p1", "economy.labour.p1", "economy.labour.p2", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit most by the downturn, as hiring freezes fall first on newcomers; AI itself does not close their entry routes.", "basis": "inferred", "reasoning": "Recessions cut new hiring before layoffs. Assumes the usual cyclical pattern.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Gain slightly: coding, accounting and research agents raise their output while their judgement stays needed.", "basis": "inferred", "reasoning": "Specialised agents augment desk work.", "rests_on": ["premise.capabilities.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Largely unaffected; AI does little physical work.", "basis": "inferred", "reasoning": "No robotics in this world.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Exposed to the cyclical downturn but not to AI displacement.", "basis": "inferred", "reasoning": "Low earners bear recession job losses; AI is not the cause.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Have time to adapt, as the slow pace of change protects experience.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "The slower pace of change gives most people time to adapt.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] AI investors lose in the crash; entrenched incumbents hold on.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Several AI unicorns watch funding rounds collapse.", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Weakest in the 2026 downturn and the 2027–28 AI crash; recovering by 2029 as grounded start-ups hire again.", "basis": "inferred", "reasoning": "Follows the dated downturn, crash and recovery.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "cited", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The cost of living is untouched by AI. Housing, food, energy and care cost what they would have; AI's power demand is a passing worry.", "basis": "inferred", "reasoning": "No essential becomes scarcer or much cheaper.", "rests_on": ["economy.prices.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Limited capabilities cut few costs, and efficiency gains in chips stop compute driving up power prices.", "basis": "inferred", "reasoning": "Links prices to capabilities.", "rests_on": ["economy.prices.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Unchanged by AI; a weaker job market in the downturn tightens budgets briefly.", "basis": "inferred", "reasoning": "Cyclical income loss only.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Unchanged.", "basis": "inferred", "reasoning": "No price or income shift.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No price or income shift.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Unchanged by AI; most exposed to any recession squeeze.", "basis": "inferred", "reasoning": "Cyclical, not AI-driven.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Unchanged; AI diagnostics may ease care slightly where legal.", "basis": "inferred", "reasoning": "Doctors adopt AI diagnostics; effect on cost unknown.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No price shift.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Steady across the window; energy concerns peak around 2026–27 and ease as efficiency improves.", "basis": "inferred", "reasoning": "Follows the energy debate in 2026 and the later efficiency gains.", "rests_on": ["economy.prices.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net faces only an ordinary recession, not permanent AI job loss, and holds.", "basis": "inferred", "reasoning": "No structural displacement; a cyclical rise in claims.", "rests_on": ["economy.public_finances.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Augmenting AI leaves the tax base and benefit rolls much as they were, apart from the downturn.", "basis": "inferred", "reasoning": "Links public finances to labour.", "rests_on": ["economy.public_finances.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Unchanged; thin entitlements during the downturn as usual.", "basis": "inferred", "reasoning": "No AI shock to provision.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Unchanged.", "basis": "inferred", "reasoning": "No AI shock to provision.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No AI shock to provision.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Unchanged; relies on support most in the recession, which the system is built to absorb.", "basis": "inferred", "reasoning": "Cyclical shocks are what social insurance covers.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Unchanged; pensions untouched.", "basis": "inferred", "reasoning": "No fiscal strain beyond the cycle.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No change in taxes implied.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Claims rise in the 2026 downturn and fall back by 2029.", "basis": "inferred", "reasoning": "Tracks the cycle.", "rests_on": ["timeline.events.p2", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "AI companions become more emotionally intuitive and addictive, and people debate whether automation improves life or only speeds consumerism.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Interest has shifted to next-generation AI companions, which feel more emotionally intuitive—and addictive—than ever.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "people debate whether automating everything actually improves quality of life or just accelerates consumerism", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Hours are unchanged. Assistants save small chores, while addictive companions compete for leisure time: a mixed, slight effect.", "basis": "inferred", "reasoning": "Augmenting tools save little time; companions absorb attention. Our judgement of the balance.", "rests_on": ["social_contract.time.what.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "No labour displacement frees time; the consumer market shifts to engaging AI products.", "basis": "inferred", "reasoning": "Links hours to the products described.", "rests_on": ["economy.labour.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Most drawn to AI companions; most exposed to their pull on time.", "basis": "inferred", "reasoning": "Assumes heavier use by the young.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Save some routine hours with assistants; hours otherwise unchanged.", "basis": "inferred", "reasoning": "Augmenting tools trim chores.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "Little AI in their work.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "No shift in hours.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Unchanged; companions may ease loneliness.", "basis": "inferred", "reasoning": "Assumes companions serve isolated older people.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No shift.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Companions gain ground from 2027 onward.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "The general public, meanwhile, has long been more focused on products than on raw", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Democratic control is intact: no firm gains leverage, major misuse never materialises, and the ending is framed around resilience and trust.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "The nightmarish scenario of AI generating a novel bioweapon never emerges.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "what if a slower, decentralised AI era brings resilience, trust, and widespread access?", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "Locally owned, community-tuned models and voluntary international cooperation spread AI capacity, a slight gain in collective agency.", "basis": "inferred", "reasoning": "Decentralised development and no state capture keep decisions with publics. Size is our judgement.", "rests_on": ["premise.provision.p1", "economy.power.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Competitive, open provision and the end of hype leave no actor able to dictate terms to governments.", "basis": "inferred", "reasoning": "Links power to provision.", "rests_on": ["economy.power.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Slight gain: community and language-specific tools are theirs to shape.", "basis": "inferred", "reasoning": "Grassroots fine-tuning is open to newcomers.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Slight gain alongside others.", "basis": "inferred", "reasoning": "Shared institutional effect.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "Little contact with the changes.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Unchanged; citizens are taught to spot deepfakes.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "helping citizens spot deepfakes", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.who.p5", "text": "[older] Unchanged; cybercrime rises but essential services defend well.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Meanwhile, cybercrime has risen", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Lose some influence as hype and investor power fade.", "basis": "inferred", "reasoning": "Collapsing valuations reduce the sector's leverage.", "rests_on": ["economy.finance.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Steady; trust grows by 2029 as society learns AI's limits.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Society, now more familiar with the risks and limits, learns how to better harness", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's benefits are widely shared: by 2029 AI feels democratised, open tools keep features accessible, and doctors use AI diagnostics where legal.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "By 2029, AI feels truly democratised: widely accessible, seamlessly integrated into daily life", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Existing open-source alternatives keep prices low and features widely accessible.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "The gains are modest in size, because capabilities are limited, but access converges across groups and languages.", "basis": "inferred", "reasoning": "Cheap local models spread access; the ceiling caps the size. Our judgement of size.", "rests_on": ["social_contract.progress.what.p1", "premise.capabilities.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Open, local provision and cheap distilled models make access broad; the ownership gains of the hype era evaporate in the crash.", "basis": "inferred", "reasoning": "Links gains and finance to access.", "rests_on": ["economy.gains.p1", "economy.finance.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain moderately from AI teaching assistants and free tools.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "universities begin testing AI teaching assistants", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain moderately from productivity tools.", "basis": "inferred", "reasoning": "Main users of specialised agents.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Slight gain as consumers of cheap tools.", "basis": "inferred", "reasoning": "Consumer access only.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Slight gain: free open tools reach them too.", "basis": "inferred", "reasoning": "Low prices extend access.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Slight gain from AI-assisted diagnostics.", "basis": "inferred", "reasoning": "Heavier users of health care.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Lose paper wealth in the AI crash.", "basis": "inferred", "reasoning": "Valuations fall.", "rests_on": ["economy.finance.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Access widens from late 2026 as models run locally, and is general by 2029.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "These new form factors enable capable models to run locally on phones and laptops", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on the data wall holding and FrontierAI's last big run failing. If the run succeeds, the story tips into Decentralised Mayhem.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "FrontierAI’s gamble pays off.", "kind": "sibling" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Scaling laws—long the industry’s guiding principle—appear to have hit a ceiling", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p2", "text": "It also rests on misuse staying contained: enterprises adopt AI-augmented defences and bio-models stay too weak to design pathogens.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Specialised biological models still can’t accurately simulate speciﬁc viral mutations", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Cybercrime rises but is contained; the bio supply chain is secured by international protocols; energy use stays a policy debate in Europe.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "the biological supply chain has become more secure thanks to emerging international protocols", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "European policymakers question how all this computing", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Training runs reach over 100 times GPT-4 by mid-2026; the final 2027 run uses five times more compute than any public model; tools draw tens of millions of users; compute grows 2.5 times a year, decaying by 0.7.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "more than 100 times the scale of GPT-4", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "using ﬁve times more compute than any public model to date", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "related-methodology.txt", "locator": "Compute projections: Assumptions and Dynamics", "quote": "2.5 for the Plateau, 3 for Big AI, 3.25 for each of the Diplomacy and Arms Race", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Largest public training run vs GPT-4, mid-2026", "value": ">100", "unit": "times", "year": 2026, "locator": "p. 4", "basis": "cited" },
+            { "label": "FrontierAI final training run vs largest public model", "value": 5, "unit": "times", "year": 2027, "locator": "p. 5", "basis": "cited" },
+            { "label": "Users of each leading tool type", "value": "tens of millions", "unit": "users", "year": 2028, "locator": "p. 5", "basis": "cited" },
+            { "label": "Modelled annual growth in training compute", "value": 2.5, "unit": "times per year", "year": 2025, "locator": "methodology, Compute projections", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI hits a data wall and an investment drought; smaller, cheaper models run locally and are tuned to local languages and communities.", "refs": ["premise.summary.p1", "premise.provision.p1"] },
+      { "text": "A last giant training run disappoints, AI stocks crash and many start-ups fold, much like the dot-com bust.", "refs": ["timeline.events.p3", "economy.finance.p1"] },
+      { "text": "Open tools stay cheap, people have time to adapt, and by 2029 AI feels democratised and ordinary.", "refs": ["premise.provision.p1", "social_contract.effort.who.p5", "timeline.events.p4"] },
+      { "text": "For households this is close to business as usual: AI augments work, the cost of living is untouched, and the main shock is a trade-war recession.", "refs": ["economy.labour.p1", "social_contract.essentials.what.p1", "economy.labour.p3"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "A US downturn from the trade war and an AI stock crash in 2027–28 dominate the macro picture; real progress endures after the bust.", "refs": ["economy.growth.p1"] },
+        { "text": "We judge output dips and recovers, with only a slight productivity lift from augmenting tools.", "refs": ["economy.growth.p2", "economy.growth.gdp", "economy.growth.productivity"] }
+      ],
+      "labour": [
+        { "text": "AI augments: doctors cross-check AI diagnoses and content creators collaborate with AI rather than being replaced.", "refs": ["economy.labour.p1"] },
+        { "text": "Job losses come from the recession and collapsing start-ups, and we judge them slight and cyclical.", "refs": ["economy.labour.p2", "economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "The source is silent on pay; with no displacement, we expect typical wages, wage gaps and labour's share to hold roughly steady.", "refs": ["economy.wages.p1"] }
+      ],
+      "gains": [
+        { "text": "Users gain cheap tools used by tens of millions, while AI investors and start-ups lose and entrenched incumbents survive.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "We judge the gains broadly spread because open models keep prices low.", "refs": ["economy.gains.distribution"] }
+      ],
+      "power": [
+        { "text": "No firm gains leverage over the state: hype ends and the arms-race narrative fades.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "AI services are cheap and energy demand is seen as temporary.", "refs": ["economy.prices.p1"] },
+        { "text": "We judge the household basket unaffected.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Public finances are not discussed; we expect a cyclical dip in revenue and no structural AI pressure.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "The trade war raises US data-centre costs while Europe catches up on open-source models.", "refs": ["economy.international.p1"] },
+        { "text": "We judge local-language models narrow access gaps between countries.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through cheap AI tools, a cyclical job market and AI stock losses.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stays central and skills keep paying because AI is a tool, not a substitute.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Entrants bear the recession's hiring freeze; professionals gain slightly from specialised agents.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p2"] },
+        { "text": "The slower pace of change gives most people time to adapt.", "refs": ["social_contract.effort.who.p5"] }
+      ],
+      "essentials": [
+        { "text": "We judge the cost of living untouched: AI cuts few costs and its energy demand is a passing worry.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.why.p1"] }
+      ],
+      "safety-net": [
+        { "text": "The safety net faces an ordinary recession, not permanent AI job loss, and we judge it holds.", "refs": ["social_contract.safety-net.what.p1"] }
+      ],
+      "time": [
+        { "text": "AI companions grow more intuitive and addictive, and people debate whether automation improves life.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "We judge the net effect on time slight and mixed, with the young most drawn to companions.", "refs": ["social_contract.time.what.p2", "social_contract.time.who.p1"] }
+      ],
+      "say": [
+        { "text": "Catastrophic misuse never arrives and the ending is framed around resilience and trust.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "We judge decentralised provision gives a slight gain in collective agency.", "refs": ["social_contract.say.what.p2"] }
+      ],
+      "progress": [
+        { "text": "By 2029 AI feels democratised and open tools keep features widely accessible.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We judge the gains modest in size but converging across groups and languages.", "refs": ["social_contract.progress.what.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "The Plateau leaves the social contract largely as it was: small, broad gains in access, a cyclical rather than structural labour shock, and no shift in power.", "refs": ["social_contract.progress.what.p2", "social_contract.effort.what.p1", "economy.power.state_capture"] }
+    ],
+    "inference_notes": [
+      { "text": "The AI story, the crash and the augmentation examples are cited; almost everything about wages, prices, public finances and household groups is our inference from the absence of displacement.", "refs": ["economy.labour.p1", "economy.wages.p1", "economy.public_finances.p1"] },
+      { "text": "The recession is attributed to the trade war, not AI, and its size and length are our assumption.", "refs": ["economy.growth.p1", "economy.labour.p3"] }
+    ]
+  }
+}

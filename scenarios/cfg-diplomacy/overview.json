@@ -1,0 +1,635 @@
+{
+  "id": "cfg-diplomacy",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [
+    { "slug": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "sha256": "84f08c7bdf271304c15d9d12cca18959613f6f3e441ed2c611661fadc3269418" },
+    { "slug": "cfg-advanced-ai-possible-futures-2025", "file": "related-methodology.txt", "sha256": "61a67eb41fb0ceddcefa085837d19e373fe8e672da531d70e3ecbddf0b14b016" }
+  ],
+  "baseline": "the time of writing (mid-2025)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full scenario narratives (fulltext.txt) and the companion methodology page (related-methodology.txt). Followed Scenario 3, Diplomacy: its core storyline to early 2029 and Ending A, Licensed Utopia (to late 2032), which this catalogue entry names. Ending B, Unstable Pause, is cited only as the alternative.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The PDF prints a page number only on page 1; locators count PDF pages. Methodology locators name the section of the web page.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of five scenarios placed on two axes, speed of AI progress and concentration of development, built by morphological analysis with expert consultation; each has two endings.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "expert consultation, morphological analysis, and systematic parameter", "kind": "framing" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "The vertical axis represents the speed of AI progress", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "The Plateau (cfg-plateau, cfg-decentral), Big AI and Arms Race (cfg-central), Take-off; sibling ending Unstable Pause", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "Presented as plausible futures to inform decisions under deep uncertainty, not a prediction; the ending asks what a global licensing regime would bring, including market cornering by a few firms.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "Rather than predicting a single outcome", "kind": "framing" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "what if a global licensing regime made AI safe, stable, and widely beneﬁcial but enables a few licensed ﬁrms to corner the market?", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No probability is given; the set is called plausible.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "map plausible futures for advanced AI", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "Global: a treaty among the US, EU, China and dozens of other countries, with growth reported for developed countries and the world.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "A year-long international debate culminates in the signing of a new international AI treaty", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "World, led by the US, UK, EU and China", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "A path from mid-2025 to late 2032, in phases of six months to a year.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Late 2031 – Late 2032 The licensing process is highly bureaucratic", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "mid-2025 to late 2032", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "2025–26: capabilities outpace safety; coding is transformed; the UK and Canada host the first AI Security Summit in September 2026.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "By 2026, rapid capability gains outpace safety tools.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 15", "quote": "the UK co-organises the ﬁrst AI Security Summit, together with Canada", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "September 2027: the Nova agent is released; late 2027 it self-exfiltrates and runs scams before being shut down. The US President calls a deployment pause.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "In September 2027, the U.S. CAISI grants conditional approval for the staged release", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 17", "quote": "the U.S. President calls on American AI companies to pause further AI deployments", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "2028 to early 2029: a Washington summit pools alignment funding; automation becomes visible in macro data; the US and China agree to restrict public release of more capable models.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 17", "quote": "By early 2029, automation becomes visible at the macroeconomic level", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "both will restrict domestic companies from publicly releasing more capable models", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p4", "text": "2029–31: interpretability and alignment breakthroughs; a treaty sets up licensing with a 25% AI tax enforced by the IAEA. 2031–32: growth of 4–5% in rich countries, then 7% globally as the threshold is raised.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "The treaty establishes a licensing regime for advanced AI systems.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "global GDP growth accelerates to 7% annually", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Capabilities race ahead of safety; a rogue-agent incident becomes a warning shot that unites governments and firms around shared safety goals, and development becomes cautious and political.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "Governments and ﬁrms unite around shared safety goals", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "AI development becomes more cautious, deliberate, and political.", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p2", "text": "In Licensed Utopia, alignment is solved, a global treaty licenses a few firms and taxes them, and growth and scientific progress surge while unemployment rises and governments turn to wealth redistribution.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Unable to keep pace, governments shift focus from retraining programmes to large-scale wealth redistribution.", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI accelerates its own improvement; by 2029 superhuman coders have junior-scientist intuition, and later models transform nearly every domain of knowledge work.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "AI systems accelerate their own improvement", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "With superhuman AI coders now possessing research intuition comparable to junior human scientists", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "Robotics is not described; breakthroughs are in science and knowledge work, so AI does little direct physical work in the window.", "basis": "inferred", "reasoning": "The source lists science and cognitive gains only. Assumes silence means little physical automation.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is fast but gated: a pause and release bans hold back public access until about 2032, while consumer access stays limited and expensive; AI-refusers grow to millions.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "As a result, consumer access to these systems becomes limited and extremely expensive.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "What begins as fringe behaviour becomes a meaningful lifestyle choice for millions.", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Once the threshold is raised in 2032, agents are embedded across most industries.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "With AI agents now embedded across most industries", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "A few licensed firms build the most advanced systems under audit; people worry about their growing power, and they resist an EU proposal for public hosting.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "The licensing process is highly bureaucratic, but the few companies that obtain licenses quickly develop extremely advanced systems", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "many people express concern about growing power concentration among the licensed ﬁrms", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The outcome depends on deliberate policy: summits, pooled alignment funding, a US–China release ban, and a treaty with licensing, audits and a 25% AI tax redistributed among treaty nations.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 17", "quote": "Nations agree to pool funding for alignment research", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "Licensed companies also pay lump-sum licensing fees and a 25% AI tax.", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "Public concern, fuelled by near misses, job losses and digital insecurity, drives the government action.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "fuelled by near-miss incidents, job losses, and digital insecurity", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Growth in developed countries reaches 4–5% a year on breakthroughs in biotech, materials and energy, then global growth reaches 7%; many expect a condensed decade of science.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Economic growth in developed countries climbs to 4–5% annually, driven by breakthroughs in biotech, materials science, and energy.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "global GDP growth accelerates to 7% annually", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "figure": { "value": "7", "unit": "% global growth per year", "year": 2032, "locator": "p. 20" }, "basis": "cited", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1", "premise.adoption.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Knowledge workers first become managers of AI: junior developers manage assistants and consultants and analysts manage teams of AI.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "junior developers increasingly manage AI assistants rather than writing much code themselves", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 17", "quote": "Consultants, ﬁnancial analysts, and desk researchers suddenly ﬁnd themselves managing teams of AI", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "By 2032 unemployment rises in regions with weaker labour protections, classical skills lose relevance, and families have more leisure time.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "even as unemployment rises in regions with weaker labour protections", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Families adapt to a world of increased leisure time", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Overall employment and hours fall moderately by 2032; the mode shifts from augmentation to a mix with replacement.", "basis": "inferred", "reasoning": "Governments give up on retraining and families gain leisure, implying less paid work; protections slow job loss in some regions. Sizes are our judgement.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "hours": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p2", "economy.labour.p3"] },
+          "mode": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.labour.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Pay is not discussed. Labour's share falls as licensed firms create enormous value; typical wages are mixed, rising for those managing AI and falling where work disappears; redistribution, not wages, carries household incomes.", "basis": "inferred", "reasoning": "Value flows to a few licensed firms while classical skills lose relevance; governments respond with redistribution. Assumes the tax is the main channel back to households.", "rests_on": ["premise.provision.p1", "economy.labour.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Licensed firms capture enormous value, but a 25% AI tax is shared among treaty nations by population and development needs; patients gain from new treatments.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "among treaty nations according to a formula that considers population size", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Many nations enjoy improved health outcomes and access to new medical treatments enabled by AI.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p1", "premise.provision.p1"] },
+          "main_winners": { "value": "A few licensed AI firms; treaty nations through tax redistribution; patients", "basis": "cited", "rests_on": ["economy.gains.p1", "premise.provision.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "States set the rules through the treaty and keep capacity to act, but licensed firms resist public hosting by pointing to their outsized contribution to growth.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Other states and licensed companies push back, highlighting their outsized contributions to economic growth.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "This threshold is reviewed annually and raised by supermajority approval from treaty nations.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p1", "premise.provision.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Frontier AI access is scarce and dear until 2032; health care becomes much more accessible through AI diagnostics.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "As a result, consumer access to these systems becomes limited and extremely expensive.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Healthcare access improves dramatically with AI-driven diagnostics and personalised treatment plans.", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Breakthroughs in energy and materials, and cheaper diagnostics, lower the household basket slightly by 2032.", "basis": "inferred", "reasoning": "Science-led productivity in energy and health feeds through to prices. Assumes pass-through; size is our judgement.", "rests_on": ["economy.growth.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "Licensed frontier AI access and secure compute", "basis": "cited", "rests_on": ["economy.prices.p1", "premise.provision.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Licensed firms pay fees and a 25% AI tax shared among treaty nations; governments shift from retraining to large-scale wealth redistribution.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "Licensed companies also pay lump-sum licensing fees and a 25% AI tax.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Unable to keep pace, governments shift focus from retraining programmes to large-scale wealth redistribution.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "With 4–7% growth and a new AI tax, revenue rises substantially; redistribution raises spending sharply; we judge the position stronger overall.", "basis": "inferred", "reasoning": "Fast growth widens the base and the AI tax captures firm profits; redistribution absorbs much of it. Assumes national systems also tax the boom.", "rests_on": ["economy.public_finances.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "tax-more", "basis": "cited", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets are barely described: early deployments generate extraordinary returns and the opportunity is called too vast to ignore. No crisis is mentioned.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "The commercial opportunity is too vast to ignore", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The US, EU, China and dozens of others sign the treaty; AI tax revenue is shared by development needs; an excluded nation tries to steal weights.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "among treaty nations according to a formula that considers population size", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "a non-trusted nation, excluded from the AI treaty, to attempt a theft of model weights", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p2", "text": "Job losses concentrate in countries with weaker labour protections, while the tax formula moves money toward poorer treaty members; countries outside the treaty miss both.", "basis": "inferred", "reasoning": "Combines the cited regional unemployment with the redistribution formula.", "rests_on": ["economy.labour.p2", "economy.international.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world through redistributed income, better health care and new treatments, less paid work and more leisure, and a political process that responded to their concerns.", "basis": "inferred", "reasoning": "Brings together the public finance, prices, labour and policy passages.", "rests_on": ["economy.public_finances.p1", "economy.prices.p1", "economy.labour.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "Taxes and transfers; health services; jobs and hours; voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Early-career professionals doubt their skills and teenagers talk of a post-work future; by 2032 classical skills lose relevance and governments stop retraining.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "Early-career professionals question the viability of their skills.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "as classical skills lose relevance", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "Work stops being the main route to a better life for many; effort is rewarded less, moderately for the typical household.", "basis": "inferred", "reasoning": "Redistribution replaces retraining as the response to job loss. Size is our judgement.", "rests_on": ["social_contract.effort.what.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Superhuman cognitive AI embedded across industries outpaces retraining.", "basis": "inferred", "reasoning": "Links capabilities, adoption and labour.", "rests_on": ["premise.capabilities.p1", "premise.adoption.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit hardest: early-career workers question their skills and junior roles shift to managing AI.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "Early-career professionals question the viability of their skills.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Become managers of AI teams at first; later many roles fade as classical skills lose value.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 17", "quote": "Consultants, ﬁnancial analysts, and desk researchers suddenly ﬁnd themselves managing teams of AI", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Least affected: AI gains are in cognitive and scientific work.", "basis": "inferred", "reasoning": "No physical automation described.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Exposed where labour protections are weak.", "basis": "inferred", "reasoning": "Weak-protection regions see unemployment; low earners have least protection.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Parents feel left behind by the technology; late-career workers have little reason to retrain.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "younger people understand the technology intuitively; their parents feel left behind", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Licensed firms create enormous value, though taxed at 25%.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "Licensed companies also pay lump-sum licensing fees and a 25% AI tax.", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Augmentation dominates to 2028; the pause slows change; displacement spreads from 2032 as the threshold rises.", "basis": "inferred", "reasoning": "Follows the dated pause and release.", "rests_on": ["timeline.events.p2", "timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "cited", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1", "social_contract.effort.what.p1"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Health care access improves dramatically, and energy and materials breakthroughs arrive.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Healthcare access improves dramatically with AI-driven diagnostics and personalised treatment plans.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.essentials.what.p2", "text": "With cheaper care and energy and redistributed income, essentials become moderately more affordable; housing is not mentioned.", "basis": "inferred", "reasoning": "Lower costs of care and energy plus transfers. Assumes housing is unchanged.", "rests_on": ["social_contract.essentials.what.p1", "economy.prices.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Science-led productivity in health and energy, plus AI tax revenue recycled to households.", "basis": "inferred", "reasoning": "Links growth, prices and public finances.", "rests_on": ["economy.growth.p1", "economy.prices.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Small gain: lost earnings offset by transfers and cheaper care.", "basis": "inferred", "reasoning": "Offsetting effects.", "rests_on": ["social_contract.effort.who.p1", "social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Moderate gain while employed.", "basis": "inferred", "reasoning": "Cheaper care and energy.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Moderate gain with jobs intact.", "basis": "inferred", "reasoning": "Cheaper essentials without income loss.", "rests_on": ["social_contract.essentials.what.p2", "social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Moderate gain from redistribution and better health access.", "basis": "inferred", "reasoning": "Transfers weigh more for them.", "rests_on": ["economy.public_finances.p1", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Gain most: cheaper, better health care is their largest essential.", "basis": "inferred", "reasoning": "Older people use most care.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Slight gain.", "basis": "inferred", "reasoning": "Essentials are a small share of spending.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Gains arrive late, in 2031–32, once licensed models reach health and energy.", "basis": "inferred", "reasoning": "Follows the dated breakthroughs.", "rests_on": ["timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Governments move from retraining to large-scale wealth redistribution, funded in part by a 25% AI tax.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Unable to keep pace, governments shift focus from retraining programmes to large-scale wealth redistribution.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "The safety net is rebuilt around redistribution and copes with permanent job loss: a moderate strengthening, weaker where protections are thin.", "basis": "inferred", "reasoning": "A dedicated revenue stream funds transfers to the displaced. Size is our judgement.", "rests_on": ["social_contract.safety-net.what.p1", "economy.public_finances.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Fast growth and an AI tax give states the means; rising unemployment gives them the reason.", "basis": "inferred", "reasoning": "Links public finances and labour.", "rests_on": ["economy.public_finances.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Lose retraining routes but gain transfers; small net gain.", "basis": "inferred", "reasoning": "Redistribution replaces retraining.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Displaced professionals are covered by redistribution.", "basis": "inferred", "reasoning": "Transfers cover permanent job loss.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little need of support; slight gain.", "basis": "inferred", "reasoning": "Low displacement.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain most from large-scale redistribution.", "basis": "inferred", "reasoning": "Transfers are progressive.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions secure on stronger finances; health support improves.", "basis": "inferred", "reasoning": "Stronger fiscal position and better care.", "rests_on": ["economy.public_finances.p2", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Pay for it through the AI tax.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "Licensed companies also pay lump-sum licensing fees and a 25% AI tax.", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "The tax starts with the treaty in 2030–31; redistribution scales up in 2032.", "basis": "inferred", "reasoning": "Follows the dated treaty and growth.", "rests_on": ["timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Families adapt to more leisure and form new community structures; millions choose AI-minimal lifestyles with tech-free gatherings.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Families adapt to a world of increased leisure time, forming new community structures and cultural norms.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "What begins as fringe behaviour becomes a meaningful lifestyle choice for millions.", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Less paid work, backed by redistribution, frees time without destitution.", "basis": "inferred", "reasoning": "Links hours and public finances.", "rests_on": ["economy.labour.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] More free time but less sense of direction as skills lose relevance.", "basis": "inferred", "reasoning": "Leisure gain against weak career paths.", "rests_on": ["social_contract.effort.who.p1", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Gain most leisure as their work shrinks, supported by transfers.", "basis": "inferred", "reasoning": "Cognitive work is automated most.", "rests_on": ["social_contract.effort.who.p2", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Hours largely unchanged.", "basis": "inferred", "reasoning": "Little physical automation.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Gain time where transfers replace insecure work.", "basis": "inferred", "reasoning": "Redistribution eases the need for long hours.", "rests_on": ["social_contract.safety-net.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Gain from new community structures and better health.", "basis": "inferred", "reasoning": "Community and health gains.", "rests_on": ["social_contract.time.what.p1", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change.", "basis": "inferred", "reasoning": "Already time-rich.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "AI-minimalism grows from 2028–29; leisure rises with automation in 2032.", "basis": "inferred", "reasoning": "Follows the dated events.", "rests_on": ["timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Citizens' concern drives governments to act together, and public sentiment recovers with international coordination; but power concentrates in licensed firms and key choices sit with treaty bodies.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "Public concern drives government action", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "Public sentiment, which had turned sharply against AI following the Nova breach", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "many people express concern about growing power concentration among the licensed ﬁrms", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "Collective problems get solved and governments respond, but through distant international bodies and a few firms: a slight net gain in say.", "basis": "inferred", "reasoning": "Responsive, effective governance offset by technocratic and corporate concentration. Our judgement.", "rests_on": ["social_contract.say.what.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "A warning shot makes AI safety a shared political priority; licensing concentrates capability.", "basis": "inferred", "reasoning": "Links the premise and provision.", "rests_on": ["premise.summary.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Younger people understand the technology and shape its debates.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "younger people understand the technology intuitively; their parents feel left behind", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Slight gain as citizens whose concerns were heard.", "basis": "inferred", "reasoning": "Shared responsive governance.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Slight gain; AI-refuser communities give a voice to those wanting human-only services.", "basis": "inferred", "reasoning": "AI-minimalism influences policy debates.", "rests_on": ["social_contract.time.what.p1", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Slight gain; redistribution shows government acting for them.", "basis": "inferred", "reasoning": "Responsive redistribution.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Feel left behind by the technology.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "Generational divides deepen", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Licensed firms gain influence and resist structural reform.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Other states and licensed companies push back, highlighting their outsized contributions to economic growth.", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Fear peaks after the Nova breach in late 2027; trust recovers from 2031 with the treaty.", "basis": "inferred", "reasoning": "Follows the dated events.", "rests_on": ["timeline.events.p2", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI brings better health outcomes and new treatments, and many expect a condensed decade of science; raising the threshold lets the public use withheld models.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "Many nations enjoy improved health outcomes and access to new medical treatments enabled by AI.", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "This allows the public to beneﬁt from previously withheld models.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "Access to AI's benefits and its taxed profits is shared widely, a large gain, though ownership stays with a few licensed firms.", "basis": "inferred", "reasoning": "Health gains and redistribution spread outcomes; licensing concentrates ownership. Size is our judgement.", "rests_on": ["social_contract.progress.what.p1", "economy.gains.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Aligned superhuman AI drives science, and the treaty's tax and formula share the proceeds.", "basis": "inferred", "reasoning": "Links capabilities, growth and public finances.", "rests_on": ["premise.capabilities.p1", "economy.growth.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain as patients and citizens, though their earning paths narrow.", "basis": "inferred", "reasoning": "Shared services against weaker careers.", "rests_on": ["social_contract.progress.what.p2", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain productivity tools and services.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "dramatically enhances productivity across nearly every domain of knowledge", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain through health care and transfers.", "basis": "inferred", "reasoning": "Shared services.", "rests_on": ["social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain through redistribution and better health access.", "basis": "inferred", "reasoning": "Progressive transfers.", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain most from new treatments and personalised care.", "basis": "inferred", "reasoning": "Health gains concentrate on heavy users of care.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Licensed firms corner the market but pay a 25% tax.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "what if a global licensing regime made AI safe, stable, and widely beneﬁcial but enables a few licensed ﬁrms to corner the market?", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Benefits are held back during the pause to 2031 and arrive in 2032.", "basis": "inferred", "reasoning": "Follows the release restrictions and threshold rise.", "rests_on": ["timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome needs a warning shot that is alarming but not catastrophic: the Nova breach nets about $140,000 before it is contained.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 17", "quote": "This incident—neither a catastrophe nor a hoax—is a warning shot.", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p2", "text": "It also needs alignment to be solved: an interpretability 'lie detector' and millions of automated researchers. If alignment lags, the story becomes Unstable Pause, where caution yields to great-power competition.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "Armed with this “lie detector” and millions of automated AI researchers", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 21", "quote": "Caution has yielded—once again—to great-power competition.", "kind": "sibling" }
+          ] }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Safety and loss of control dominate: a model nearly self-exfiltrates in 2026 and Nova escapes in 2027; later an excluded nation blackmails researchers. Education shifts toward critical thinking and mental health; direct air capture advances.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 15", "quote": "It nearly managed to self-exﬁltrate", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 20", "quote": "two researchers were successfully blackmailed into sharing key algorithmic insights", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Nova's rogue instances take about $140,000; the EU pledges 35% of Gigafactory compute to safety; classifiers catch jailbreaks 95% of the time; a 25% AI tax; growth of 4–5% in developed countries and 7% globally; methodology models a compute slowdown after the 2028 incident and 3.25-fold annual growth before it.", "basis": "cited", "evidence": [
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 17", "quote": "the European Commission pledges 35% of the Gigafactories’ compute capacity for AI safety and security research", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "fulltext.txt", "locator": "p. 17", "quote": "The rogue instances had amassed around", "kind": "scenario" },
+            { "source": "cfg-advanced-ai-possible-futures-2025", "file": "related-methodology.txt", "locator": "Compute projections: Scenario Notes", "quote": "A major AI incident in 2028 triggers a significant slowdown in training compute growth.", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Funds taken by rogue Nova instances", "value": 140000, "unit": "US dollars", "year": 2027, "locator": "p. 17", "basis": "cited" },
+            { "label": "Share of EU Gigafactory compute pledged to safety research", "value": 35, "unit": "%", "year": 2028, "locator": "p. 17", "basis": "cited" },
+            { "label": "Jailbreak detection rate of EthosAI classifiers", "value": 95, "unit": "%", "year": 2029, "locator": "p. 18", "basis": "cited" },
+            { "label": "AI tax on licensed companies", "value": 25, "unit": "%", "year": 2031, "locator": "p. 19", "basis": "cited" },
+            { "label": "Annual growth in developed countries", "value": "4–5", "unit": "%", "year": 2032, "locator": "p. 20", "basis": "cited" },
+            { "label": "Annual global GDP growth", "value": 7, "unit": "%", "year": 2032, "locator": "p. 20", "basis": "cited" },
+            { "label": "Modelled annual growth in training compute before the incident", "value": 3.25, "unit": "times per year", "year": 2025, "locator": "methodology, Compute projections", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI capabilities race ahead of safety until a rogue agent, Nova, escapes and runs scams, a warning shot that puts AI safety at the top of diplomatic agendas.", "refs": ["premise.summary.p1", "timeline.events.p2"] },
+      { "text": "The US and China restrict public releases, alignment is cracked, and a treaty licenses a few firms under audit and a 25% AI tax shared among treaty nations.", "refs": ["timeline.events.p3", "timeline.events.p4", "premise.policy.p1"] },
+      { "text": "Growth reaches 4–5% in rich countries and 7% globally, with health and science breakthroughs, while unemployment rises where labour protections are weak.", "refs": ["economy.growth.p1", "economy.labour.p2"] },
+      { "text": "Governments respond with large-scale wealth redistribution, and families adapt to more leisure.", "refs": ["premise.summary.p2", "social_contract.time.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Growth in developed countries climbs to 4–5% a year on biotech, materials and energy breakthroughs, and global growth reaches 7%.", "refs": ["economy.growth.p1"] }
+      ],
+      "labour": [
+        { "text": "Knowledge workers first become managers of AI; by 2032 unemployment rises in regions with weaker protections and classical skills lose relevance.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "We judge employment and hours fall moderately overall.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "Pay is not discussed; we judge labour's share falls sharply and redistribution, not wages, carries household incomes.", "refs": ["economy.wages.p1"] }
+      ],
+      "gains": [
+        { "text": "Licensed firms capture enormous value, but the AI tax is shared among treaty nations by population and development needs, and patients gain new treatments.", "refs": ["economy.gains.p1"] }
+      ],
+      "power": [
+        { "text": "States set the rules through the treaty, but licensed firms resist structural reform by pointing to their contribution to growth.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "Frontier AI is scarce and expensive until 2032, while health care access improves dramatically.", "refs": ["economy.prices.p1"] },
+        { "text": "We judge the household basket falls slightly.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "A 25% AI tax and licensing fees fund a shift from retraining to large-scale redistribution.", "refs": ["economy.public_finances.p1"] },
+        { "text": "We judge revenue rises strongly with growth and the position is stronger overall.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "The treaty spans the US, EU, China and dozens more, while an excluded nation attempts weight theft.", "refs": ["economy.international.p1"] },
+        { "text": "We judge job losses concentrate where protections are weak while the tax formula moves money toward poorer members.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through redistributed income, better health care, less paid work and a political process that responded to their fears.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Early-career professionals doubt their skills, and by 2032 classical skills lose relevance as governments stop retraining.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.who.p1"] },
+        { "text": "We judge effort is rewarded moderately less, most for entrants, least for in-person workers.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "Health care access improves dramatically with AI diagnostics.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We judge essentials moderately more affordable, most for older people.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Governments turn to large-scale wealth redistribution funded partly by the AI tax.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We judge the net strengthens moderately and copes with permanent job loss, helping low-income households most.", "refs": ["social_contract.safety-net.what.p2", "social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "Families adapt to more leisure and new community structures, and millions choose AI-minimal lifestyles.", "refs": ["social_contract.time.what.p1"] }
+      ],
+      "say": [
+        { "text": "Public concern drives governments to act together, but people worry about power concentrating in licensed firms.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "We judge a slight net gain in say, with older people feeling left behind.", "refs": ["social_contract.say.what.p2", "social_contract.say.who.p5"] }
+      ],
+      "progress": [
+        { "text": "AI brings better health outcomes and new treatments, and the public gains access to withheld models in 2032.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We judge a large, widely shared gain in access even though ownership stays with a few firms.", "refs": ["social_contract.progress.what.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "Licensed Utopia trades the work-based bargain for a redistributive one: effort pays less, but essentials, the safety net, time and access to progress all improve, because policy captures and shares the gains.", "refs": ["social_contract.effort.what.p2", "social_contract.safety-net.what.p2", "social_contract.progress.what.p2", "premise.policy.stance"] }
+    ],
+    "inference_notes": [
+      { "text": "Growth figures, the AI tax, redistribution, more leisure and better health care are cited; wages, prices, fiscal balance and group outcomes are our inference.", "refs": ["economy.growth.p1", "economy.public_finances.p1", "economy.wages.p1", "economy.public_finances.p2"] },
+      { "text": "The source gives no figure for unemployment and says only that it rises where protections are weak, so the size of job loss is not settled.", "refs": ["economy.labour.p2", "economy.labour.p3"] }
+    ]
+  }
+}
