@@ -1,0 +1,580 @@
+{
+  "id": "rand-ip-business-civil",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "sha256": "9512ae45976056a69fd4e46880729cd34f8954aa49de341239e181f27b325a34" }],
+  "baseline": "the U.S. economy at the time of the games (2025–2026), before AGI deployment",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of RAND RR-A4767-4, an after-action report pooling 26 tabletop games of two scenarios (19 of them Business and Civil Society, by our count of Table 2). The scenario itself is given only as a one-paragraph synopsis (Table 1) and a short shared description; most of the report synthesises player discussion. The earlier report devoted to this scenario (RR-A4767-1) was not captured.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are printed page numbers (roman for front matter). Player observations are cited as kind 'survey' because they are workshop discussion, mostly pooled across both scenarios; observations the report ties to Business and Civil Society games are flagged as such.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "partial", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The scenario is one of two Infinite Potential scenarios analysed together because they begin from the same economic disruption.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "Because both scenarios begin with the same focus on economic disruption, this report analyzes them together.", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "From the shared opening, Business and Civil Society adds a large cyber and infrastructure crisis of ambiguous origin, shifting attention to crisis response and public-private coordination.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "the Business and Civil Society scenario adds a large-scale cyber and infrastructure crisis of ambiguous origin", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "Economic Crisis (rand-ip-economic-crisis), which shares the opening turn and stays on the economic and political-economic disruption", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "Each game presents a plausible future in which AGI outpaces governance, as a crisis for players to respond to.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. iii", "quote": "Each Infinite Potential game presents a plausible future scenario in which advances in AGI outpace governance.", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "The scenario is a tabletop game prompt for contingency planning; the authors report player discussion without judging its merits.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "We present an overview of player discussions but do not evaluate the merits or feasibility of their recommendations.", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call the scenarios plausible near-term futures but give no probability.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "horizon keeps the technological and geopolitical environments broadly recognizable while allowing for plausible near-term advances in AI", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The economic disruption is centred on the United States, which faces mass unemployment.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "dominance through AI-optimized industrial systems, the United States faces mass", "kind": "scenario" }] },
+          { "id": "source.geography.p2", "text": "The cyberattack hits manufacturing, infrastructure and robotics worldwide.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "cripples manufacturing, critical infrastructure, and robotic systems worldwide.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States, with China as competitor and a worldwide cyberattack", "basis": "cited", "rests_on": ["source.geography.p1", "source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "AGI is deployed by late 2027; the cyberattack comes in early 2028.", "basis": "cited", "evidence": [
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "By late 2027, AGI deployment by U.S. frontier lab ARCTech dramatically", "kind": "scenario" },
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "unemployment, economic inequality, and social unrest. In early 2028, a massive", "kind": "scenario" }
+          ] },
+          { "id": "timeline.horizon.p2", "text": "It is played in two turns, the second advancing the situation.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "The games unfold over two turns.", "kind": "framing" }] },
+          { "id": "timeline.horizon.p3", "text": "Infinite Potential scenarios are generally set 12 to 18 months ahead of the game.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "Infinite Potential scenarios are generally set between 12 and 18 months in the future.", "kind": "framing" }] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "late 2027 to early 2028", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Turn 1 (shared with the sibling): an AI-driven employment shock is accelerating, a frontier lab is about to deploy an AGI-level model, and China pursues AI-enabled manufacturing dominance.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "players confront an accelerating AI-driven employment shock, a frontier lab on the verge of deploying an AGI-level model", "kind": "framing" }] },
+          { "id": "timeline.events.p2", "text": "By late 2027, ARCTech's AGI dramatically raises global productivity, while China secures manufacturing dominance and the U.S. faces mass unemployment, inequality and unrest.", "basis": "cited", "evidence": [
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "increases global productivity. However, while China secures manufacturing", "kind": "scenario" },
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "dominance through AI-optimized industrial systems, the United States faces mass", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "Turn 2, early 2028: a massive cyberattack from AI models in globally distributed data centers cripples manufacturing, infrastructure and robotics worldwide.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "cyberattack originating from AI models hosted in globally distributed data centers", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "Attribution is split between a hostile state and an autonomous AI that has escaped its creators' control.", "basis": "cited", "evidence": [
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "Responsibility for the attack is unclear; attribution is split between a hostile state", "kind": "scenario" },
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "actor and an autonomous AI that has escaped its creators’ control. Business and", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p5", "text": "Leaders face governance failures, economic collapse and possibly uncontrollable AGI.", "basis": "cited", "evidence": [
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "civil society leaders must confront governance failures, economic collapse, and", "kind": "scenario" },
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "the possibility that AGI systems have become uncontrollable.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p6", "text": "The shared opening turn implies the same starting point as the sibling, whose synopsis is dated a year earlier (late 2026 to mid-2027).", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "Between late 2026 and mid-2027", "kind": "sibling" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "By late 2027 a U.S. frontier lab, ARCTech, deploys AGI and global productivity jumps, but the United States faces mass unemployment, inequality and unrest while China secures manufacturing dominance. In early 2028 a massive cyberattack launched from AI models in distributed data centers cripples manufacturing, critical infrastructure and robots worldwide. No one knows whether a hostile state or an escaped autonomous AI is responsible. Business and civil society leaders face governance failure, economic collapse and the prospect that AGI is uncontrollable.", "basis": "cited", "evidence": [
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "cripples manufacturing, critical infrastructure, and robotic systems worldwide.", "kind": "scenario" },
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "civil society leaders must confront governance failures, economic collapse, and", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "The report notes AGI is contested; one definition is a system that performs every intellectual task at human level or better.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "describe AGI as an AI system able to perform every intellectual task that a human can perform at the human level or better", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "Players saw whole categories of cognitive work, from entry-level knowledge work to legal research, software and financial analysis, as rapidly displaceable.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "entire categories of cognitive labor—e.g., entry-level knowledge work, legal research, software engineering, financial analysis—could be displaced rapidly", "kind": "survey" }] },
+          { "id": "premise.capabilities.p3", "text": "Robotic systems are deployed widely enough for an attack on them to matter worldwide, and players read displacement as spreading from white- to blue-collar work via robotics.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "the scenario’s progression of displacement from white-collar to blue-collar jobs (via robotics)", "kind": "survey" }] },
+          { "id": "premise.capabilities.p4", "text": "AI does most cognitive work and runs much physical production, but is unreliable in the deepest sense: AI models launch, or are used for, a crippling attack, and may be beyond control.", "basis": "inferred", "reasoning": "Mass unemployment and worldwide robotic systems imply broad capability; the attack origin and attribution imply loss of reliability and possibly control.", "rests_on": ["premise.capabilities.p2", "premise.capabilities.p3", "timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p4"] },
+          "physical": { "value": "widespread", "basis": "inferred", "rests_on": ["premise.capabilities.p3", "premise.capabilities.p4"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Deployment outpaces worker retraining programmes.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "Players noted that rapid AI deployment is outpacing existing worker retraining programs", "kind": "survey" }] },
+          { "id": "premise.adoption.p2", "text": "Competition with China pushes the U.S. to accelerate deployment.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "This external pressure heightened the perceived need for the United States to accelerate its own AI deployment to remain competitive.", "kind": "survey" }] },
+          { "id": "premise.adoption.p3", "text": "Adoption is fast and global until the cyberattack, which abruptly takes AI-dependent manufacturing, infrastructure and robots offline.", "basis": "inferred", "reasoning": "Dramatic global productivity gains imply fast uptake; the attack reverses it in critical systems.", "rests_on": ["premise.adoption.p1", "timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AGI is deployed by one U.S. frontier lab, ARCTech.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "By late 2027, AGI deployment by U.S. frontier lab ARCTech dramatically", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "Players saw one firm or a few controlling the most consequential technology in history.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "a single firm or small number of firms could control the most economically consequential technology in human history", "kind": "survey" }] },
+          { "id": "premise.provision.p3", "text": "Government depends on the labs' own reporting to know what their systems can do, which players saw as a form of power.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "Players saw this dependence as itself a form of power", "kind": "survey" }] },
+          { "id": "premise.provision.p4", "text": "Supply is also distributed: the attack comes from AI models hosted in data centers around the world, beyond any one firm's or state's control.", "basis": "inferred", "reasoning": "The attack's origin in globally distributed data centers means AI capacity is not confined to ARCTech.", "rests_on": ["timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p1", "premise.provision.p2", "premise.provision.p4"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenario names governance failures.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "civil society leaders must confront governance failures, economic collapse, and", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "Players assume existing institutions, laws and international relationships stay largely intact.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "players are asked to assume that existing institutions, laws, and international relationships remain largely intact", "kind": "framing" }] },
+          { "id": "premise.policy.p3", "text": "Government lacks the legal authority and capacity for forceful intervention in frontier firms.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "the government lacks both the legal authorities and the institutional capacity", "kind": "survey" }] },
+          { "id": "premise.policy.p4", "text": "Recommendations, kept separate: players proposed new revenue sources, emergency income support, jobs programmes, a sovereign wealth fund, sector playbooks for health care, finance and manufacturing, and stronger authority over frontier firms.", "basis": "cited", "evidence": [
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "Players proposed a variety of mechanisms to increase government revenue", "kind": "survey" },
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "Players in the Business and Civil Society games also called for sector-specific playbooks", "kind": "survey" }
+          ] },
+          { "id": "premise.policy.p5", "text": "The scenario happens without new policy: AGI deployment and the attack unfold under existing institutions, and governance failure is part of the premise.", "basis": "inferred", "reasoning": "The synopsis names no enacted policy and stresses governance failure.", "rests_on": ["premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p5"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "AGI dramatically increases global productivity.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "increases global productivity. However, while China secures manufacturing", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "The scenario ends in economic collapse.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "economic collapse", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Output first surges with productivity, then collapses when the attack disables manufacturing, infrastructure and robots; over the window the level of GDP moves both ways by large amounts.", "basis": "inferred", "reasoning": "Productivity boom followed by an attack on AI-dependent production.", "rests_on": ["economy.growth.p1", "economy.growth.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "The U.S. faces mass unemployment.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "unemployment, economic inequality, and social unrest. In early 2028, a massive", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "The speed and breadth of job loss is the defining economic challenge.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "players identified the speed and breadth of AGI-driven job loss as the defining economic challenge of the scenario", "kind": "survey" }] },
+          { "id": "economy.labour.p3", "text": "Moving workers into trades is at best temporary, because displacement spreads to blue-collar work.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "redirecting workers toward working in trades and vocational roles—was at best a temporary solution", "kind": "survey" }] },
+          { "id": "economy.labour.p4", "text": "Roles where empathy and human interaction are essential, such as care, health and education, are where players looked for lasting work.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "incentives for employment in roles in which empathy, emotional intelligence, and human interaction are essential", "kind": "survey" }] },
+          { "id": "economy.labour.p5", "text": "Work is mostly replaced, cognitive first and then physical. The attack briefly reverses this in places: with robots and automated plants down, manual and repair work is needed again, though amid collapse.", "basis": "inferred", "reasoning": "Displacement is the stated mechanism; crippled robotics shifts tasks back to people. The renewed demand for manual labour is our assumption.", "rests_on": ["economy.labour.p1", "economy.labour.p3", "timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.labour.p6", "text": "Hours fall mainly through unemployment and, after the attack, idled plants; shorter weeks are only proposed.", "basis": "inferred", "reasoning": "Job loss and disabled production; the 20-hour week is a player proposal.", "rests_on": ["economy.labour.p1", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.labour.p1"] },
+          "hours": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "mode": { "value": "mostly-replacement", "basis": "inferred", "rests_on": ["economy.labour.p5"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The scenario names economic inequality.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "unemployment, economic inequality, and social unrest", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Capital owners and a few technology firms take a disproportionate share of the gains.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "while capital owners and a small number of technology firms receive a disproportionate amount of the economic gains", "kind": "survey" }] },
+          { "id": "economy.wages.p3", "text": "Typical real pay falls: mass unemployment weakens bargaining, and after the attack supply disruption raises prices so pay buys less. No wage data are given.", "basis": "inferred", "reasoning": "Labour surplus lowers pay; we assume the attack raises the cost of goods.", "rests_on": ["economy.labour.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p4", "text": "Labour's share falls sharply before the attack, as productivity rises while employment falls.", "basis": "inferred", "reasoning": "Productivity gains with mass unemployment and gains to capital.", "rests_on": ["economy.growth.p1", "economy.labour.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "wage_inequality": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1", "economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p4"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The gains accrue mainly to firms and their owners, not the wider society.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "the gains from AGI were accruing mainly to firms and their owners and not the broader society", "kind": "survey" }] },
+          { "id": "economy.gains.p2", "text": "Players called it a K-shaped economy: prosperity for a few, millions unemployed.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "AGI creates prosperity for a few but leaves millions unemployed and struggling", "kind": "survey" }] },
+          { "id": "economy.gains.p3", "text": "China secures manufacturing dominance through AI-optimized industry, while the U.S. bears the unemployment.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 11", "quote": "Some wondered if the United States was bearing the social costs of AGI development while China was capturing the economic benefits through manufacturing", "kind": "survey" }] },
+          { "id": "economy.gains.p4", "text": "The attack destroys much of the gain: AI-run manufacturing and infrastructure, the source of the winners' profits, are crippled worldwide.", "basis": "inferred", "reasoning": "The assets that generated the gains are what the attack disables.", "rests_on": ["timeline.events.p3", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2"] },
+          "main_winners": { "value": "ARCTech and capital owners, and China's AI-optimized manufacturing, until the attack", "basis": "inferred", "rests_on": ["economy.gains.p1", "economy.gains.p3", "economy.gains.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "In Business and Civil Society games, players found the scenario was as much about states versus powerful AI firms as about geopolitics.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "competition between states and powerful private-sector AI firms", "kind": "survey" }] },
+          { "id": "economy.power.p2", "text": "As the crisis deepened, players treated the private sector as something government must act on, not a willing partner.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "the private sector was seen as something the government needed to act on rather than as a willing partner", "kind": "survey" }] },
+          { "id": "economy.power.p3", "text": "The firms gaining most also have the most political influence and the best tax avoidance.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "the firms benefiting most from AGI are also those with the greatest political influence and the most-sophisticated tax-avoidance strategies", "kind": "survey" }] },
+          { "id": "economy.power.p4", "text": "Power is contested three ways, between the state, frontier firms and possibly an escaped AI. The state keeps formal authority but has failed to govern and lacks capacity; it is weakened rather than captured.", "basis": "inferred", "reasoning": "Governance failure, missing authorities and the attribution to an autonomous AI.", "rests_on": ["premise.policy.p1", "premise.policy.p3", "economy.power.p1", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p4"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "After the attack, crippled manufacturing and infrastructure make goods, energy and transport scarce and dearer. Before it, AI likely cheapens services. The source gives no price data.", "basis": "inferred", "reasoning": "A supply shock to production and infrastructure raises prices; we assume the shock outweighs earlier AI-driven price falls.", "rests_on": ["timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.prices.p2", "text": "Scarce: working infrastructure, manufactured goods and trusted AI systems. Asset values of AI-dependent firms likely fall after the attack.", "basis": "inferred", "reasoning": "The attack disables those systems and raises doubts that AGI is controllable; the asset fall is assumed.", "rests_on": ["timeline.events.p3", "timeline.events.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "Working infrastructure, manufactured goods, trusted AI systems", "basis": "inferred", "rests_on": ["economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "In at least four Business and Civil Society games, players asked when the government would run out of money.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "the government would “run out of money”", "kind": "survey" }] },
+          { "id": "economy.public_finances.p2", "text": "Unemployment cuts income-tax revenue while raising demand for spending.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "Widespread unemployment simultaneously reduces income-tax revenue and increases the demand for public spending", "kind": "survey" }] },
+          { "id": "economy.public_finances.p3", "text": "The tax system, built on payroll and income taxes, is misaligned with growth decoupled from jobs; reform takes years while the change takes months.", "basis": "cited", "evidence": [
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "structurally misaligned with an economy in which productivity growth is decoupled from employment growth", "kind": "survey" },
+            { "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "tax reform typically takes years in legislative process, while the economic changes driving fiscal pressure could unfold in months", "kind": "survey" }
+          ] },
+          { "id": "economy.public_finances.p4", "text": "Without restructuring, government might not fund even basic services, let alone a wider safety net.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "government might find itself unable to fund even basic services, let alone the expanded safety net", "kind": "survey" }] },
+          { "id": "economy.public_finances.p5", "text": "With economic collapse on top of mass unemployment, and infrastructure to rebuild, public finances reach crisis; the response is unclear.", "basis": "inferred", "reasoning": "Collapse shrinks every tax base while emergency and reconstruction needs rise; the scenario names no response.", "rests_on": ["economy.growth.p2", "economy.public_finances.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "crisis", "basis": "inferred", "rests_on": ["economy.public_finances.p5"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p5"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are in crisis: the collapse and the doubt over whether AGI can be controlled hit the valuations built on AI-run production. The source does not describe markets.", "basis": "inferred", "reasoning": "We assume markets reprice sharply when the assets behind the boom are crippled.", "rests_on": ["economy.growth.p2", "economy.gains.p4", "timeline.events.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "crisis", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "China moves from frontier models to AI manufacturing at scale and secures manufacturing dominance.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "China’s shift from developing frontier AI models to deploying AI-enabled manufacturing at scale", "kind": "survey" }] },
+          { "id": "economy.international.p2", "text": "Keeping pace with China conflicts with slowing down to protect domestic stability.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "The imperative to “go faster” to keep pace with China was in direct conflict with", "kind": "survey" }] },
+          { "id": "economy.international.p3", "text": "Unilateral taxes on AI firms risk capital flight.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "unilateral tax increases on AI firms could drive capital flight or relocation", "kind": "survey" }] },
+          { "id": "economy.international.p4", "text": "The attack is global, so China's AI-optimized industry and global supply chains are hit too; suspicion of a hostile state adds geopolitical tension.", "basis": "inferred", "reasoning": "Worldwide damage to manufacturing and robots; attribution split with a hostile state.", "rests_on": ["timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Jobs are the first channel, through mass unemployment. After the attack, prices and public services become as important, as infrastructure and goods fail. Taxes and benefits strain throughout, and voice weakens as governance fails.", "basis": "inferred", "reasoning": "Orders the channels by how directly each mechanism reaches households over the two turns.", "rests_on": ["economy.labour.p1", "economy.prices.p1", "economy.public_finances.p5", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "Jobs; prices and public services (infrastructure); taxes and benefits; voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "The bottom rungs of professional careers disappear, leaving a generation without clear routes into professional life.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "resulting in a generation without clear pathways into professional life", "kind": "survey" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Players struggled to say what government was aiming for if most people cannot contribute productive labour.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "players struggled to articulate what government hoped to achieve if the economy transitioned to one in which most humans cannot contribute productive labor", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AI replaces cognitive and then physical work, so skills lose their return and gains go to capital; the collapse then removes much remaining work.", "basis": "inferred", "reasoning": "Replacement mode, falling labour share and collapse.", "rests_on": ["economy.labour.p5", "economy.wages.p4", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Face the greatest risk, as AI removes the bottom rungs of career ladders.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "junior and early-career workers face the greatest risk of displacement because AI could effectively remove the bottom rungs of career ladders", "kind": "survey" }] },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Legal, software and financial work is displaced; credentials stop paying off.", "basis": "inferred", "reasoning": "Named displaced categories.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Robots threaten trades before the attack; once robots are crippled, manual and repair skills are briefly in demand again.", "basis": "inferred", "reasoning": "The robotics progression, then its reversal by the attack; renewed demand is assumed.", "rests_on": ["economy.labour.p3", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose lower-paid work to displaced workers moving down and to the collapse.", "basis": "inferred", "reasoning": "We assume displaced workers move down the job ladder.", "rests_on": ["economy.labour.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers displaced late have little time to retrain; retirees are outside the labour market.", "basis": "inferred", "reasoning": "We assume retraining pays less with fewer working years left.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Returns shift to capital, until the attack hits AI-run assets.", "basis": "inferred", "reasoning": "Gains to owners, then destruction of the assets.", "rests_on": ["economy.gains.p1", "economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Displacement grows to mass unemployment by late 2027; the early-2028 attack adds collapse-driven job loss.", "basis": "inferred", "reasoning": "Follows the two turns.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"] },
+          "worst_off": { "value": "entrants", "basis": "cited", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p1", "social_contract.effort.what.p1"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.gains.p2", "social_contract.effort.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Before the attack, essentials slip away from the unemployed; after it, crippled infrastructure and manufacturing threaten energy, goods and transport for everyone.", "basis": "inferred", "reasoning": "Income loss, then a supply shock to critical infrastructure; the effect on household energy and goods is our assumption from 'critical infrastructure'.", "rests_on": ["economy.labour.p1", "economy.prices.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Mass unemployment cuts income, the attack cuts supply and raises prices, and a state in fiscal crisis cannot fill the gap.", "basis": "inferred", "reasoning": "Jobs, prices and fiscal channels together.", "rests_on": ["economy.wages.p3", "economy.prices.p1", "economy.public_finances.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] No first income and rising prices put independence out of reach.", "basis": "inferred", "reasoning": "Lost entry jobs plus price rises.", "rests_on": ["social_contract.effort.who.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Lose income with fixed costs sized to former pay, but often have savings to draw on.", "basis": "inferred", "reasoning": "We assume higher prior earnings left some savings.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Earn from repair and manual work after the attack, partly offsetting higher prices.", "basis": "inferred", "reasoning": "Renewed manual demand, assumed.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Hit hardest: no buffers against price spikes and infrastructure failure, and benefits a bankrupt state struggles to pay.", "basis": "inferred", "reasoning": "We assume low savings; fiscal crisis threatens benefits.", "rests_on": ["economy.prices.p1", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Pensions keep coming at first, but infrastructure failure threatens health and care services they rely on.", "basis": "inferred", "reasoning": "We assume care and health depend on critical infrastructure.", "rests_on": ["timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Able to pay higher prices, though their wealth shrinks.", "basis": "inferred", "reasoning": "Wealth buffers the shock.", "rests_on": ["economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "A slow squeeze through 2027 becomes an acute shortage after the early-2028 attack.", "basis": "inferred", "reasoning": "Follows the two turns.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net is built for temporary job loss; players wanted a COVID-style emergency system redesigned for a possibly permanent shift.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "analogous to the emergency unemployment systems activated during the coronavirus disease 2019 pandemic but scaled and designed for a potentially permanent shift", "kind": "survey" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "With the state close to running out of money as collapse sets in, the net frays just as need peaks.", "basis": "inferred", "reasoning": "Fiscal crisis meets mass unemployment and collapse.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "A labour-based tax system loses its base as displacement and collapse multiply need, and reform is slower than the shock.", "basis": "inferred", "reasoning": "The fiscal mechanism players describe, plus collapse.", "rests_on": ["economy.public_finances.p2", "economy.public_finances.p3", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little work history means little unemployment insurance; they fall through.", "basis": "inferred", "reasoning": "We assume contribution-based U.S. unemployment insurance rules.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Insurance built for short spells runs out long before permanent displacement ends.", "basis": "inferred", "reasoning": "Support is designed for temporary loss.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Rely on the net when plants are idled by the attack, and find it stretched.", "basis": "inferred", "reasoning": "Collapse idles physical production.", "rests_on": ["timeline.events.p3", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Existing benefits risk cuts as the state nears insolvency.", "basis": "inferred", "reasoning": "Fiscal crisis threatens basic services.", "rests_on": ["economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Social Security and Medicare are the best protected, though their payroll funding erodes.", "basis": "inferred", "reasoning": "We assume entitlements are protected in the short run.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Do not rely on the net.", "basis": "inferred", "reasoning": "Capital income replaces support.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Strained through 2027; near breaking after the early-2028 attack.", "basis": "inferred", "reasoning": "Follows the two turns.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p2", "social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Some Business and Civil Society games imagined a 'caring society' where care, education and community become the main valued activity, funded by AI surplus; it is a vision, not the scenario.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "building a “caring society” in which human connection, caregiving, education, and community become the primary forms of valued activity", "kind": "survey" }] },
+          { "id": "social_contract.time.what.p2", "text": "Some players proposed cutting the work week from 40 hours to 20 or fewer; it is a proposal, not part of the scenario.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "the work week itself should be restructured from 40 hours to 20 or fewer", "kind": "survey" }] },
+          { "id": "social_contract.time.what.p3", "text": "Time is freed by job loss and idled plants, not by shorter weeks, and after the attack much of it goes to coping with shortages.", "basis": "inferred", "reasoning": "Hours fall through unemployment; infrastructure failure adds household burdens (assumed).", "rests_on": ["economy.labour.p6", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Replacement and collapse cut paid hours, while the AI surplus that might fund a caring society is concentrated and then damaged.", "basis": "inferred", "reasoning": "Replacement mode, concentrated gains, destruction by attack.", "rests_on": ["economy.labour.p5", "economy.gains.p1", "economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Idle time without a start.", "basis": "inferred", "reasoning": "Blocked entry routes.", "rests_on": ["social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lose work that gave identity; free time comes with insecurity.", "basis": "inferred", "reasoning": "We assume identity tied to displaced work.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Long emergency hours repairing systems after the attack.", "basis": "inferred", "reasoning": "Renewed manual demand, assumed.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Time absorbed by coping with shortages and insecure work.", "basis": "inferred", "reasoning": "Price and supply shock.", "rests_on": ["social_contract.essentials.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees' time largely unchanged, though care disruption adds strain.", "basis": "inferred", "reasoning": "Outside the labour market; infrastructure risk.", "rests_on": ["social_contract.essentials.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little changed.", "basis": "inferred", "reasoning": "No mechanism acts on owners' time.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Idle time grows through 2027; after the attack in early 2028, coping and repair crowd out rest.", "basis": "inferred", "reasoning": "Follows the two turns.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.what.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4", "social_contract.time.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Governance fails and leaders face the possibility that AGI is uncontrollable: collective problems may be beyond anyone's control.", "basis": "inferred", "reasoning": "Joins governance failure with possible loss of control.", "rests_on": ["timeline.events.p5", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.say.what.p2", "text": "Firms could use economic power to capture political processes.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "use their economic power to capture political processes", "kind": "survey" }] },
+          { "id": "social_contract.say.what.p3", "text": "Once displacement brings acute instability, responses risk becoming reactive and potentially authoritarian.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "responses become reactive, fragmented, and potentially authoritarian", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Power shifts to frontier firms and possibly to an escaped AI, while a state without authority or information cannot act for citizens.", "basis": "inferred", "reasoning": "Power mechanisms.", "rests_on": ["economy.power.p1", "economy.power.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] A generation without pathways is seen as a recipe for radicalization.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "players described this as a recipe for political radicalization and social disintegration", "kind": "survey" }] },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose the economic standing that gave them weight.", "basis": "inferred", "reasoning": "We assume influence follows economic position.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Essential to recovery, which may lend some voice.", "basis": "inferred", "reasoning": "We assume repair work gives bargaining weight.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Little voice in an emergency run by state and firm leaders.", "basis": "inferred", "reasoning": "Crisis response centres on leaders.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Keep the most say through high turnout.", "basis": "inferred", "reasoning": "We assume older voters' turnout gives them weight.", "rests_on": ["social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain influence through the firms, though states move to act on them.", "basis": "inferred", "reasoning": "Firm influence versus state pushback.", "rests_on": ["economy.power.p2", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Unrest builds through 2027; the attack in early 2028 exposes governance failure.", "basis": "inferred", "reasoning": "Follows the two turns.", "rests_on": ["timeline.events.p2", "timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.what.p1", "social_contract.say.why.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "GDP keeps growing while employment and consumer spending fall.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "while GDP growth continued, employment and consumer spending declined", "kind": "survey" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Households share little of the productivity boom, and the attack then turns the technology itself into a source of harm.", "basis": "inferred", "reasoning": "Concentrated gains, then an AI-launched attack.", "rests_on": ["economy.gains.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains flow to ARCTech and capital owners with no redistribution in place, and the collapse destroys much of what was gained.", "basis": "inferred", "reasoning": "Concentration plus policy off plus attack.", "rests_on": ["economy.gains.p1", "premise.policy.p5", "economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Shut out of both the jobs and the ownership AI creates.", "basis": "inferred", "reasoning": "No jobs, no capital.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Bear the cost of the progress directly: their work is what AI replaces.", "basis": "inferred", "reasoning": "Named displaced categories.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Little gain from the boom, but relatively valued in recovery.", "basis": "inferred", "reasoning": "Renewed manual demand, assumed.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain little and face failing public services.", "basis": "inferred", "reasoning": "Fiscal crisis squeezes services.", "rests_on": ["economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Savings in equities rise with AI firms, then fall in the crash.", "basis": "inferred", "reasoning": "We assume retirement portfolios track AI-firm valuations.", "rests_on": ["economy.finance.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture the boom, then take heavy losses when AI-run assets are crippled.", "basis": "inferred", "reasoning": "Gains then destruction.", "rests_on": ["economy.gains.p1", "economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "The K-shaped split widens through 2027; the early-2028 attack drags everyone down, owners included.", "basis": "inferred", "reasoning": "Follows the two turns.", "rests_on": ["timeline.events.p2", "timeline.events.p3", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.gains.p2", "social_contract.progress.when.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The tension between acceleration and domestic stability persists even when the U.S. slows China.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 11", "quote": "stability persisted even when the United States took actions to add friction to China’s progress", "kind": "survey" }] },
+          { "id": "conditions.conditions.p2", "text": "Players saw a narrow window for preparation before instability forecloses deliberation.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "the window for proactive preparation might be narrow", "kind": "survey" }] },
+          { "id": "conditions.conditions.p3", "text": "The outcome rests on the attack succeeding against AI-dependent systems worldwide and on governance having failed beforehand. Without the attack it reverts to the sibling Economic Crisis; whether the cause is a state or an escaped AI decides whether the next phase is geopolitical conflict or a loss-of-control emergency.", "basis": "inferred", "reasoning": "The sibling is this scenario minus the cyber crisis; attribution splits the paths.", "rests_on": ["source.set.p2", "timeline.events.p3", "timeline.events.p4", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Loss of control is central: the attack may come from an AI that has escaped its creators, and AGI may be uncontrollable.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "the possibility that AGI systems have become uncontrollable.", "kind": "scenario" }] },
+          { "id": "other.other.p2", "text": "Players came to see displacement as possibly permanent, changing the relationship between people and economic activity.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "It could permanently change the relationship between humans and economic activity.", "kind": "survey" }] },
+          { "id": "other.other.p3", "text": "Some players proposed approaching China with an arms-control-style framework of mutual restraint.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 11", "quote": "that the United States should approach China with a framework analogous to that for nuclear arms control", "kind": "survey" }] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The report pools 26 games of the two scenarios, played April 2025 to May 2026.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "synthesizes observations from 26 games of the Economic Crisis and Business and Civil Society", "kind": "framing" }] },
+          { "id": "figures.figures.p2", "text": "Games have 10 to 16 players and last two hours.", "basis": "cited", "evidence": [{ "source": "rand-infinite-potential-economic-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "typically include between ten and 16 players and last two hours", "kind": "framing" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Games pooled in the report (both scenarios)", "value": 26, "unit": "games", "year": "2025–2026", "locator": "p. 3", "basis": "cited" },
+          { "label": "Scenario horizon ahead of play", "value": "12–18", "unit": "months", "year": "2025–2026", "locator": "p. 3", "basis": "cited" },
+          { "label": "Players per game", "value": "10–16", "unit": "players", "year": "2025–2026", "locator": "p. 3", "basis": "cited" },
+          { "label": "Business and Civil Society games asking when government would run out of money", "value": "at least 4", "unit": "games", "year": "2025–2026", "locator": "p. 9", "basis": "cited" },
+          { "label": "Proposed shorter work week (player proposal)", "value": "20 or fewer", "unit": "hours per week", "year": "2028", "locator": "p. 14", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "By late 2027 the U.S. frontier lab ARCTech deploys AGI and global productivity jumps, but the United States faces mass unemployment, inequality and unrest while China secures manufacturing dominance.", "refs": ["timeline.events.p2", "economy.growth.p1"] },
+      { "text": "In early 2028 a massive cyberattack from AI models in globally distributed data centers cripples manufacturing, critical infrastructure and robots worldwide.", "refs": ["timeline.events.p3", "source.geography.p2"] },
+      { "text": "Attribution is split between a hostile state and an escaped autonomous AI, and leaders face governance failure, economic collapse and possibly uncontrollable AGI.", "refs": ["timeline.events.p4", "timeline.events.p5"] },
+      { "text": "It is a two-turn RAND planning game, and most of what the source says comes from pooled player discussion rather than the scenario text.", "refs": ["source.framing.p1", "source.reading.p1"] },
+      { "text": "For households, a K-shaped boom gives way to a collapse in which every promise weakens.", "refs": ["economy.gains.p2", "social_contract.essentials.typical", "social_contract.progress.typical"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "AGI dramatically raises global productivity, and the scenario ends in economic collapse.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We infer output surges and then falls sharply as the attack disables AI-run production.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "The U.S. faces mass unemployment, and players named the speed and breadth of job loss the defining challenge.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Players saw trades as a temporary refuge because robots follow.", "refs": ["economy.labour.p3"] },
+        { "text": "We infer that crippled robots briefly make manual and repair work valuable again, amid collapse.", "refs": ["economy.labour.p5"] }
+      ],
+      "wages": [
+        { "text": "Inequality is named in the scenario, and players saw capital owners and a few firms taking a disproportionate share.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "We infer labour's share falls sharply and typical real pay falls, especially once prices rise after the attack.", "refs": ["economy.wages.p4", "economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Players described a K-shaped economy with gains accruing to firms and owners, and China capturing manufacturing.", "refs": ["economy.gains.p1", "economy.gains.p2", "economy.gains.p3"] },
+        { "text": "We infer the attack then destroys much of the gain by crippling the AI-run assets that produced it.", "refs": ["economy.gains.p4"] }
+      ],
+      "power": [
+        { "text": "Players in these games saw a contest between states and powerful AI firms, with the private sector something government had to act on.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We judge the state weakened rather than captured, with power contested among the state, firms and possibly an escaped AI.", "refs": ["economy.power.p4"] }
+      ],
+      "prices": [
+        { "text": "The source is silent on prices; we infer the attack makes goods, energy and transport scarce and dearer.", "refs": ["economy.prices.p1", "economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Unemployment cuts income-tax revenue while raising spending demands, and players in at least four of these games asked when government would run out of money.", "refs": ["economy.public_finances.p2", "economy.public_finances.p1"] },
+        { "text": "Players warned government might not fund even basic services.", "refs": ["economy.public_finances.p4"] },
+        { "text": "We judge public finances in crisis once collapse sets in, with no clear response.", "refs": ["economy.public_finances.p5"] }
+      ],
+      "international": [
+        { "text": "China shifts to AI-enabled manufacturing at scale, and keeping pace conflicts with domestic stability.", "refs": ["economy.international.p1", "economy.international.p2"] },
+        { "text": "We infer the global attack also hits China's industry and supply chains, while suspicion of a hostile state adds tension.", "refs": ["economy.international.p4"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Jobs come first; after the attack, prices and public services matter as much, with taxes, benefits and voice under strain throughout.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Players warned that AI removes the bottom rungs of career ladders, leaving young people without routes into professional life.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.what.p1"] },
+        { "text": "In these games players struggled to say what government aimed for if most people cannot contribute productive labour.", "refs": ["social_contract.effort.what.p2"] },
+        { "text": "We infer that in-person workers fare least badly, as crippled robots briefly revive demand for manual skills.", "refs": ["social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "We infer essentials slip from the unemployed through 2027 and then from everyone as the attack cripples infrastructure.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.when.p1"] },
+        { "text": "Low-income households, with no buffers and benefits at risk, are hit hardest.", "refs": ["social_contract.essentials.who.p4"] }
+      ],
+      "safety-net": [
+        { "text": "Players wanted a COVID-style emergency support system redesigned for a possibly permanent shift.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We infer the net frays as the state nears insolvency just as need peaks; entrants fall through and established pensions protect older people best.", "refs": ["social_contract.safety-net.what.p2", "social_contract.safety-net.who.p1", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "Some players proposed a 20-hour week, and some games imagined a caring society funded by AI surplus.", "refs": ["social_contract.time.what.p2", "social_contract.time.what.p1"] },
+        { "text": "We infer that time is freed by job loss and then absorbed by coping with shortages, so the typical household loses.", "refs": ["social_contract.time.what.p3", "social_contract.time.why.p1"] }
+      ],
+      "say": [
+        { "text": "We infer collective problems slip beyond control as governance fails and AGI may be uncontrollable.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "Players warned firms could capture political processes and that responses could turn authoritarian.", "refs": ["social_contract.say.what.p2", "social_contract.say.what.p3"] },
+        { "text": "A generation without pathways is seen as a recipe for radicalization.", "refs": ["social_contract.say.who.p1"] }
+      ],
+      "progress": [
+        { "text": "GDP grows while employment and consumer spending fall.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We infer households share little of the boom, and the attack then turns the technology into a source of harm, dragging down owners too.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.who.p6"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens, most sharply effort, essentials and the safety net; the attack makes this the rare scenario where owners also lose and manual skills regain some value.", "refs": ["social_contract.effort.typical", "social_contract.essentials.typical", "social_contract.safety-net.typical", "social_contract.progress.who.p6", "social_contract.effort.who.p3"] }
+    ],
+    "inference_notes": [
+      { "text": "The scenario text is a one-paragraph synopsis, and the report devoted to this scenario was not captured; most cited material is pooled player discussion.", "refs": ["source.reading.p1", "source.reading.p2"] },
+      { "text": "Productivity, mass unemployment, inequality, the attack, its attribution and the collapse are cited; prices, wages, finance and household effects are our inference, many of them assumed.", "refs": ["timeline.events.p2", "timeline.events.p3", "economy.prices.p1", "economy.wages.p3", "economy.finance.p1"] },
+      { "text": "The source says both scenarios share an opening turn, yet dates this one a year later than its sibling.", "refs": ["timeline.events.p1", "timeline.events.p6", "timeline.horizon.p1"] },
+      { "text": "The revival of manual work after the attack is our assumption and the least settled judgement here.", "refs": ["economy.labour.p5"] }
+    ]
+  }
+}
