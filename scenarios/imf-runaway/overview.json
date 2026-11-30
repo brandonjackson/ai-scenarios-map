@@ -1,0 +1,648 @@
+{
+  "id": "imf-runaway",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [
+    { "slug": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "sha256": "1546791454e54b5911dafba0694c8ea8aecc979e093693fb92eb5afc7169a119" },
+    { "slug": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "sha256": "434a88662408c671af4e970df96a77593b20adb1a1edf33d3fcf1f38d502590b" }
+  ],
+  "baseline": "the time of the workshop (December 2025), with AI not yet widely diffused",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full IMF Note 2026/002 (fulltext.txt), skipping references and the participant list, and the related PIIE blog post (related-piie.txt) that restates the two workshop scenarios. Followed the scenario narrative in Appendix 2 (pp. 25-26) together with the main-text assessment (pp. 12-19), which discusses both scenarios side by side. Much of that assessment is shared framing; scenario-specific sentences are marked kind 'scenario'. Locators are printed page numbers; for the PIIE post, its printed page of 7.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of two scenarios written with the Windfall Trust for a Day-2 scenario-planning exercise at an IMF-EconTAI workshop. Both share one capability assumption and differ only in how fast AI diffuses; the sibling is baseline (slower) diffusion.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "The scenarios were developed in collaboration with the Windfall Trust organization.", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "The scenarios shared a common assumption on frontier AI capability, differing only in diffusion speed and institutional absorption.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "imf-baseline (baseline diffusion); same capabilities, slower adoption", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as planning tools for plausible but challenging outcomes, with a deliberately fast capability timeline used as a stress test rather than a prediction.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "aimed at mapping out a range of plausible yet challenging economic and financial implications of transformative AI development", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "locator": "p. 3", "quote": "a timeline chosen not as a prediction but as a stress test", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No likelihood is given for either scenario. The authors say the shared capability timeline is much faster than median economic forecasts.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "which were significantly faster than what is embedded in median economic forecasts", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario is global, with advanced economies, especially the United States as home of the major AI providers, gaining most.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "particularly the United States, which is home to major AI service providers", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "World economy; advanced economies (notably the US) versus emerging and low-income countries", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenarios run over a five-year horizon, to about 2030.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "The workshop explored two alternative diffusion trajectories over a five-year horizon", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "locator": "p. 3", "quote": "Our workshop explored two scenarios for 2030", "kind": "commentary" }
+          ] },
+          { "id": "timeline.horizon.p2", "text": "The runaway narrative is a path without dated events: diffusion accelerates and displacement comes early.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "adoption accelerates broadly, with rapid expansion of automation across services and industry", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "over the five years to about 2030", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "AI reaches human expert level within five years and, by the early 2030s, can do most cognitive and physical tasks.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "AI technologies were assumed to attain human expert-level capabilities over the next five years", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "by the early 2030s, AI would exhibit the technical capacity to perform most cognitive and physical tasks", "kind": "framing" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Many transition risks arise during the transition itself, well before any new steady state.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 19", "quote": "many of these vulnerabilities may arise during the transition phase, well before any new steady state is reached", "kind": "framing" }
+          ] },
+          { "id": "timeline.events.p3", "text": "Ordering we infer: rapid deployment and displacement come first; financial stress from household defaults and leveraged AI investment follows; fiscal strain accumulates as labour tax bases erode; by the end of the window humans are optional in much of the economy.", "basis": "inferred", "reasoning": "The narrative is undated; this orders the cited mechanisms by cause and effect.", "rests_on": ["timeline.horizon.p2", "economy.labour.p1", "economy.finance.p1", "economy.public_finances.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI diffuses rapidly across sectors under minimal regulation, partly driven by AI agents, and stays dominated by a few large firms with the best models, data and compute.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "AI diffuses rapidly across sectors under minimal regulatory constraints, in part propelled by intelligent AI agents that drive the process.", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "AI technologies continue to be dominated by a small number of large firms", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p2", "text": "AI displaces many jobs; in much of the economy humans are still paid to work but are seen as optional rather than necessary.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "humans are still paid to perform work but are increasingly seen as an optional choice rather than a necessity", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p3", "text": "Inequality spikes, fiscal systems strain and financial markets grow volatile.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "locator": "p. 3", "quote": "Economic power concentrates in a few firms and locations. Inequality spikes.", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "By the early 2030s AI can perform a wide range of cognitive and manual tasks; the capability assumption is shared with the sibling.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "perform a wide range of cognitive and manual tasks by the early 2030s", "kind": "framing" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "AI does cognitive work in finance, health care and education with minimal human supervision, and humans become optional in customer-facing jobs.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "In the service sector, AI performs cognitive tasks in areas including finance, health care, and education, under minimal human supervision", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "in customer-facing jobs, human workers become optional", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p3", "text": "AI-driven robots work in manufacturing, construction and mining, and robots produce more robots.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "are actively deployed in manufacturing, construction, and mining, expanding production capacities", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "robots produce more robots", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p4", "text": "AI is cheap to access: inference prices for some frontier models have fallen by over 99 percent.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 5", "quote": "inference prices for certain frontier models dropping by over 99 percent", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1", "timeline.events.p1", "premise.capabilities.p2"] },
+          "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p3", "timeline.events.p1"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is rapid and widespread, leading to economy-wide automation, at breakneck speed.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "adoption is rapid and widespread, leading to economy-wide automation", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "locator": "p. 3", "quote": "AI adoption accelerates at breakneck speed", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "The private sector drives diffusion for cost and profit; AI is at the centre of public debate, but nothing strong is done to slow it. Greater confidence and social acceptance support it.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "The private sector drives the diffusion process, focused on cost optimization and profit maximization.", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "no strong steps are taken to meaningfully slow down its advance", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "supported by greater confidence in and social acceptance of AI technologies", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "A few large firms dominate, because they train better models, collect better data and control a disproportionate share of compute; economic power concentrates in them.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "train better models, collect better data, and have a disproportionate share of computation resources", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "a high concentration of economic power among a small number of large AI firms", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Inside the story, regulation is minimal and fiscal and monetary policy run under existing frameworks; governments adopt AI into their own operations, and education is refocused on using AI.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "Fiscal and monetary policies were assumed to operate under existing frameworks.", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "AI technologies are adopted into fiscal and monetary policy operations", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "Education and training programs focus on leveraging AI technologies.", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The authors recommend (separately) delinking safety nets from employment, considering broad income support such as UBI in extreme cases, and rebalancing taxes toward economic rents.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "De-linking social protection and safety nets from employment status", "kind": "commentary" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 16", "quote": "tax systems should rebalance toward better capturing economic rents", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.adoption.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Global growth rises through productivity and capital accumulation, more than in the baseline. Robots expand production capacity, and supply chains and transport benefit greatly.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "Global growth rises through higher productivity and associated capital accumulation, particularly in the runaway diffusion scenario", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "Supply-chain management and transportation benefit greatly from AI technologies.", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "The authors' framing warns that physical constraints make explosive growth unlikely without a major structural change.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "neither sharp wage collapses nor explosive growth is likely without a major structural change", "kind": "commentary" }
+          ] },
+          { "id": "economy.growth.p3", "text": "GDP ends the window well above trend, a large but not explosive rise, held back by weaker household demand and energy and infrastructure limits.", "basis": "inferred", "reasoning": "Economy-wide automation and self-replicating robots raise capacity sharply; falling consumption and physical bottlenecks cap it. Size 'large' is our judgement.", "rests_on": ["economy.growth.p1", "economy.growth.p2", "economy.prices.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Rapid diffusion brings broad job displacement: AI and robots displace routine cognitive and physical jobs in manufacturing and services.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "Rapid AI diffusion leads to broad job displacement.", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "Task automation and AI-powered robots displace routine cognitive and physical jobs in both manufacturing and service sectors.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "AI-enabled firms run with few or no employees, and jobs disappear faster than labour markets can adapt.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "AI-enabled firms operate with a small number of or no employees.", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "locator": "p. 3", "quote": "Jobs are displaced faster than labor markets can adapt.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Displacement costs fall on incumbent workers and borrowers, while productivity gains go mainly to new entrants and AI-intensive firms.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "displacement costs are concentrated among incumbent workers and borrowers, whereas productivity gains accrue primarily to new entrants and AI-intensive firms", "kind": "framing" }
+          ] },
+          { "id": "economy.labour.p4", "text": "Reskilling is less reliable when target occupations are themselves shrinking.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "may be a less reliable solution when the target occupations themselves are on a shrinking horizon", "kind": "commentary" }
+          ] },
+          { "id": "economy.labour.p5", "text": "Employment and hours fall a lot and unemployment rises a lot; the mode is mostly replacement, with some AI-complementary work.", "basis": "inferred", "reasoning": "Follows from broad displacement, firms with no employees and humans becoming optional. Sizes are our judgement; we assume much displacement shows as unemployment because no protections slow it.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p5"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "hours": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1", "premise.summary.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Some high-skilled workers in AI-complementary occupations gain disproportionately.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "Some high-skilled workers in occupations that complement AI technologies benefit disproportionately from new AI capabilities.", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "AI weakens labour's bargaining power, and the authors flag persistent declines in labour's income share.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "such as AI adoption reducing labor", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "Fiscal analysis could incorporate scenarios with persistent declines in labor income share", "kind": "commentary" }
+          ] },
+          { "id": "economy.wages.p3", "text": "Typical real pay falls moderately: with humans optional, workers compete for fewer jobs with weaker bargaining power, partly offset by cheaper goods. The gap between AI-complementary earners and the rest widens a lot, and labour's share falls a lot.", "basis": "inferred", "reasoning": "Labour demand and bargaining power fall while a minority gains; falling goods prices soften real losses. Sizes are our judgement.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.labour.p5", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p1", "economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p2", "economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Capital owners capture a large share of the gains, raising wealth inequality.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "AI also has significant impact on wealth inequality, as capital owners capture a large share of the gains.", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Production, capital and rents concentrate in a few economies with strong infrastructure; services concentrate in digital hubs.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 18", "quote": "Rapid AI diffusion risks concentrating production, capital, and rents in a subset of economies with strong infrastructure and AI capabilities.", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "while services concentrate in digital hubs", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1", "premise.provision.p1", "premise.summary.p3"] },
+          "main_winners": { "value": "A few large AI firms and capital owners; digital hubs; advanced economies, especially the US; a minority of AI-complementary high-skilled workers", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2", "premise.provision.p1", "economy.wages.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Governments will need to balance public interest against private power, as concentration among AI providers creates vulnerabilities.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 18", "quote": "governments will need to balance between public interest and private power", "kind": "commentary" }
+          ] },
+          { "id": "economy.power.p2", "text": "A few AI firms hold much economic power and face minimal regulation; the state still acts but takes no strong steps, and its fiscal room narrows. We read this as some, not full, capture.", "basis": "inferred", "reasoning": "Concentrated economic power plus a state that declines to constrain it, with shrinking fiscal space; the source does not say firms direct the state.", "rests_on": ["premise.provision.p1", "premise.adoption.p2", "economy.power.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Automation expands supply while household consumption weakens as jobs go; the net price effect is uncertain.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "household consumption weakens as job displacement increases", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Price pressures run both ways, especially under runaway diffusion, with large relative price changes; energy and critical raw materials are in higher demand.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "especially under runaway diffusion where supply capacities expand quickly", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "Rising demand for energy and critical raw materials required for AI infrastructure could further heighten geopolitical tensions.", "kind": "framing" }
+          ] },
+          { "id": "economy.prices.p3", "text": "Automatable goods and services (manufactures, transport, AI-delivered advice) get cheaper; energy, raw materials and compute get dearer. Overall the household price level moves in mixed directions.", "basis": "inferred", "reasoning": "Fast supply expansion lowers costs where AI and robots work; AI infrastructure bids up energy and materials. Size is our judgement.", "rests_on": ["economy.prices.p1", "economy.prices.p2", "premise.capabilities.p3", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "moderate", "basis": "cited", "rests_on": ["economy.prices.p1", "economy.prices.p2", "economy.prices.p3"] },
+          "scarce": { "value": "energy, critical raw materials and compute; jobs and human-work income", "basis": "cited", "rests_on": ["economy.prices.p2", "premise.summary.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Falling employment and wages erode income tax bases; corporate taxes only partly offset this given capital mobility and concentration. These problems are worse under runaway, and worst for countries that consume rather than produce AI.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 16", "quote": "These issues are more pronounced in the runaway scenario and most acute for countries that primarily consume AI services, rather than produce them.", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "locator": "p. 3", "quote": "Fiscal systems strain under eroding labor tax bases and rising social demands.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Social spending needs could rise sharply, while limited fiscal space restricts options, particularly under runaway diffusion; pressures may outpace fiscal systems' capacity to adapt.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "In more extreme cases, social spending needs could rise sharply", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "limited fiscal space may restrict government policy options, particularly under the runaway diffusion scenario", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "potentially outpacing the adaptive capacity of labor markets, fiscal systems, and financial oversight", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p3", "text": "Under existing frameworks, automatic spending rises while revenue falls, so deficits widen; no deliberate response is specified inside the scenario.", "basis": "inferred", "reasoning": "Unchanged frameworks plus falling labour tax and rising claims imply borrowing by default; we do not assume a policy choice.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "strained", "basis": "cited", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Large-scale job losses weaken household balance sheets and raise defaults, pressuring banks exposed to consumer credit.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "In the runaway scenario, large-scale job losses weaken household balance sheets and raise default risks, putting pressure on banking systems with high exposure to consumer credit.", "kind": "scenario" }
+          ] },
+          { "id": "economy.finance.p2", "text": "AI-driven trading may heighten herding and bubbles; leverage for AI investment, rapid capital obsolescence and concentration in tech raise volatility.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "could heighten herding risks, decouple market movements from fundamentals, amplify bubbles, and elevate volatility and uncertainty", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "locator": "p. 3", "quote": "financial markets grow volatile", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "cited", "rests_on": ["economy.finance.p1", "economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Reduced frictions let firms move; capital flows to countries with favourable taxes, clear rules, reliable energy and data access. Manufacturing reshores to advanced economies as robots cut labour costs, and countries without these conditions face capital outflows.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "In the runaway scenario, reduced frictions increase firm mobility, directing capital to countries with favorable tax regimes", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "Reshoring of manufacturing to advanced economies accelerates as robotics compress labor costs", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "Countries lacking these enabling conditions face capital outflows and slower AI diffusion.", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p2", "text": "Automation reduces migrants' economic role and strengthens incentives to restrict immigration. Some nations catch up while others fall behind.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "In the runaway scenario, extensive automation reduces the economic role of migrants and strengthens political incentives to restrict immigration.", "kind": "scenario" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 26", "quote": "with some nations catching up and others falling behind", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this economy first through jobs and wages, then through debt and credit as defaults rise, then through a strained, employment-linked safety net. Cheaper automated goods and services are a partial offset; asset ownership decides who gains.", "basis": "inferred", "reasoning": "These are the channels the scenario's labour, finance, fiscal and price passages describe, ordered by size.", "rests_on": ["economy.labour.p1", "economy.finance.p1", "economy.public_finances.p2", "economy.prices.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages, household debt and credit, the safety net, asset ownership", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stops being the organising principle for many. Jobs vanish across services and industry, firms run with few or no staff, and human work becomes optional; effort no longer reliably leads anywhere.", "basis": "inferred", "reasoning": "Direct reading of displacement, near-employeeless firms and humans as an optional choice.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Minimal regulation and profit-driven diffusion let AI and robots replace work faster than labour markets adapt, and reskilling fails when target occupations are shrinking too.", "basis": "inferred", "reasoning": "Links the premise to the labour mechanisms.", "rests_on": ["premise.adoption.p2", "economy.labour.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Entry jobs shrink as firms run with few staff, though training geared to AI and adaptability help some into AI-enabled roles.", "basis": "inferred", "reasoning": "Near-employeeless firms cut entry points; AI-focused education helps. We assume the sibling's finding that younger workers adapt more easily also holds here.", "rests_on": ["economy.labour.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit hardest: AI does cognitive work in finance, health care and education with minimal supervision, and incumbents bear displacement costs. A minority in AI-complementary roles gains.", "basis": "inferred", "reasoning": "Professionals lose most relative to their starting point because their expertise premium is what AI replaces and the source puts costs on incumbents.", "rests_on": ["premise.capabilities.p2", "economy.labour.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Robots take routine physical work in manufacturing, construction and mining, and customer-facing staff become optional.", "basis": "inferred", "reasoning": "Applies cited robot deployment and optional customer-facing work to this group.", "rests_on": ["premise.capabilities.p3", "premise.capabilities.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Routine jobs that offered a way up disappear, and with them most routes to better pay.", "basis": "inferred", "reasoning": "We assume low-income workers are concentrated in routine cognitive and physical jobs.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Without the protections of the slower world, older workers are displaced too; retirees are untouched by this channel.", "basis": "inferred", "reasoning": "Minimal regulation removes licensing and job protections; retirees are outside the labour market.", "rests_on": ["premise.summary.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Profit from cost-cutting automation and capture a large share of the gains.", "basis": "inferred", "reasoning": "Profit-driven diffusion and the cited capital share.", "rests_on": ["premise.adoption.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Displacement is front-loaded: it comes early in the window and outpaces adjustment, deepening as robots produce robots.", "basis": "inferred", "reasoning": "Fast early automation and self-reinforcing robot supply.", "rests_on": ["timeline.horizon.p2", "economy.labour.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["premise.summary.p3", "social_contract.effort.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Automated goods, transport and AI-delivered services get cheaper, but energy costs rise and many households lose earnings, so affordability splits: easier for those with income, harder for the displaced.", "basis": "inferred", "reasoning": "Combines falling prices for automatable output with income loss and dearer energy; we assume energy demand reaches household bills.", "rests_on": ["economy.prices.p3", "economy.labour.p5", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Supply capacity expands quickly while consumption weakens with job losses; AI infrastructure bids up energy and materials.", "basis": "inferred", "reasoning": "Restates the cited price mechanisms as they bear on essentials.", "rests_on": ["economy.prices.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Low or no earnings against rents; cheaper goods help only a little.", "basis": "inferred", "reasoning": "We assume entrants rent; earnings fall as entry jobs shrink.", "rests_on": ["social_contract.effort.who.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Lost salaries collide with mortgages and consumer debt; defaults rise.", "basis": "inferred", "reasoning": "Cited household defaults applied to displaced incumbents; we assume professionals carry larger debts.", "rests_on": ["economy.finance.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Lower earnings, partly offset by cheaper manufactured goods.", "basis": "inferred", "reasoning": "Displacement plus falling goods prices.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Lose most: earnings fall, energy is a large budget share, and consumer-credit defaults hit hardest.", "basis": "inferred", "reasoning": "We assume energy is a larger budget share and credit buffers thinner for low-income households.", "rests_on": ["economy.finance.p1", "economy.prices.p2", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on existing pensions benefit from cheaper goods and AI-delivered services.", "basis": "inferred", "reasoning": "We assume pensions are maintained over the window; falling prices raise their real value.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Rising capital income makes essentials easier to afford.", "basis": "inferred", "reasoning": "The cited capital share.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Income losses arrive early; price relief from expanding capacity builds later in the window.", "basis": "inferred", "reasoning": "Front-loaded displacement versus gradual accumulation of robot capacity.", "rests_on": ["social_contract.effort.when.p1", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Employment-linked social insurance loses effectiveness as jobs disappear, just as needs could rise sharply and fiscal space shrinks. Under current frameworks the safety net is not delinked from work, so many fall through.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "social insurance systems become less effective under rapid AI diffusion as job opportunities decline", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Eroding labour tax bases, rising claims and limited fiscal space, under unchanged frameworks, leave a work-based system facing permanent rather than temporary job loss.", "basis": "inferred", "reasoning": "Links fiscal passages to the safety-net design.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.public_finances.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] With no work history, employment-linked insurance offers them almost nothing.", "basis": "inferred", "reasoning": "We assume entitlements depend on contribution records that entrants lack.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Time-limited unemployment insurance meets permanent loss of high-paid work.", "basis": "inferred", "reasoning": "We assume standard time-limited insurance; reskilling is unreliable when occupations shrink.", "rests_on": ["social_contract.effort.who.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Displaced manual and service workers exhaust work-linked benefits.", "basis": "inferred", "reasoning": "Same mechanism as for professionals.", "rests_on": ["social_contract.effort.who.p3", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Rely on benefits that a strained budget struggles to fund as claims grow.", "basis": "inferred", "reasoning": "Limited fiscal space against rising social needs.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Existing pensions continue, though fiscal strain puts them under pressure.", "basis": "inferred", "reasoning": "We assume pensions are not cut within the window.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Do not rely on it; unaffected.", "basis": "inferred", "reasoning": "Capital income.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Claims surge early with displacement; the funding squeeze tightens through the window as tax bases erode.", "basis": "inferred", "reasoning": "Front-loaded displacement, cumulative revenue loss.", "rests_on": ["social_contract.effort.when.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Paid work takes far less of people's time, but the freed time comes mostly as job loss without income or a new source of meaning, not as chosen leisure.", "basis": "inferred", "reasoning": "Hours fall sharply because work is optional, while income support stays tied to jobs; we assume involuntary idleness does not count as time for what matters.", "rests_on": ["economy.labour.p5", "premise.summary.p2", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Automation removes the need for human hours faster than income is decoupled from work.", "basis": "inferred", "reasoning": "Links labour and safety-net mechanisms.", "rests_on": ["economy.labour.p2", "social_contract.safety-net.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Much free time, little paid work or structure to build on.", "basis": "inferred", "reasoning": "Entry jobs shrink.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lose work that gave status and purpose; those still employed may face intense AI-paced work.", "basis": "inferred", "reasoning": "We assume professional identity is tied to work and that remaining roles intensify.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Shorter or no paid hours, mostly unwanted.", "basis": "inferred", "reasoning": "Displacement by robots and optional customer-facing work.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Time without income brings stress rather than room for family and community.", "basis": "inferred", "reasoning": "We assume financial stress crowds out the benefits of free time.", "rests_on": ["social_contract.essentials.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees unaffected; older workers can move into retirement.", "basis": "inferred", "reasoning": "Outside or near the edge of the labour market.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Gain freedom as firms run with few staff.", "basis": "inferred", "reasoning": "Capital income without need for their own labour.", "rests_on": ["economy.gains.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Unwanted free time grows early with displacement and spreads through the window.", "basis": "inferred", "reasoning": "Follows the effort timeline.", "rests_on": ["social_contract.effort.when.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.who.p4", "social_contract.time.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "AI is at the centre of public debate, yet nothing strong is done to slow it, while economic power concentrates in a few firms and workers lose bargaining power. Citizens talk but have little effect on the course of events.", "basis": "inferred", "reasoning": "Debate without action, plus concentration and weaker labour leverage, implies weaker effective voice.", "rests_on": ["premise.adoption.p2", "premise.provision.p1", "economy.wages.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Concentrated economic power, minimal regulation and the shrinking economic role of workers reduce the leverage citizens and unions hold; migration politics hardens.", "basis": "inferred", "reasoning": "Links power, wages and international passages.", "rests_on": ["economy.power.p2", "economy.wages.p2", "economy.international.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Little organised voice and few workplaces in which to build it.", "basis": "inferred", "reasoning": "Shrinking entry jobs; we assume voice is built partly through work.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Licensing bodies lose their hold as AI works with minimal supervision.", "basis": "inferred", "reasoning": "Minimal regulation and supervision remove a professional lever.", "rests_on": ["premise.capabilities.p2", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unions lose leverage once human workers are optional.", "basis": "inferred", "reasoning": "Bargaining power depends on firms needing workers.", "rests_on": ["economy.wages.p2", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Their economic leverage falls with their jobs; claims compete for limited fiscal room.", "basis": "inferred", "reasoning": "Displacement plus limited fiscal space.", "rests_on": ["social_contract.effort.who.p4", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Keep the vote and less depends on workplace leverage.", "basis": "inferred", "reasoning": "We assume older voters' weight does not depend on employment.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] A few AI firms gain great economic power.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "a high concentration of economic power among a small number of large AI firms", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Voice erodes as displacement and concentration advance through the window.", "basis": "inferred", "reasoning": "Follows the effort timeline.", "rests_on": ["social_contract.effort.when.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "social_contract.say.who.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's products spread widely, including AI-delivered finance, health care and education, but ownership of the wealth it creates concentrates in a few firms, owners and countries.", "basis": "inferred", "reasoning": "Wide deployment of AI services, against the cited concentration of power and gains.", "rests_on": ["premise.capabilities.p2", "economy.gains.p1", "economy.gains.p2", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Scale economies in data and compute and profit-driven diffusion route rents to providers and capital; cheap AI services spread access but not ownership.", "basis": "inferred", "reasoning": "Links provision, gains and prices.", "rests_on": ["premise.provision.p1", "premise.adoption.p2", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Trained to use AI and gain access to AI services, but own little of the gains.", "basis": "inferred", "reasoning": "AI-focused education and cheap services; we assume little capital ownership.", "rests_on": ["premise.policy.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Split: an AI-complementary minority gains disproportionately; others lose their share as their expertise is automated.", "basis": "inferred", "reasoning": "Cited gains to AI-complementary workers against displacement of cognitive work.", "rests_on": ["economy.wages.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Lose share as robots take their work; benefit only as consumers of cheaper goods.", "basis": "inferred", "reasoning": "Displacement without capital; we assume little ownership.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain access to cheap AI advice and services but no share of the wealth.", "basis": "inferred", "reasoning": "We assume AI services become affordable to them while capital gains go to owners.", "rests_on": ["economy.prices.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain from cheaper services; any pension-fund assets share in rising capital returns.", "basis": "inferred", "reasoning": "We assume some older households hold capital through pensions.", "rests_on": ["economy.gains.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture a large share of the gains.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "AI also has significant impact on wealth inequality, as capital owners capture a large share of the gains.", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Concentration of gains is immediate; access to cheaper AI-delivered services widens over the window.", "basis": "inferred", "reasoning": "Rents accrue as diffusion happens; prices fall as capacity builds.", "rests_on": ["social_contract.progress.why.p1", "social_contract.essentials.when.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["premise.summary.p3", "social_contract.progress.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The decisive variable is how fast societies absorb and deploy AI, not capability.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "The decisive difference between the scenarios was how quickly societies absorb and deploy these technologies.", "kind": "framing" }
+          ] },
+          { "id": "conditions.conditions.p2", "text": "Physical bottlenecks such as energy, grid and data-centre capacity, and tasks needing physical presence, could limit economy-wide gains even with rapid frontier progress.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "can limit economy-wide productivity gains even under rapid improvements at the frontier", "kind": "commentary" }
+          ] },
+          { "id": "conditions.conditions.p3", "text": "The outcome rests on minimal regulation, social acceptance and no strong steps to slow AI. A backlash, stricter rules or a financial correction would tip it toward baseline diffusion; policies such as delinking safety nets from work would change household outcomes rather than the speed of adoption.", "basis": "inferred", "reasoning": "These are the features that separate it from the sibling; the recommendations target distribution.", "rests_on": ["premise.adoption.p2", "conditions.conditions.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Monetary policy loses its usual guides: traditional slack indicators become less informative as human employment plays a minor role in capacity.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "traditional indicators of slack become less informative as human employment plays a minor role in defining capacity constraints", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p2", "text": "AI takes on roles in fiscal and monetary policy decisions, and competition for energy and raw materials could raise geopolitical tension.", "basis": "inferred", "reasoning": "Combines cited AI use in policy operations with the cited geopolitical framing.", "rests_on": ["premise.policy.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Numbers the source gives that bear on this scenario: the five-year horizon, capability by the early 2030s, a 99 percent fall in inference prices, AGI estimates of 8-10 years, and labour income's three-quarter share of US federal tax revenue.", "basis": "cited", "evidence": [
+            { "source": "imf-ai-scenario-planning-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "estimates of 8–10 years now viewed as conservative", "kind": "framing" },
+            { "source": "imf-ai-scenario-planning-2026", "file": "related-piie.txt", "locator": "p. 4", "quote": "approximately three-quarters of federal tax revenue comes from labor income", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Scenario horizon", "value": 5, "unit": "years", "year": "2025-2030", "locator": "p. 2", "basis": "cited" },
+            { "label": "AI can perform most cognitive and physical tasks", "value": "early 2030s", "unit": "date", "year": "early 2030s", "locator": "p. 25", "basis": "cited" },
+            { "label": "Fall in inference prices for some frontier models", "value": ">99", "unit": "percent", "year": 2025, "locator": "p. 5", "basis": "cited" },
+            { "label": "AGI timeline estimates viewed as conservative by parts of the tech community", "value": "8-10", "unit": "years", "year": 2025, "locator": "p. 4", "basis": "cited" },
+            { "label": "Share of US federal tax revenue from labour income", "value": "about three-quarters", "unit": "share", "year": 2026, "locator": "related-piie.txt p. 4", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI and robots can do most cognitive and physical tasks by the early 2030s, and under minimal regulation they diffuse rapidly across the economy, driven by profit-seeking firms and AI agents.", "refs": ["timeline.events.p1", "premise.summary.p1", "premise.adoption.p1", "premise.adoption.p2"] },
+      { "text": "A few large AI firms dominate, AI displaces many jobs, and humans become optional in much of the economy.", "refs": ["premise.provision.p1", "premise.summary.p2"] },
+      { "text": "Growth is stronger than in the baseline, but inequality spikes, fiscal systems strain and markets grow volatile.", "refs": ["economy.growth.p1", "premise.summary.p3", "economy.public_finances.p1", "economy.finance.p2"] },
+      { "text": "We read households as losing on nearly every promise except access to cheaper AI-made goods and services, with owners taking the gains.", "refs": ["social_contract.effort.typical", "social_contract.safety-net.typical", "social_contract.progress.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Global growth rises through productivity and capital accumulation, more than under baseline diffusion, as robots expand capacity and supply chains benefit.", "refs": ["economy.growth.p1"] },
+        { "text": "The authors' framing doubts explosive growth without structural change; we judge GDP ends well above trend, a large but not explosive rise.", "refs": ["economy.growth.p2", "economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "Rapid diffusion displaces routine cognitive and physical jobs in manufacturing and services, and AI-enabled firms run with few or no employees.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Costs fall on incumbent workers and borrowers, and reskilling is unreliable when target occupations also shrink.", "refs": ["economy.labour.p3", "economy.labour.p4"] },
+        { "text": "We judge employment and hours fall a lot and unemployment rises a lot.", "refs": ["economy.labour.p5"] }
+      ],
+      "wages": [
+        { "text": "An AI-complementary minority gains disproportionately, while labour's bargaining power and income share fall.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "We judge typical real pay falls moderately, softened by cheaper goods, and wage inequality rises a lot.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Capital owners capture a large share; production, capital and rents concentrate in a few economies and digital hubs.", "refs": ["economy.gains.p1", "economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "Governments must balance public interest against private power; with minimal regulation and narrowing fiscal room, we read some capture of the state by concentrated AI firms.", "refs": ["economy.power.p1", "economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Supply expands quickly while consumption weakens, so price pressures run both ways with large relative price changes.", "refs": ["economy.prices.p1", "economy.prices.p2"] },
+        { "text": "We judge automatable goods and services get cheaper while energy, materials and compute get dearer.", "refs": ["economy.prices.p3"] }
+      ],
+      "public_finances": [
+        { "text": "Labour tax bases erode most under runaway diffusion, especially for countries that consume rather than produce AI, while social spending needs could rise sharply and fiscal space is limited.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "Under existing frameworks we read deficits widening without a specified response.", "refs": ["economy.public_finances.p3"] }
+      ],
+      "international": [
+        { "text": "Capital flows to countries with favourable taxes, clear rules and reliable energy, manufacturing reshores to advanced economies, and others face outflows.", "refs": ["economy.international.p1"] },
+        { "text": "Automation reduces migrants' role and strengthens pressure to restrict immigration.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world first through lost jobs and pay, then through debt and defaults, then through a strained, work-linked safety net; cheaper goods are a partial offset.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Firms run with few or no staff and human work becomes optional, so effort no longer reliably leads anywhere.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "We judge mid-career professionals lose most, since AI does cognitive work in finance, health care and education and incumbents bear the costs, though an AI-complementary minority gains.", "refs": ["social_contract.effort.who.p2"] },
+        { "text": "Robots take routine physical work and customer-facing staff become optional.", "refs": ["social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "We judge affordability splits: automated goods and services get cheaper, but energy rises and many lose earnings.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Low-income households lose most, through lost earnings, energy costs and consumer-credit defaults, while retirees gain from cheaper goods.", "refs": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p5", "economy.finance.p1"] }
+      ],
+      "safety-net": [
+        { "text": "Employment-linked social insurance becomes less effective as job opportunities decline.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We read entrants, with no work history, as least covered, and the funding squeeze tightening through the window.", "refs": ["social_contract.safety-net.who.p1", "social_contract.safety-net.when.p1"] }
+      ],
+      "time": [
+        { "text": "We judge paid work takes far less time, but the freed time comes mostly as job loss without income, not as chosen leisure.", "refs": ["social_contract.time.what.p1", "social_contract.time.who.p4"] }
+      ],
+      "say": [
+        { "text": "A few AI firms gain great economic power.", "refs": ["social_contract.say.who.p6"] },
+        { "text": "We read citizens' voice as weakening: AI dominates debate but nothing strong is done, and unions lose leverage once workers are optional.", "refs": ["social_contract.say.what.p1", "social_contract.say.who.p3"] }
+      ],
+      "progress": [
+        { "text": "Capital owners capture a large share of the gains.", "refs": ["social_contract.progress.who.p6"] },
+        { "text": "We judge AI-made goods and services spread widely while ownership concentrates, leaving in-person workers with the least share.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.who.p3"] }
+      ]
+    },
+    "across": [
+      { "text": "Losses are broad and front-loaded, with the sharpest falls on working-age groups that lose jobs, while retirees are relatively insulated and owners gain on every promise.", "refs": ["social_contract.effort.worst_off", "social_contract.essentials.best_off", "social_contract.safety-net.best_off", "social_contract.effort.when.p1"] }
+    ],
+    "inference_notes": [
+      { "text": "Strongly cited: rapid, lightly regulated diffusion, concentration in a few firms, broad displacement, eroding labour tax bases, weaker employment-linked insurance and household defaults.", "refs": ["premise.summary.p1", "economy.labour.p1", "economy.public_finances.p1", "social_contract.safety-net.what.p1", "economy.finance.p1"] },
+      { "text": "Group effects, sizes, time use and voice are mostly our inference; the professionals-worst and retirees-best pattern rests on assumptions about incumbency, pensions and debts.", "refs": ["social_contract.effort.who.p2", "social_contract.essentials.who.p5", "social_contract.safety-net.who.p5"] },
+      { "text": "The authors' framing doubts sharp wage collapses or explosive growth without structural change, which sits uneasily with humans becoming optional.", "refs": ["economy.growth.p2", "premise.summary.p2"] }
+    ]
+  }
+}
