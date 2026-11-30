@@ -1,0 +1,556 @@
+{
+  "id": "anthropic-epf-tier3",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "sha256": "207616df9c37193fa533265b43d11e80441338b524e877325e8659c47a654356" }],
+  "baseline": "the US economy at the time of writing (June 2026)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of Anthropic's Economic Policy Framework (June 2026, 14 printed pages). Tier 3 is described on pp. 12–14, mixing scenario description with the authors' exploratory recommendations; the shared framing on pp. 1–7 was read in full. Locators are printed page numbers. The cited studies in the footnotes were not read.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The framework anchors its US policy recommendations on three possible scenarios, tiered by the severity of AI-driven labour-market disruption, with the unemployment rate as the primary trigger.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "our policy recommendations anchor on three possible scenarios", "kind": "framing" },
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "using the unemployment rate as the primary trigger", "kind": "framing" } ] },
+          { "id": "source.set.p2", "text": "The siblings are Tier 1, a baseline economy at about 5% unemployment with churn, and Tier 2, recession-level disruption at about 10% unemployment.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "Tier 1: Baseline economy (~5% unemployment with churn)", "kind": "sibling" },
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "Tier 2: Recession-level disruption (~10% unemployment)", "kind": "sibling" } ] }
+        ],
+        "values": { "siblings": { "value": "anthropic-epf-tier1 (baseline, ~5% unemployment with churn); anthropic-epf-tier2 (recession-level, ~10% unemployment)", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The tiers are presented as scenarios to prepare for, not forecasts: the authors cannot know which will unfold.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "We cannot know today which scenario will unfold, but we believe this uncertainty warrants preparation.", "kind": "framing" } ] },
+          { "id": "source.framing.p2", "text": "The document is a US policy framework organised by how severe the impact on jobs turns out to be; each scenario is a short sketch that organises a set of recommendations.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "This document sets out an initial framework for US policy responses, organized by how severe the impact on jobs turns out to be.", "kind": "framing" } ] },
+          { "id": "source.framing.p3", "text": "For Tier 3 the authors say they are past the edge of the maps policymakers and economists have used.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "we are past the edge of the maps that policymakers and economists have historically used to navigate", "kind": "scenario" } ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No likelihood is given for any tier; the authors say they cannot forecast AI capabilities even a few years ahead.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "We can’t forecast with confidence where AI capabilities will be even a few years from now.", "kind": "framing" } ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.framing.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The framework is about the United States, though the authors intend its principles to be global.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "While this particular proposal is focused on the US, the principles underpinning this framework are intended to be global.", "kind": "framing" } ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The recommendations are calibrated to the diffusion of AI capabilities that exist today or arrive within about a year; the tiers themselves carry no dates.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 3", "quote": "calibrated to what we expect from the broad diffusion of AI capabilities that exist today or will arrive within roughly the next year", "kind": "framing" } ] },
+          { "id": "timeline.horizon.p2", "text": "Each tier is a picture of a labour-market state the US could be in, defined by its unemployment rate, not a dated path.", "basis": "inferred", "reasoning": "The tiers are defined by unemployment levels and carry no dates or sequence of events within them.", "rests_on": ["timeline.horizon.p1", "source.set.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "an undated state of the US labour market under sustained AI displacement", "basis": "inferred", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "The tiers are ordered: each buys time to adapt and to judge whether the next tier's interventions are needed.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "Each tier buys time for workers and the economy to adapt, and eventually judge whether the interventions in the next tier are needed.", "kind": "framing" } ] },
+          { "id": "timeline.events.p2", "text": "Disruption may be a temporary shock after which the labour market re-stabilises, or an enduring restructuring with persistently lower demand for human labour.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "One possibility is a temporary shock, after which the labor market re-stabilizes.", "kind": "framing" },
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "an enduring restructuring, in which the demand for human labor is significantly and persistently lower", "kind": "framing" } ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Unemployment rises to levels never before sustained while the economy generates record output.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "unemployment at levels never before sustained alongside an economy generating record output", "kind": "scenario" } ] },
+          { "id": "premise.summary.p2", "text": "Job searches stretch past a year, then two, and for some stop; savings built over a working life are drawn down and rent goes unpaid.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "The search for work stretches past a year, then past two, and for some, eventually stops.", "kind": "scenario" },
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "Savings built over a working life are drawn down; rent is paid late, then not at all.", "kind": "scenario" } ] },
+          { "id": "premise.summary.p3", "text": "The link between contributing to the economy and sharing in its rewards is strained or broken.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "The link Americans have long taken for granted—between contributing to the economy and sharing in its rewards—is strained or broken.", "kind": "scenario" } ] },
+          { "id": "premise.summary.p4", "text": "The policy challenge becomes sustained income replacement for a large share of the workforce.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "sustained income replacement for a large share of the workforce", "kind": "scenario" } ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI may become a general substitute for human labour across most of the economy.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "If AI becomes a general substitute for human labor across most of the economy", "kind": "framing" } ] },
+          { "id": "premise.capabilities.p2", "text": "Tier 3 arises if AI capabilities advance rapidly and broadly, producing labour-market conditions without precedent.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "If AI capabilities advance rapidly and broadly, we may face labor market conditions without historical precedent", "kind": "scenario" } ] },
+          { "id": "premise.capabilities.p3", "text": "Some human- and community-facing roles may prove more resistant to AI substitution, and these are where the US faces persistent shortages.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "Some of the roles that may prove more resistant to AI substitution are also where the US faces well-documented, persistent workforce shortages.", "kind": "scenario" } ] },
+          { "id": "premise.capabilities.p4", "text": "AI does most cognitive work. The source does not mention robotics; general substitution across most of the economy implies some physical tasks too, while human-facing roles resist.", "basis": "inferred", "reasoning": "General substitution across most of the economy must reach beyond desk work; adds the assumption that this includes some physical tasks but not care and community roles.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p4"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p4"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The authors consider the case of a rapid and large rise in unemployment.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "In the case of a rapid and large rise in unemployment", "kind": "scenario" } ] },
+          { "id": "premise.adoption.p2", "text": "Adoption is fast and wide: displacement is sustained and outruns every adaptive mechanism.", "basis": "inferred", "reasoning": "Rapid, broad capability advance with unemployment beyond historical peaks implies fast diffusion across the economy.", "rests_on": ["premise.adoption.p1", "premise.capabilities.p2", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The authors say AI companies that generate transformative returns have an obligation to share them broadly.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "if AI companies generate transformative returns, they have an obligation to ensure those returns are broadly shared", "kind": "commentary" } ] },
+          { "id": "premise.provision.p2", "text": "The source does not describe AI supply; we assume a few frontier labs earn the transformative returns.", "basis": "inferred", "reasoning": "Adds an assumption about market structure; the source speaks of 'AI companies' generating transformative returns.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The authors suggest extending unemployment insurance automatically, with benefits converging towards a common floor rather than tracking prior wages.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "As extensions lengthen, benefit levels should converge toward a common floor rather than continuing to track prior wages indefinitely.", "kind": "commentary" } ] },
+          { "id": "premise.policy.p2", "text": "Candidate revenue sources include higher capital gains taxes, consumption taxes and levies on AI use.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "Potential revenue sources could include increasing the capital gains tax", "kind": "commentary" },
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "broad-based consumption taxes, sector-specific levies on AI use", "kind": "commentary" } ] },
+          { "id": "premise.policy.p3", "text": "Candidate redistribution mechanisms include universal basic income and AI sovereign wealth funds.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "Potential redistribution mechanisms could include universal basic income", "kind": "commentary" },
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "AI sovereign wealth funds funded by investment stakes", "kind": "commentary" } ] },
+          { "id": "premise.policy.p4", "text": "They also propose substantially expanding public investment in human- and community-facing work.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "Substantially expand public investment in human- and community-facing", "kind": "commentary" } ] },
+          { "id": "premise.policy.p5", "text": "The authors are not yet ready to advocate specific policies for this scenario.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "We are not yet ready to advocate specific policies for this scenario.", "kind": "commentary" } ] },
+          { "id": "premise.policy.p6", "text": "Anthropic says it is ready and willing to pay its fair share.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "we are ready and willing to pay our fair share", "kind": "commentary" } ] },
+          { "id": "premise.policy.p7", "text": "Tier 3's conditions arise without new policy; the mechanisms above are candidate responses, not part of the world described.", "basis": "inferred", "reasoning": "The scenario is defined by displacement and record output; the authors present the mechanisms as directions to explore.", "rests_on": ["premise.summary.p1", "premise.policy.p5", "source.framing.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p7"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "If AI delivers transformative productivity gains, the aggregate economy may grow substantially alongside sustained displacement.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "if AI delivers transformative productivity gains, the aggregate economy may grow substantially alongside sustained technological displacement", "kind": "scenario" } ] },
+          { "id": "economy.growth.p2", "text": "AI could generate growth on a scale the modern world has not seen.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "AI could generate economic growth on a scale the modern world hasn’t seen", "kind": "framing" } ] },
+          { "id": "economy.growth.p3", "text": "Gains show up in AI-produced output and the profits of firms that own and deploy AI, not in wages.", "basis": "inferred", "reasoning": "Record output with a shrinking labour share means the extra output accrues as capital income.", "rests_on": ["economy.growth.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["premise.summary.p1", "economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Unemployment is more structural than cyclical.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "an unemployment scenario that is more structural than cyclical", "kind": "scenario" } ] },
+          { "id": "economy.labour.p2", "text": "The result is not merely high unemployment but a structural decoupling of productive contribution from income.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "not merely high unemployment, but a structural decoupling of productive contribution from income", "kind": "scenario" } ] },
+          { "id": "economy.labour.p3", "text": "Over a longer horizon, AI may move society towards a world where people work far less.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "AI may move society toward a world in which people work far less", "kind": "framing" } ] },
+          { "id": "economy.labour.p4", "text": "Replacement dominates; remaining paid work concentrates in human- and community-facing roles such as health, education and care, and some people stop looking altogether.", "basis": "inferred", "reasoning": "General substitution leaves the roles most resistant to AI; searches that eventually stop lower participation.", "rests_on": ["premise.capabilities.p3", "premise.summary.p2", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["premise.summary.p1", "economy.labour.p4"] },
+          "unemployment": { "direction": "rises", "size": "transformative", "figure": { "value": "above historical peaks", "unit": "% unemployment", "year": null, "locator": "p. 12" }, "basis": "cited", "rests_on": ["premise.summary.p1"] },
+          "hours": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p3", "economy.labour.p4"] },
+          "mode": { "value": "mostly-replacement", "basis": "inferred", "rests_on": ["economy.labour.p4", "premise.capabilities.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "National income shifts from labour to capital, so the current tax system captures a shrinking share of a growing economy.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "a shift in national income from labor toward capital means the current tax system captures a shrinking share of a growing economy", "kind": "scenario" } ] },
+          { "id": "economy.wages.p2", "text": "With labour demand collapsing, pay for substitutable work falls sharply, while pay in scarce human-facing roles holds up. We judge the median wage down sharply and the earnings ladder reshuffled rather than simply stretched.", "basis": "inferred", "reasoning": "Adds the assumption that wages in AI-resistant shortage roles are supported by scarcity while substitutable work loses its value.", "rests_on": ["economy.wages.p1", "economy.labour.p4", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The authors see the central challenge not as growth but as making sure the gains are widely shared.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "The central challenge isn’t how to stimulate growth; it is making sure the gains are widely shared.", "kind": "framing" } ] },
+          { "id": "economy.gains.p2", "text": "Gains concentrate with owners of capital, above all AI companies earning transformative returns; displaced workers lose the main channel through which they shared in output.", "basis": "inferred", "reasoning": "Follows from the cited shift of income to capital and the broken link between contribution and reward.", "rests_on": ["economy.wages.p1", "premise.provision.p1", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "owners of capital, especially AI companies earning transformative returns", "basis": "inferred", "rests_on": ["economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The authors expect society's responses to rely on help not yet available, including from increasingly capable AI systems.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "including from increasingly capable AI systems themselves", "kind": "commentary" } ] },
+          { "id": "economy.power.p2", "text": "As income shifts to capital, so does economic leverage: workers lose the bargaining power of their labour. The source does not describe AI owners shaping the state; we judge some risk of it.", "basis": "inferred", "reasoning": "Adds the assumption that economic power follows the income share; the source is silent on political capture.", "rests_on": ["economy.wages.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.power.p3", "text": "The state keeps formal capacity to act but its main revenue base is shrinking.", "basis": "inferred", "reasoning": "A tax system built on labour income captures a shrinking share.", "rests_on": ["economy.wages.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Record output from AI points to cheaper AI-produced goods and services, while human-intensive services in short supply, such as care, health and education, grow dearer; for many tenants rent becomes unaffordable as incomes vanish.", "basis": "inferred", "reasoning": "Adds the assumption that AI productivity lowers costs where it substitutes, while scarce human labour keeps its price.", "rests_on": ["economy.growth.p1", "premise.capabilities.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.prices.p1", "conditions.conditions.p2"] },
+          "scarce": { "value": "human care, health and education labour; household income", "basis": "inferred", "rests_on": ["economy.prices.p1", "premise.capabilities.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Historically, rapid productivity growth has expanded the tax base and improved fiscal positions.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "Historically, rapid productivity growth has expanded the tax base and improved fiscal positions.", "kind": "scenario" } ] },
+          { "id": "economy.public_finances.p2", "text": "But the US may enter this period with elevated deficits and recent inflation, limiting fiscal headroom.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "elevated deficits and recent inflationary experience, limiting fiscal headroom", "kind": "scenario" } ] },
+          { "id": "economy.public_finances.p3", "text": "The cost of sustained income support rises, and new revenue sources will be needed.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "even as the cost of sustained income support rises", "kind": "scenario" },
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "need new revenue sources. Traditional safety net tools may not be sufficient.", "kind": "commentary" } ] },
+          { "id": "economy.public_finances.p4", "text": "Revenue falls as a share of output while spending needs soar; from elevated deficits the position is strained, edging towards crisis, and the state must both borrow and find new taxes.", "basis": "inferred", "reasoning": "A labour-heavy tax base captures a shrinking share while income replacement for a large share of the workforce costs more.", "rests_on": ["economy.wages.p1", "economy.public_finances.p2", "economy.public_finances.p3", "premise.summary.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "large", "measure": "share of GDP", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.public_finances.p3", "premise.summary.p4"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_response": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The authors call deficit-financed income support textbook policy in a rapid rise in unemployment, but say this structural case needs fiscally sustainable policy.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "This calls for policies that are likewise structural and fiscally sustainable.", "kind": "commentary" } ] },
+          { "id": "economy.finance.p2", "text": "The source is silent on markets; we judge them volatile, with AI-firm valuations high and household credit failing as rent and debts go unpaid.", "basis": "inferred", "reasoning": "Adds an assumption: record profits lift capital values while mass income loss raises household defaults.", "rests_on": ["economy.gains.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Only 52% of the world's population has any social protection, and many countries' delivery systems could not absorb a fast-moving labour shock.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "Only 52% of the world’s population is covered by any social protection scheme", "kind": "framing" },
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "in many countries the delivery systems that do exist cannot absorb a fast-moving labor market shock", "kind": "framing" } ] },
+          { "id": "economy.international.p2", "text": "The right policy mix in each country depends on its labour law, social contract and where models are developed.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "the right policy mix in any country will turn on its labor law, social contract, and where models are developed", "kind": "framing" } ] },
+          { "id": "economy.international.p3", "text": "The source says nothing about trade, capital flows, migration or gaps between countries.", "basis": "undetermined", "reason": "The framework addresses US domestic policy only." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Loss of earnings is the dominant channel, then whatever income replacement the state can fund; savings and housing absorb the shock until they run out.", "basis": "inferred", "reasoning": "The cited picture runs through jobs, drawn-down savings and unpaid rent, with income replacement as the policy challenge.", "rests_on": ["premise.summary.p2", "premise.summary.p4", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "loss of earnings; income replacement and benefits; savings and housing", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Effort no longer reliably leads to income: for a large share of the workforce there is no paid work to put effort into, and what remains concentrates in human-facing roles.", "basis": "inferred", "reasoning": "Restates the broken link and structural unemployment as households experience them.", "rests_on": ["premise.summary.p3", "economy.labour.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.what.p2", "text": "The authors argue public investment in human-facing work keeps paid work available for those who want it.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "it keeps paid work available for those who want it", "kind": "commentary" } ] } ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "General substitution decouples contribution from income, and the income that remains flows to capital.", "basis": "inferred", "reasoning": "Points to the labour and wage passages.", "rests_on": ["economy.labour.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Many never find a first job; education no longer leads to a career.", "basis": "inferred", "reasoning": "Structural unemployment falls hard on those without a foothold.", "rests_on": ["economy.labour.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit hardest: cognitive work is what AI substitutes most, so skills and status that took decades to build lose their market value.", "basis": "inferred", "reasoning": "AI doing most cognitive work removes demand for professional skill.", "rests_on": ["premise.capabilities.p4", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Fare best: care, health, education and community roles resist substitution and face shortages, though other manual work is exposed.", "basis": "inferred", "reasoning": "Follows from the cited resistance and shortages in human-facing roles; adds that other physical work is partly substituted.", "rests_on": ["premise.capabilities.p3", "premise.capabilities.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose low-paid jobs that AI can do and face crowding from displaced workers in the roles that remain.", "basis": "inferred", "reasoning": "Adds the assumption that displaced higher earners compete for remaining human-facing work.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Searches stretch past two years and for some stop, ending careers early.", "basis": "inferred", "reasoning": "Long searches that stop amount to forced retirement for older workers.", "rests_on": ["premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Not affected on this promise; their income comes from capital.", "basis": "inferred", "reasoning": "Income shifts toward capital.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["premise.summary.p3", "social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "reorders", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.who.p3", "economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "For households without work, rent and essentials fall out of reach once savings run out, even if AI-made goods get cheaper.", "basis": "inferred", "reasoning": "Combines the cited drawn-down savings and unpaid rent with our price judgement.", "rests_on": ["premise.summary.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Earnings disappear faster than prices fall, and the state's capacity to replace income is limited by a shrinking tax share.", "basis": "inferred", "reasoning": "Points to wages, prices and public finances.", "rests_on": ["economy.wages.p2", "economy.prices.p1", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Hit hardest: no savings to draw on, often no insurance eligibility, and rent they cannot pay.", "basis": "inferred", "reasoning": "The authors' call to cover those who never qualified for insurance implies a gap; entrants have least savings.", "rests_on": ["premise.summary.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Savings built over a working life are drawn down against high housing commitments.", "basis": "inferred", "reasoning": "Applies the cited savings drawdown to the hardest-hit earners.", "rests_on": ["premise.summary.p2", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Those in resistant roles keep incomes, but care and health services they also use grow dearer.", "basis": "inferred", "reasoning": "Scarce human services rise in price.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Lose jobs and rely on stretched benefits; rent goes unpaid.", "basis": "inferred", "reasoning": "Job loss plus strained public finances.", "rests_on": ["social_contract.effort.who.p4", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on pensions benefit from cheaper goods but pay more for care; older workers pushed out early draw down savings.", "basis": "inferred", "reasoning": "Adds the assumption that pensions are maintained in this tier.", "rests_on": ["economy.prices.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "Rising capital income.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Existing insurance, built for temporary shocks, runs out for people whose searches last years, while the state faces rising costs on a shrinking tax share.", "basis": "inferred", "reasoning": "Duration-limited insurance meets multi-year searches; fiscal pressure follows from the cited tax mechanism.", "rests_on": ["premise.summary.p2", "premise.summary.p4", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.what.p2", "text": "The authors warn that measures suited to a transitory shock could make an enduring restructuring worse.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "Some measures that make sense in a near-term, transitory shock could make matters worse in an enduring restructuring", "kind": "commentary" } ] } ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "The tax system leans on labour income that is disappearing, and the starting fiscal position is weak.", "basis": "inferred", "reasoning": "Points to the public finance passages.", "rests_on": ["economy.wages.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Hit hardest: many never qualify for insurance at all.", "basis": "inferred", "reasoning": "The authors' call to cover those who never qualified implies they are left out today.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Covered at first, at wage-linked rates, then exhausted as displacement stretches into years.", "basis": "inferred", "reasoning": "Benefits track prior wages but run out.", "rests_on": ["social_contract.safety-net.what.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Less likely to need the net while resistant roles last.", "basis": "inferred", "reasoning": "Lower exposure.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Existing programmes are overwhelmed and only partly fill the gap.", "basis": "inferred", "reasoning": "Demand surges on a strained fiscal base.", "rests_on": ["economy.public_finances.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions continue but face fiscal pressure; those pushed out before pension age fall through.", "basis": "inferred", "reasoning": "Adds the assumption that old-age programmes are protected but squeezed.", "rests_on": ["economy.public_finances.p4", "social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected, though likely to face new taxes.", "basis": "inferred", "reasoning": "New revenue sources fall on capital and AI.", "rests_on": ["economy.public_finances.p3", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1", "social_contract.safety-net.who.p5"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Paid work falls sharply, but as joblessness rather than secure leisure: with savings gone, freed time goes on searching or on stress.", "basis": "inferred", "reasoning": "Adds the assumption that time without secure income does not become time for what matters.", "rests_on": ["premise.summary.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.time.what.p2", "text": "The authors say people are more than their jobs.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "At the same time, people are more than their jobs.", "kind": "framing" } ] } ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Hours fall through displacement, not through shorter weeks shared across workers, and income does not follow.", "basis": "inferred", "reasoning": "Points to labour and the broken link.", "rests_on": ["economy.labour.p4", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Hit hardest: long idleness without the structure or community work brings.", "basis": "inferred", "reasoning": "Many never start a career.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Time freed under financial stress and loss of identity.", "basis": "inferred", "reasoning": "Largest loss of status and income.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Workers in short-staffed care and community roles may face heavier workloads.", "basis": "inferred", "reasoning": "Adds the assumption that shortages raise workloads for those who remain.", "rests_on": ["premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] More time, little security.", "basis": "inferred", "reasoning": "Job loss on stretched benefits.", "rests_on": ["social_contract.safety-net.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees are little affected; early leavers gain time, under strain.", "basis": "inferred", "reasoning": "Pensions continue; early exits cut income.", "rests_on": ["social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Gain time and freedom from work.", "basis": "inferred", "reasoning": "Income from capital, not hours.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.who.p6", "social_contract.time.who.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Workers lose the economic leverage their labour gave them as income shifts to capital, and the government's response waits on mechanisms the authors are not yet ready to specify.", "basis": "inferred", "reasoning": "Combines the leverage shift with the cited absence of settled policy.", "rests_on": ["economy.power.p2", "premise.policy.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Economic power follows the income share to capital, and the state's revenue base narrows.", "basis": "inferred", "reasoning": "Points to the power passages.", "rests_on": ["economy.power.p2", "economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Little foothold in work-based institutions such as unions or professions.", "basis": "inferred", "reasoning": "Never enter work.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Hit hardest: professional bodies and the leverage of scarce expertise lose their force.", "basis": "inferred", "reasoning": "Their leverage rested on skills AI now supplies.", "rests_on": ["social_contract.effort.who.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Scarcity of care and community workers gives them some leverage.", "basis": "inferred", "reasoning": "Shortages in resistant roles.", "rests_on": ["premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] More dependent on state transfers whose design is unsettled.", "basis": "inferred", "reasoning": "Reliance on transfers without settled mechanisms.", "rests_on": ["premise.policy.p5", "social_contract.safety-net.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Retirees keep their political weight.", "basis": "inferred", "reasoning": "Adds the assumption that pension-age voters are least affected.", "rests_on": ["social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain economic leverage as income shifts to capital.", "basis": "inferred", "reasoning": "Power follows income.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "economy.power.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI generates record output, but households without work share in it only through transfers and cheaper AI-made goods; ownership of the gains sits with capital.", "basis": "inferred", "reasoning": "Record output with income shifting to capital and the link to reward broken.", "rests_on": ["economy.growth.p1", "economy.gains.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains flow as capital income to AI companies and other owners, not as wages.", "basis": "inferred", "reasoning": "Points to growth and gains passages.", "rests_on": ["economy.growth.p3", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Access to cheaper AI services, but no wages and no ownership stake.", "basis": "inferred", "reasoning": "Consumer channel only.", "rests_on": ["economy.prices.p1", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Hit hardest: the progress that drives record output is what removes their earnings.", "basis": "inferred", "reasoning": "They bear the substitution.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Keep jobs in resistant roles and gain from cheaper AI-made goods.", "basis": "inferred", "reasoning": "Wages plus consumer gains.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Little share beyond consumer gains and stretched transfers.", "basis": "inferred", "reasoning": "Consumer channel and transfers only.", "rests_on": ["social_contract.safety-net.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Retirees holding equities share in AI-firm returns.", "basis": "inferred", "reasoning": "Adds the assumption that many retirees hold equities through pensions.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture most of the gains.", "basis": "inferred", "reasoning": "Income shifts to capital.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" } ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "economy.gains.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "Tier 3 requires AI to become a general substitute, so that retraining, matching and mobility fail to restore full employment.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 4", "quote": "realistic combinations of retraining, job matching, and mobility policy may fail to deliver a stable, full-employment equilibrium", "kind": "framing" } ] },
+          { "id": "conditions.conditions.p2", "text": "If displacement instead coincides with continued inflation or fiscal crisis, the toolkit would need to differ.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "if displacement instead coincides with continued inflation or fiscal crisis, the toolkit would need to differ", "kind": "scenario" } ] },
+          { "id": "conditions.conditions.p3", "text": "Record output depends on AI delivering transformative productivity gains; without them, Tier 3 would be mass unemployment without the growth to fund support.", "basis": "inferred", "reasoning": "The authors' growth case is conditional on transformative gains.", "rests_on": ["economy.growth.p1", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "conditions.conditions.p4", "text": "If the shock proves temporary and new work emerges, conditions ease back towards Tier 2.", "basis": "inferred", "reasoning": "The framework distinguishes temporary shocks from enduring restructuring.", "rests_on": ["timeline.events.p2", "source.set.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "conditions.conditions.p5", "text": "The authors stress significant agency to shape how the future unfolds.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "We have significant agency to shape how the future unfolds", "kind": "commentary" } ] }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "The case for public human-facing work partly rests on a value judgement, that work confers something income alone does not, which the authors say not everyone shares.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 14", "quote": "rests on a value judgment—that work confers something income alone does not", "kind": "commentary" } ] },
+          { "id": "other.other.p2", "text": "The authors foresee changes reaching beyond labour policy into how society is organised and relates to work.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 2", "quote": "would reach beyond labor policy into how society is organized and how it relates to work", "kind": "framing" } ] },
+          { "id": "other.other.p3", "text": "The source does not discuss AI safety, loss of control, geopolitics, the information ecosystem, health or the environment.", "basis": "undetermined", "reason": "The framework is confined to labour-market and fiscal policy." }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Tier 3 is defined by unemployment exceeding historical peaks.", "basis": "cited", "evidence": [
+            { "source": "anthropic-economic-policy-framework-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "Tier 3: Transformative disruption (unemployment exceeding historical peaks)", "kind": "scenario" } ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Unemployment rate in Tier 3", "value": "above historical peaks", "unit": "%", "year": null, "locator": "p. 12", "basis": "cited" },
+            { "label": "Unemployment rate in Tier 2 (sibling, for comparison)", "value": "~10", "unit": "%", "year": null, "locator": "p. 10", "basis": "cited" },
+            { "label": "Share of world population covered by any social protection scheme", "value": 52, "unit": "%", "year": null, "locator": "p. 6", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Tier 3 is the most severe scenario in Anthropic's US policy framework: unemployment at levels never before sustained, alongside an economy generating record output.", "refs": ["source.set.p1", "premise.summary.p1"] },
+      { "text": "Job searches stretch past two years and for some stop; savings are drawn down and rent goes unpaid.", "refs": ["premise.summary.p2"] },
+      { "text": "The link between contributing to the economy and sharing in its rewards is strained or broken, and the policy challenge becomes sustained income replacement for a large share of the workforce.", "refs": ["premise.summary.p3", "premise.summary.p4"] },
+      { "text": "National income shifts from labour to capital, so the tax system captures a shrinking share of a growing economy.", "refs": ["economy.wages.p1"] },
+      { "text": "In our reading, professionals lose most and in-person care and community workers least, while owners of AI capture the gains.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p3", "economy.gains.p2"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "If AI delivers transformative productivity gains, the economy may grow substantially alongside sustained displacement, at a scale the modern world has not seen.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We read the gains as showing up in AI output and profits, not wages.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "Unemployment is more structural than cyclical: a decoupling of productive contribution from income.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "We judge that remaining work concentrates in human- and community-facing roles, which the authors say may resist substitution.", "refs": ["economy.labour.p4", "premise.capabilities.p3"] }
+      ],
+      "wages": [
+        { "text": "Labour's share of national income falls.", "refs": ["economy.wages.p1"] },
+        { "text": "We assume pay for substitutable work collapses while scarce human-facing roles hold up, reshuffling the earnings ladder.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "The authors say AI companies earning transformative returns have an obligation to share them broadly.", "refs": ["premise.provision.p1"] },
+        { "text": "We judge gains concentrated with owners of capital, above all AI companies.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "The authors expect responses to rely partly on increasingly capable AI systems.", "refs": ["economy.power.p1"] },
+        { "text": "We judge that economic leverage follows income to capital, with some risk of AI owners shaping the state.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "The authors flag that displacement could instead coincide with continued inflation.", "refs": ["conditions.conditions.p2"] },
+        { "text": "We assume AI-made goods get cheaper while scarce care, health and education grow dearer.", "refs": ["economy.prices.p1"] }
+      ],
+      "public_finances": [
+        { "text": "Productivity growth has historically improved fiscal positions, but the US may enter with elevated deficits, and the cost of income support rises as the tax share shrinks.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.public_finances.p3", "economy.wages.p1"] },
+        { "text": "We judge the position strained, with the state needing both borrowing and new taxes.", "refs": ["economy.public_finances.p4"] }
+      ],
+      "international": [
+        { "text": "The source notes half the world lacks social protection and that the policy mix will differ by country, but says nothing about trade or migration.", "refs": ["economy.international.p1", "economy.international.p2", "economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Lost earnings dominate, then whatever income replacement the state can fund, with savings and housing absorbing the shock until they run out.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "For a large share of the workforce there is no paid work to put effort into.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Professionals lose most as AI does most cognitive work, while care and community workers fare best, so the ladder reorders.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p3", "social_contract.effort.gap"] },
+        { "text": "The authors argue public investment in human-facing work keeps paid work available for those who want it.", "refs": ["social_contract.effort.what.p2"] }
+      ],
+      "essentials": [
+        { "text": "Rent and essentials fall out of reach for households without work once savings run out, even if AI-made goods get cheaper.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Entrants, with no savings and often no insurance, are worst off; retirees on pensions least.", "refs": ["social_contract.essentials.who.p1", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Insurance built for temporary shocks runs out during multi-year searches, on a shrinking tax share.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "The authors warn that measures suited to a transitory shock could make an enduring restructuring worse.", "refs": ["social_contract.safety-net.what.p2"] }
+      ],
+      "time": [
+        { "text": "Paid work falls sharply, but as joblessness rather than secure leisure; entrants lose most, owners gain.", "refs": ["social_contract.time.what.p1", "social_contract.time.who.p1", "social_contract.time.who.p6"] }
+      ],
+      "say": [
+        { "text": "Workers lose the leverage their labour gave them, professionals most, while the state's response waits on mechanisms not yet specified.", "refs": ["social_contract.say.what.p1", "social_contract.say.who.p2"] }
+      ],
+      "progress": [
+        { "text": "Record output reaches workless households only through transfers and cheaper goods; owners capture most of the gains, and the gap widens.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.who.p6", "social_contract.progress.gap"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise except time falls sharply for the typical household, and the pattern is unusual: professionals lose most and in-person workers least, while owners and equity-holding retirees gain.", "refs": ["social_contract.effort.worst_off", "social_contract.effort.best_off", "social_contract.progress.by_group", "social_contract.time.typical"] }
+    ],
+    "inference_notes": [
+      { "text": "Record output, structural unemployment, the shift of income to capital and the fiscal squeeze are cited; the household detail is ours.", "refs": ["premise.summary.p1", "economy.labour.p1", "economy.wages.p1", "economy.public_finances.p3"] },
+      { "text": "Prices, finance, state capture and the reshuffled earnings ladder rest on assumptions and could move on a re-run.", "refs": ["economy.prices.p1", "economy.finance.p2", "economy.power.p2", "economy.wages.p2"] },
+      { "text": "The authors say they are not yet ready to advocate specific policies here; candidate mechanisms are kept separate from the scenario.", "refs": ["premise.policy.p5", "premise.policy.p7"] }
+    ]
+  }
+}
