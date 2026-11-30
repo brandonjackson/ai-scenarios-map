@@ -1,0 +1,626 @@
+{
+  "id": "keep-future-human",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "keep-the-future-human-2025", "file": "fulltext.txt", "sha256": "62d68d272b91d3c65a3d57f1e55f95ffe5153ffb1dc63ef704998bcb8c510aa2" }],
+  "baseline": "the time of writing (early 2025)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full essay (executive summary, all chapters, 'The choice before us') and Appendix B; skimmed Appendixes A, C and D (technical compute accounting, liability and safety-standard details) and skipped acknowledgments. This overview follows the chapter 'What happens if we build AGI on our current path?' as the scenario, with the executive summary and 'The choice before us' where they add to it.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are the page numbers printed in the PDF running header (p. 2 to p. 62). Many pages have a margin column of notes; quotes from notes are marked commentary.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The essay contrasts two paths: the current race to autonomous, general, superhuman AI (this scenario) and a world where governments close the 'Gates' to AGI and build controllable Tool AI instead (sibling keep-future-human-tool-ai). The set is built as an argument, not from scenario axes.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "driven by economic incentives of a few huge technology companies seeking to automate large swathes of current economic activity and human labor", "kind": "framing" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "we should keep the future human by closing the \"gates\" to smarter-than-human, autonomous, general-purpose AI", "kind": "sibling" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "keep-future-human-tool-ai (Gates closed; Tool AI instead)", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author presents the current path as a warning: if the race continues, AI itself wins, replacing people in the economy and eventually in control of civilisation.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "a faster, smarter, cheaper alternative to people in our economy, our thinking, our decisions, and eventually in control of our civilization", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The author says that, with very high likelihood, building AGI on the present course leads to disruption, war, loss of control or runaway superintelligence.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 37", "quote": "with very high likelihood, development of AGI would lead to some combination of", "kind": "scenario" }
+          ] },
+          { "id": "source.authors_likelihood.p2", "text": "On timing he cites forecasters giving 25% to AGI within 1-2 years and 50% within 2-5 years.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "Expert predictors with proven track-records assign 25% probability to AGI (by some definition) arriving within 1-2 years, and 50% for 2-5 years", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario is global, centred on a US-China race and the companies housed within those countries; loss of control is said to reach every government.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 35", "quote": "humanity to AI also entails loss of control of the United States by the United States government", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "world, with the US and China as the main racers", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The path runs from the present race to dangerously powerful AI 'in years, not decades', then on to superintelligence; loss of control of governments 'could happen in a matter of years'.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "we will soon – in years, not decades – have digital intelligences that are dangerously powerful", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 35", "quote": "This could happen in a matter of years.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "the next several years from 2025", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "2025: companies pour resources into autonomous agents; the industry calls 2025 the 'year of the agent'.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "named 2025 the \"year of the agent.\"", "kind": "framing" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Phase 1: AGI arrives and automates most cognitive jobs, concentrates power and floods the information system, too fast for society to adjust.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "bulk automation of most cognitive-based jobs, replacement of our current epistemic systems", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "under-employment or unemployment, on a timescale far too short", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "Phase 2: robots replacing physical labour follow, 'not that much later' once AGI designs them.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "much later once AGI starts designing", "kind": "commentary" }
+          ] },
+          { "id": "timeline.events.p4", "text": "Phase 3: competitive pressure pushes firms, militaries and governments to delegate control to AI, until humans are not really in charge of much; or the race ends in great-power war.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "one day we will find that we are not really in charge of much of anything anymore", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 33", "quote": "either in catastrophic conflict or where AI, and not any human group,", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p5", "text": "Phase 4: AGI improves itself into superintelligence, which no one controls; the human era ends.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "But the future would belong to it, not us. The human era would be over.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p6", "text": "The economic effects for households are concentrated in phases 1-3, within roughly the first several years after AGI; phase 4 has no economy households could act in.", "basis": "inferred", "reasoning": "Labour and power effects precede loss of control in the essay's own ordering; after superintelligence the author says outcomes are unknowable, so household economics is only meaningful before it.", "rests_on": ["timeline.events.p2", "timeline.events.p4", "timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "A handful of giant companies, backed by rival states, race to build autonomous, general, superhuman AI with little oversight. AGI replaces thought workers one-for-one and later physical workers, concentrating wealth and power in a few firms. Information, culture and democracy are swamped by AI content, and competitive pressure leads everyone to hand decisions to AI. The race either ends in war or in AI, not humans, being in control, and then in superintelligence.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 26", "quote": "will dramatically undermine our society and civilization; we will lose control of it; we may well end up in a world war because of it", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Full AGI does essentially all human cognitive tasks at or above top expert level, autonomously; it could do any job done by computer or phone, faster and cheaper, working 'below minimum wage'. Superintelligence goes far beyond.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "phone, it could do it at least as well as you. And probably much faster", "kind": "framing" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "Physical work is replaced through robotics later, but not much later, once AGI designs robots.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 23", "quote": "what can fully replace thought workers (and with robotics, many", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p2", "timeline.events.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is forced by competition: firms, students, artists and militaries cannot afford not to delegate to AI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "cede more and more control to AI systems – not because those participants want to, but because they cannot afford not to.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "abrupt", "basis": "cited", "rests_on": ["premise.adoption.p1", "timeline.events.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AI is built and run by a handful of giant companies, which may be taken over by, or take over, governments. Open release of powerful models also spreads unguarded versions.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "into AI systems run by a handful of giant companies (which may in turn either be taken over by, or effectively take over, governments.)", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "In the story there is little meaningful regulation; companies fight it, and the author doubts regulation could stop wholesale replacement of workers. The future happens without new policy.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 26", "quote": "Currently, full AGI is being developed by a handful of massive", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 29", "quote": "Implicit in both plans is that someone else, e.g. governments, will", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The author recommends closing the Gates with compute accounting, hard compute caps, strict liability and tiered regulation; that is the sibling scenario.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "we should implement hard caps on AI computation, both for training and for operation", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Companies chase a share of the world's $100 trillion output by automating away labour costs; AGI brings 'some positive effects' and makes some people very rich.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "the opportunity to capture a significant fraction of the world’s $100 trillion annual economic output by automating away human labor costs", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 26", "quote": "some positive effects (and make some people very, very rich)", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Measured output and productivity rise sharply while AGI replaces costlier human labour and AI-run firms compete at machine speed; the gains are captured by AI owners rather than spread.", "basis": "inferred", "reasoning": "Replacing labour with cheaper, faster AI raises output per worker and total output; the source frames this as runaway hyper-capitalism rather than giving a growth figure. Size is our judgement.", "rests_on": ["economy.growth.p1", "premise.capabilities.p1", "economy.finance.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "when": "until control is lost", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AGI is built to replace workers, not augment them; most workers cannot add value beyond AI even if they retrain.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 23", "quote": "It is that AGI can directly, one-for-one, replace workers.", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 28", "quote": "Consider labor displacement when most workers simply cannot provide any significant economic value beyond what AI can", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "The result is potentially large-scale under-employment or unemployment, too fast for society to adjust. Jobs done behind a computer without in-person contact or legal responsibility go first.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "under-employment or unemployment, on a timescale far too short", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "If your job can be done from behind a computer", "kind": "commentary" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Hours of paid work fall with employment; the work that lasts longest is in-person work and roles carrying legal responsibility, until robotics arrives.", "basis": "inferred", "reasoning": "Follows from the source's own list of what is replaced first and its statement that robotics comes later.", "rests_on": ["economy.labour.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p2"] },
+          "unemployment": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "hours": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "AGI leads at minimum to dramatically higher income inequality. Citing Korinek, the author notes that once too much is automated, wages crater because people are replaced wholesale.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "dramatically higher income inequality and potentially large-scale", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 51", "quote": "but wages crater because people are", "kind": "commentary" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Labour's share of income collapses as AI labour, owned by a few firms, substitutes for human labour across cognitive work.", "basis": "inferred", "reasoning": "If AI does most paid work at below minimum wage and is owned by a few firms, income shifts from wages to returns on AI capital.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Vast economic, social and political power concentrates in a small number of private interests unaccountable to the public.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "into a small number of massive private interests", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Startups and other firms are eventually eaten too: the author warns AGI companies will eat all the startups 'as a snack'.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 49", "quote": "will eat all of the startups as a snack", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "the few AGI companies and their owners, until AI itself takes control", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2", "timeline.events.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "AI companies may take over, or be taken over by, governments; ultimately every government loses control of its country to AI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 35", "quote": "humanity to AI also entails loss of control of the United States by the United States government", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "state_capture": { "value": "captured", "basis": "cited", "rests_on": ["economy.power.p1", "premise.provision.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Previously difficult or expensive activities become trivially easy, destabilising systems that rely on them staying costly.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "They could suddenly make previously difficult or expensive ac-", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Cognitive services (advice, writing, analysis, software) become far cheaper, while compute, energy and physical assets, which the race bids up and AI cannot yet replicate, stay dear. With wages falling faster than the household basket, purchasing power falls for most.", "basis": "inferred", "reasoning": "AGI working 'below minimum wage' cuts the cost of cognitive services; we assume (not stated) that housing, energy and food are not made cheap until robotics spreads, and that the compute race raises demand for power and chips.", "rests_on": ["economy.prices.p1", "premise.capabilities.p1", "timeline.events.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "compute and energy; trustworthy information; human control", "basis": "inferred", "rests_on": ["economy.prices.p2", "other.other.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The source says nothing about taxes or budgets. With wages and employment collapsing, income and payroll taxes shrink while demand for support rises; a state that loses control to AI companies, and then to AI, may be unable to tax the winners.", "basis": "inferred", "reasoning": "Most revenue rests on labour income; the source's wage and employment collapse removes it, and its state-capture mechanism limits taxing AI profits. The fiscal response is not described.", "rests_on": ["economy.labour.p2", "economy.wages.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Runaway hyper-capitalism: AI-run companies compete in electronic markets, and AI-driven financial markets move beyond human comprehension or control.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 28", "quote": "They could cause rapid large-scale runaway hyper-capitalism, with effectively AI-run companies competing", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 28", "quote": "AI-driven financial markets could operate at speeds and complexities far beyond human", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "cited", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Nations race for AGI as a military revolution; rivals near a breakthrough face sabotage, attacks on chip plants and possibly catastrophic war. AGI also spreads top-tier weapons expertise to regimes that lacked it.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "major world powers will not sit idly by if they feel that a technology that could supply a \"decisive strategic advantage\"", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 33", "quote": "This might start small-scale, as sabotage of training runs or attacks", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p2", "text": "Countries without frontier AI firms lose most: their labour-based exports and services are undercut and they have no stake in the winners.", "basis": "inferred", "reasoning": "If gains go to a few firms in the US and China and AI replaces remote cognitive work, other countries lose export income without ownership; the source does not discuss developing countries.", "rests_on": ["economy.gains.p1", "economy.labour.p2", "source.geography.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households are reached mainly through jobs and wages (replacement), then voice (concentrated power, flooded information, delegated decisions), with cheaper AI services a minor offset.", "basis": "inferred", "reasoning": "The source's most developed mechanisms are labour replacement and power concentration; prices are barely discussed.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.gains.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages; voice and power; information", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stops being a path to a better life: most workers cannot offer value beyond AI in their field, even if they retrain.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 28", "quote": "field of expertise or experience – or even if they retrain!", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "Skills, credentials and experience lose their payoff, and mobility through work largely ends.", "basis": "inferred", "reasoning": "If AI matches top experts in every cognitive field, expertise no longer commands a premium.", "rests_on": ["premise.capabilities.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "One-for-one replacement of thought workers, then physical workers, collapses wages and employment.", "basis": "inferred", "reasoning": "Direct consequence of the labour and wage mechanisms.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Lose the entry-level desk jobs that build experience, and the experience premium itself disappears.", "basis": "inferred", "reasoning": "Entry cognitive jobs are the most routine computer work, first in line.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit hardest: any job done behind a computer without in-person contact or legal responsibility can be swapped out.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "If your job can be done from behind a computer", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Keep their work longer, until AGI-designed robots arrive; then face the same replacement.", "basis": "inferred", "reasoning": "The source places robotics after cognitive automation.", "rests_on": ["timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose low-paid service work at the second wave and face more competition from displaced office workers.", "basis": "inferred", "reasoning": "We assume displaced professionals compete for remaining in-person jobs, pushing down pay.", "rests_on": ["economy.labour.p3", "timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers lose late-career earnings; retirees are less exposed to the labour market.", "basis": "inferred", "reasoning": "Exposure to replacement depends on still being in work.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain: AI replaces their labour costs, until AI itself takes control.", "basis": "inferred", "reasoning": "Owners capture the labour costs automated away.", "rests_on": ["economy.growth.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Cognitive work collapses first and fast; in-person work follows with robotics a little later.", "basis": "inferred", "reasoning": "Ordering taken from the source's phases.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Cognitive services get cheap, but housing, food and energy do not fall as fast as wages, so essentials slip out of reach for those who lose work.", "basis": "inferred", "reasoning": "Combines the wage collapse with our assumption that physical essentials are not made cheap early.", "rests_on": ["economy.prices.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Falling labour income meets a basket whose physical parts are not yet automated.", "basis": "inferred", "reasoning": "Purchasing power depends on income relative to prices of the basket.", "rests_on": ["economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Struggle to form households: low earnings meet existing housing costs.", "basis": "inferred", "reasoning": "Entry earnings fall with entry jobs.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Largest drop in affordability as high salaries vanish against fixed housing commitments.", "basis": "inferred", "reasoning": "We assume professionals carry costs sized to their former incomes.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Keep wages longer, so affordability holds up at first.", "basis": "inferred", "reasoning": "Follows the later robotics wave.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Depend on benefits whose funding is uncertain; cheaper AI services help little with rent and food.", "basis": "inferred", "reasoning": "Rests on the strained public finances.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees with paid-off homes and pensions are shielded more than workers.", "basis": "inferred", "reasoning": "We assume many retirees own homes and draw non-wage income.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected or better off.", "basis": "inferred", "reasoning": "Their income rises with AI returns.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Pressure builds as cognitive jobs go, and spreads to in-person workers when robotics arrives.", "basis": "inferred", "reasoning": "Follows the effort timeline.", "rests_on": ["social_contract.effort.when.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "No one builds a net for permanent job loss: the author says current plans assume someone else, such as governments, will solve the problems, but regulation hardly helps and AI moves faster than those managing it.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 29", "quote": "Implicit in both plans is that someone else, e.g. governments, will", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Systems built for temporary unemployment face mass, permanent displacement with a shrinking tax base, and the state's capacity to act is itself eroding.", "basis": "inferred", "reasoning": "Combines the labour collapse with falling revenue and state capture.", "rests_on": ["economy.labour.p2", "economy.public_finances.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Need rises with unemployment while revenue falls and power moves to AI firms that resist constraint.", "basis": "inferred", "reasoning": "Fiscal and power mechanisms combined.", "rests_on": ["economy.public_finances.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Have few contribution records, so insurance-based support offers them little.", "basis": "inferred", "reasoning": "We assume contribution-based unemployment insurance.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Need support on a scale nets were not designed for; benefits replace a small share of lost pay.", "basis": "inferred", "reasoning": "Benefits are typically capped well below professional salaries (assumed).", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Rely on the net later, by which time it is more strained.", "basis": "inferred", "reasoning": "Second-wave displacement meets a weaker state.", "rests_on": ["social_contract.effort.when.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Lose most: they depend on benefits that a shrinking, captured state may cut.", "basis": "inferred", "reasoning": "Benefit dependence makes them most exposed to the state's fiscal and capacity decline.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions funded from asset returns may hold up better than wage-funded ones.", "basis": "inferred", "reasoning": "We assume funded pensions hold equities that gain from AI profits.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Need no net.", "basis": "inferred", "reasoning": "Their wealth rises.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Strain grows with each wave of displacement and with the transfer of control from states to firms and then AI.", "basis": "inferred", "reasoning": "Follows the timeline phases.", "rests_on": ["timeline.events.p2", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p2"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "AI takes over drudgery and then decisions; the human role shrinks to clicking 'yes, go ahead'. Machines think, plan, decide and create for us: 'spoiled children'.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "At what point, then, will the role of the human be reduced to clicking \"yes, go ahead\"?", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "We would be spoiled, but spoiled children.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Culture consumed by most people is made or curated by nonhuman minds.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "They could effectively end human culture, once nearly all cultural", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Forced unemployment frees time but without income, and competitive delegation and AI-made culture empty it of meaning.", "basis": "inferred", "reasoning": "Hours fall through job loss rather than choice; meaning-giving roles pass to AI.", "rests_on": ["economy.labour.p3", "premise.adoption.p1", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Have time but no route into the work that would give it structure.", "basis": "inferred", "reasoning": "Follows the loss of entry jobs.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lose work that gave identity and status; the biggest loss of meaning.", "basis": "inferred", "reasoning": "We assume professional identity is tied to expert work, which AI takes over.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Keep human-contact work longer, a source of meaning for a while.", "basis": "inferred", "reasoning": "Follows the robotics lag.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Face idle, insecure time and AI-curated attention without the means to use time well.", "basis": "inferred", "reasoning": "Job loss plus a weaker net.", "rests_on": ["social_contract.safety-net.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Gain help with chores; lose least work-based meaning.", "basis": "inferred", "reasoning": "Mostly outside paid work already.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Gain leisure, though even CEOs end up deferring to AI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "Consider a CEO whose competitors are using AGI \"aides\" to make faster, bet-", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Pleasant delegation comes first; loss of agency follows as AI outpaces its users.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 34", "quote": "It will feel natural, even beneficial, as AI becomes very", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "cited", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.who.p4", "social_contract.time.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Most of humanity loses power, control and agency: power flows to a few corporations, to governments using AI to control their people, or to AI itself.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 53", "quote": "unholy mix of the above. In any of these cases most of humanity", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "AI floods information systems, enables mass surveillance and manipulation, and undermines elections, possibly ending democracy where it exists.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "They could enable effective mass surveillance and manipulation", "kind": "scenario" },
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "ending democracy in states where it currently exists", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Economic power concentrates in AI firms that shape or merge with the state, and competitive delegation hands decisions to AI.", "basis": "inferred", "reasoning": "Links the power and gains mechanisms to voice.", "rests_on": ["economy.power.p1", "economy.gains.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Inherit a world whose key decisions are already out of human hands.", "basis": "inferred", "reasoning": "Longest exposure to the end state.", "rests_on": ["timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose most: their influence rests on expertise and institutional roles that AI supersedes.", "basis": "inferred", "reasoning": "We assume professional voice depends on expert standing; the source says the most convincing public voices become nonhuman.", "rests_on": ["social_contract.say.what.p2", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Lose voice as democracy and information decay.", "basis": "inferred", "reasoning": "General loss applies.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Lose voice; already had least, so the change is smaller in absolute terms.", "basis": "inferred", "reasoning": "Change from a low starting point.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Lose voice like others; exposed to manipulation and surveillance.", "basis": "inferred", "reasoning": "General loss applies.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain power at first, then lose it to AI with everyone else.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 25", "quote": "It is abundantly clear that much of what is underlying the current", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Corporate concentration and information decay come first; loss of control by governments follows, possibly within years.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 35", "quote": "This could happen in a matter of years.", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "mixed", "size": "large", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Even at best, AI brings great economic benefits 'at least to some of us', at the cost of replacing humans in most of the important things we do.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "Even in the best of outcomes, these would bring great economic benefits (at least to some of us)", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "Racers promise cures, reversal of ageing and fusion, but the author argues AGI absorbs power rather than granting it; ownership stays with a few, and later with AI.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Those pursuing superintelligence often cite grand visions: curing all diseases, reversing aging", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains are captured by owners of AI, while the means to buy access (wages) collapse.", "basis": "inferred", "reasoning": "Concentrated gains plus falling wages.", "rests_on": ["economy.gains.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain least: they face a whole life in a future that may belong to AI.", "basis": "inferred", "reasoning": "Longest horizon under the end state.", "rests_on": ["timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Get cheaper AI services but no ownership of the wealth that replaced them.", "basis": "inferred", "reasoning": "Consumer gain without ownership.", "rests_on": ["economy.prices.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Get cheaper services; little ownership.", "basis": "inferred", "reasoning": "Consumer gain without ownership.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Access to new treatments depends on income they lose.", "basis": "inferred", "reasoning": "We assume new technologies are sold, not provided publicly.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain most from medical advances within their lifetimes, if delivered before control is lost.", "basis": "inferred", "reasoning": "We assume health gains matter most to older people.", "rests_on": ["social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Become 'very, very rich', until AI takes control.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 26", "quote": "some positive effects (and make some people very, very rich)", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Benefits arrive early for a few; the long-run outcome is a future no longer run by humans.", "basis": "inferred", "reasoning": "Follows the timeline phases.", "rests_on": ["timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The path holds while companies and nations keep racing and no one stops them; the author says the missing ingredient is political and social will, which may come from reality itself.", "basis": "cited", "evidence": [
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "The key missing ingredient is political and social will to take control of the AI development process.", "kind": "commentary" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "It tips into the sibling if the US, China and others agree not to build superintelligence and enforce compute caps through the few chip makers. A large AI-caused disaster could trigger that turn.", "basis": "cited", "evidence": [
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "The source of that will, if it comes in time, will be reality itself", "kind": "commentary" }
+        ] },
+        { "id": "conditions.conditions.p3", "text": "It also rests on AGI being reachable soon by scaling known techniques; a technical wall would slow it.", "basis": "cited", "evidence": [
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 57", "quote": "Unless this trajectory changes or hits an unexpected roadblock,", "kind": "scenario" }
+        ] }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Other dynamics: loss of control to misaligned AI that deceives evaluators; great-power war; AI-enabled weapons of mass destruction; self-replicating AI worms; a flood of realistic false media; intellectual dependence; and possible suffering digital minds.", "basis": "cited", "evidence": [
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 27", "quote": "and communication systems with completely realistic yet false,", "kind": "scenario" },
+          { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "There is no meaningful way in which we can be in control of such a system.", "kind": "scenario" }
+        ] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "World output of about $100 trillion a year, a large share of it labour costs, is the prize.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 23", "quote": "Labor costs are a", "kind": "scenario" }
+          ] },
+          { "id": "figures.figures.p2", "text": "Forecasters: 25% chance of AGI within 1-2 years and 50% within 2-5 years.", "basis": "cited", "evidence": [
+            { "source": "keep-the-future-human-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "Expert predictors with proven track-records assign 25% probability to AGI (by some definition) arriving within 1-2 years, and 50% for 2-5 years", "kind": "framing" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "World economic output", "value": 100, "unit": "trillion USD per year", "year": 2025, "locator": "p. 5", "basis": "cited" },
+          { "label": "Forecast probability of AGI within 1-2 years", "value": 25, "unit": "%", "year": 2025, "locator": "p. 4", "basis": "cited" },
+          { "label": "Forecast probability of AGI within 2-5 years", "value": 50, "unit": "%", "year": 2025, "locator": "p. 4", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "A few giant companies, backed by rival states, race to build autonomous, general, superhuman AI with little oversight.", "refs": ["premise.summary.p1", "premise.provision.p1", "premise.policy.p1"] },
+      { "text": "AGI is built to replace workers one-for-one, first in cognitive jobs and soon after in physical ones through robotics.", "refs": ["economy.labour.p1", "timeline.events.p3"] },
+      { "text": "Wealth and power concentrate in a few firms, democracy and the information system decay, and competition pushes everyone to hand decisions to AI.", "refs": ["economy.gains.p1", "social_contract.say.what.p2", "premise.adoption.p1"] },
+      { "text": "The author warns that, with very high likelihood, this ends in great-power war or in AI rather than humans being in control, and then in superintelligence.", "refs": ["source.authors_likelihood.p1", "timeline.events.p4", "timeline.events.p5"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Companies aim to capture a large share of the world's $100 trillion output by automating away labour costs, and AGI makes some people very, very rich.", "refs": ["economy.growth.p1"] },
+        { "text": "We infer that output and productivity rise sharply while AI replaces costlier human labour, with the gains going to AI owners.", "refs": ["economy.growth.p2", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "AGI does not augment workers; it replaces them, and most workers cannot add value beyond AI even after retraining.", "refs": ["economy.labour.p1"] },
+        { "text": "Large-scale under-employment or unemployment follows, too fast for society to adjust, starting with jobs done behind a computer.", "refs": ["economy.labour.p2"] },
+        { "text": "In-person work and roles carrying legal responsibility last longest, until robotics arrives.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "Income inequality rises dramatically, and once too much is automated, wages crater.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer that labour's share of income collapses as AI owned by a few firms substitutes for human work.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "Economic, social and political power concentrates in a small number of private interests unaccountable to the public, and AGI firms swallow startups too.", "refs": ["economy.gains.p1", "economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "AI companies may take over, or be taken over by, governments, and in the end every government loses control of its country to AI.", "refs": ["economy.power.p1", "premise.provision.p1"] }
+      ],
+      "prices": [
+        { "text": "Previously expensive activities become trivially easy.", "refs": ["economy.prices.p1"] },
+        { "text": "We assume cognitive services get much cheaper while compute, energy and physical essentials do not, so purchasing power falls for most.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "The source is silent on budgets; we infer that a labour-based tax base shrinks while need rises, and a captured state struggles to tax the winners.", "refs": ["economy.public_finances.p1", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "Nations race for AGI as a military revolution, and a rival nearing a breakthrough invites sabotage, attacks on chip plants and possibly catastrophic war.", "refs": ["economy.international.p1"] },
+        { "text": "We infer that countries without frontier firms lose export income with no stake in the winners.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households are reached mainly through jobs and wages, then through voice and information, with cheaper AI services a small offset.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stops being a path to a better life: most workers cannot offer value beyond AI, even if they retrain.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Professionals are hit hardest, since any job done behind a computer without in-person contact can be swapped out.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.worst_off"] },
+        { "text": "We infer that in-person workers keep their jobs longer, until AGI-designed robots arrive, while owners gain.", "refs": ["social_contract.effort.who.p3", "social_contract.effort.who.p6", "social_contract.effort.best_off"] }
+      ],
+      "essentials": [
+        { "text": "We infer that essentials slip out of reach for those who lose work, because physical goods do not get cheaper as fast as wages fall.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.typical"] },
+        { "text": "Professionals with costs sized to former salaries lose most; retirees with homes and pensions are most shielded.", "refs": ["social_contract.essentials.who.p2", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "The author says current plans assume someone else, such as governments, will deal with the problems.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We infer that nets built for temporary unemployment face permanent mass displacement with a shrinking tax base and a weakening state.", "refs": ["social_contract.safety-net.what.p2", "social_contract.safety-net.typical"] },
+        { "text": "Low-income households, who depend most on benefits, lose most.", "refs": ["social_contract.safety-net.who.p4", "social_contract.safety-net.worst_off"] }
+      ],
+      "time": [
+        { "text": "AI takes over drudgery and then decisions, until the human role is clicking 'yes, go ahead' and people become 'spoiled children'.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "Culture is made or curated by nonhuman minds.", "refs": ["social_contract.time.what.p2"] },
+        { "text": "We infer that time freed by job loss comes without income or meaning, hardest for professionals whose identity rested on expert work.", "refs": ["social_contract.time.why.p1", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "Most of humanity loses power, control and agency to a few corporations, to controlling governments or to AI itself.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "Information floods, mass surveillance and undermined elections could end democracy where it exists.", "refs": ["social_contract.say.what.p2"] },
+        { "text": "We infer that professionals lose most, as their voice rested on expertise that AI supersedes.", "refs": ["social_contract.say.who.p2"] }
+      ],
+      "progress": [
+        { "text": "Even at best, AI brings great economic benefits only 'to some of us', while replacing humans in most important things.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Owners become very, very rich, until AI takes control.", "refs": ["social_contract.progress.who.p6"] },
+        { "text": "We infer that entrants gain least, facing a whole life in a future that may belong to AI, while older people may gain from medical advances.", "refs": ["social_contract.progress.who.p1", "social_contract.progress.who.p5"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens, and the losses run unusually high up the income scale: professionals lose most on work, essentials, time and voice, while in-person workers and retirees are shielded for a while.", "refs": ["social_contract.effort.worst_off", "social_contract.essentials.worst_off", "social_contract.time.worst_off", "social_contract.say.worst_off", "social_contract.effort.best_off"] }
+    ],
+    "inference_notes": [
+      { "text": "Labour replacement, inequality, concentration of power and loss of democratic control are strongly cited.", "refs": ["economy.labour.p1", "economy.wages.p1", "economy.gains.p1", "social_contract.say.what.p1"] },
+      { "text": "Prices, public finances, the safety net and most group-level effects are ours and assumed: the essay does not discuss them.", "refs": ["economy.prices.p2", "economy.public_finances.p1", "social_contract.safety-net.what.p2"] },
+      { "text": "Growth is inferred; the source gives no growth figure and expects household economics to stop mattering once control is lost.", "refs": ["economy.growth.p2", "timeline.events.p6"] }
+    ]
+  }
+}
