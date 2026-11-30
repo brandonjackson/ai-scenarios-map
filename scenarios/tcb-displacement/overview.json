@@ -1,0 +1,559 @@
+{
+  "id": "tcb-displacement",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "sha256": "01cebf176ef417c5c8a89e2cc95320d6951d227b862b06f62b434eebd39de35c" }],
+  "baseline": "the time of writing (United States, 2026)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the publisher's HTML full text in full: summary, recommendations, introduction, current research, the four impact scenarios, public policy impacts and conclusion. Endnotes skipped; figure images are not in the text. The text is unpaginated, so locators are section headings. Each scenario exists in one version only; this overview follows the 'Significant displacement' section, which the press release calls 'massive displacement'.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "This is one of four impact scenarios in a short policy report.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Given the wide range of possibilities for AI impacts, this section considers several scenarios:", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The four are defined by how much AI replaces workers and how widely. This is the most severe: significant job loss across a broad range of occupations.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Significant displacement: AI leads to significant job loss across a broad range of occupations.", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Gradual augmentation: AI primarily aids rather than replaces workers and impacts are slow to materialize.", "kind": "sibling" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Uneven disruption: AI leads to significant displacement but in a limited subset of occupations.", "kind": "sibling" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "Gradual augmentation (tcb-augmentation), concentrated gains (tcb-concentrated), uneven disruption (tcb-uneven); set by scale and spread of labour-market effects", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The Conference Board presents the scenarios as possibilities for leaders to prepare for, not as forecasts.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: report summary", "quote": "this report examines four potential labor-force impact scenarios and identifies steps policymakers, business leaders, and educators can take", "kind": "framing" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Conclusion", "quote": "policymakers, educators, and employers should evaluate potential impact scenarios and prepare workers, policies, and programs", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors attribute this view to 'some experts', give no probability, and say the evidence so far supports neither complacency nor alarm.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Some experts believe that a significant majority of jobs could experience disruption because of AI", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Conclusion", "quote": "the evidence to date supports neither complacency nor alarm", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The report is about the US labour market.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: report summary", "quote": "AI is spreading through US workplaces more quickly than previous technologies", "kind": "framing" }] }
+        ],
+        "values": { "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] }, "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] } }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario is undated but sequenced: job loss begins in some occupations and eventually spreads to professional roles.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "displacement would eventually expand to include professional roles that have historically experienced relatively low levels of unemployment", "kind": "scenario" }] },
+          { "id": "timeline.horizon.p2", "text": "Predictions the authors quote place large job losses around 2030 or within five years.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "eliminate half of all entry level white-collar jobs and lead to 10–20% unemployment by 2030", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "10–15% of US jobs would be eliminated within five years", "kind": "scenario" }
+          ] },
+          { "id": "timeline.horizon.p3", "text": "We read it as a path over roughly the next five years, with unemployment that persists beyond.", "basis": "inferred", "reasoning": "The sequence is the authors'; the five-year span comes from the predictions they quote, which are not their own timeline.", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "roughly the next five years (to around 2030), with persistent effects after", "basis": "inferred", "rests_on": ["timeline.horizon.p3"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "First, job loss hits clerical and administrative support, some manufacturing and production, transportation and food preparation.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Job loss may begin with clerical and administrative support roles, certain manufacturing and production roles, transportation, and food preparation", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Later it reaches professional roles such as financial analysis, legal services and some medical services.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "including financial analysis, legal services, and even some medical services", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "Then comes a persistent aftermath of high unemployment, underemployment and social and political turmoil.", "basis": "inferred", "reasoning": "Orders the cited consequences after the cited waves of job loss.", "rests_on": ["economy.labour.p4", "other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI displaces labour on a scale that rivals or far exceeds the worst economic shocks in US history.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "labor displacement on a scale that would rival or far exceed the most severe economic shocks in US history", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Unlike earlier technological revolutions, which created more work than they destroyed, this one reduces labour demand on net.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "This scenario would distinguish AI labor disruptions from those caused by earlier technological revolutions.", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Job loss starts in routine and manual service roles and spreads to well-paid professions. Unemployment stays high, displaced workers earn less, a few firms and workers capture the gains, and social and political turmoil follows.", "basis": "inferred", "reasoning": "Condenses the scenario's cited sequence and consequences.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "economy.labour.p4", "economy.gains.p1", "other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI agents and systems complete many tasks with little or no human involvement.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "AI agents and other AI-enabled systems could complete many tasks with limited or no human intervention", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "Its reach includes higher-paying roles requiring advanced degrees.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "some of the roles most exposed to AI disruption are higher-paying positions typically requiring advanced degrees", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "AI can do most cognitive work, including professional analysis, and some physical work in production, transport and food preparation.", "basis": "inferred", "reasoning": "Displacement of legal, financial and some medical work implies most cognitive work; early losses in manufacturing, transportation and food preparation imply automation of some physical tasks, though the source names no robotics.", "rests_on": ["premise.capabilities.p1", "timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "A study the authors cite estimated 80% of US workers could have at least 10% of their tasks affected, and about 20% more than half.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "80% of the US workforce could have at least 10% of its tasks affected by AI", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Many employers have warned AI will reduce labour demand.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "many employers have warned that AI will reduce labor demand", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "Firms adopt AI for automation quickly and widely, across a wide range of sectors within a few years.", "basis": "inferred", "reasoning": "Displacement on this scale requires fast, broad use of AI to replace rather than aid workers; the timing rests on the quoted predictions.", "rests_on": ["premise.summary.p1", "timeline.horizon.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AI investment is projected to exceed $1 trillion in 2026.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Introduction", "quote": "AI-related invested is projected to exceed $1 trillion in 2026", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "The source says nothing about who supplies AI. We assume a few large providers, consistent with gains going to a small number of firms.", "basis": "inferred", "reasoning": "Adds the assumption that today's provider structure persists; the cited capture of gains by few firms is consistent with it.", "rests_on": ["premise.provision.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The authors note calls, prompted by the prospect of high and persistent joblessness, for long-term wage subsidies, a universal basic income or a public AI dividend.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "providing long-term wage subsidization for displaced workers, a universal basic income, or distributing a public dividend from AI model profits", "kind": "commentary" }] },
+          { "id": "premise.policy.p2", "text": "The authors recommend better data and early-warning indicators, more training, and modernising unemployment insurance before a shock.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Recommendations", "quote": "Improve data collection and establish early-warning indicators", "kind": "commentary" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Recommendations", "quote": "Policymakers should improve these systems before a major shock occurs rather than attempting to build capacity during a crisis.", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p3", "text": "The scenario happens without new policy; government response appears only as options in the authors' commentary.", "basis": "inferred", "reasoning": "The scenario text describes technology and market outcomes; policy options are discussed separately and not as part of the story.", "rests_on": ["premise.summary.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p3"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "The resulting economic disruption is substantial.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "The economic disruption that would follow such an event would be substantial.", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "Consumer spending drops sharply when unemployment benefits run out.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "consumer spending, for example, drops sharply when UI benefits are exhausted", "kind": "commentary" }] },
+          { "id": "economy.growth.p3", "text": "Productivity rises sharply as AI does work people did, but output is mixed: capacity grows while mass unemployment cuts household demand.", "basis": "inferred", "reasoning": "Replacing workers with AI raises output per worker; falling incomes and exhausted benefits depress spending. The source gives no GDP figure; we assume the two roughly offset over the window.", "rests_on": ["premise.capabilities.p1", "economy.growth.p1", "economy.growth.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Demand for workers falls sharply across a wide variety of roles and sectors.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "sharply reducing demand for workers in a wide variety of roles and sectors", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Technology's labour-reducing effects have lately outpaced its labour-creating effects, a trend AI may worsen.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "the labor demand-reducing effects of technology have more recently increased faster than the demand-boosting effects", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "Early-career workers and those unable to use AI are at higher risk of job loss.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "As in other scenarios, certain workers, including those early in their careers and those unable to leverage AI, may be at higher risk of job loss.", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Unemployment rises and persists, with more underemployment and lower participation.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Increased unemployment rates would be persistent and paired with higher underemployment and lower labor force participation rates.", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "Predictions the authors quote range from 10–20% to 20–30% unemployment.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Verizon’s CEO has stated that AI would lead to 20–30% unemployment", "kind": "scenario" }] },
+          { "id": "economy.labour.p6", "text": "Hours fall as underemployment rises.", "basis": "inferred", "reasoning": "Underemployment means fewer hours than people want; total hours fall with employment.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["premise.summary.p1", "economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.labour.p4", "economy.labour.p5"] },
+          "hours": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["premise.capabilities.p1", "economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Displaced workers who find new jobs may earn significantly less.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Displaced workers who do find alternative employment may see significant earnings loss", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Median real pay falls as labour demand collapses and displaced workers compete for fewer jobs; inequality and the capital share rise as gains go to a few.", "basis": "inferred", "reasoning": "Excess labour supply depresses wages; gains captured by a small number of firms and workers raise top incomes and profits. We assume no offsetting wage policy.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "A relatively small number of firms and workers capture the productivity gains.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "productivity gains would be captured by a relatively small number of firms and workers", "kind": "scenario" }] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "a relatively small number of firms and workers", "basis": "cited", "rests_on": ["economy.gains.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Social and political turmoil could be substantial.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Social and political turmoil could also be substantial.", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "The source describes turmoil and polarisation, not capture of the state by AI owners. We judge the state's capacity stretched rather than captured.", "basis": "inferred", "reasoning": "Turmoil and fiscal strain weaken the state's ability to act; we do not add a capture mechanism the source does not state, despite concentrated gains.", "rests_on": ["economy.power.p1", "economy.gains.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The source says nothing on prices. Automating clerical, food-preparation and transport work lowers costs, and weak demand holds prices down, so the price level eases slightly. Jobs and capacity in aid and training become scarce.", "basis": "inferred", "reasoning": "Lower labour costs and depressed spending are disinflationary; the source's points on overstretched benefit agencies, charities and high-return training programmes mark what becomes scarce. Price effects are our assumption.", "rests_on": ["timeline.events.p1", "economy.growth.p2", "social_contract.safety-net.what.p3", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "jobs; places in high-return training programmes; capacity at benefit agencies and charities", "basis": "inferred", "rests_on": ["economy.prices.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Widespread unemployment could severely hit the tax base at every level of government.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Fiscal impacts", "quote": "scenarios that result in widespread unemployment or disproportionate displacement of higher-earning workers could have severe impacts on the tax base", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "For scale: federal receipts fell nearly 17% in the first year of the Great Recession, and pandemic unemployment benefits cost about $800 billion in a year. Large disruption could worsen Social Security's fiscal crisis.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Fiscal impacts", "quote": "total federal receipts fell nearly 17%, largely driven by a 20% decrease in individual income tax receipts", "kind": "commentary" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Fiscal impacts", "quote": "Large labor force disruptions could also worsen the fiscal crisis facing Social Security.", "kind": "commentary" }
+          ] },
+          { "id": "economy.public_finances.p3", "text": "Revenue falls steeply while claims for unemployment, disability, health and food support rise; with a shock larger than any in US history, public finances reach crisis. The response is not described.", "basis": "inferred", "reasoning": "Scales the cited Great Recession fall in receipts and pandemic benefit costs to a shock that 'rivals or far exceeds' them; we assume no offsetting tax on AI gains.", "rests_on": ["premise.summary.p1", "economy.public_finances.p1", "economy.public_finances.p2", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_position": { "value": "crisis", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The source says nothing on financial markets. Profits concentrated in a few firms alongside collapsing household incomes point to volatile markets: high valuations for winners, credit stress for households.", "basis": "inferred", "reasoning": "We assume job losses raise household defaults and that concentrated gains lift a few firms' valuations.", "rests_on": ["economy.gains.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "One estimate the authors cite finds 25% of global employment exposed to AI; the scenario otherwise concerns only the US.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Another estimate found that 25% of global employment is exposed to AI.", "kind": "scenario" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Job loss is the main channel, followed by lower pay on re-employment, then the strained safety net and public services. Prices matter little by comparison.", "basis": "inferred", "reasoning": "The scenario's mechanisms act mainly through employment and earnings, with fiscal and benefit strain following.", "rests_on": ["economy.labour.p4", "economy.wages.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs; earnings on re-employment; benefits and public services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stops being a dependable path: many lose jobs, the re-employed earn less, and degrees that once guaranteed security no longer do.", "basis": "inferred", "reasoning": "Combines cited persistent unemployment, earnings loss and exposure of advanced-degree roles.", "rests_on": ["economy.labour.p4", "economy.wages.p1", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.what.p2", "text": "Retraining is harder: AI may displace many highly educated workers, for whom traditional reskilling fits poorly, and capacity limits push students into lower-return programmes.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Education and training", "quote": "AI could potentially displace large numbers of highly educated or specialized workers", "kind": "commentary" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Education and training", "quote": "divert students to programs with lower labor market returns", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AI replaces rather than aids workers across most occupations, and labour-reducing effects outrun new work.", "basis": "inferred", "reasoning": "Points to labour.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit very hard: at higher risk, and one prediction quoted sees half of entry-level white-collar jobs gone.", "basis": "inferred", "reasoning": "Cited higher risk for early-career workers and the quoted prediction.", "rests_on": ["economy.labour.p3", "timeline.horizon.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Fall furthest: roles with historically low unemployment and advanced degrees are displaced in the later wave.", "basis": "inferred", "reasoning": "Cited expansion to professional, higher-paying roles; their fall is largest from where they started.", "rests_on": ["timeline.events.p2", "premise.capabilities.p2", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Hit early in manufacturing, transportation and food preparation; we assume care and trades hold up better.", "basis": "inferred", "reasoning": "Cited first-wave occupations; the care and trades exception is our assumption.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose low-wage jobs in the first wave, but start with less to lose than higher earners.", "basis": "inferred", "reasoning": "First-wave occupations include low-wage roles; the scenario stresses exposure of higher-paid roles.", "rests_on": ["timeline.events.p1", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Long-tenured displaced workers suffer the largest earnings losses; retirees are outside the labour market.", "basis": "inferred", "reasoning": "Cited commentary on long-tenured workers; retirees unaffected by job loss.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] The few firms capturing gains do very well.", "basis": "inferred", "reasoning": "Cited concentration of gains.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Manual, clerical and service workers lose first; professionals follow; the damage persists afterwards.", "basis": "inferred", "reasoning": "Follows the cited sequence and persistence.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.gains.p1", "social_contract.effort.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials slip out of reach for many: incomes fall far more than any easing in prices, and unemployment benefits replace only about 40% of earnings for the minority who get them.", "basis": "inferred", "reasoning": "Large income losses against slightly easing prices; the UI figures bound the cushion.", "rests_on": ["economy.labour.p4", "economy.wages.p1", "economy.prices.p1", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Income loss dominates; cheaper automated services help only slightly.", "basis": "inferred", "reasoning": "Points to labour, wages and prices.", "rests_on": ["economy.wages.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Struggle to cover rent and basics without a first job or unemployment cover.", "basis": "inferred", "reasoning": "We assume UI eligibility needs work history.", "rests_on": ["social_contract.effort.who.p1", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Large income falls against high fixed costs such as mortgages.", "basis": "inferred", "reasoning": "We assume high fixed commitments; earnings loss is cited.", "rests_on": ["social_contract.effort.who.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Early job loss with thin savings makes essentials hardest to cover.", "basis": "inferred", "reasoning": "We assume lower savings among first-wave manual and service workers.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Rising reliance on public benefits and charities that are themselves overstretched.", "basis": "inferred", "reasoning": "Cited increased reliance on benefits and burden on charities.", "rests_on": ["social_contract.safety-net.what.p3", "other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on fixed incomes gain a little from easing prices but face pressure on Social Security.", "basis": "inferred", "reasoning": "Slight disinflation helps fixed incomes; the cited Social Security strain threatens them.", "rests_on": ["economy.prices.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Comfortable.", "basis": "inferred", "reasoning": "Concentrated gains.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Strain spreads from manual and clerical households in the first wave to professional households later, and deepens as benefits run out.", "basis": "inferred", "reasoning": "Follows the sequence and benefit exhaustion.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Unemployment insurance reaches only about 28% of laid-off workers and replaces about 40% of earnings.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "only about 28% of laid-off workers collect UI and the benefits only replace about 40% of their average weekly earnings", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Long-tenured displaced workers are likely to see the largest earnings losses.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "Long-tenured workers, for example, may see the worse employment outcomes and are likely to see the largest earnings losses.", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Prolonged job loss raises reliance on public benefits; past shocks swelled disability, health and food-aid rolls for years.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Prolonged job loss is associated with wide-ranging adverse outcomes including worse physical and mental health, family instability, and increased reliance on public benefits.", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "though the Great Recession technically ended in mid-2009, SNAP enrollment continued to increase until 2013", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.safety-net.what.p4", "text": "Administration buckles under load: in the pandemic, payment errors rose from 9.2% to 18.9%, and disability decisions slowed from 121 to 219 days in 2019–2023.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "payment errors rose from 9.2% to 18.9%", "kind": "commentary" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "average disability determinations slowed from 121 to 219 days on average", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.safety-net.what.p5", "text": "A safety net built for short recessions is overwhelmed by permanent, mass job loss: most displaced workers get little or no unemployment support, agencies are swamped, and the funding base shrinks.", "basis": "inferred", "reasoning": "Applies the cited coverage, administrative and fiscal limits to a shock larger than any in US history.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p4", "economy.public_finances.p3", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Claims surge while revenue collapses.", "basis": "inferred", "reasoning": "Points to labour and public finances.", "rests_on": ["economy.labour.p4", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Largely outside the net: no work history for unemployment insurance.", "basis": "inferred", "reasoning": "We assume eligibility rules tied to work history.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Benefits replace a small share of high earnings and reskilling fits them poorly.", "basis": "inferred", "reasoning": "UI replacement rate and the cited poor fit of reskilling for highly educated workers.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] First to claim, facing slow, error-prone systems.", "basis": "inferred", "reasoning": "First-wave displacement meets the cited administrative limits.", "rests_on": ["timeline.events.p1", "social_contract.safety-net.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Depend on benefits and charities that are both overstretched.", "basis": "inferred", "reasoning": "Cited rise in benefit reliance and charity burden.", "rests_on": ["social_contract.safety-net.what.p3", "other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions and Medicare continue, but Social Security's finances worsen.", "basis": "inferred", "reasoning": "Cited Social Security strain; we assume benefits are paid within the window.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Rarely need it; may face pressure for new taxes.", "basis": "inferred", "reasoning": "The calls for an AI dividend imply pressure on AI profits.", "rests_on": ["premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Strain builds with each wave and persists, as after past recessions when food-aid rolls kept rising for years.", "basis": "inferred", "reasoning": "Cited persistence of benefit enrolment after shocks.", "rests_on": ["social_contract.safety-net.what.p3", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p5"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p5"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Time freed by job loss is not leisure: prolonged unemployment brings worse physical and mental health and family instability.", "basis": "inferred", "reasoning": "Restates the cited consequences of prolonged job loss as an effect on time for family and meaning.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Persistent unemployment and underemployment replace work with insecurity rather than rest.", "basis": "inferred", "reasoning": "Points to labour.", "rests_on": ["economy.labour.p4", "economy.labour.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Lost early years of work and the community it brings.", "basis": "inferred", "reasoning": "High entry-level displacement.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Loss of work identity and family strain after displacement.", "basis": "inferred", "reasoning": "Cited family instability applied to the later wave.", "rests_on": ["social_contract.time.what.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Longest exposure to unemployment's health and family effects.", "basis": "inferred", "reasoning": "First-wave displacement means longer spells.", "rests_on": ["social_contract.time.what.p1", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Worse, as job loss and benefit strain compound.", "basis": "inferred", "reasoning": "Cited adverse outcomes of job loss.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees largely unaffected; older workers forced into early exit.", "basis": "inferred", "reasoning": "Lower participation plus long-tenured losses; we assume some older displaced workers retire early.", "rests_on": ["economy.labour.p4", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Worsens in waves as displacement spreads, and persists.", "basis": "inferred", "reasoning": "Follows the cited sequence.", "rests_on": ["timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Past job disruption from offshoring was linked to more political polarisation.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "labor market disruptions that occurred as US manufacturing moved overseas found linkages to increased political polarization", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p2", "text": "Collective problem-solving gets harder: turmoil and polarisation grow while a fiscally strained state struggles to respond.", "basis": "inferred", "reasoning": "Combines cited turmoil and polarisation with the fiscal crisis we infer.", "rests_on": ["economy.power.p1", "social_contract.say.what.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Mass job loss polarises politics, and fiscal crisis limits what government can do.", "basis": "inferred", "reasoning": "Points to power and public finances.", "rests_on": ["economy.power.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Feel shut out of a future that offers them no start.", "basis": "inferred", "reasoning": "We assume blocked entry erodes trust.", "rests_on": ["social_contract.effort.who.p1", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Newly displaced, they may lose faith in institutions that once served them.", "basis": "inferred", "reasoning": "We assume displacement of a previously secure group erodes trust.", "rests_on": ["social_contract.effort.who.p2", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Manufacturing and service communities, as with offshoring, are where polarisation bites first.", "basis": "inferred", "reasoning": "The cited offshoring link concerned manufacturing communities, which are in the first wave here.", "rests_on": ["social_contract.say.what.p1", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Less voice as dependence on stretched services grows.", "basis": "inferred", "reasoning": "We assume dependence weakens voice.", "rests_on": ["social_contract.safety-net.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] A large voting bloc with secure benefits keeps relative influence.", "basis": "inferred", "reasoning": "We assume retirees' political weight persists.", "rests_on": ["social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] The few firms capturing gains gain economic weight; the source describes no political capture.", "basis": "inferred", "reasoning": "Concentrated gains without a stated capture mechanism.", "rests_on": ["economy.gains.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Turmoil builds after the first wave and deepens as professionals are displaced.", "basis": "inferred", "reasoning": "Follows the sequence.", "rests_on": ["timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.what.p2"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains are large but go to a small number of firms and workers; most households lose more through jobs than they gain through cheaper services.", "basis": "inferred", "reasoning": "Cited capture by few against cited mass displacement.", "rests_on": ["economy.gains.p1", "economy.labour.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.what.p2", "text": "Sharing mechanisms such as a universal basic income or public AI dividend are only proposals in the authors' commentary.", "basis": "inferred", "reasoning": "Restates the cited calls and the policy stance.", "rests_on": ["premise.policy.p1", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Replacement shifts income from labour to the firms that own and deploy AI.", "basis": "inferred", "reasoning": "Points to wages and gains.", "rests_on": ["economy.wages.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Shut out of both jobs and ownership.", "basis": "inferred", "reasoning": "High entry-level displacement; little capital.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Mostly lose; the few workers who capture gains are a minority.", "basis": "inferred", "reasoning": "Cited capture by a relatively small number of workers.", "rests_on": ["economy.gains.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Lose jobs early; gain a little from cheaper services.", "basis": "inferred", "reasoning": "First-wave displacement against slight price easing.", "rests_on": ["timeline.events.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Little share in gains; more dependence on strained aid.", "basis": "inferred", "reasoning": "No sharing mechanism; cited benefit reliance.", "rests_on": ["social_contract.progress.why.p1", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Those with retirement savings in leading firms share some gains.", "basis": "inferred", "reasoning": "We assume retirement savings hold equity in the winning firms.", "rests_on": ["economy.finance.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture most of the gains.", "basis": "inferred", "reasoning": "Cited concentration of gains.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "The split between winners and the rest widens with each wave of displacement.", "basis": "inferred", "reasoning": "Follows the sequence.", "rests_on": ["timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The scenario requires that AI's labour-reducing effects keep outpacing the creation of new work, breaking the historical pattern.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "Economic research has generally shown that technological innovation leads to increased economic activity and job growth", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p2", "text": "Task exposure need not mean job loss if AI makes workers more productive.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "task exposure to AI may not necessarily lead to job loss if AI usage enables workers to be more productive", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p3", "text": "It also requires firms to use AI to replace rather than aid workers, quickly and broadly. If new roles appear in numbers, it moves toward uneven disruption; if firms keep humans in the loop, toward gradual augmentation.", "basis": "inferred", "reasoning": "The siblings differ on scale and breadth of displacement; these are the levers the source names.", "rests_on": ["source.set.p2", "conditions.conditions.p1", "conditions.conditions.p2", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Labour-market disruption could also add to the burden on charities and religious organisations that provide aid.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "increase burden on nongovernmental providers of aid, including charitable and religious organizations", "kind": "commentary" }] },
+          { "id": "other.other.p2", "text": "The report notes AI developers' claims of existential risk; the scenario itself is about jobs, not safety.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Introduction", "quote": "prominent AI developers have likewise claimed that AI poses a potential existential threat to humanity", "kind": "framing" }] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Figures given for this scenario, mostly predictions by others that the authors quote, are listed below.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "about 20% of workers could have more than half of their tasks affected", "kind": "scenario" }] }
+        ],
+        "values": { "figures": [
+          { "label": "US workers with at least 10% of tasks affected by AI (OpenAI estimate)", "value": 80, "unit": "% of workforce", "year": 2023, "locator": "section: Significant displacement", "basis": "cited" },
+          { "label": "US workers with more than half of tasks affected (OpenAI estimate)", "value": "about 20", "unit": "% of workers", "year": 2023, "locator": "section: Significant displacement", "basis": "cited" },
+          { "label": "Global employment exposed to AI", "value": 25, "unit": "% of employment", "year": 2026, "locator": "section: Significant displacement", "basis": "cited" },
+          { "label": "Entry-level white-collar jobs eliminated (Anthropic CEO prediction)", "value": "half", "unit": "share of jobs", "year": 2030, "locator": "section: Significant displacement", "basis": "cited" },
+          { "label": "Unemployment (Anthropic CEO prediction)", "value": "10–20", "unit": "%", "year": 2030, "locator": "section: Significant displacement", "basis": "cited" },
+          { "label": "Unemployment (Verizon CEO prediction)", "value": "20–30", "unit": "%", "year": "undated", "locator": "section: Significant displacement", "basis": "cited" },
+          { "label": "US jobs eliminated within five years (Boston Consulting Group)", "value": "10–15", "unit": "% of jobs", "year": "within five years", "locator": "section: Significant displacement", "basis": "cited" },
+          { "label": "Fall in federal receipts, first year of the Great Recession", "value": "nearly 17", "unit": "%", "year": 2009, "locator": "section: Fiscal impacts", "basis": "cited" },
+          { "label": "Laid-off workers who collect unemployment insurance", "value": "about 28", "unit": "%", "year": 2026, "locator": "section: UI and public benefits", "basis": "cited" },
+          { "label": "Unemployment insurance replacement of average weekly earnings", "value": "about 40", "unit": "%", "year": 2026, "locator": "section: UI and public benefits", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI displaces labour in the United States on a scale that rivals or far exceeds the worst economic shocks in its history.", "refs": ["premise.summary.p1", "source.geography.p1"] },
+      { "text": "AI agents complete many tasks with little or no human involvement; job loss starts in clerical, production, transport and food-preparation work and later reaches law, finance and some medicine.", "refs": ["premise.capabilities.p1", "timeline.events.p1", "timeline.events.p2"] },
+      { "text": "Unemployment stays high, displaced workers earn less, and a small number of firms and workers capture the gains.", "refs": ["economy.labour.p4", "economy.wages.p1", "economy.gains.p1"] },
+      { "text": "Social and political turmoil follows, and we infer a safety net and public finances overwhelmed.", "refs": ["economy.power.p1", "social_contract.safety-net.what.p5", "economy.public_finances.p3"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The authors call the economic disruption substantial, and note that consumer spending drops sharply when unemployment benefits run out.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We infer productivity rises sharply while output is mixed, as added capacity meets collapsing household demand.", "refs": ["economy.growth.p3", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Demand for workers falls sharply across many roles; unemployment rises and persists with more underemployment and lower participation.", "refs": ["economy.labour.p1", "economy.labour.p4"] },
+        { "text": "Unlike past technological revolutions, labour-reducing effects outrun new work, and predictions the authors quote run from 10–20% to 20–30% unemployment.", "refs": ["premise.summary.p2", "economy.labour.p2", "economy.labour.p5"] },
+        { "text": "Early-career workers and those unable to use AI are at greatest risk.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "Displaced workers who find new jobs may earn significantly less.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer median real pay falls and labour's share drops sharply as gains go to a few.", "refs": ["economy.wages.p2", "economy.wages.median_wage", "economy.wages.labour_share"] }
+      ],
+      "gains": [
+        { "text": "A relatively small number of firms and workers capture the productivity gains.", "refs": ["economy.gains.p1"] }
+      ],
+      "power": [
+        { "text": "The authors expect substantial social and political turmoil.", "refs": ["economy.power.p1"] },
+        { "text": "We judge the state stretched rather than captured: the source describes no capture by AI owners.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "The source says nothing on prices; we assume automation and weak demand ease prices slightly, while jobs and capacity in aid and training become scarce.", "refs": ["economy.prices.p1"] }
+      ],
+      "public_finances": [
+        { "text": "Widespread unemployment could severely hit the tax base; federal receipts fell nearly 17% in the first Great Recession year, and Social Security's fiscal crisis could worsen.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "Scaling this to a larger shock, we judge public finances in crisis, with the response not described.", "refs": ["economy.public_finances.p3", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "One estimate the authors cite puts 25% of global employment exposed to AI; the scenario otherwise concerns only the US.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Job loss is the main channel, followed by lower pay on re-employment and a strained safety net.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "We infer work stops being a dependable path, and degrees that once guaranteed security no longer do.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Retraining is harder: many displaced workers are highly educated, and capacity limits push students into lower-return programmes.", "refs": ["social_contract.effort.what.p2"] },
+        { "text": "Professionals fall furthest from where they started, entrants lose the first rung, and low-income workers, with less to lose, fall least.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p1", "social_contract.effort.who.p4"] }
+      ],
+      "essentials": [
+        { "text": "We infer essentials slip out of reach for many, as income losses swamp any easing in prices.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "First-wave manual and service workers with thin savings are hit hardest; retirees on fixed incomes least.", "refs": ["social_contract.essentials.who.p3", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Unemployment insurance reaches about 28% of laid-off workers and replaces about 40% of earnings, and in the pandemic payment errors doubled.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p4"] },
+        { "text": "Prolonged job loss raises reliance on benefits, and past shocks swelled aid rolls for years.", "refs": ["social_contract.safety-net.what.p3"] },
+        { "text": "We infer a net built for short recessions is overwhelmed, with entrants who lack work history left furthest outside it.", "refs": ["social_contract.safety-net.what.p5", "social_contract.safety-net.who.p1"] }
+      ],
+      "time": [
+        { "text": "We read the time freed by job loss as insecurity, not leisure: the source ties prolonged unemployment to worse health and family instability.", "refs": ["social_contract.time.what.p1"] }
+      ],
+      "say": [
+        { "text": "Past job disruption from offshoring was linked to more political polarisation.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "We infer collective problem-solving gets harder as turmoil grows and a fiscally strained state struggles to respond, felt first in manufacturing and service communities.", "refs": ["social_contract.say.what.p2", "social_contract.say.who.p3"] }
+      ],
+      "progress": [
+        { "text": "We infer most households lose more through jobs than they gain through cheaper services, while a few firms capture the gains.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "A basic income or public AI dividend appears only as a proposal in the authors' commentary.", "refs": ["social_contract.progress.what.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens for the typical household; unusually, the largest falls are among professionals and first-wave manual workers rather than the low-income, while owners of the few winning firms gain.", "refs": ["social_contract.effort.typical", "social_contract.effort.who.p2", "social_contract.essentials.who.p3", "social_contract.progress.who.p6"] }
+    ],
+    "inference_notes": [
+      { "text": "Cited strongly: the scale and sequence of job loss, persistent unemployment, earnings loss, concentrated gains and turmoil.", "refs": ["premise.summary.p1", "timeline.events.p1", "economy.labour.p4", "economy.gains.p1", "economy.power.p1"] },
+      { "text": "The timeline is ours: the authors give a sequence but no dates, and the 2030 and five-year figures are other people's predictions.", "refs": ["timeline.horizon.p3"] },
+      { "text": "Mostly ours and assumed: GDP, prices, financial markets, the fiscal crisis judgement and how older and low-income households fare.", "refs": ["economy.growth.p3", "economy.prices.p1", "economy.finance.p1", "economy.public_finances.p3"] }
+    ]
+  }
+}
