@@ -1,0 +1,500 @@
+{
+  "id": "rand-fr-price-shocks",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "sha256": "feec23910b52a776018574a7114182fc1fabe02c84d62851f9e9ebd2d94d6c4c" }],
+  "baseline": "the United States before labour-replacing AI: the 2024 federal revenue mix and the authors' no-AI baseline projection for 2025-2035",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the RAND report (version 2.0, May 2026, revising an August 2025 working paper): summary, main body, Appendices A-C. Skipped the references. Figures 2, 3 and A.1 are images with no text in the extraction. Locators are printed page numbers.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of four scenarios built from two questions: whether displaced workers find new paid tasks, and whether AI is priced monopolistically or at cost. This one has new tasks and at-cost pricing. Siblings: Business as Usual, Hyperconcentration, System Breaks.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "the two framing questions (Do people find new jobs? How are AI systems priced?) result in four scenarios", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "Each scenario is examined twice: a long-run end state in which all existing jobs are displaced, and a simulated nearer-term case in which 10 percent of the workforce is replaced.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. iv", "quote": "a longer-term case in which all existing jobs are displaced", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "rand-fr-business-as-usual, rand-fr-hyperconcentration, rand-fr-system-breaks (2x2 of new human tasks x AI pricing)", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors call the exercise a thought experiment: AI is a shock to labour and capital income, traced through to federal revenue.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "The direct effect of AI in our thought experiment is as a shock to the labor and capital income channels", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "To be conservative, AI is assumed to substitute for labour, not complement it, so the authors see their results as pessimistic.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we assume that AI systems are substitutes, not complements, for human labor", "kind": "framing" }] },
+          { "id": "source.framing.p3", "text": "The nearer-term case is a macroeconomic simulation (a FRB/US-based model) over ten years from 2025.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 28", "quote": "we considered a ten-year time horizon for the simulations, with shocks starting in the first quarter of 2025", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "thought-experiment", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The four scenarios are extremes; the authors expect the real outcome to differ and to vary by market.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "These scenarios represent four extreme cases, but it is likely that the ultimate outcome will differ", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p2", "text": "If AI complements some labour, the authors say scenarios with new human tasks (this one and Business as Usual) become more plausible.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "That could make scenarios 1 and 3 more plausible.", "kind": "commentary" }] },
+          { "id": "source.authors_likelihood.p3", "text": "None of Nordhaus's early-warning indicators of an AI singularity is triggered at present.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 20", "quote": "none of these early warnings is triggered at present", "kind": "commentary" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The United States, and specifically federal revenue; the framework assumes a closed economy.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "a large-scale shift away from human labor could threaten the solvency of the federal government", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "this framework implicitly assumes a closed economy", "kind": "framing" }] }
+        ],
+        "values": { "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] }, "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] } }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenarios are undated end states, far enough ahead that automation has fully diffused through the economy.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "We do not make any assertions about the timeline for these scenarios", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "far enough in the future that automation technology has fully diffused through the economy", "kind": "framing" }] },
+          { "id": "timeline.horizon.p2", "text": "The four end states are compared, not narrated; the dated 10-percent simulation (2025-2035) supplies figures for the transition.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "10 percent of workers from across the income distribution are replaced by AI in a single year and then the economy rebalances", "kind": "framing" }] }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "window": { "value": "the long-run end state once automation has fully diffused (simulated 10-percent case: 2025-2035)", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "In the simulation, unemployment rises to 14.2 percent for five years from 2025, then returns to baseline as people find new jobs.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 30", "quote": "As in scenario 1, we increase the unemployment rate to 14.2 percent and set this increase to last for five years", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Core consumer prices fall 2 percent a year for the whole decade, matching the deflation of US industrialisation in 1866-1897.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 30", "quote": "This is consistent with the pace of deflation caused by industrialization", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI is accessible at cost and displaces existing capital rather than labour income: firms competing with cheap AI see costs and prices driven to marginal cost.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "AI systems could displace existing capital if AI systems are accessible at cost and there are new sources of labor income for humans", "kind": "scenario" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "most goods are delivered at or near the marginal cost of production", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Over time, displaced people find new jobs.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "Over time, humans find new jobs.", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Profits in many sectors fall to about zero and automated services deflate, shrinking nominal national income and business tax revenue.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "substantial deflation in the prices for automated services and a general reduction in the gross national income, at least nominally", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "In the long run AI can do all existing jobs at the same quantity and quality as humans; the authors make no claim it does better.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "we assume that automation is capable of producing the goods and services in the exact quantity and quality as those produced by replaced human labor", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "The AI systems include robots doing physical work, though robotic tasks may cost more to run than knowledge tasks.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "we assume that these AI systems would necessarily include robots", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "For physical work, pI could be substantially higher than simple knowledge tasks because robots may be required.", "kind": "framing" }] }
+        ],
+        "values": { "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1"] }, "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p2"] } }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The authors expect displacement to be gradual and job by job, partly because robots take time to build; the simulation instead imposes a one-year shock to gauge scale.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "the displacement of human labor will likely be gradual and job by job", "kind": "framing" }] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "cited", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AI is widely accessible at or near the cost of inference, like open-weight models run on personal devices; it need not be open-weight if access is priced so incumbents cannot compete.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "the extreme case for a market with multiple participants would be something similar to open-weight models that can be run on personal devices", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "Notably, the AI system need not be open-weight for it to replace the majority of firms in a market", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "The pace of algorithmic efficiency, letting models run on smartphones, is the indicator for at-cost pricing.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 20", "quote": "This factor is particularly relevant for assessing the cost of inputs to AI models and the likelihood that AI systems are priced at cost.", "kind": "commentary" }] }
+        ],
+        "values": { "concentration": { "value": "public-or-open", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "No new policy is part of the scenario; the simulation assumes no fiscal response.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "We did not assume any fiscal response to the employment shock.", "kind": "framing" }] },
+          { "id": "premise.policy.p2", "text": "The authors' illustrative options for at-cost AI: stabilise nominal demand or maintain price stability, possibly by inducing inflation, which would hurt fixed incomes; plus shifting taxes off labour and cutting debt.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "If AI systems are provided at cost, there is a risk that they could produce substantial deflation.", "kind": "commentary" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "this could adversely affect individuals with fixed incomes or stagnant wages", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "By assumption real output is essentially unchanged by the switch to AI; new human tasks add to it.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "real output is essentially identical before and after the introduction of the labor-replacing AI system", "kind": "framing" }] },
+          { "id": "economy.growth.p2", "text": "In the simulation, real growth in 2035 is 1.9 percent against 1.8 at baseline, but nominal GDP is $32.4 trillion against $43.9 trillion because of deflation.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "if AI systems are predominantly open-weight or otherwise subject to competitive pricing, substantial deflation could produce a much lower nominal GDP", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Total factor productivity is raised 11 percent in the simulation; about 15 percent would make AI revenue neutral.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 30", "quote": "As in scenario 1, we model this as an 11-percent increase in total factor productivity.", "kind": "scenario" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "only about 15 percent from AI to be revenue neutral", "kind": "scenario" }] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "slight", "figure": { "value": "1.9 vs 1.8", "unit": "% annual real GDP growth", "year": "2035", "locator": "p. 16, Table 4" }, "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "moderate", "figure": { "value": "11", "unit": "% total factor productivity increase (modelling device)", "year": "2025-2035", "locator": "p. 30" }, "basis": "cited", "rests_on": ["economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI replaces work in existing firms, wholly so in services such as accounting, consulting and engineering; displaced people find new jobs over time.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "firms in service industries, such as accounting, consulting, or engineering, would be fully replaced by commodified AI systems", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "New work may be social and emotional labour that machines do not supply.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "human workers could still have employment through social and emotional labor", "kind": "framing" }] },
+          { "id": "economy.labour.p3", "text": "Employment returns to its prior level after the transition; we assume hours do too.", "basis": "inferred", "rests_on": ["premise.summary.p2", "timeline.events.p1"], "reasoning": "The unemployment shock ends after five years; nothing in the source changes hours, so we assume them unchanged.", "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "cited", "rests_on": ["premise.summary.p2", "timeline.events.p1"] },
+          "unemployment": { "direction": "unchanged", "basis": "cited", "rests_on": ["timeline.events.p1"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["source.framing.p2", "economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Payroll revenue could stay stable if the income distribution after AI resembles the one before.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "Revenue from payroll taxes could remain stable if the income distributions before and after the introduction of labor-replacing AI are similar", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Real pay rises: real output is unchanged, profits fall to near zero and prices fall, so the same work buys more.", "basis": "inferred", "rests_on": ["economy.growth.p1", "premise.summary.p3", "timeline.events.p2", "economy.wages.p1"], "reasoning": "With profits competed away, the share of real output paid to labour rises; falling prices against stable earnings raise purchasing power.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.wages.p3", "text": "We take pay dispersion as unchanged; the source assumes a similar distribution.", "basis": "inferred", "rests_on": ["economy.wages.p1"], "reasoning": "Only a similar distribution is posited; no mechanism shifts it.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Business income falls because widely available AI drives profits in many sectors to essentially zero; some profit survives in physical goods such as lumber, minerals and farm products.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "business income declines because broadly available AI has reduced profits in many sectors to essentially zero", "kind": "scenario" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "There may be some profit generated by firms tied to physical goods, such as lumber, minerals, or agricultural products", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Consumers capture the gains through prices at marginal cost; the simulation describes the AI systems as owned by the population at large. Owners of service firms and digital-economy profits lose.", "basis": "inferred", "rests_on": ["premise.summary.p1", "economy.gains.p1", "premise.provision.p1"], "reasoning": "With prices at cost, the surplus goes to buyers rather than producers.", "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "consumers and workers; producers of physical goods", "basis": "inferred", "rests_on": ["economy.gains.p2", "economy.gains.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The source does not discuss political power. With AI commodified and profits competed away, no group gains outsized economic power; the state keeps capacity but faces a nominal revenue squeeze.", "basis": "inferred", "rests_on": ["premise.provision.p1", "economy.gains.p1", "economy.public_finances.p1"], "reasoning": "Dispersed ownership removes the mechanism for capture; adds the assumption that economic and political power move together.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Automated services deflate sharply; the simulation sets core inflation at minus 2 percent a year for ten years against plus 2 percent at baseline.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "prices fell an average of 2 percent per year between 1866 and 1897 as the United States industrialized", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "Some physical goods may see inflation, as more money chases the same or slightly more goods, analogous to Baumol's cost disease.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "physical goods; therefore, there could be inflation", "kind": "scenario" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "This pattern is analogous to Baumol’s cost", "kind": "scenario" }] },
+          { "id": "economy.prices.p3", "text": "Nominal values matter for capital gains cost bases, some deductions and credits, and transfer thresholds.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "For some taxes, nominal prices are more relevant than real prices.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "large", "figure": { "value": "-2.0 vs 2.0", "unit": "% core inflation per year", "year": "2025-2035", "locator": "p. 16, Table 4" }, "basis": "cited", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "physical goods and raw materials (lumber, minerals, farm products); things machines cannot cheapen", "basis": "cited", "rests_on": ["economy.prices.p2", "economy.gains.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Business income tax declines but not to zero; payroll taxes could hold; personal income tax may fall with capital gains; new businesses could replace some of the loss.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "federal revenue from business income taxes would likely decline but not go to zero", "kind": "scenario" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "revenue from personal income taxes might decline because of a drop in capital gains revenue", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p2", "text": "Revenue is about a quarter lower than with monopolistic AI, and lower nominal GDP makes debt service harder because debt is fixed in nominal dollars.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. vi", "quote": "Federal revenue is about one-fourth lower when AI is assumed to be available at cost compared with AI being priced monopolistically.", "kind": "scenario" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "Because debt grows based on deficits and interest rates rather than inflation, a lower nominal GDP makes debt service more difficult.", "kind": "framing" }] },
+          { "id": "economy.public_finances.p3", "text": "In the 2035 simulation, personal income tax is 15.6 percent of GDP (baseline 14.0) and corporate tax 1.9 percent (baseline 2.8); in real dollars, personal income tax is $4.7 trillion against $4.0 trillion.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 16", "quote": "scenarios in which displaced workers find new jobs after AI displacement produce substantially higher revenue", "kind": "framing" }] },
+          { "id": "economy.public_finances.p4", "text": "The position is strained: revenue falls in nominal terms against a fixed nominal debt, even though real tax receipts hold up better, and no response is assumed.", "basis": "inferred", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.public_finances.p3", "premise.policy.p1"], "reasoning": "Deflation raises the real burden of existing debt while the corporate base shrinks; the debt-to-GDP ratio rises as nominal GDP falls.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "moderate", "figure": { "value": "20", "unit": "% of federal revenue directly vulnerable", "year": "2024 revenue mix", "locator": "p. 14, Table 3" }, "basis": "cited", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_response": { "value": "unclear", "basis": "cited", "rests_on": ["premise.policy.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets are volatile: profits and the value of existing firms in service sectors collapse, capital gains fall, interest rates drop to about 1.5 percent and deflation raises the real burden of nominal debts.", "basis": "inferred", "rests_on": ["economy.gains.p1", "economy.public_finances.p1", "economy.prices.p1"], "reasoning": "Equity values track expected profits, which fall to near zero in many sectors; sustained deflation transfers wealth from debtors to creditors.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The analysis is closed-economy; the authors suggest future work on US firms exporting AI or foreign-owned AI displacing US labour.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "this framework implicitly assumes a closed economy", "kind": "framing" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through prices (services much cheaper, some physical goods dearer), then through a transition into new jobs and falling values of business assets.", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.prices.p2", "timeline.events.p1", "economy.finance.p1"], "reasoning": "Deflation is the scenario's defining mechanism; jobs recover; asset values fall with profits.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "prices (deflation of services), jobs (transition), asset values", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "After five years of high unemployment, work pays again, and stretches further because prices are falling; whole service professions are commodified.", "basis": "inferred", "rests_on": ["timeline.events.p1", "economy.wages.p2", "economy.labour.p1"], "reasoning": "Combines cited reemployment with derived real-wage gains.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "At-cost AI wipes out service firms and their profits while new tasks absorb workers; the surplus flows to wages and consumers rather than owners.", "basis": "inferred", "rests_on": ["economy.gains.p2", "economy.wages.p2"], "reasoning": "See economy.wages.p2.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Enter new kinds of work after the transition, with pay that buys more.", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"], "reasoning": "Assumes newcomers adapt at least as well as incumbents.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Accounting, consulting and engineering firms disappear; their credentials lose value and they restart in new work.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "commercial tax accounting firms could be driven out of the market", "kind": "framing" }] },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Social and emotional work is the likely new work, and physical goods keep some value, so their skills hold best.", "basis": "inferred", "rests_on": ["economy.labour.p2", "economy.prices.p2", "premise.capabilities.p2"], "reasoning": "Derived from the 'smiles' channel and Baumol pricing; assumes in-person workers are best placed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Regain work at similar nominal pay; cheaper services raise its value, partly offset if physical goods inflate.", "basis": "inferred", "rests_on": ["economy.wages.p2", "economy.prices.p2"], "reasoning": "Real gain depends on budget mix.", "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older displaced workers have least time to move into new work.", "basis": "inferred", "rests_on": ["timeline.events.p1"], "reasoning": "Assumes retraining is harder late in a career.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Lose: firms' profits are competed down to about zero.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 8", "quote": "if AI systems are accessible at or near cost, there will be little or no profit", "kind": "framing" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Services AI can provide become far cheaper, but physical essentials may grow dearer as spending shifts to them; the net effect depends on what a household buys.", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.prices.p2"], "reasoning": "Housing, food and energy are largely physical; Baumol-type inflation could hit them while services deflate.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "At-cost AI drives service prices to marginal cost; money released chases physical goods whose supply grows little.", "basis": "inferred", "rests_on": ["premise.summary.p1", "economy.prices.p2"], "reasoning": "Stated mechanism, applied to the household basket.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Gain from cheap services such as advice and education; rent remains a physical cost.", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"], "reasoning": "Assumes housing is not cheapened by AI.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Gain from cheap services, which weigh more in their budgets.", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"], "reasoning": "Assumes higher earners spend more on knowledge services.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Moderate gain; mixed basket.", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"], "reasoning": "Assumed average budget.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Budgets dominated by food, housing and energy, which may inflate, so they gain least.", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"], "reasoning": "Assumes low-income budgets are weighted to physical essentials.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Fixed nominal incomes such as private pensions buy more as prices fall; care, being in-person, may cost more.", "basis": "inferred", "rests_on": ["economy.prices.p1", "premise.policy.p2", "economy.prices.p2"], "reasoning": "The authors note inflation would hurt fixed incomes; deflation does the reverse. Adds the assumption that care is a physical, in-person service.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected on essentials; losses come through assets.", "basis": "inferred", "rests_on": ["economy.finance.p1"], "reasoning": "Essentials are a small share of their budgets.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1", "economy.wages.p2"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2", "social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The net faces a five-year unemployment surge and a nominal revenue squeeze, but payroll taxes, which fund Social Security, can hold steady.", "basis": "inferred", "rests_on": ["timeline.events.p1", "economy.public_finances.p2", "economy.wages.p1"], "reasoning": "Combines cited transition, revenue and payroll findings.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Deflation shrinks nominal revenue against fixed nominal debt, tightening fiscal room, while the jobs-based revenue base survives.", "basis": "inferred", "rests_on": ["economy.public_finances.p4"], "reasoning": "See economy.public_finances.p4.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little unemployment cover during the transition without a work record; long run unchanged.", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"], "reasoning": "Assumes eligibility tied to work history.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Displaced from commodified service firms, they rely on temporary benefits through a long spell.", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "timeline.events.p1"], "reasoning": "Benefits are shorter than a five-year spell.", "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"], "reasoning": "No specific mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Programmes face a tighter budget, but fixed nominal benefits buy more as prices fall.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1", "economy.prices.p3"], "reasoning": "Adds the assumption that benefit amounts are not cut in nominal terms.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Social Security's payroll base holds; nominal benefits gain real value if not cut.", "basis": "inferred", "rests_on": ["economy.wages.p1", "economy.prices.p1"], "reasoning": "Adds the assumption that benefits are not reduced in nominal terms during deflation.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Do not rely on the net.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"], "reasoning": "No mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "when": "during the transition", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "when": "during the transition", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "The source says nothing about hours or leisure. We assume hours return to normal; higher real pay could let some work less, but no mechanism in the source says so.", "basis": "inferred", "rests_on": ["economy.labour.p3", "economy.wages.p2"], "reasoning": "Adds the assumption of unchanged hours; an income effect on leisure is possible but not stated.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Reemployment restores working patterns; cheaper services (paperwork, tax filing) may save households some time.", "basis": "inferred", "rests_on": ["economy.labour.p3", "premise.summary.p1"], "reasoning": "Assumes at-cost AI takes over satisficing chores like filing taxes.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Little change.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"], "reasoning": "No specific mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Career disruption during the move to new work.", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"], "reasoning": "Transition falls on displaced service workers.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"], "reasoning": "No specific mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Slight gain: cheap AI help with paperwork and benefit claims saves time.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"], "reasoning": "Assumes they face the most administrative burden.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Little change; some displaced older workers retire early.", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"], "reasoning": "Assumed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"], "reasoning": "No specific mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "when": "during the transition", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "when": "during the transition", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "No group gains outsized economic power from AI, so influence is not newly concentrated; the state keeps capacity but has less fiscal room.", "basis": "inferred", "rests_on": ["economy.power.p1", "economy.public_finances.p4"], "reasoning": "See economy.power.p1.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Commodified AI and vanishing profits disperse economic weight away from firm owners.", "basis": "inferred", "rests_on": ["economy.gains.p2"], "reasoning": "Adds the assumption that political influence follows economic weight.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"], "reasoning": "No specific mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Professional bodies lose standing as their services are commodified.", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"], "reasoning": "Assumes occupational influence falls with displacement.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unchanged or slightly stronger as their work gains value.", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"], "reasoning": "Assumed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Unchanged; cheap AI advice may ease dealing with institutions.", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"], "reasoning": "Assumed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"], "reasoning": "No specific mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Lose influence as profits are competed away.", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"], "reasoning": "Assumed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains are widely shared through prices: AI is accessible to the general population near the cost of inference, and goods are delivered near marginal cost.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. v", "quote": "highly capable AI systems are widely accessible for the general population at or near the cost of inference", "kind": "framing" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "With no profit margin, the surplus goes to users rather than owners; the wealth stored in profitable firms shrinks.", "basis": "inferred", "rests_on": ["economy.gains.p2", "economy.finance.p1"], "reasoning": "See economy.gains.p2.", "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain cheap access to education, advice and services without needing assets.", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"], "reasoning": "Benefits come through use, not ownership.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain as consumers; lose some savings value in service-sector equities.", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"], "reasoning": "Assumes moderate equity holdings.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain as consumers with little asset exposure.", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"], "reasoning": "Few assets.", "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most relative to their start: services like tax filing, legal and medical advice that were out of reach become nearly free.", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1", "premise.summary.p1"], "reasoning": "Assumes the poorest were most priced out of human-provided services.", "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain as consumers but retirement portfolios lose as corporate profits and capital gains fall.", "basis": "inferred", "rests_on": ["economy.finance.p1", "economy.public_finances.p1"], "reasoning": "Assumes retirement savings are in equities.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Lose: existing capital is displaced and profits vanish.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 12", "quote": "AI systems could displace existing capital if AI systems are accessible at cost", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1", "economy.wages.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4", "social_contract.progress.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on new paid tasks appearing; without them the world becomes System Breaks, where labour and capital income both collapse.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "labor income goes away as labor demand is replaced by demand for AI", "kind": "sibling" }] },
+          { "id": "conditions.conditions.p2", "text": "It rests on open or cheap AI matching closed models; a sizable closed-model lead tips the world toward monopolistic pricing and Business as Usual.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 20", "quote": "If there is a sizable gap in performance between closed-weight models and open-weight models, the monopolistic pricing scenarios are more likely.", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p3", "text": "Fiscal outcomes depend on whether policy stabilises nominal demand; the authors warn monetary or fiscal tools should be used cautiously to avoid adding to debt.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. vii", "quote": "Monetary or fiscal tools could help prevent a deflationary spiral", "kind": "commentary" }] }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "The authors expect broad social changes but do not analyse them; the model treats households as identical, so distributional effects are not estimated.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "there would likely be broad social changes from these types of AI systems", "kind": "commentary" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 32", "quote": "the model treats all firms and individuals as homogeneous, making distributional impacts difficult to isolate", "kind": "commentary" }] },
+          { "id": "other.other.p2", "text": "The source gives two shares of revenue at risk: 17 percent in the text and 20 percent in Table 3.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "Seventeen percent of federal revenue would be directly vulnerable through the decline in business income", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Revenue is about a quarter lower than with monopolistic AI; simulated 2035 results are in Table 4 and Table B.1.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 16", "quote": "Lower nominal GDP would also lower federal revenue by about one-fourth if AI leads to substantive deflation.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Share of federal revenue directly vulnerable (Table 3)", "value": 20, "unit": "%", "year": "2024 revenue mix", "locator": "p. 14, Table 3", "basis": "cited" },
+            { "label": "Share of federal revenue directly vulnerable (text)", "value": 17, "unit": "%", "year": "2024 revenue mix", "locator": "p. 13", "basis": "cited" },
+            { "label": "Total factor productivity increase needed for revenue neutrality", "value": 15, "unit": "%", "year": "end state", "locator": "p. 15", "basis": "cited" },
+            { "label": "Simulated unemployment rate during transition", "value": 14.2, "unit": "%", "year": "2025-2030", "locator": "p. 30", "basis": "cited" },
+            { "label": "Simulated core inflation (baseline 2.0)", "value": -2.0, "unit": "% per year", "year": "2025-2035", "locator": "p. 30", "basis": "cited" },
+            { "label": "Annual real GDP growth (baseline 1.8)", "value": 1.9, "unit": "%", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" },
+            { "label": "Nominal GDP (baseline 43.9)", "value": 32.4, "unit": "$ trillions", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" },
+            { "label": "Personal income tax revenue (baseline 14.0)", "value": 15.6, "unit": "% of GDP", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" },
+            { "label": "Corporate income tax revenue (baseline 2.8)", "value": 1.9, "unit": "% of GDP", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" },
+            { "label": "Real personal income tax revenue (baseline 4.0)", "value": 4.7, "unit": "$ trillions", "year": "2035", "locator": "p. 31, Table B.1", "basis": "cited" },
+            { "label": "Real corporate income tax revenue (baseline 0.80)", "value": 0.57, "unit": "$ trillions", "year": "2035", "locator": "p. 31, Table B.1", "basis": "cited" },
+            { "label": "Average interest rate on federal debt (baseline 3.5)", "value": 1.5, "unit": "%", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In Price Shocks, AI is available to everyone at or near cost and displaces existing firms rather than labour income: goods and services are delivered near marginal cost, and displaced workers find new jobs over time.", "refs": ["premise.summary.p1", "premise.summary.p2"] },
+      { "text": "Profits in many sectors fall to about zero and automated services deflate, shrinking nominal national income and business tax revenue.", "refs": ["premise.summary.p3", "economy.gains.p1"] },
+      { "text": "The simulation runs 2 percent annual deflation for a decade, cutting nominal GDP by about a quarter and making the nominal federal debt harder to service.", "refs": ["timeline.events.p2", "economy.growth.p2", "economy.public_finances.p2"] },
+      { "text": "We read it as a world where households gain broadly through prices while owners and the Treasury lose.", "refs": ["social_contract.progress.why.p1", "economy.public_finances.p4"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Real output is unchanged by assumption, with simulated real growth of 1.9 percent against 1.8, but nominal GDP falls to $32.4 trillion against $43.9 trillion.", "refs": ["economy.growth.p1", "economy.growth.p2", "economy.growth.gdp"] },
+        { "text": "Productivity would need to rise only about 15 percent for AI to be revenue neutral.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "Service firms in accounting, consulting and engineering are fully replaced, and the simulation holds unemployment at 14.2 percent for five years before recovery.", "refs": ["economy.labour.p1", "timeline.events.p1"] }
+      ],
+      "wages": [
+        { "text": "Payroll revenue can hold if the income distribution is similar.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer real pay and labour's share rise, since profits are competed away and prices fall.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "Business income falls to near zero in many sectors, with some profit left in physical goods.", "refs": ["economy.gains.p1"] },
+        { "text": "We infer consumers capture most of the gain.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "We infer no capture: with AI commodified, no group gains outsized economic power.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "Automated services deflate like the 1866-1897 industrialisation, while physical goods may inflate in a pattern like Baumol's cost disease.", "refs": ["economy.prices.p1", "economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Business income tax and capital gains revenue fall, payroll tax can hold, and revenue is about a quarter lower than with monopolistic AI.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "We judge the position strained, as deflation raises the real weight of nominal debt.", "refs": ["economy.public_finances.p4"] }
+      ],
+      "international": [
+        { "text": "The analysis assumes a closed economy and does not trace trade effects.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world mainly through prices, then through a transition into new jobs and falling business asset values.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "We infer work pays again after the transition and buys more.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Commercial service firms such as tax accounting could be driven out of the market, so we judge professionals worst off, and in-person workers best placed for new social work.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "We infer services become far cheaper while physical essentials such as food, housing and energy may grow dearer.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.why.p1"] },
+        { "text": "Low-income households, whose budgets lean on physical goods, gain least; retirees on fixed nominal incomes gain most.", "refs": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "We infer the net is squeezed by lower nominal revenue against fixed debt, but payroll taxes and so Social Security can hold.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] }
+      ],
+      "time": [
+        { "text": "The source is silent on time; we assume hours return to normal, with cheap AI saving some time on paperwork.", "refs": ["social_contract.time.what.p1", "social_contract.time.why.p1"] }
+      ],
+      "say": [
+        { "text": "We infer influence is not newly concentrated, and firm owners lose weight as profits vanish.", "refs": ["social_contract.say.what.p1", "social_contract.say.who.p6"] }
+      ],
+      "progress": [
+        { "text": "AI is widely accessible near the cost of inference.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We infer the gains are broadly shared, most of all by low-income households newly able to afford services, while owners and equity-dependent retirees lose.", "refs": ["social_contract.progress.who.p4", "social_contract.progress.who.p5", "social_contract.progress.who.p6"] }
+      ]
+    },
+    "across": [
+      { "text": "Households gain through prices and AI access, while losses fall on owners, displaced professionals and the public finances; the gap between owners and others narrows.", "refs": ["social_contract.progress.typical", "social_contract.progress.gap", "social_contract.effort.worst_off", "economy.public_finances.p4"] }
+    ],
+    "inference_notes": [
+      { "text": "Deflation, profit collapse and the fiscal figures are cited.", "refs": ["premise.summary.p3", "economy.public_finances.p2"] },
+      { "text": "The rise in real wages and the household rankings are ours; the source models identical households.", "refs": ["economy.wages.p2", "other.other.p1"] },
+      { "text": "The source gives 17 percent and 20 percent for revenue at risk, and its simulation shows real personal income tax above baseline even though Table 2 marks personal income taxes lower.", "refs": ["other.other.p2", "economy.public_finances.p3"] }
+    ]
+  }
+}

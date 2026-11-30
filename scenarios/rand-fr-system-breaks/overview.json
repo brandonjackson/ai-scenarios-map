@@ -1,0 +1,494 @@
+{
+  "id": "rand-fr-system-breaks",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "sha256": "feec23910b52a776018574a7114182fc1fabe02c84d62851f9e9ebd2d94d6c4c" }],
+  "baseline": "the United States before labour-replacing AI: the 2024 federal revenue mix and the authors' no-AI baseline projection for 2025-2035",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the RAND report (version 2.0, May 2026, revising an August 2025 working paper): summary, main body, Appendices A-C. Skipped the references. Figures 2, 3 and A.1 are images with no text in the extraction. Locators are printed page numbers.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of four scenarios built from two questions: whether displaced workers find new paid tasks, and whether AI is priced monopolistically or at cost. This one has no new tasks and at-cost pricing. Siblings: Business as Usual, Hyperconcentration, Price Shocks.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "the two framing questions (Do people find new jobs? How are AI systems priced?) result in four scenarios", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "Each scenario is examined twice: a long-run end state in which all existing jobs are displaced, and a simulated nearer-term case in which 10 percent of the workforce is replaced.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. iv", "quote": "a longer-term case in which all existing jobs are displaced", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "rand-fr-business-as-usual, rand-fr-hyperconcentration, rand-fr-price-shocks (2x2 of new human tasks x AI pricing)", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors call the exercise a thought experiment: AI is a shock to labour and capital income, traced through to federal revenue.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 7", "quote": "The direct effect of AI in our thought experiment is as a shock to the labor and capital income channels", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "To be conservative, AI is assumed to substitute for labour, not complement it, so the authors see their results as pessimistic.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we assume that AI systems are substitutes, not complements, for human labor", "kind": "framing" }] },
+          { "id": "source.framing.p3", "text": "The nearer-term case is a macroeconomic simulation (a FRB/US-based model) over ten years from 2025.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 28", "quote": "we considered a ten-year time horizon for the simulations, with shocks starting in the first quarter of 2025", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "thought-experiment", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The four scenarios are extremes; the authors expect the real outcome to differ and to vary by market.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "These scenarios represent four extreme cases, but it is likely that the ultimate outcome will differ", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p2", "text": "If AI complements some labour, the authors say the scenarios with new tasks become more plausible, implicitly making this one less so.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "That could make scenarios 1 and 3 more plausible.", "kind": "commentary" }] },
+          { "id": "source.authors_likelihood.p3", "text": "None of Nordhaus's early-warning indicators of an AI singularity is triggered at present.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 20", "quote": "none of these early warnings is triggered at present", "kind": "commentary" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The United States, and specifically federal revenue; the framework assumes a closed economy.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "a large-scale shift away from human labor could threaten the solvency of the federal government", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "this framework implicitly assumes a closed economy", "kind": "framing" }] }
+        ],
+        "values": { "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] }, "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] } }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenarios are undated end states, far enough ahead that automation has fully diffused through the economy.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "We do not make any assertions about the timeline for these scenarios", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "far enough in the future that automation technology has fully diffused through the economy", "kind": "framing" }] },
+          { "id": "timeline.horizon.p2", "text": "The four end states are compared, not narrated; the dated 10-percent simulation (2025-2035) supplies figures for the transition.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "10 percent of workers from across the income distribution are replaced by AI in a single year and then the economy rebalances", "kind": "framing" }] }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "window": { "value": "the long-run end state once automation has fully diffused (simulated 10-percent case: 2025-2035)", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "In the simulation, labour force participation falls from 62.7 to 52.7 percent in 2025 and stays down for ten years.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 30", "quote": "As in scenario 2, we decrease the LFPR to 52.7 percent", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Core consumer prices fall 2 percent a year for the whole decade.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 31", "quote": "As in scenario 3, we model this as decreasing the inflation rate on personal", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Labour income disappears as demand for labour becomes demand for AI, and no new tasks appear.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "labor income goes away as labor demand is replaced by demand for AI", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "AI is so cheap and widely available that human labour cannot compete and most capital loses its value; AI earns no substantive profit.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "automation is so cheap and productive that human labor cannot compete, and the value of most types of capital has declined", "kind": "scenario" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "capital income declines because AI systems generate no substantive profit", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "People without transfers cannot buy goods from nonautomated industries; the economy stops working as it has, and federal revenue may collapse.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "In this case, the economy fails to work as it has historically, and federal revenue may collapse.", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "In the long run AI can do all existing jobs at the same quantity and quality as humans; the authors make no claim it does better.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 10", "quote": "we assume that automation is capable of producing the goods and services in the exact quantity and quality as those produced by replaced human labor", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "The AI systems include robots doing physical work, though robotic tasks may cost more to run than knowledge tasks.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "we assume that these AI systems would necessarily include robots", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 25", "quote": "For physical work, pI could be substantially higher than simple knowledge tasks because robots may be required.", "kind": "framing" }] }
+        ],
+        "values": { "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1"] }, "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p2"] } }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The authors expect displacement to be gradual and job by job, partly because robots take time to build; the simulation instead imposes a one-year shock to gauge scale.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "the displacement of human labor will likely be gradual and job by job", "kind": "framing" }] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "cited", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Automated systems are widely distributed and accessible at cost, like open-weight models that run on personal devices.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 9", "quote": "the extreme case for a market with multiple participants would be something similar to open-weight models that can be run on personal devices", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "because automated systems are widely distributed and accessible", "kind": "scenario" }] }
+        ],
+        "values": { "concentration": { "value": "public-or-open", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "No new policy is part of the scenario; the simulation assumes no fiscal response.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "We did not assume any fiscal response to the employment shock.", "kind": "framing" }] },
+          { "id": "premise.policy.p2", "text": "The authors' illustrative options: a universal income or asset programme to sustain consumption where humans find no new jobs, needing a robust funding source, and tools to stabilise nominal demand under deflation.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. vii", "quote": "Such a program would require a robust funding source to avoid worsening fiscal pressures.", "kind": "commentary" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 21", "quote": "a universal income program could be put in place to ensure some floor on individual or household income", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "By assumption AI produces what replaced workers did, so real output is unchanged at first; the authors warn the model may not capture behaviour this far from the status quo.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "real output is essentially identical before and after the introduction of the labor-replacing AI system", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 32", "quote": "The model is not designed to accommodate extreme shocks", "kind": "framing" }] },
+          { "id": "economy.growth.p2", "text": "In the simulation, real growth in 2035 is 1.7 percent against 1.8 at baseline, and nominal GDP is $33.2 trillion against $43.9 trillion.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "if AI systems are predominantly open-weight or otherwise subject to competitive pricing, substantial deflation could produce a much lower nominal GDP", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Productivity growth does not raise revenue here, so there is no revenue-neutral level.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 15", "quote": "In scenario 4, total factor productivity growth does not increase federal revenue, so there is no revenue-neutral level.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "gdp": { "direction": "falls", "size": "slight", "figure": { "value": "1.7 vs 1.8", "unit": "% annual real GDP growth", "year": "2035", "locator": "p. 16, Table 4" }, "basis": "cited", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "moderate", "figure": { "value": "5", "unit": "% total factor productivity increase (modelling device)", "year": "2025-2035", "locator": "p. 30" }, "basis": "cited", "rests_on": ["economy.growth.p3", "economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI replaces labour outright and no new tasks appear; human labour cannot compete with cheap automation.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 1", "quote": "we assume that AI systems are substitutes, not complements, for human labor", "kind": "framing" }] },
+          { "id": "economy.labour.p2", "text": "Paid employment and hours fall toward zero in the long run.", "basis": "inferred", "rests_on": ["premise.summary.p1", "timeline.events.p1"], "reasoning": "With labour income gone and no new tasks, paid work disappears.", "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["premise.summary.p1"] },
+          "unemployment": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "hours": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Labour income goes away; capital income also declines.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "This disruption of both labor and capital makes consumption of any goods from nonautomated industries difficult for people without transfer payments.", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "The source says nothing about pay for any work that remains; with most earnings at zero, wage dispersion as such is unclear.", "basis": "inferred", "rests_on": ["economy.wages.p1"], "reasoning": "No remaining-wage mechanism is described.", "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "economy.wages.p3", "text": "Labour's share collapses; output is priced at input cost, so income flows mainly to suppliers of energy, chips and physical inputs.", "basis": "inferred", "rests_on": ["premise.summary.p1", "premise.summary.p2"], "reasoning": "At-cost pricing means revenue covers only inputs; adds the assumption that input suppliers keep some margin.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["premise.summary.p1", "economy.wages.p1"] },
+          "wage_inequality": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "There are few winners: workers lose labour income, owners lose profits and capital value, and cheap goods benefit only those who still have income.", "basis": "inferred", "rests_on": ["premise.summary.p1", "premise.summary.p2", "premise.summary.p3"], "reasoning": "Both income channels shrink; low prices help only those with transfers or other income.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "consumers who keep an income (transfer recipients); suppliers of physical inputs", "basis": "inferred", "rests_on": ["economy.gains.p1", "economy.wages.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The source does not discuss political power. No owner class gains from AI, so capture is unlikely; but with 83 percent of revenue exposed, the state's capacity to act is gravely weakened.", "basis": "inferred", "rests_on": ["premise.summary.p2", "economy.public_finances.p1"], "reasoning": "Without concentrated profits there is no capturing interest; adds the assumption that fiscal collapse limits state action.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Prices of AI-produced goods fall toward input cost; the simulation sets core inflation at minus 2 percent a year against plus 2 at baseline.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 24", "quote": "An initial effect of these highly capable AI systems could be a significant reduction in the prices for the services that are automated using AI.", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "Goods from nonautomated industries are hard to afford for anyone without transfers.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "makes consumption of any goods from nonautomated industries difficult for people without transfer payments", "kind": "scenario" }] }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "large", "figure": { "value": "-2.0 vs 2.0", "unit": "% core inflation per year", "year": "2025-2035", "locator": "p. 16, Table 4" }, "basis": "cited", "rests_on": ["economy.prices.p1", "timeline.events.p2"] },
+          "scarce": { "value": "income; goods from nonautomated industries", "basis": "cited", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "83 percent of federal tax revenue is directly vulnerable, from both labour and capital; every tax type is expected to fall except other revenue.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "directly vulnerable to disruption from the loss of both capital and labor income", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p2", "text": "In the simulation, the productivity gain from AI is not taxed as corporate income because AI is provided at cost; corporate tax falls to 0.7 percent of GDP in 2035 against 2.8 percent.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 30", "quote": "because the AI systems are provided at cost, the increased productivity does not get taxed as corporate income", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p3", "text": "Deflation cuts nominal GDP and revenue against a nominal debt, making debt service harder.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "Because debt grows based on deficits and interest rates rather than inflation, a lower nominal GDP makes debt service more difficult.", "kind": "framing" }] },
+          { "id": "economy.public_finances.p4", "text": "Spending pressure rises as nearly everyone needs transfers; the model's assumption that transfers sustain 60 percent of prior consumption may not hold in this scenario.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 17", "quote": "particularly in scenario 4, this may not be the case", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p5", "text": "The fiscal position is in crisis: most of the tax base disappears while transfer needs soar and deflation enlarges the real debt, with no response assumed.", "basis": "inferred", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p3", "economy.public_finances.p4", "premise.policy.p1"], "reasoning": "Revenue collapse, rising needs and higher real debt cannot coexist without new policy.", "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "transformative", "figure": { "value": "83", "unit": "% of federal revenue directly vulnerable", "year": "2024 revenue mix", "locator": "p. 13; p. 14, Table 3" }, "basis": "cited", "rests_on": ["economy.public_finances.p1", "premise.summary.p3"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p4", "premise.summary.p3"] },
+          "fiscal_position": { "value": "crisis", "basis": "inferred", "rests_on": ["economy.public_finances.p5"] },
+          "fiscal_response": { "value": "unclear", "basis": "cited", "rests_on": ["premise.policy.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are in crisis: the value of most capital declines, profits vanish, and sustained deflation raises the real weight of all nominal debts.", "basis": "inferred", "rests_on": ["premise.summary.p2", "economy.prices.p1", "economy.public_finances.p3"], "reasoning": "Asset values follow expected profits, which fall to near zero; debt deflation adds defaults.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stability": { "value": "crisis", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "With mass unemployment at home and stronger labour markets abroad, Americans may emigrate, shrinking the tax base further.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "there may be substantial emigration from the United States that would further reduce the size of the tax base", "kind": "framing" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world through the loss of jobs and of asset values, through transfers, now the main income, and through very cheap automated goods that only those with income can buy.", "basis": "inferred", "rests_on": ["premise.summary.p1", "premise.summary.p2", "premise.summary.p3"], "reasoning": "Both labour and capital income shrink, leaving transfers and prices.", "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages (lost), transfers, prices, asset values", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Effort no longer pays for most people: human labour cannot compete with automation and no new tasks appear.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "labor income goes away as labor demand is replaced by demand for AI", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Cheap, widely available AI undercuts human labour in every task, so skills and credentials lose their market value.", "basis": "inferred", "rests_on": ["premise.summary.p2", "economy.labour.p1"], "reasoning": "With no demand for labour, credentials have no return.", "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Never get a first job.", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"], "reasoning": "No hiring.", "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Lose high pay and the value of long training; service firms vanish entirely.", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"], "reasoning": "Largest earnings and human capital lost.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Lose jobs too, perhaps later, as robots take time to build and cost more.", "basis": "inferred", "rests_on": ["premise.capabilities.p2", "premise.adoption.p1"], "reasoning": "Physical automation is slower but complete in the end state.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose low-paid work; smaller absolute drop in earnings.", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"], "reasoning": "Least earnings to lose.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers lose jobs; retirees are least affected on this promise.", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"], "reasoning": "Retirees no longer depend on returns to work.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Lose too: the value of most types of capital declines.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "automation is so cheap and productive that human labor cannot compete", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.who.p6", "social_contract.effort.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p6", "premise.summary.p2"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Automated goods become very cheap, but with labour and capital income gone, goods from nonautomated industries are hard to afford for anyone without transfers.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "This disruption of both labor and capital makes consumption of any goods from nonautomated industries difficult for people without transfer payments.", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Falling prices cannot offset income falling to transfers alone; essentials with physical, nonautomated parts (land, housing) stay costly.", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.wages.p1"], "reasoning": "Adds the assumption that housing and land are among the goods automation does not cheapen.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] No earnings record for insurance-based transfers and no savings; most exposed.", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"], "reasoning": "Assumes current eligibility rules tied to work history.", "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Lose pay, and savings lose value as capital declines.", "basis": "inferred", "rests_on": ["premise.summary.p2", "social_contract.essentials.what.p1"], "reasoning": "Unlike in Hyperconcentration, wealth is no cushion as asset values fall.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Lose wages; dependent on transfers.", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"], "reasoning": "As above.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Already reliant on in-kind help for food, housing and energy; cheap automated goods help; smallest relative loss.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1", "economy.prices.p1"], "reasoning": "Their income relied least on wages; adds the assumption that need-based programmes continue.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Social Security shrinks with payroll tax; deflation raises the value of whatever nominal benefits remain.", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5", "economy.prices.p1"], "reasoning": "Two opposing cited mechanisms.", "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Lose income as capital value falls, but start with ample reserves.", "basis": "inferred", "rests_on": ["premise.summary.p2"], "reasoning": "Assumes owners hold enough wealth to cover essentials.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1", "social_contract.essentials.why.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net becomes the main source of income just as the revenue funding it collapses; the authors doubt transfers could sustain even 60 percent of prior consumption here.", "basis": "inferred", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p4"], "reasoning": "Combines cited revenue loss with the authors' caveat on transfers.", "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Existing programmes are temporary, conditional or limited to specific goods, and Social Security shrinks once its trust fund runs out.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "Other social safety net programs for low-income individuals typically cover specific classes of goods and services", "kind": "framing" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 6", "quote": "once the trust fund is exhausted, benefits will shrink to make up for any shortfalls in the payroll tax revenue", "kind": "framing" }] }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Largely excluded from work-record-based insurance.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"], "reasoning": "Assumes current eligibility rules continue.", "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Temporary benefits run out; savings shrink with asset values.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1", "premise.summary.p2"], "reasoning": "Time limits plus capital decline.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Temporary benefits run out.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"], "reasoning": "Time limits.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Need-based programmes persist but are stretched; relative loss smallest.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"], "reasoning": "Assumes need-based programmes are not cut.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Payroll tax vanishes, so Social Security benefits shrink sharply once the trust fund is exhausted.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1", "economy.public_finances.p1"], "reasoning": "Payroll revenue is fully exposed; current law cuts benefits to match.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Do not rely on the net.", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"], "reasoning": "No mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Paid work disappears, leaving time without income or structure; the authors expect broad social change but do not describe it.", "basis": "inferred", "rests_on": ["economy.labour.p2", "economy.wages.p1", "other.other.p1"], "reasoning": "Adds the assumption that enforced idleness under financial stress is not time for what matters.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Work ends but income does not continue; money pressure and lost routine crowd out family and community life.", "basis": "inferred", "rests_on": ["economy.labour.p2", "economy.wages.p1"], "reasoning": "Assumed behavioural link from financial stress to time use.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Unlimited time, no foothold to build a life on.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"], "reasoning": "As above.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lose career identity, with shrinking savings.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1", "social_contract.essentials.who.p2"], "reasoning": "As above.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] More time, under financial strain.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"], "reasoning": "As above.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] More time, under financial strain.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"], "reasoning": "As above.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees' time unchanged; older workers pushed into early retirement.", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"], "reasoning": "Retirees were already out of work.", "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"], "reasoning": "No mechanism.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "No private interest captures the state, but the state loses most of its revenue and with it the capacity to solve collective problems; the economy stops working as it has.", "basis": "inferred", "rests_on": ["economy.power.p1", "premise.summary.p3"], "reasoning": "See economy.power.p1.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Fiscal collapse limits what any government can deliver, whatever voters want; the authors' remedies (universal income, nominal demand support) need funding the scenario lacks.", "basis": "inferred", "rests_on": ["economy.public_finances.p5", "premise.policy.p2"], "reasoning": "Adds the assumption that a state without revenue cannot be responsive.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Little leverage and few prospects to bargain with.", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"], "reasoning": "Assumed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose professional influence; keep organising skills.", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"], "reasoning": "Assumed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Lose workplace bargaining power.", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"], "reasoning": "Assumed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Most dependent on a state that can no longer deliver.", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"], "reasoning": "Assumed.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Large voting bloc, but the payroll base behind its benefits is gone.", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"], "reasoning": "Assumes older voters keep electoral weight.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Lose economic weight as capital values fall.", "basis": "inferred", "rests_on": ["premise.summary.p2"], "reasoning": "Assumed link from wealth to influence.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's output is cheap and open to all, but nobody earns from it: wages and profits both vanish, so access is limited by transfer income.", "basis": "inferred", "rests_on": ["premise.summary.p1", "premise.summary.p2", "premise.provision.p1"], "reasoning": "At-cost, widely available AI plus no labour income.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "With no profit margin, there is no wealth for anyone to own; the gain shows up only as low prices for those with income.", "basis": "inferred", "rests_on": ["economy.gains.p1"], "reasoning": "See economy.gains.p1.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Cheap services in principle, little income to use them.", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"], "reasoning": "As above.", "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Lose pay and savings value; gain only cheap services.", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1", "premise.summary.p2"], "reasoning": "Capital decline hits savings.", "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Lose pay; gain cheap services.", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"], "reasoning": "As above.", "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Services once out of reach become nearly free; small loss of wage income.", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1", "economy.prices.p1"], "reasoning": "Assumes they were most priced out of human services before.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Retirement savings lose value as capital declines.", "basis": "inferred", "rests_on": ["premise.summary.p2"], "reasoning": "Assumes retirement wealth is in financial assets.", "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Lose: most capital loses its value.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "the value of most types of capital has declined because automated systems are widely distributed", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "social_contract.progress.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on no new paid tasks appearing; if they do, the world becomes Price Shocks, where payroll revenue can hold.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "Revenue from payroll taxes could remain stable if the income distributions before and after the introduction of labor-replacing AI are similar", "kind": "sibling" }] },
+          { "id": "conditions.conditions.p2", "text": "It rests on cheap or open AI matching closed models; a closed-model lead points to monopolistic pricing and Hyperconcentration.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 20", "quote": "If there is a sizable gap in performance between closed-weight models and open-weight models, the monopolistic pricing scenarios are more likely.", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p3", "text": "Household outcomes depend on a policy the scenario does not include: an income floor sustaining consumption, which the authors say needs robust funding.", "basis": "inferred", "rests_on": ["premise.policy.p2", "economy.public_finances.p4"], "reasoning": "Transfers are the only remaining income channel.", "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "The authors expect broad social changes but do not analyse them; the model treats households as identical, so distributional effects are not estimated.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 22", "quote": "there would likely be broad social changes from these types of AI systems", "kind": "commentary" }, { "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 32", "quote": "the model treats all firms and individuals as homogeneous, making distributional impacts difficult to isolate", "kind": "commentary" }] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "83 percent of federal tax revenue is directly vulnerable; simulated 2035 results are in Table 4 and Table B.1.", "basis": "cited", "evidence": [{ "source": "rand-federal-revenue-ai-labor-2026", "file": "fulltext.txt", "locator": "p. 13", "quote": "In this scenario, 83 percent of federal tax revenue would be directly vulnerable", "kind": "scenario" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Share of federal revenue directly vulnerable", "value": 83, "unit": "%", "year": "2024 revenue mix", "locator": "p. 13; p. 14, Table 3", "basis": "cited" },
+            { "label": "Simulated labour force participation rate (baseline 62.7)", "value": 52.7, "unit": "%", "year": "2025-2035", "locator": "p. 30", "basis": "cited" },
+            { "label": "Simulated core inflation (baseline 2.0)", "value": -2.0, "unit": "% per year", "year": "2025-2035", "locator": "p. 31", "basis": "cited" },
+            { "label": "Annual real GDP growth (baseline 1.8)", "value": 1.7, "unit": "%", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" },
+            { "label": "Nominal GDP (baseline 43.9)", "value": 33.2, "unit": "$ trillions", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" },
+            { "label": "Personal income tax revenue (baseline 14.0)", "value": 14.5, "unit": "% of GDP", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" },
+            { "label": "Corporate income tax revenue (baseline 2.8)", "value": 0.7, "unit": "% of GDP", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" },
+            { "label": "Real personal income tax revenue (baseline 4.0)", "value": 4.2, "unit": "$ trillions", "year": "2035", "locator": "p. 31, Table B.1", "basis": "cited" },
+            { "label": "Real corporate income tax revenue (baseline 0.80)", "value": 0.21, "unit": "$ trillions", "year": "2035", "locator": "p. 31, Table B.1", "basis": "cited" },
+            { "label": "Average interest rate on federal debt (baseline 3.5)", "value": 1.4, "unit": "%", "year": "2035", "locator": "p. 16, Table 4", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In System Breaks, cheap, widely available AI replaces human labour, no new tasks appear, and AI earns no substantive profit, so both labour and capital income collapse.", "refs": ["premise.summary.p1", "premise.summary.p2"] },
+      { "text": "People without transfers struggle to buy anything from nonautomated industries, the economy stops working as it has, and federal revenue may collapse.", "refs": ["premise.summary.p3"] },
+      { "text": "83 percent of federal tax revenue is directly vulnerable, and in the simulation deflation of 2 percent a year shrinks nominal GDP while the debt stays fixed.", "refs": ["economy.public_finances.p1", "timeline.events.p2", "economy.public_finances.p3"] },
+      { "text": "We read it as the worst case for public finances and a levelling down for households, with transfers the only remaining income.", "refs": ["economy.public_finances.p5", "economy.to_households.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Real output is unchanged by assumption, and simulated real growth is 1.7 percent against 1.8, but nominal GDP falls to $33.2 trillion.", "refs": ["economy.growth.p1", "economy.growth.p2", "economy.growth.gdp"] },
+        { "text": "No amount of productivity growth restores revenue here.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "Labour demand is replaced by demand for AI, and the simulation cuts participation from 62.7 to 52.7 percent for a decade.", "refs": ["premise.summary.p1", "timeline.events.p1"] }
+      ],
+      "wages": [
+        { "text": "Labour income goes and capital income declines.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer income from output flows mainly to suppliers of physical inputs.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "We infer there are few winners: cheap goods help only those who still have income.", "refs": ["economy.gains.p1"] }
+      ],
+      "power": [
+        { "text": "We infer no group captures the state, but fiscal collapse gravely weakens its capacity to act.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "Prices of automated goods fall sharply, while goods from nonautomated industries are hard to afford without transfers.", "refs": ["economy.prices.p1", "social_contract.essentials.what.p1"] }
+      ],
+      "public_finances": [
+        { "text": "AI productivity is not taxed as corporate income, which falls to 0.7 percent of GDP, and deflation makes debt service harder.", "refs": ["economy.public_finances.p2", "economy.public_finances.p3"] },
+        { "text": "We judge the position a crisis, with transfer needs soaring as the base vanishes.", "refs": ["economy.public_finances.p5"] }
+      ],
+      "international": [
+        { "text": "Mass unemployment could drive emigration to countries with stronger labour markets, shrinking the tax base further.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through lost jobs and asset values, through transfers as the main income, and through cheap goods they can afford only with income.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Human labour cannot compete with automation, so effort no longer pays.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "We infer professionals lose most and retirees least; owners lose too, so gaps narrow by levelling down.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p5", "social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "Consumption of goods from nonautomated industries becomes difficult without transfers.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer young people with no work record are hit hardest, while low-income households already on in-kind help lose least relative to before.", "refs": ["social_contract.essentials.who.p1", "social_contract.essentials.who.p4"] }
+      ],
+      "safety-net": [
+        { "text": "Existing programmes are temporary or limited to specific goods, and Social Security shrinks once its trust fund runs out.", "refs": ["social_contract.safety-net.why.p1"] },
+        { "text": "We infer the net becomes the main income just as its funding collapses, with older people worst hit as the payroll base disappears.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "We infer people gain time without income or structure, not time for what matters.", "refs": ["social_contract.time.what.p1"] }
+      ],
+      "say": [
+        { "text": "We infer no private interest captures the state, but fiscal collapse limits what any government can deliver.", "refs": ["social_contract.say.what.p1", "social_contract.say.why.p1"] }
+      ],
+      "progress": [
+        { "text": "Most capital loses its value.", "refs": ["social_contract.progress.who.p6"] },
+        { "text": "We infer AI's output is open to all but earns nobody anything, so access depends on transfer income.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.why.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens for nearly everyone, owners included; gaps narrow because everyone falls toward transfer income.", "refs": ["social_contract.effort.typical", "social_contract.safety-net.typical", "social_contract.progress.gap", "social_contract.essentials.gap"] }
+    ],
+    "inference_notes": [
+      { "text": "The collapse of labour and capital income, the 83 percent figure and the simulation results are cited.", "refs": ["premise.summary.p2", "economy.public_finances.p1"] },
+      { "text": "Household rankings and the effects on time and voice are ours; the source models identical households.", "refs": ["other.other.p1"] },
+      { "text": "The simulation is milder than the end state: it shows real personal income tax slightly above baseline and assumes transfers the authors doubt would hold here.", "refs": ["economy.public_finances.p4"] }
+    ]
+  }
+}
