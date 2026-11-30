@@ -1,0 +1,513 @@
+{
+  "id": "dm-policy-mild",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "sha256": "3554d6858a0b587b192b6bfb7c722202005f7ac545723b722177a4a189fcdafb" }],
+  "baseline": "the time of writing (2026), before AI shows up in most economic data",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read in full the DeepMind Institute essay 'Economic policy for AGI' (Jacobs and Imas, 16 September 2026), including its four rating tables. The longer SSRN paper it summarises could not be read: SSRN blocked access.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Only one version was available. The text is unpaginated, so locators name the section heading and count paragraphs within it ('Introduction' is the text before '11 policies we evaluated'); tables are named by their heading.", "basis": "record" },
+          { "id": "source.reading.p3", "text": "The essay gives this scenario five short paragraphs, mostly about policy. Most economic and household answers are therefore inferred.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "partial", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The essay matches three 'least-regret' policy packages to three scenarios of rising disruption.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 17", "quote": "our methodology identifies three \"least-regret\" interventions matched to distinct scenarios", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "Policies are rated for durability across mild disruption, broad displacement and complete economic transformation.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 14", "quote": "A policy’s suitability across scenarios marked by mild disruption, broad displacement and complete economic transformation", "kind": "framing" }] },
+          { "id": "source.set.p3", "text": "Ratings come from literature reviews, surveys and a panel of 51 AI agents modelled on real economists.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 15", "quote": "51 AI agent raters trained on real economists to evaluate 11 commonly discussed policy ideas", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "dm-policy-moderate (Scenario 2) and dm-policy-structural (Scenario 3): a ladder of rising disruption, each matched to policies triggered by empirical thresholds", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present the scenarios as a basis for flexible policy tied to empirical triggers.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 8", "quote": "it is important to develop flexible economic policy responses tied to clear empirical triggers", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "Scenario 1 is named for its policy package: preemptive stabilizers that tie benefits to work and scale up automatically.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 18", "quote": "low-regret interventions that connect benefits to work-attachment, and automatically adjust in scale if disruption increases", "kind": "scenario" }] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors say they cannot predict which scenario will occur or when.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 1", "quote": "Since we cannot reliably predict when AGI might emerge, nor the precise nature of its economic impacts", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p2", "text": "They note economists see no definitive evidence yet of systemic employment or wage effects.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 6", "quote": "economists are currently not seeing definitive evidence of systemic employment or wage impacts", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario's policy discussion is about the US system, with Denmark as a comparison.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 2", "quote": "in the US system, UI often provides replacement but at a lower wage, expires quickly, and typically excludes non-traditional workers, such as gig workers and freelancers", "kind": "scenario" }] },
+          { "id": "source.geography.p2", "text": "The instruments (EITC, federal jobs guarantee, Social Security) and the surveys of Americans place the scenario in the United States.", "basis": "inferred", "reasoning": "The policies evaluated are US institutions and public support is measured among Americans, so the household effects are read for the US.", "rests_on": ["source.geography.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "inferred", "rests_on": ["source.geography.p2"] },
+          "place": { "value": "United States (Denmark as a policy example)", "basis": "inferred", "rests_on": ["source.geography.p1", "source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario is undated: a state of the labour market that policy should respond to once data show it.", "basis": "inferred", "reasoning": "The authors give no dates and describe the scenario as conditions to be detected by triggers, so it is a snapshot of one possible near future.", "rests_on": ["source.authors_likelihood.p1", "source.framing.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "once mild AGI-driven disruption is visible in labour-market data (undated)", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Expanded EITC and UI are designed in advance for mild disruption.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "expanded EITC and UI programs could be preemptively designed to manage any mild labor market disruption (Scenario 1)", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "If displacement deepens, these programmes are to give way to a negative income tax (Scenario 2).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 2", "quote": "pave the way for a Negative Income Tax if displacement deepens (Scenario 2)", "kind": "sibling" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AGI raises productivity through the familiar mix of automation and augmentation seen in past technology waves.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 1", "quote": "in which AGI boosts productivity and creates familiar automation and augmentation dynamics across labor markets", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Wages polarise and skill demand shifts, but aggregate demand for labour does not collapse.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 1", "quote": "we could see wage polarization and shifting demand for skills throughout the economy, without a collapse in aggregate labor demand", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Displacement is local and gradual, with workers reallocated over time.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Durability table note", "quote": "Mild Disruption: localized task automation with gradual reallocation.", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "Some workers lose jobs or are re-employed at lower pay; expanded unemployment insurance, a broader EITC and employer-led retraining carry them through.", "basis": "inferred", "reasoning": "Polarisation and reallocation imply job losses and pay cuts for some; the matched policies are designed to cushion exactly these.", "rests_on": ["premise.summary.p2", "premise.summary.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "The essay defines AGI as systems that perform cognitive tasks at least as well as the average person.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 2", "quote": "advanced AI systems capable of performing cognitive tasks at least at the level of the average person", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "In this scenario AGI acts in practice like broad assistance: it automates some tasks and augments others without displacing labour overall. Robotics is not discussed; we assume little physical automation.", "basis": "inferred", "reasoning": "Effects resembling past waves imply AI complements much work. The limit on physical work is our assumption, consistent with a mild outcome.", "rests_on": ["premise.summary.p1", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "At the time of writing AI's effects do not yet show in most economic data.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 1", "quote": "all before the effect of AI shows up in most economic data", "kind": "framing" }] },
+          { "id": "premise.adoption.p2", "text": "Adoption is gradual, at a pace labour markets can absorb through reallocation.", "basis": "inferred", "reasoning": "Gradual reallocation without a collapse in labour demand implies diffusion no faster than in past waves.", "rests_on": ["premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The essay does not say who provides or controls AI.", "basis": "undetermined", "reason": "No passage discusses AI providers, market structure or supply constraints." }
+        ],
+        "values": { "concentration": { "basis": "undetermined", "reason": "The source is silent on who supplies AI." } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The authors' simulated economists favour automatically adjusting stabilizers for mild disruption.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 2", "quote": "introducing automatically adjusting stabilizer policies would be helpful in handling potential mild disruption", "kind": "commentary" }] },
+          { "id": "premise.policy.p2", "text": "Existing US unemployment insurance is judged inadequate for significant AGI disruption.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 2", "quote": "Existing evidence suggests this system may be inadequate for any scenario in which AGI results in significant labor market disruption", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "Denmark's flexicurity is the model: up to 90% of prior salary, capped at $3,200, for up to two years.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 3", "quote": "people receive up to 90% of their prior salary, up to a maximum of $3,200 USD, for up to two years after losing employment", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "The EITC would be extended to workers without dependents and to more low- and middle-income earners, and paid regularly rather than yearly.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 5", "quote": "distributing it in regular payments rather than once a year at tax time, could directly buffer workers transitioning between jobs", "kind": "commentary" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 5", "quote": "Today’s EITC largely excludes workers without dependents and cuts off at low wage levels", "kind": "commentary" }] },
+          { "id": "premise.policy.p5", "text": "Retraining should be employer-led, such as apprenticeships; public retraining has disappointed.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 4", "quote": "apprenticeships and employer-led models show the highest incidence of success by a considerable margin", "kind": "commentary" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 4", "quote": "Public worker retraining programs have historically been disappointing in supporting labor adjustment to technological change", "kind": "commentary" }] },
+          { "id": "premise.policy.p6", "text": "No government acts inside the story; all policy is the authors' recommendation. Because the scenario is defined by its policy package, this overview reads it as the mild world with those stabilizers enacted.", "basis": "inferred", "reasoning": "The essay names each scenario after its matched policy, so household outcomes are read with that policy in place; without it, the US safety net would cushion less.", "rests_on": ["source.framing.p2", "premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stance": { "value": "on", "basis": "inferred", "rests_on": ["premise.policy.p6"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Output and productivity rise by roughly the amount of a past technology wave, with gains spread across the economy rather than confined to AI firms.", "basis": "inferred", "reasoning": "The scenario says AGI boosts productivity with familiar dynamics; sizing it like past waves is our judgement.", "rests_on": ["premise.summary.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["premise.summary.p1", "economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Total employment holds up because aggregate labour demand does not collapse, but churn rises: some workers lose jobs and spend time between jobs before reallocating.", "basis": "inferred", "reasoning": "No collapse in labour demand plus localized automation and gradual reallocation implies stable employment with more transitional unemployment.", "rests_on": ["premise.summary.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.labour.p2", "text": "Retraining aims to move workers into AI-complementary jobs.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 4", "quote": "retraining could be a useful intervention to kindle upskilling into AI-complementary jobs", "kind": "commentary" }] },
+          { "id": "economy.labour.p3", "text": "Hours are not discussed; we assume they are broadly unchanged.", "basis": "inferred", "reasoning": "A familiar technology wave has not historically changed working hours quickly; this is our assumption.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mixed", "basis": "cited", "rests_on": ["premise.summary.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The authors allow that AI may compress wages without eliminating jobs.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 5", "quote": "If AI compresses wages without eliminating jobs, expanding the EITC directly cushions living standards while maintaining incentives to work", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Polarisation raises pay at the top and squeezes middle-skill pay; the median wage is roughly flat, rising for some and falling for others. Labour's share slips slightly as productivity outpaces typical pay.", "basis": "inferred", "reasoning": "Wage polarisation means the middle loses relative to both ends; the labour-share and median effects are our sizing, not the source's.", "rests_on": ["premise.summary.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["premise.summary.p2", "economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains go to adopting firms, skilled workers whom AI complements, and consumers through lower prices, as in past waves.", "basis": "inferred", "reasoning": "Augmentation raises pay for complemented workers, automation raises firm margins, and competition passes some savings to consumers; the split is assumed from past waves.", "rests_on": ["premise.summary.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.gains.p2", "text": "The authors expect AGI's gains to appear throughout the economy, not just in the AI sector.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 3 section, para. 4", "quote": "these gains should appear throughout the economy, not just in the AI sector", "kind": "framing" }] }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "adopting firms, AI-complemented skilled workers and consumers", "basis": "inferred", "rests_on": ["economy.gains.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Policy builds on welfare institutions most countries already have.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 2", "quote": "expanded unemployment insurance (UI) is one effective intervention that builds upon the welfare infrastructure most countries already have", "kind": "commentary" }] },
+          { "id": "economy.power.p2", "text": "No shift in political power is described. The state keeps its capacity to act and extends existing programmes.", "basis": "inferred", "reasoning": "A familiar technology wave with no concentration story leaves the balance of power much as it is; this is our assumption from the source's silence.", "rests_on": ["economy.power.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The authors expect AGI to reduce the costs of goods and services throughout the economy.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 3", "quote": "By reducing the costs of goods and services throughout the economy, an AGI transition could kindle significant improvements to human well being, health, and prosperity", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "In a mild scenario these savings are modest: AI-affected goods and services get a little cheaper, while housing and labour-intensive care are not discussed and are assumed unchanged.", "basis": "inferred", "reasoning": "Moderate productivity gains pass partly into prices; the absence of change in housing and care is our assumption.", "rests_on": ["economy.prices.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "not stated; skills that complement AI command a premium", "basis": "inferred", "rests_on": ["economy.labour.p2", "economy.wages.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Funding mechanisms are assessed only in the unread full paper.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 21", "quote": "evaluation of 14 potential funding mechanisms for each policy are described in our Economic Policy for AGI paper", "kind": "framing" }] },
+          { "id": "economy.public_finances.p2", "text": "The simulated panel rates the EITC the most feasible policy, with high economic feasibility (83.2) and readiness (95.3).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Feasibility table", "quote": "Earned Income Tax Credit (EITC)75.283.277.377.969.895.379.8", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p3", "text": "Expanding UI, the EITC and retraining adds modest spending, while growth lifts revenue slightly; the fiscal position is roughly unchanged. How the expansions are paid for is not said here.", "basis": "inferred", "reasoning": "Extensions of existing programmes during a mild shock cost little relative to the budget, and moderate growth widens the tax base; sizes are our judgement.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "spending_pressure": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_response": { "value": "unclear", "basis": "cited", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets are not discussed. We assume no crisis in a mild, familiar technology wave.", "basis": "inferred", "reasoning": "Nothing in the scenario points to a correction or credit shock; stability is our assumption.", "rests_on": ["premise.summary.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The authors say AGI's global development impacts still need research; the essay says nothing on trade, capital flows or migration.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 4", "quote": "research studying the global economic developmental impacts of AGI—is necessary to further validate policy options", "kind": "commentary" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The economy reaches households mainly through jobs and wages (churn and polarisation), cushioned by taxes and benefits (UI, EITC) and employer-led retraining; cheaper goods are a smaller channel.", "basis": "inferred", "reasoning": "These are the channels the scenario and its policies act on.", "rests_on": ["economy.labour.p1", "economy.wages.p2", "premise.policy.p4", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages, cushioned by unemployment insurance, the EITC and employer-led retraining", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "The EITC rewards work while lifting households above the poverty line.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 5", "quote": "rewarding employment while lifting households above the poverty line", "kind": "commentary" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Work stays the organising principle. Some middle-skill workers lose jobs or return at lower pay, but most find work again; a broader EITC and apprenticeships keep effort paying, though less evenly than before.", "basis": "inferred", "reasoning": "Polarisation hits middle-skill pay while stable employment and work-linked top-ups keep the return to work.", "rests_on": ["economy.labour.p1", "economy.wages.p2", "social_contract.effort.what.p1", "premise.policy.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Polarisation and reallocation lower the return to some middle-skill careers; stable labour demand and work-linked benefits keep work rewarding overall.", "basis": "inferred", "reasoning": "Follows from the wage and labour mechanisms and the design of the matched policies.", "rests_on": ["economy.wages.p2", "economy.labour.p1", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Enter a market where skill demand is shifting; apprenticeships offer a route into AI-complementary jobs, and the EITC now covers young workers without children.", "basis": "inferred", "reasoning": "Employer-led retraining and the EITC extension to workers without dependents reach young workers.", "rests_on": ["premise.policy.p4", "premise.policy.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Mid-career workers in routine office roles are most exposed to polarisation; some are re-employed at lower pay, while AI-complemented professionals gain.", "basis": "inferred", "reasoning": "Polarisation squeezes the middle; we assume routine office work sits there.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Little changed: in-person work sits outside most cognitive automation, and the broader EITC tops up low pay.", "basis": "inferred", "reasoning": "Physical automation is assumed limited; the EITC supplements low wages.", "rests_on": ["premise.capabilities.p2", "social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Gain slightly: the expanded EITC raises the reward for low-paid work and is paid regularly.", "basis": "inferred", "reasoning": "A larger, more frequent work-linked credit raises take-home pay for low earners.", "rests_on": ["premise.policy.p4", "social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older displaced workers find retraining a harder route back, so some lose ground.", "basis": "inferred", "reasoning": "We assume a shorter payback period makes retraining less attractive for older workers.", "rests_on": ["premise.policy.p5", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain from higher productivity and margins in adopting firms.", "basis": "inferred", "reasoning": "Adopting firms are among the main winners.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p2", "social_contract.effort.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Unemployment insurance protects living standards during shocks.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Scenario 1 section, para. 3", "quote": "UI maintains standards of living during economic shocks while also creating capacity for genuine reskilling", "kind": "commentary" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "Essentials stay within reach for most: goods get slightly cheaper and incomes broadly hold, while those between jobs are covered by higher unemployment pay. Housing, energy and care are not discussed.", "basis": "inferred", "reasoning": "Slightly lower prices, stable employment and higher replacement rates together keep the cost of living manageable.", "rests_on": ["economy.prices.p2", "economy.labour.p1", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Modest price falls from AI and income support for displaced and low-paid workers keep essentials affordable.", "basis": "inferred", "reasoning": "Combines the price channel with the UI and EITC channels.", "rests_on": ["economy.prices.p2", "premise.policy.p3", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Unchanged: steady demand for labour and slightly cheaper goods.", "basis": "inferred", "reasoning": "No group-specific cost pressure is described.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Those re-employed at lower pay feel a squeeze, softened by higher unemployment pay between jobs.", "basis": "inferred", "reasoning": "Lower pay after displacement reduces purchasing power.", "rests_on": ["social_contract.effort.who.p2", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Slightly better off: cheaper goods and EITC top-ups on stable jobs.", "basis": "inferred", "reasoning": "Stable work plus lower prices and a larger credit.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain most: a broader, regularly paid EITC lifts households above the poverty line.", "basis": "inferred", "reasoning": "The EITC targets this group and is paid more often.", "rests_on": ["premise.policy.p4", "social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Unchanged for retirees; displaced older workers rely on longer, higher unemployment pay.", "basis": "inferred", "reasoning": "Retirees are outside the labour channel; Danish-style UI lasts up to two years.", "rests_on": ["premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected; essentials were never a strain.", "basis": "inferred", "reasoning": "Owners gain income and are not affected by essential costs at the margin.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The stabilizers scale up automatically if disruption grows.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 18", "quote": "low-regret interventions that connect benefits to work-attachment, and automatically adjust in scale if disruption increases", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "With the package enacted, the safety net becomes more generous and wider: higher replacement for longer, cover for gig workers and freelancers, and a regular wage top-up. It stays tied to work.", "basis": "inferred", "reasoning": "This is the gap between the US system as described and the Danish-style and EITC reforms proposed.", "rests_on": ["premise.policy.p2", "premise.policy.p3", "premise.policy.p4", "source.geography.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Churn from automation exposes gaps in existing unemployment insurance; the matched policy closes them while keeping benefits linked to work.", "basis": "inferred", "reasoning": "Rising transitional unemployment meets an inadequate system, which the scenario's policy reforms.", "rests_on": ["economy.labour.p1", "premise.policy.p2", "premise.policy.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Gain slightly: the EITC now covers workers without dependents, though short work histories limit UI.", "basis": "inferred", "reasoning": "EITC extension helps; work-attached UI favours those with longer records (assumed).", "rests_on": ["premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Gain from higher replacement rates, though a cap like Denmark's limits relief for high earners.", "basis": "inferred", "reasoning": "Replacement up to 90% of salary, capped at $3,200.", "rests_on": ["premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Gain most: gig and freelance workers, now outside UI, would be covered.", "basis": "inferred", "reasoning": "The source names the exclusion of non-traditional workers as a flaw; we assume many are in-person workers.", "rests_on": ["source.geography.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain: a broader EITC paid regularly buffers workers between jobs.", "basis": "inferred", "reasoning": "Regular payment smooths income across job changes.", "rests_on": ["premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Gain least: work-linked benefits do little for retirees, and retraining serves older workers poorly.", "basis": "inferred", "reasoning": "The package is work-attached; pensions are not discussed.", "rests_on": ["social_contract.safety-net.what.p2", "social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected; they rarely rely on these programmes.", "basis": "inferred", "reasoning": "Benefits target workers and low earners.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3", "social_contract.safety-net.who.p4", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "The authors stress that people value work for more than money, across the income distribution.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Welfare and agency, para. 2", "quote": "people often attach significant amounts of non-monetary value to the work that they do, and this is true across the income distribution", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p2", "text": "Working time and the meaning drawn from work are largely unchanged. Displaced workers get paid time to reskill rather than rushing into any job.", "basis": "inferred", "reasoning": "Hours are assumed unchanged; longer, higher UI creates capacity for reskilling, as the source says.", "rests_on": ["economy.labour.p3", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Stable employment keeps work's place in daily life; generous unemployment insurance turns job loss into time for retraining.", "basis": "inferred", "reasoning": "Follows from the labour mechanism and the UI design.", "rests_on": ["economy.labour.p1", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Unchanged; apprenticeships combine work and training.", "basis": "inferred", "reasoning": "No change to hours is described.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Mixed: displaced workers gain paid time to retrain but lose the status and purpose of their former role.", "basis": "inferred", "reasoning": "Displacement removes work's non-monetary value; UI funds the transition.", "rests_on": ["social_contract.time.what.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No change to their work is described.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Unchanged; the EITC keeps the link to work and its meaning.", "basis": "inferred", "reasoning": "A work-linked credit preserves employment.", "rests_on": ["social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Unchanged for most; some displaced older workers retire early.", "basis": "inferred", "reasoning": "We assume early retirement is a common response for older displaced workers.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "Nothing in the scenario changes owners' time.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Anxiety about AI and jobs is already a top political concern, especially for the young.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 1", "quote": "It is already a top concern for political candidates and for younger generations", "kind": "framing" }] },
+          { "id": "social_contract.say.what.p2", "text": "The matched policies are popular: 85% of Americans back public-funded retraining and 72% back unemployment insurance.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Some interventions are more feasible than others, para. 2", "quote": "with 85% of Americans in support of public-funded worker retraining", "kind": "survey" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Some interventions are more feasible than others, para. 3", "quote": "versions of unemployment insurance are already deployed across many economies and are similarly popular, with 72% of Americans in support", "kind": "survey" }] },
+          { "id": "social_contract.say.what.p3", "text": "Democratic voice is broadly unchanged: government responds to a visible concern with popular, familiar programmes through existing institutions.", "basis": "inferred", "reasoning": "Popular policies delivered through existing institutions suggest responsive government and no loss of voice.", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "With no concentration of economic power and a state able to extend existing programmes, political voice is not eroded.", "basis": "inferred", "reasoning": "Follows from the power and gains passages.", "rests_on": ["economy.power.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Most anxious about AI, but no loss of voice.", "basis": "inferred", "reasoning": "The source names younger generations as concerned.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Unchanged.", "basis": "inferred", "reasoning": "No change in their political position is described.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No change in their political position is described.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Unchanged; policy responds to their needs through the EITC.", "basis": "inferred", "reasoning": "Responsive policy targets them.", "rests_on": ["social_contract.say.what.p3", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No change in their political position is described.", "rests_on": ["social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Unchanged; no shift of power towards owners is described.", "basis": "inferred", "reasoning": "State capture is judged absent.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "The panel rates the EITC and UI low on ownership of AI gains (20.6 and 19.2 of 100).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Agency table", "quote": "Earned Income Tax Credit (EITC)64.720.656.447.2", "kind": "commentary" }, { "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Agency table", "quote": "Unemployment Insurance (UI)63.919.248.143.7", "kind": "commentary" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Households share in AI's gains as consumers and workers, through cheaper goods and continued jobs, not through ownership. Owners and AI-complemented workers gain most.", "basis": "inferred", "reasoning": "The policies transfer income but no stake; gains flow through prices and wages as in past waves.", "rests_on": ["social_contract.progress.what.p1", "economy.gains.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains spread through lower prices and wages for complemented workers, while ownership of the new capital stays where it is.", "basis": "inferred", "reasoning": "Follows from the gains and prices mechanisms and the absence of any capital-sharing policy in this scenario.", "rests_on": ["economy.gains.p1", "economy.prices.p2", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain slightly as consumers and from AI-complementary training.", "basis": "inferred", "reasoning": "Cheaper goods and apprenticeships.", "rests_on": ["economy.prices.p2", "premise.policy.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Mixed: AI-complemented professionals gain, routine office workers lose ground.", "basis": "inferred", "reasoning": "Polarisation splits this group.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain slightly as consumers.", "basis": "inferred", "reasoning": "Lower prices without job loss.", "rests_on": ["economy.prices.p2", "social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain slightly through cheaper goods and a larger EITC.", "basis": "inferred", "reasoning": "Two channels reach this group.", "rests_on": ["economy.prices.p2", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain slightly as consumers; those with savings in equities share in firms' gains.", "basis": "inferred", "reasoning": "We assume retirement savings are partly invested in adopting firms.", "rests_on": ["economy.gains.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Gain most, through higher returns in adopting firms.", "basis": "inferred", "reasoning": "Adopting firms are main winners.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "social_contract.progress.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The scenario tips into Scenario 2 if data show prolonged unemployment spells and falling median wages outpacing job reinstatement.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 19", "quote": "could be triggered if data reveals prolonged unemployment spells and falling median wages that outpace job reinstatement", "kind": "sibling" }] },
+        { "id": "conditions.conditions.p2", "text": "Timing matters: acting too early imposes costs and distortions; acting too late leaves society unable to handle early shocks.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Building positive AGI economic futures, para. 5", "quote": "Interventions deployed too early could impose unnecessary costs and market distortions, while policies deployed too late could leave society unable to address initial AI-labor shocks", "kind": "commentary" }] },
+        { "id": "conditions.conditions.p3", "text": "The mild outcome for households rests on labour demand holding up, on the stabilizers actually being expanded, and on better labour-market data to spot a shift. Without the expansions, gig workers and the long-term unemployed would fall through existing US unemployment insurance.", "basis": "inferred", "reasoning": "The authors tie the policy to data triggers and judge current UI inadequate.", "rests_on": ["premise.summary.p2", "premise.policy.p2", "source.framing.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "The authors call for better, timelier labour-market data, since platform metrics and lagging official data cannot show AI's net effect on employment.", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Introduction, para. 9", "quote": "Platform usage metrics cannot tell us how AI alters net employment", "kind": "commentary" }] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Figures are the Danish UI benchmark, US survey support, and the simulated panel's mild-disruption durability scores (0-100).", "basis": "cited", "evidence": [{ "source": "deepmind-economic-policy-for-agi-2026", "file": "fulltext.txt", "locator": "Durability table", "quote": "Unemployment Insurance (UI)70.065.950.162.0", "kind": "commentary" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Danish UI replacement rate (maximum)", "value": 90, "unit": "% of prior salary", "year": "2026", "locator": "Scenario 1 section, para. 3", "basis": "cited" },
+          { "label": "Danish UI monthly cap", "value": 3200, "unit": "USD", "year": "2026", "locator": "Scenario 1 section, para. 3", "basis": "cited" },
+          { "label": "Danish UI maximum duration", "value": 2, "unit": "years", "year": "2026", "locator": "Scenario 1 section, para. 3", "basis": "cited" },
+          { "label": "US support for public-funded worker retraining", "value": 85, "unit": "% of Americans", "year": "2026", "locator": "Some interventions are more feasible than others, para. 2", "basis": "cited" },
+          { "label": "US support for unemployment insurance", "value": 72, "unit": "% of Americans", "year": "2026", "locator": "Some interventions are more feasible than others, para. 3", "basis": "cited" },
+          { "label": "Durability in mild disruption: Unemployment Insurance", "value": 70.0, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in mild disruption: EITC", "value": 68.9, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Durability in mild disruption: Active labour-market policies", "value": 42.5, "unit": "panel score 0-100", "year": "2026", "locator": "Durability table", "basis": "cited" },
+          { "label": "Feasibility composite: EITC (highest of 11 policies)", "value": 79.8, "unit": "panel score 0-100", "year": "2026", "locator": "Feasibility table", "basis": "cited" },
+          { "label": "Welfare composite: Unemployment Insurance", "value": 66.7, "unit": "panel score 0-100", "year": "2026", "locator": "Welfare table", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In the mildest of three scenarios in Jacobs and Imas's essay, AGI raises productivity through the familiar mix of automation and augmentation seen in past technology waves.", "refs": ["premise.summary.p1", "source.set.p1"] },
+      { "text": "Wages polarise and skill demand shifts, but aggregate demand for labour does not collapse; displacement is local and reallocation gradual.", "refs": ["premise.summary.p2", "premise.summary.p3"] },
+      { "text": "The scenario is defined by its policy: expanded unemployment insurance, a broader EITC and employer-led retraining that scale up automatically if disruption grows.", "refs": ["source.framing.p2", "premise.policy.p1"] },
+      { "text": "Read with that package in place, households see more churn and some middle-skill pay cuts, but a stronger, wider safety net and work that still pays.", "refs": ["premise.policy.p6", "economy.labour.p1", "social_contract.safety-net.what.p2"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The authors expect AGI to boost productivity and to cut the cost of goods and services across the economy.", "refs": ["premise.summary.p1", "economy.prices.p1"] },
+        { "text": "We size the gain like a past technology wave: moderate rises in output and productivity, spread beyond the AI sector.", "refs": ["economy.growth.p1", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Labour demand holds, so employment is roughly unchanged, but churn and transitional unemployment rise slightly.", "refs": ["economy.labour.p1", "economy.labour.employment", "economy.labour.unemployment"] },
+        { "text": "Retraining, ideally employer-led apprenticeships, aims to move workers into AI-complementary jobs; public retraining has historically disappointed.", "refs": ["economy.labour.p2", "premise.policy.p5"] }
+      ],
+      "wages": [
+        { "text": "The authors foresee wage polarisation and allow that AI may compress wages without eliminating jobs.", "refs": ["premise.summary.p2", "economy.wages.p1"] },
+        { "text": "We infer a roughly flat median, rising wage inequality and a slight fall in labour's share.", "refs": ["economy.wages.p2", "economy.wages.wage_inequality", "economy.wages.labour_share"] }
+      ],
+      "gains": [
+        { "text": "The authors expect gains to appear throughout the economy, not only in AI firms.", "refs": ["economy.gains.p2"] },
+        { "text": "We infer they go mainly to adopting firms, AI-complemented skilled workers and consumers.", "refs": ["economy.gains.p1", "economy.gains.main_winners"] }
+      ],
+      "power": [
+        { "text": "Policy builds on welfare institutions most countries already have.", "refs": ["economy.power.p1"] },
+        { "text": "No shift in political power is described, and the state keeps its capacity to act.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "We infer modest price falls for AI-affected goods and services; housing, energy and care are not discussed.", "refs": ["economy.prices.p2", "economy.prices.general_prices"] }
+      ],
+      "public_finances": [
+        { "text": "The panel rates the EITC the most feasible and ready of eleven policies; funding mechanisms are assessed only in the unread full paper.", "refs": ["economy.public_finances.p2", "economy.public_finances.p1"] },
+        { "text": "We judge the extra spending modest and the fiscal position roughly unchanged.", "refs": ["economy.public_finances.p3", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "The essay says AGI's global development impacts still need research and is otherwise silent on trade, capital and migration.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this economy mainly through jobs and wages, cushioned by unemployment insurance, the EITC and retraining; cheaper goods matter less.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "The EITC rewards work and lifts households above the poverty line.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Work stays central and still pays for most, though some mid-career routine office workers are re-employed at lower pay.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.who.p2"] },
+        { "text": "Low earners gain slightly from a broader, regularly paid credit, while owners gain most from higher margins.", "refs": ["social_contract.effort.who.p4", "social_contract.effort.who.p6"] }
+      ],
+      "essentials": [
+        { "text": "Unemployment insurance is meant to protect living standards during shocks.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer essentials stay within reach for most, with low-income households gaining slightly and displaced professionals feeling a squeeze.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.who.p4", "social_contract.essentials.who.p2"] }
+      ],
+      "safety-net": [
+        { "text": "The authors judge US unemployment insurance inadequate and point to Denmark, which pays up to 90% of salary for up to two years.", "refs": ["premise.policy.p2", "premise.policy.p3"] },
+        { "text": "With the reforms enacted, the safety net becomes more generous and covers gig workers, while staying tied to work.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "In-person and gig workers gain most; retirees, outside a work-linked system, gain least.", "refs": ["social_contract.safety-net.who.p3", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "The authors stress that people value work for more than pay, across the income distribution.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "We infer hours and work's meaning are largely unchanged, while displaced workers get paid time to reskill.", "refs": ["social_contract.time.what.p2"] }
+      ],
+      "say": [
+        { "text": "AI and jobs is already a top political concern, and the matched policies are popular: 85% of Americans back retraining and 72% unemployment insurance.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer voice is broadly unchanged, with government responding through existing institutions.", "refs": ["social_contract.say.what.p3"] }
+      ],
+      "progress": [
+        { "text": "The panel rates the EITC and UI low on giving people ownership of AI's gains.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Households share in progress as consumers and workers, not owners, so owners gain most.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.who.p6"] }
+      ]
+    },
+    "across": [
+      { "text": "Across the promises, change is small: the safety net strengthens most, effort and essentials hold, and the split is within the middle rather than between young and old.", "refs": ["social_contract.safety-net.typical", "social_contract.effort.typical", "social_contract.essentials.typical", "social_contract.effort.worst_off"] }
+    ],
+    "inference_notes": [
+      { "text": "The essay devotes five short paragraphs to this scenario, mostly about policy, so the scenario premise and policy proposals are cited but nearly all economic and household answers are ours.", "refs": ["source.reading.p3", "premise.summary.p2"] },
+      { "text": "The geography (US), effect sizes, the treatment of professionals as most exposed and the assumption of little physical automation are assumed.", "refs": ["source.geography.p2", "economy.growth.p1", "social_contract.effort.who.p2", "premise.capabilities.p2"] },
+      { "text": "Household outcomes assume the matched policies are enacted; the source says nothing of AI providers or financial markets.", "refs": ["premise.policy.p6", "premise.provision.p1", "economy.finance.p1"] }
+    ]
+  }
+}
