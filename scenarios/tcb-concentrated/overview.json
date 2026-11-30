@@ -1,0 +1,552 @@
+{
+  "id": "tcb-concentrated",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "sha256": "01cebf176ef417c5c8a89e2cc95320d6951d227b862b06f62b434eebd39de35c" }],
+  "baseline": "the time of writing (United States, 2026)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "augmented-professionals", "name": "Knowledge workers in AI-augmented roles, firms and hub cities", "splits": "professionals" },
+    { "id": "disrupted-professionals", "name": "Knowledge workers in AI-disrupted roles or places not positioned to capture gains", "splits": "professionals" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the publisher's HTML full text in full: summary, recommendations, introduction, current research, the four impact scenarios, public policy impacts and conclusion. Endnotes skipped; figure images are not in the text. The text is unpaginated, so locators are section headings. Each scenario exists in one version only; this overview follows the 'Concentrated gains' section.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "This is one of four impact scenarios in a short policy report.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Given the wide range of possibilities for AI impacts, this section considers several scenarios:", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The four are defined by how much AI replaces workers and how widely its effects spread. This one has modest overall job effects but large gains in a few industries and occupations.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Concentrated gains: AI has relatively modest employment impacts overall but leads to significant productivity gains", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Gradual augmentation: AI primarily aids rather than replaces workers and impacts are slow to materialize.", "kind": "sibling" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Significant displacement: AI leads to significant job loss across a broad range of occupations.", "kind": "sibling" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Uneven disruption: AI leads to significant displacement but in a limited subset of occupations.", "kind": "sibling" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "Gradual augmentation (tcb-augmentation), significant displacement (tcb-displacement), uneven disruption (tcb-uneven); set by scale and spread of labour-market effects", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The Conference Board presents the scenarios as possibilities for leaders to prepare for, not as forecasts.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: report summary", "quote": "this report examines four potential labor-force impact scenarios and identifies steps policymakers, business leaders, and educators can take", "kind": "framing" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Conclusion", "quote": "policymakers, educators, and employers should evaluate potential impact scenarios and prepare workers, policies, and programs", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call this 'another possibility', give no probability, and say it is unclear which scenario will unfold.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "Another possibility is that AI delivers significant productivity and employment gains", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Public Policy Impacts", "quote": "It remains unclear which labor market impact scenario will unfold as AI is integrated into the workplace", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The report is about the US labour market; this scenario looks closely at differences between US metro areas.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: report summary", "quote": "AI is spreading through US workplaces more quickly than previous technologies", "kind": "framing" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "Concentrated AI productivity gains may also widen regional economic disparities.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] }, "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] } }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario gives no dates or phases. It describes the state of a labour market once AI's gains have concentrated, and calls the resulting underclass potentially permanent.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "These trends have the potential to significantly remake society and create what some have described as a permanent", "kind": "scenario" }] },
+          { "id": "timeline.horizon.p2", "text": "We treat it as an undated snapshot of a US economy some years after 2026.", "basis": "inferred", "reasoning": "No sequence of events is given; the report's evidence runs to 2026, so the picture lies after it.", "rests_on": ["timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "an undated point some years after 2026", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "The only dated events are evidence from before the scenario: Phoenix lost nearly 24,000 customer service jobs between 2021 and 2025.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "shed nearly 24,000 customer service jobs between 2021 and 2025", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI delivers significant productivity and employment gains, but they go to a small share of firms, roles and workers best placed to capture them.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "AI delivers significant productivity and employment gains", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "concentrated among a relatively small share of firms, roles, and workers best positioned to capture them", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p2", "text": "Aggregate job loss is limited or moderate, but inequality widens along economic fault lines.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "limited or moderate aggregate employment disruption but widening inequalities along certain economic fault lines", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "An 'AI underclass' of workers, firms and communities is shut out of the most productive parts of the economy.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "workers, firms, and communities that are structurally excluded from the most productive parts of the economy", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "The divide does not simply follow income: some well-paid knowledge workers fall behind, trades workers gain relative to them, and a few metro areas pull away from the rest.", "basis": "inferred", "reasoning": "Condenses the scenario's cited claims on exposure across the income spectrum, trades and regions.", "rests_on": ["economy.labour.p2", "economy.labour.p3", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI's reach into knowledge work is broad: it can do a large share of tasks in STEM fields, far fewer in manual trades.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "about 48% of tasks in STEM fields have high task exposure to AI, compared to just 23% of tasks in manual trades and production", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "AI is a strong aid across much cognitive work, and physical work is touched only in some tasks.", "basis": "inferred", "reasoning": "Half of STEM tasks exposed suggests broad assistance rather than most cognitive work; 23% exposure in trades and production implies some physical-adjacent tasks. We assume no general-purpose robotics.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Demand for AI skills is concentrated: 30 of 195 metro areas account for nearly 70% of AI-skill job postings.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "One analysis of 195 US metro areas found that just 30 accounted for nearly 70% of all job postings seeking AI-related skills", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "AI use varies by region with local industry, such as IT requests in California and document editing in Washington, DC.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "higher IT-related requests in California and document editing in Washington, DC", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "Adoption is fast where firms and places are positioned to use AI, and slow elsewhere; overall we class it as gradual.", "basis": "inferred", "reasoning": "The scenario's defining feature is uneven take-up by firm and place, which averages to a gradual national pace.", "rests_on": ["premise.summary.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AI investment is projected to exceed $1 trillion in 2026.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Introduction", "quote": "AI-related invested is projected to exceed $1 trillion in 2026", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "The source says nothing about who supplies AI. We assume a few large model providers, with the concentration in this scenario lying among the firms that use AI.", "basis": "inferred", "reasoning": "Adds the assumption that today's provider structure persists; the scenario locates concentration among adopting firms, not suppliers.", "rests_on": ["premise.provision.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The authors say this scenario may need targeted help for affected occupations, career stages or regions.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "targeted interventions may be needed to assist those in affected occupations, career stages, or regions experiencing severe shocks", "kind": "commentary" }] },
+          { "id": "premise.policy.p2", "text": "Options they list include support modelled on Trade Adjustment Assistance, and extended benefits triggered by occupational or regional displacement rather than state-wide unemployment.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "Congress may consider support modeled after the Trade Adjustment Assistance program", "kind": "commentary" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "on occupational displacement, regional unemployment, or earnings losses rather than state-wide unemployment rates", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p3", "text": "The authors also recommend better data and early-warning indicators, more training, and modernising unemployment insurance before a shock.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Recommendations", "quote": "Improve data collection and establish early-warning indicators", "kind": "commentary" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Recommendations", "quote": "Policymakers should improve these systems before a major shock occurs rather than attempting to build capacity during a crisis.", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p4", "text": "The scenario happens without new policy; the targeted measures are recommendations, not part of the story.", "basis": "inferred", "reasoning": "The scenario text describes market outcomes only; policy appears in a separate commentary section.", "rests_on": ["premise.summary.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p4"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Productivity gains are significant but confined to a subset of industries and occupations, so aggregate output rises moderately.", "basis": "inferred", "reasoning": "Significant gains in a limited share of the economy average to a moderate national effect; we assume the leading firms' gains are not offset by losses elsewhere.", "rests_on": ["premise.summary.p1", "source.set.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Aggregate job disruption is limited or moderate; job gains in AI-augmented roles sit beside losses in disrupted ones.", "basis": "inferred", "reasoning": "Restates the cited employment gains for some and limited aggregate disruption as a net picture.", "rests_on": ["premise.summary.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.labour.p2", "text": "Unlike earlier automation, displacement risk spans the income spectrum, including high-income knowledge workers.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "AI displacement risks span the income spectrum, including high-income earners and knowledge workers", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "Trades and manual workers are less exposed and could gain relative to disrupted knowledge workers.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "could see relative gains compared to disrupted knowledge workers", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Phoenix, with many call-centre and back-office jobs, already lost nearly 24,000 customer service jobs in 2021–2025.", "basis": "inferred", "reasoning": "Restates the cited Phoenix figure as an example of a disrupted local labour market.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "economy.labour.p5", "text": "Unemployment rises slightly, concentrated in disrupted occupations and places; hours are unchanged overall.", "basis": "inferred", "reasoning": "Limited-to-moderate aggregate disruption implies a small rise in unemployment; we assume no change in hours.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p1"] },
+          "unemployment": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.labour.p1", "economy.labour.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Trades workers' wage gains have lagged those of college graduates in recent decades; in this scenario they may now gain relatively.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "workers in trades or manual labor, whose wage gains have lagged those of college educated workers in recent decades", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Those outside AI-augmented roles see their prospects lag significantly.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "whose economic prospects significantly lag those in AI-augmented roles", "kind": "scenario" }] },
+          { "id": "economy.wages.p3", "text": "Pay inequality widens sharply between AI-augmented and excluded workers, while the old college premium narrows against trades. Median pay roughly stalls and labour's share slips as gains accrue to leading firms.", "basis": "inferred", "reasoning": "Gains concentrated in a few firms and roles raise top pay and profits; the median worker is outside them. We assume the trades' relative gain does not lift the median.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "economy.wages.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["premise.summary.p2", "economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The divisions may follow existing gaps by education, geography and demography, but sometimes depart from them.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "these economic divisions may match existing disparities by education, geography, and demographic characteristics", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Cities whose main industries face AI disruption, and which cannot capture its gains, lose out.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "cities with dominant industries likely to face AI-related disruption and that are not positioned to capture the productivity gains", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "Winners are the firms, roles and workers best placed to use AI, concentrated in about 30 hub metros.", "basis": "inferred", "reasoning": "Combines the cited concentration of gains with the cited concentration of AI-skill demand in 30 metros.", "rests_on": ["premise.summary.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["premise.summary.p1"] },
+          "main_winners": { "value": "AI-positioned firms and workers in AI-augmented roles, mostly in about 30 hub metro areas", "basis": "inferred", "rests_on": ["economy.gains.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The scenario is silent on political power. Concentrated gains could give leading firms more influence, but no mechanism for that is described; we judge the state's capacity intact.", "basis": "inferred", "reasoning": "We do not add a capture mechanism the source does not state; economic concentration alone is the only pointer.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The source says nothing on prices. The general price level is about unchanged; AI skills are scarce, and housing in the hub metros likely dearer.", "basis": "inferred", "reasoning": "Moderate productivity gains have little effect on the overall price level; we assume concentrated high-paid AI jobs bid up housing in the 30 hub metros.", "rests_on": ["economy.growth.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "AI skills; housing in AI-hub metros", "basis": "inferred", "rests_on": ["economy.prices.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Even with productivity and job gains for some, lower overall labour demand may hurt government budgets.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Fiscal impacts", "quote": "even in a scenario with positive productivity and employment effects for some workers, lower overall labor demand may still negatively impact government budgets", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "Displacing higher earners could hit the tax base hard at federal, state and local level.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Fiscal impacts", "quote": "disproportionate displacement of higher-earning workers could have severe impacts on the tax base", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p3", "text": "Revenue slips and spending pressure rises, especially for state and local governments in lagging places; finances are strained and the response is unclear.", "basis": "inferred", "reasoning": "Losses among some high earners and in disrupted cities shrink local tax bases while raising claims; we assume gains in hub firms only partly offset this.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.gains.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The source says nothing on financial markets. Concentrated gains would likely raise the value of leading firms without a crisis.", "basis": "inferred", "reasoning": "We assume markets price the leaders' gains; no shock is described.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Not covered: the scenario concerns only the US labour market.", "basis": "undetermined", "reason": "The source discusses no trade, capital or migration effects for this scenario." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world through which role, firm and city they are in: jobs and pay diverge, and local economies and tax bases with them.", "basis": "inferred", "reasoning": "The scenario's mechanisms sort people by position relative to AI's gains, by occupation and by place.", "rests_on": ["economy.gains.p2", "economy.gains.p3", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs and pay by role and firm; place (local economies and public services)", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Effort pays well inside AI-augmented firms and cities and much less outside them, so where you work and live matters more than how hard you work.", "basis": "inferred", "reasoning": "Concentrated gains and a structurally excluded underclass make returns depend on position.", "rests_on": ["premise.summary.p1", "premise.summary.p3", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Gains go to firms and roles best placed to capture them, and to 30 hub metros; elsewhere AI disrupts without rewarding.", "basis": "inferred", "reasoning": "Points to gains and labour.", "rests_on": ["economy.gains.p3", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Harder start outside hub firms; the report notes early-career workers are at higher risk in every scenario.", "basis": "inferred", "reasoning": "Applies the source's cross-scenario point on early-career risk to concentrated hiring.", "rests_on": ["social_contract.effort.why.p1", "other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Split in two: see the subgroups.", "basis": "inferred", "reasoning": "The scenario's divide runs through knowledge workers.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p3", "text": "[augmented-professionals] Their skills and experience pay off more than ever.", "basis": "inferred", "reasoning": "They are the workers best placed to capture the gains.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p4", "text": "[disrupted-professionals] Credentials that once paid lose value; they join a possible permanent underclass.", "basis": "inferred", "reasoning": "Displacement reaches high-income knowledge workers whose prospects then lag.", "rests_on": ["economy.labour.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[in-person] Little change in absolute terms, but trades gain ground relative to disrupted knowledge workers.", "basis": "inferred", "reasoning": "Low exposure and cited relative gains.", "rests_on": ["economy.labour.p3", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[low-income] Slightly worse in lagging communities shut out of the productive economy.", "basis": "inferred", "reasoning": "We assume low-income households are over-represented in excluded communities.", "rests_on": ["premise.summary.p3", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p7", "text": "[older] Slightly worse: displaced long-tenured workers see the largest earnings losses.", "basis": "inferred", "reasoning": "Applies the source's general finding on long-tenured displaced workers.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p8", "text": "[owners] Owners of the well-placed firms gain most.", "basis": "inferred", "reasoning": "Gains concentrate in a small share of firms.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "disrupted-professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "best_off": { "value": "augmented-professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["premise.summary.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "augmented-professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "disrupted-professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p8"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The national cost of living barely moves, but affordability diverges by place: hub-city housing gets dearer while lagging cities' incomes fall behind.", "basis": "inferred", "reasoning": "Unchanged general prices, concentrated high pay in hubs and lagging incomes elsewhere; the hub housing effect is our assumption.", "rests_on": ["economy.prices.p1", "economy.gains.p2", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Incomes diverge by role and place while the national price level holds.", "basis": "inferred", "reasoning": "Points to wages, gains and prices.", "rests_on": ["economy.wages.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Squeezed by hub housing costs if they move for AI jobs, by weak pay if they don't.", "basis": "inferred", "reasoning": "Combines the hub-housing assumption with weaker entry prospects.", "rests_on": ["economy.prices.p1", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Split: see the subgroups.", "basis": "inferred", "reasoning": "Divide runs through knowledge workers.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.essentials.who.p3", "text": "[augmented-professionals] Rising pay outpaces hub costs.", "basis": "inferred", "reasoning": "They capture the gains.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[disrupted-professionals] Lost earnings make mortgages and fixed costs harder to meet.", "basis": "inferred", "reasoning": "Displaced workers replace only part of prior earnings.", "rests_on": ["social_contract.safety-net.what.p2", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[in-person] Roughly unchanged.", "basis": "inferred", "reasoning": "Low exposure; stable prices.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[low-income] Slightly worse in lagging communities with weakening local economies.", "basis": "inferred", "reasoning": "We assume low-income households cluster in excluded places.", "rests_on": ["social_contract.effort.who.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p7", "text": "[older] Roughly unchanged for retirees; displaced older workers lose earnings.", "basis": "inferred", "reasoning": "Retirees are insulated from job effects; long-tenured displaced workers are not.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p8", "text": "[owners] Better off.", "basis": "inferred", "reasoning": "Concentrated gains.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "disrupted-professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "augmented-professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "augmented-professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "disrupted-professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p8"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "A safety net built for state-wide recessions fits poorly with shocks concentrated in particular occupations and cities; the authors suggest triggers based on occupational or regional displacement instead.", "basis": "inferred", "reasoning": "The cited proposal to switch triggers implies current state-wide triggers miss concentrated shocks.", "rests_on": ["premise.policy.p2", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.what.p2", "text": "Long-tenured displaced workers are likely to see the largest earnings losses.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "Long-tenured workers, for example, may see the worse employment outcomes and are likely to see the largest earnings losses.", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Traditional reskilling may suit highly educated displaced workers poorly.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Education and training", "quote": "This may make traditional reskilling pathways ill-suited to moving AI-displaced workers toward reemployment.", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p4", "text": "Unemployment insurance reaches only about 28% of laid-off workers and replaces about 40% of earnings.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "only about 28% of laid-off workers collect UI and the benefits only replace about 40% of their average weekly earnings", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Shocks are concentrated by occupation and place while tax bases in lagging places weaken.", "basis": "inferred", "reasoning": "Points to gains and public finances.", "rests_on": ["economy.gains.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Exposed: little work history means little unemployment cover.", "basis": "inferred", "reasoning": "We assume eligibility tied to work history.", "rests_on": ["social_contract.safety-net.what.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Split: see the subgroups.", "basis": "inferred", "reasoning": "Divide runs through knowledge workers.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[augmented-professionals] Rarely need it.", "basis": "inferred", "reasoning": "They gain.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[disrupted-professionals] Worst served: benefits replace a small share of high earnings and reskilling suits them poorly.", "basis": "inferred", "reasoning": "Combines the 40% replacement rate with the poor fit of traditional reskilling for the highly educated.", "rests_on": ["social_contract.safety-net.what.p3", "social_contract.safety-net.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "Low exposure.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[low-income] Slightly worse where local governments in lagging places are squeezed.", "basis": "inferred", "reasoning": "We assume weaker local tax bases trim local services.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[older] Displaced long-tenured workers fare badly; retirees are unchanged.", "basis": "inferred", "reasoning": "Cited largest earnings losses for long-tenured workers.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p8", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No tax change described.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "disrupted-professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "augmented-professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "augmented-professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "disrupted-professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p8"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "The scenario says nothing about hours or free time. We judge time for what matters roughly unchanged for most, worse for those pushed out of work or into worse jobs.", "basis": "inferred", "reasoning": "With hours unchanged overall, time effects follow job loss; we assume involuntary idleness and job search do not count as time gained.", "rests_on": ["economy.labour.p5", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Only displacement in disrupted roles acts on time; there is no general change in hours.", "basis": "inferred", "reasoning": "Points to labour.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Split: see the subgroups.", "basis": "inferred", "reasoning": "Divide runs through knowledge workers.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.time.who.p3", "text": "[augmented-professionals] Unchanged.", "basis": "inferred", "reasoning": "No mechanism described.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[disrupted-professionals] Worse: job loss brings stress and insecurity rather than leisure.", "basis": "inferred", "reasoning": "We assume displacement erodes time security.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p8", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "disrupted-professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "augmented-professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "disrupted-professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p8"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "The source links past job disruption from offshoring to political polarisation.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "labor market disruptions that occurred as US manufacturing moved overseas found linkages to increased political polarization", "kind": "sibling" }] },
+          { "id": "social_contract.say.what.p2", "text": "Communities structurally excluded from the productive economy, and cities left behind, are likely to feel less heard and more polarised, though less so than under mass displacement.", "basis": "inferred", "reasoning": "Applies the source's polarisation mechanism to the place-based exclusion this scenario describes; we assume the effect scales with how concentrated the losses are.", "rests_on": ["social_contract.say.what.p1", "premise.summary.p3", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Geographic and occupational divides grow while the state's capacity is intact.", "basis": "inferred", "reasoning": "Points to gains and power.", "rests_on": ["economy.gains.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No specific mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Split: see the subgroups.", "basis": "inferred", "reasoning": "Divide runs through knowledge workers.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.say.who.p3", "text": "[augmented-professionals] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[disrupted-professionals] Slightly less voice as they lose economic standing.", "basis": "inferred", "reasoning": "Polarisation mechanism applied to displaced groups.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[low-income] Slightly less voice in left-behind communities.", "basis": "inferred", "reasoning": "We assume they cluster in excluded places.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p7", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p8", "text": "[owners] Unchanged; no capture is described.", "basis": "inferred", "reasoning": "Power section.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p2"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "best_off": { "value": "augmented-professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "augmented-professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "disrupted-professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p8"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "This is the promise the scenario breaks most clearly: AI's gains are real but captured by a small share of firms, roles and places, and an excluded underclass may become permanent.", "basis": "inferred", "reasoning": "Restates the scenario's defining claims as a verdict on shared progress.", "rests_on": ["premise.summary.p1", "premise.summary.p3", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.what.p2", "text": "The authors note calls for a universal basic income or a public dividend from AI profits, but these are not part of the scenario.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "a universal basic income, or distributing a public dividend from AI model profits", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains accrue to the best-positioned firms and hub metros, with no sharing mechanism.", "basis": "inferred", "reasoning": "Points to gains and policy stance.", "rests_on": ["economy.gains.p3", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Those who reach hub firms share in gains; the rest do not.", "basis": "inferred", "reasoning": "Position decides access.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Split: see the subgroups.", "basis": "inferred", "reasoning": "Divide runs through knowledge workers.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p3", "text": "[augmented-professionals] Capture a large share of AI's gains.", "basis": "inferred", "reasoning": "They are the best-positioned workers.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p4", "text": "[disrupted-professionals] Lose out: AI takes their work without sharing its gains.", "basis": "inferred", "reasoning": "Disruption without capture.", "rests_on": ["economy.labour.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[in-person] Little share in the gains, but little loss.", "basis": "inferred", "reasoning": "Low exposure both ways.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[low-income] Fall further behind in excluded communities.", "basis": "inferred", "reasoning": "We assume they cluster in the AI underclass.", "rests_on": ["premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p7", "text": "[older] Little share unless they own shares in leading firms.", "basis": "inferred", "reasoning": "We assume retirement savings hold some equity in leading firms.", "rests_on": ["economy.finance.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p8", "text": "[owners] Owners of well-placed firms gain most.", "basis": "inferred", "reasoning": "Concentrated gains.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "disrupted-professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "best_off": { "value": "augmented-professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["premise.summary.p2"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "augmented-professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "disrupted-professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p8"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The authors say whether AI augments widely or displaces in concentrated ways depends on choices by businesses, educators and policymakers.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Conclusion", "quote": "Whether AI becomes primarily a tool of widespread human augmentation or a source of concentrated economic displacement will depend", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p2", "text": "The outcome rests on gains staying confined to firms and places positioned to capture them and on aggregate job losses staying limited. If capacity diffuses, it moves toward gradual augmentation; if displacement spreads beyond a few fault lines, toward uneven disruption or significant displacement.", "basis": "inferred", "reasoning": "The siblings differ on exactly these two dimensions: breadth of gains and scale of job loss.", "rests_on": ["source.set.p2", "premise.summary.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Across scenarios, early-career workers and those unable to use AI are at higher risk of job loss.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "As in other scenarios, certain workers, including those early in their careers and those unable to leverage AI, may be at higher risk of job loss.", "kind": "sibling" }] },
+          { "id": "other.other.p2", "text": "The report notes AI developers' claims of existential risk; the scenario itself is silent on safety.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Introduction", "quote": "prominent AI developers have likewise claimed that AI poses a potential existential threat to humanity", "kind": "framing" }] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Figures given for this scenario are listed below.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Concentrated gains", "quote": "One analysis of 195 US metro areas found that just 30 accounted for nearly 70% of all job postings seeking AI-related skills", "kind": "scenario" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Tasks in STEM fields with high AI exposure", "value": 48, "unit": "% of tasks", "year": 2024, "locator": "section: Concentrated gains", "basis": "cited" },
+          { "label": "Tasks in manual trades and production with high AI exposure", "value": 23, "unit": "% of tasks", "year": 2024, "locator": "section: Concentrated gains", "basis": "cited" },
+          { "label": "Metro areas (of 195) accounting for nearly 70% of AI-skill job postings", "value": 30, "unit": "metro areas", "year": 2026, "locator": "section: Concentrated gains", "basis": "cited" },
+          { "label": "Share of AI-skill job postings in those 30 metros", "value": "nearly 70", "unit": "%", "year": 2026, "locator": "section: Concentrated gains", "basis": "cited" },
+          { "label": "Customer service jobs shed in Phoenix, 2021–2025", "value": "nearly 24,000", "unit": "jobs", "year": 2025, "locator": "section: Concentrated gains", "basis": "cited" },
+          { "label": "Laid-off workers who collect unemployment insurance", "value": "about 28", "unit": "%", "year": 2026, "locator": "section: UI and public benefits", "basis": "cited" },
+          { "label": "Unemployment insurance replacement of average weekly earnings", "value": "about 40", "unit": "%", "year": 2026, "locator": "section: UI and public benefits", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI delivers significant productivity and employment gains in the United States, but they go to a small share of firms, roles and workers best placed to capture them.", "refs": ["premise.summary.p1", "source.geography.p1"] },
+      { "text": "Aggregate job loss stays limited or moderate, but inequality widens and a possibly permanent 'AI underclass' of workers, firms and communities is shut out of the productive economy.", "refs": ["premise.summary.p2", "premise.summary.p3", "timeline.horizon.p1"] },
+      { "text": "The divide cuts across income: well-paid knowledge workers can fall behind, trades workers gain relative to them, and about 30 metro areas pull away.", "refs": ["premise.summary.p4"] },
+      { "text": "For households, which role, firm and city they are in matters more than how hard they work.", "refs": ["social_contract.effort.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "We judge output and productivity to rise moderately: gains are significant but confined to part of the economy.", "refs": ["economy.growth.p1", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Displacement risk spans the income spectrum, including high-income knowledge workers, while trades and manual workers are less exposed and could gain relatively.", "refs": ["economy.labour.p2", "economy.labour.p3"] },
+        { "text": "Phoenix, heavy in call-centre and back-office work, already lost nearly 24,000 customer service jobs in 2021–2025.", "refs": ["economy.labour.p4", "timeline.events.p1"] },
+        { "text": "We read net employment as roughly flat with a slight rise in unemployment concentrated in disrupted roles and places.", "refs": ["economy.labour.p1", "economy.labour.p5"] }
+      ],
+      "wages": [
+        { "text": "Workers outside AI-augmented roles see their prospects lag significantly, and inequality widens.", "refs": ["economy.wages.p2", "economy.wages.wage_inequality"] },
+        { "text": "We infer median pay roughly stalls and labour's share slips, while the old college premium narrows against the trades.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Thirty of 195 metro areas account for nearly 70% of AI-skill job postings, and cities whose main industries face disruption without capturing gains lose out.", "refs": ["premise.adoption.p1", "economy.gains.p2"] },
+        { "text": "Divisions may follow existing gaps by education, geography and demography, but sometimes depart from them.", "refs": ["economy.gains.p1"] }
+      ],
+      "power": [
+        { "text": "The scenario is silent on political power; we do not add a capture mechanism and judge the state's capacity intact.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "The source says nothing on prices; we assume the general price level holds while AI skills and hub-city housing become scarce.", "refs": ["economy.prices.p1"] }
+      ],
+      "public_finances": [
+        { "text": "The authors warn that lower overall labour demand may hurt budgets even when some workers gain, and that displacing higher earners could hit the tax base hard.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "We judge public finances strained, especially for local governments in lagging places.", "refs": ["economy.public_finances.p3", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "The scenario covers only the US.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through which role, firm and city they are in, as jobs, pay and local economies diverge.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Experience and skill pay off more than ever for knowledge workers in AI-augmented roles.", "refs": ["social_contract.effort.who.p3"] },
+        { "text": "Knowledge workers in disrupted roles see credentials lose value and risk a permanent underclass, the largest loss of any group.", "refs": ["social_contract.effort.who.p4", "social_contract.effort.worst_off_change"] },
+        { "text": "Trades workers change little in absolute terms but gain ground relative to disrupted knowledge workers.", "refs": ["social_contract.effort.who.p5"] }
+      ],
+      "essentials": [
+        { "text": "We judge the national cost of living roughly unchanged but affordability to diverge by place, with hub housing dearer and lagging cities' incomes falling behind.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Displaced knowledge workers struggle most with fixed costs such as mortgages.", "refs": ["social_contract.essentials.who.p4"] }
+      ],
+      "safety-net": [
+        { "text": "Unemployment insurance reaches about 28% of laid-off workers and replaces about 40% of earnings; long-tenured workers face the largest earnings losses, and traditional reskilling may suit highly educated workers poorly.", "refs": ["social_contract.safety-net.what.p4", "social_contract.safety-net.what.p2", "social_contract.safety-net.what.p3"] },
+        { "text": "We infer a net built for state-wide recessions fits poorly with shocks concentrated by occupation and city, which is why the authors suggest occupation- or region-based triggers.", "refs": ["social_contract.safety-net.what.p1"] }
+      ],
+      "time": [
+        { "text": "The scenario says nothing about hours; we judge time unchanged for most and slightly worse for those pushed out of work.", "refs": ["social_contract.time.what.p1"] }
+      ],
+      "say": [
+        { "text": "The source links past job disruption from offshoring to political polarisation.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "We apply this to left-behind communities, which likely feel less heard, though less so than under mass displacement.", "refs": ["social_contract.say.what.p2"] }
+      ],
+      "progress": [
+        { "text": "This is the promise the scenario breaks most clearly: AI's gains are real but captured by a few firms, roles and places.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "The authors note calls for a basic income or a public AI dividend, but these are not part of the scenario.", "refs": ["social_contract.progress.what.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "The typical household changes little, but on every promise the gap widens between knowledge workers in AI-augmented roles and those in disrupted roles and places, with trades workers quietly gaining relative ground.", "refs": ["social_contract.effort.gap", "social_contract.progress.gap", "social_contract.effort.who.p5"] }
+    ],
+    "inference_notes": [
+      { "text": "Cited strongly: concentration of gains, the AI underclass, exposure across the income spectrum, trades' relative gain, and regional concentration.", "refs": ["premise.summary.p1", "premise.summary.p3", "economy.labour.p2", "economy.labour.p3", "premise.adoption.p1"] },
+      { "text": "Mostly ours and assumed: growth size, median pay, prices and hub housing, public finances, time, voice and the position of low-income and older households.", "refs": ["economy.growth.p1", "economy.wages.p3", "economy.prices.p1", "economy.public_finances.p3", "social_contract.time.what.p1", "social_contract.say.what.p2"] },
+      { "text": "The scenario says AI delivers employment gains yet limited-to-moderate aggregate disruption; we read this as gains in some roles offsetting losses in others.", "refs": ["economy.labour.p1"] }
+    ]
+  }
+}

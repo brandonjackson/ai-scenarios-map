@@ -1,0 +1,551 @@
+{
+  "id": "tcb-augmentation",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "sha256": "01cebf176ef417c5c8a89e2cc95320d6951d227b862b06f62b434eebd39de35c" }],
+  "baseline": "the time of writing (United States, 2026)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the publisher's HTML full text in full: summary, recommendations, introduction, current research, the four impact scenarios, public policy impacts and conclusion. Endnotes skipped; figure images are not in the text. The text is unpaginated, so locators are section headings. Each scenario exists in one version only; this overview follows the 'Gradual augmentation' section.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "This is one of four impact scenarios in a short policy report.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Given the wide range of possibilities for AI impacts, this section considers several scenarios:", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The four are defined by how much AI replaces workers and how widely its effects spread: gradual augmentation, concentrated gains, significant displacement and uneven disruption.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Gradual augmentation: AI primarily aids rather than replaces workers and impacts are slow to materialize.", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Significant displacement: AI leads to significant job loss across a broad range of occupations.", "kind": "sibling" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Impact Scenarios", "quote": "Uneven disruption: AI leads to significant displacement but in a limited subset of occupations.", "kind": "sibling" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "Concentrated gains (tcb-concentrated), significant displacement (tcb-displacement), uneven disruption (tcb-uneven); set by scale and spread of labour-market effects", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The Conference Board presents the scenarios as possibilities for leaders to prepare for, not as forecasts.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: report summary", "quote": "this report examines four potential labor-force impact scenarios and identifies steps policymakers, business leaders, and educators can take", "kind": "framing" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Conclusion", "quote": "policymakers, educators, and employers should evaluate potential impact scenarios and prepare workers, policies, and programs", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call this 'one plausible scenario' but give no probability and say it is unclear which scenario will unfold.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "One plausible scenario is that AI quickly becomes a common workplace tool", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Public Policy Impacts", "quote": "It remains unclear which labor market impact scenario will unfold as AI is integrated into the workplace", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The report is about the US labour market.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: report summary", "quote": "AI is spreading through US workplaces more quickly than previous technologies", "kind": "framing" }] }
+        ],
+        "values": { "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] }, "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] } }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The only time marker is a Conference Board projection for the next three years.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "Analysis from The Conference Board projects that within three years", "kind": "scenario" }] },
+          { "id": "timeline.horizon.p2", "text": "We read it as a path: AI spreads from some roles to most employees over roughly three years from 2026, with effects building slowly.", "basis": "inferred", "reasoning": "The scenario describes a sequence (novel tool, then standard capability) and anchors it to a three-year projection from the 2026 report date.", "rests_on": ["timeline.horizon.p1", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "about three years from 2026 (to around 2029)", "basis": "inferred", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "approximate", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "AI starts as a tool limited to some roles and becomes a standard capability for most employees.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "first as a novel tool limited to certain roles and use cases but eventually a standard capability for most employees", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Within three years, 15–25% of cognitive-workforce jobs remain human-only and 60–70% involve human–AI collaboration.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "just 15–25% of jobs in the cognitive workforce", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "whereas 60–70% of jobs will involve collaboration between humans and AI", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "Shifts in hiring away from early-career workers are already visible between 2022 and 2026.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "job postings for computer technology professionals shifted toward longer-tenured workers between 2022 and 2026", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI quickly becomes a common workplace tool, but productivity gains and changes to jobs arrive slowly.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "AI quickly becomes a common workplace tool with broad adoption, but productivity gains and task disruption are slower to materialize at scale", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Workers use AI for routine cognitive tasks and supervise it; overall employment barely moves. The costs fall on people who struggle to use AI and on early-career workers whose tasks AI can do. Some jobs, notably in health care, become less burdensome. For households this is close to business as usual with a narrower entry ladder.", "basis": "inferred", "reasoning": "Condenses the scenario's cited claims on tasks, employment, early-career hiring and burnout.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p4", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI handles basic cognitive tasks: summarising, analysing data, writing code, answering routine questions.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "Workers may use AI to complete basic tasks including summarizing documents, analyzing data, generating code, or answering routine questions", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "The scenario can hold even if capabilities rise fast; what is slow is adoption, not the technology.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "this scenario may occur even if AI capabilities increase rapidly", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "AI is unreliable outside its frontier: consultants using it on such tasks were 19% less likely to be correct.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Productivity", "quote": "consultants with access to AI were 19% less likely to produce correct solutions than those without AI access", "kind": "framing" }] },
+          { "id": "premise.capabilities.p4", "text": "Physical work is barely touched: the scenario concerns the cognitive workforce and says nothing of robotics.", "basis": "inferred", "reasoning": "The scenario's figures cover only knowledge-work jobs; we assume no meaningful robotics within the window, which the source does not state.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p4"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption follows the pattern of the PC and the internet.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "AI integration in the workplace could resemble the adoption of other technologies such as the personal computer and the internet", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Firms keep humans in the loop for risk, compliance, quality, trust and liability reasons, and many lack the data, systems and management capacity to use AI fully.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "firms may choose to keep humans in the loop because of risk, compliance, quality control, customer trust, liability", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "organizations may also lack the data, integrated systems, workflow discipline, and management capacity required to fully leverage AI capabilities", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p3", "text": "Use spreads fast but the reorganisation of work that would change jobs is gradual; we classify the pace as gradual because that is what reaches households.", "basis": "inferred", "reasoning": "The scenario separates quick tool use from slow embedding; job effects follow the latter.", "rests_on": ["premise.summary.p1", "premise.adoption.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AI investment is projected to exceed $1 trillion in 2026.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Introduction", "quote": "AI-related invested is projected to exceed $1 trillion in 2026", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "The source says nothing about who supplies AI. We assume today's market of a few large model providers persists.", "basis": "inferred", "reasoning": "Adds the assumption that the current frontier-provider structure, implied by the scale of investment and the developers the report names, carries on.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Public policy is one of the factors that could slow adoption, alongside workforce, firm and market factors.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "organizational policies and strategy, market dynamics, and public policy", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "Modest job effects would look like a mild recession and need no special policy response.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "might resemble a traditional mild to moderate recession and not require specialized policy responses", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "The authors recommend, for every scenario, better data and early-warning indicators, more training, and modernising unemployment insurance before a shock.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Recommendations", "quote": "Improve data collection and establish early-warning indicators", "kind": "commentary" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Recommendations", "quote": "Policymakers should improve these systems before a major shock occurs rather than attempting to build capacity during a crisis.", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p4", "text": "The scenario does not depend on new policy; the brakes on AI are mostly inside firms.", "basis": "inferred", "reasoning": "The scenario's causes are firm choices and capacity; the source says no specialised response is needed at this scale.", "rests_on": ["premise.adoption.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p4"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "A projection the report cites puts AI's boost to productivity growth at up to 0.2 points a year in the 2030s, fading as adoption saturates.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Productivity", "quote": "as high as 0.2 percentage points annually in the 2030s", "kind": "framing" }] },
+          { "id": "economy.growth.p2", "text": "AI may relieve capacity constraints in some sectors, such as hospital staffing.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "AI may also help relieve capacity constraints in certain sectors.", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Output and productivity rise slightly above trend over the window, mainly in knowledge work and health care.", "basis": "inferred", "reasoning": "Broad use with slow embedding gives small, spread-out gains, consistent with the cited productivity projection.", "rests_on": ["premise.summary.p1", "economy.growth.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Workers review AI output, design prompts and workflows, and handle exceptions.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "workers review AI outputs, design prompts and workflows, and manage exceptions and fringe cases", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Overall employment barely changes, or changes only slowly.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "AI might have minimal impact on employment levels overall or impacts would be slow to develop", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "Workers who struggle to use AI do worse than their peers.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "those who struggle to use AI may experience worse employment outcomes than their peers", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Early-career workers whose abilities AI can replace fare worse, while demand rises for longer-tenured staff who handle complex tasks.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "early career employees whose abilities can be replaced by AI might see worse employment outcomes while demand increases for longer tenured employees", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "Unemployment and hours stay roughly where they are; some clinicians lose after-hours paperwork.", "basis": "inferred", "reasoning": "Stable employment implies stable unemployment; the source notes less after-hours documentation but gives no economy-wide hours effect. We assume hours are unchanged overall.", "rests_on": ["economy.labour.p2", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["source.set.p2", "economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Early studies find no significant negative wage effects in AI-exposed jobs, and possible gains for lower-skilled workers.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Employment Impacts", "quote": "Other early studies have not found significant negative wage effects for workers in AI-exposed occupations", "kind": "framing" }] },
+          { "id": "economy.wages.p2", "text": "In customer support, AI's productivity gains went mostly to novice and low-skilled workers.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Productivity", "quote": "these gains were driven largely by novice and low-skilled workers (34% increase)", "kind": "framing" }] },
+          { "id": "economy.wages.p3", "text": "Typical real pay edges up with productivity. Two forces pull on inequality in opposite directions: AI lifts weaker performers, but employers pay more for experienced staff who can manage AI. Labour's share holds roughly steady.", "basis": "inferred", "reasoning": "Small productivity gains with stable employment pass slowly into pay; the novice-boost evidence compresses pay within jobs while the shift in demand toward tenure widens it between career stages. We assume no change in bargaining power.", "rests_on": ["economy.growth.p3", "economy.labour.p4", "economy.wages.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "wage_inequality": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Younger, more educated and higher-earning workers adopt AI fastest.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Adoption trends", "quote": "certain groups have adopted the technology at higher rates, including younger workers, those with more education, and higher earners", "kind": "framing" }] },
+          { "id": "economy.gains.p2", "text": "Gains are spread fairly widely: most employees use AI, adopting firms gain modestly, experienced staff and health-care workers and patients benefit. No group captures a large share.", "basis": "inferred", "reasoning": "With 60–70% of cognitive jobs collaborating with AI and employment stable, gains reach workers through their jobs rather than through displacement rents. We assume competitive product markets pass some gains to consumers.", "rests_on": ["timeline.events.p2", "economy.labour.p2", "economy.labour.p4", "economy.growth.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "experienced staff who manage AI; adopting firms; health-care workers and patients", "basis": "inferred", "rests_on": ["economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The scenario says nothing about political power. With jobs stable and gains spread, nothing in it shifts power toward AI owners or weakens the state.", "basis": "inferred", "reasoning": "No displacement or concentration mechanism operates here; we assume the existing balance of power holds.", "rests_on": ["economy.labour.p2", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The source says nothing on prices. Small productivity gains leave the household price level about where it is; experienced workers who can manage AI become the scarce input.", "basis": "inferred", "reasoning": "Slight productivity growth has little visible effect on the price level; the cited shift in demand toward tenured staff marks what becomes scarce. We assume no energy or housing shock.", "rests_on": ["economy.growth.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "experienced workers who can manage AI and complex tasks", "basis": "inferred", "rests_on": ["economy.prices.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "If AI mostly raises productivity and preserves jobs, tax revenue is neutral to positive.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Fiscal impacts", "quote": "If AI mostly raises worker productivity and preserves employment, tax revenue should be neutral to positive overall", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "Revenue edges up, spending pressure is unchanged, and no fiscal response is needed.", "basis": "inferred", "reasoning": "Follows from the cited neutral-to-positive revenue and the absence of extra benefit claims when employment is stable.", "rests_on": ["economy.public_finances.p1", "premise.policy.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The source says nothing on financial markets. Slow, steady gains give no trigger for a crash or boom.", "basis": "inferred", "reasoning": "We assume large AI investment neither pays off dramatically nor collapses within the window, matching the scenario's slow gains.", "rests_on": ["premise.provision.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Not covered: the scenario concerns only the US labour market.", "basis": "undetermined", "reason": "The source discusses no trade, capital or migration effects for this scenario, and nothing in it supports a defensible inference." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through the content and quality of their jobs, through entry-level hiring, and through health services. Pay, prices and taxes barely move.", "basis": "inferred", "reasoning": "The scenario's mechanisms act on tasks, hiring and health-care capacity, not on employment levels or prices.", "rests_on": ["economy.labour.p1", "economy.labour.p4", "economy.growth.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "job content and quality; entry-level hiring; health services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work still pays and jobs are secure for most, but the return to effort now depends on using AI well, and the first rung of the ladder narrows for some entrants.", "basis": "inferred", "reasoning": "Combines stable employment with the cited penalties for weak AI users and replaceable early-career workers.", "rests_on": ["economy.labour.p2", "economy.labour.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AI takes over routine entry tasks while raising demand for staff who supervise it and handle exceptions.", "basis": "inferred", "reasoning": "Task substitution at the bottom of the career ladder and complementarity higher up.", "rests_on": ["economy.labour.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Fewer openings where AI can do their tasks, as hiring shifts to tenured staff; their faster AI adoption partly offsets this.", "basis": "inferred", "reasoning": "Direct application of the cited early-career effect, offset by younger workers' higher adoption.", "rests_on": ["economy.labour.p4", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Experienced staff who manage AI gain; those who struggle with it fall behind.", "basis": "inferred", "reasoning": "Cited rising demand for tenured employees, and cited penalty for weak AI users.", "rests_on": ["economy.labour.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Little change: the scenario concerns cognitive work.", "basis": "inferred", "reasoning": "We assume manual and care work is largely outside AI's reach in this window.", "rests_on": ["premise.capabilities.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Little change; AI tools lift novice and low-skilled workers' output most, which may help those in office jobs.", "basis": "inferred", "reasoning": "Applies the novice-boost evidence to low-paid office workers; we assume some of it reaches pay.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Mixed: tenure is valued, but older workers who find AI hard risk the poorer outcomes of weak adopters.", "basis": "inferred", "reasoning": "We assume older workers adopt AI less, given younger workers adopt more.", "rests_on": ["economy.labour.p3", "economy.labour.p4", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Adopting firms gain modest productivity.", "basis": "inferred", "reasoning": "Follows from slight productivity gains.", "rests_on": ["economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "The entry-level squeeze is already visible in 2022–2026 postings and continues as AI becomes standard over about three years.", "basis": "inferred", "reasoning": "Links the cited posting shift to the three-year diffusion path.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "AI tools help hospital systems allocate staff and monitor patients remotely.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "AI tools have helped hospital systems optimize staffing allocations and improve remote patient monitoring", "kind": "scenario" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "The cost of living against incomes barely changes; health care may get slightly easier to access.", "basis": "inferred", "reasoning": "Stable prices and slightly rising pay leave affordability about where it is; capacity relief in hospitals may ease access, though we assume no price effect.", "rests_on": ["economy.prices.p1", "economy.wages.p3", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "No large price or income shock: productivity gains are small and spread out.", "basis": "inferred", "reasoning": "Points to the growth and prices passages.", "rests_on": ["economy.growth.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Slightly squeezed if a weaker start lowers early earnings.", "basis": "inferred", "reasoning": "Fewer entry openings feed through to income.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Unchanged.", "basis": "inferred", "reasoning": "Stable jobs and prices.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "Stable jobs and prices.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "Stable prices and benefits.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] May gain slightly as heavier users of health care that AI helps hospitals deliver.", "basis": "inferred", "reasoning": "We assume older people use more hospital care and so benefit most from capacity relief.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No change in essentials for the well-off.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Any easing in health care builds slowly as tools spread; there is no turning point.", "basis": "inferred", "reasoning": "Follows the gradual diffusion path.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net faces little extra demand and works as it does today.", "basis": "inferred", "reasoning": "Stable employment means few extra claims; the source says modest effects need no special response.", "rests_on": ["economy.labour.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.what.p2", "text": "Today's unemployment insurance reaches only about 28% of laid-off workers and replaces about 40% of earnings.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: UI and public benefits", "quote": "only about 28% of laid-off workers collect UI and the benefits only replace about 40% of their average weekly earnings", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Steady jobs and neutral-to-positive revenue keep the system funded and uncongested.", "basis": "inferred", "reasoning": "Points to labour and public finances.", "rests_on": ["economy.labour.p2", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Slightly exposed: those who never land a first job have little claim on unemployment insurance.", "basis": "inferred", "reasoning": "We assume eligibility rules tied to work history; entrants squeezed out of hiring fall through.", "rests_on": ["social_contract.effort.who.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Unchanged; the few displaced weak AI users meet today's thin cover.", "basis": "inferred", "reasoning": "Few displacements and an unchanged system.", "rests_on": ["economy.labour.p3", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No new risk.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "Benefits are neither cut nor expanded.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No fiscal pressure on pensions.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No tax change needed.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "No change over the window.", "basis": "inferred", "reasoning": "No shock occurs on this path.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "AI can take over low-value, repetitive or onerous tasks, which may raise job satisfaction and retention.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "AI could potentially improve employee satisfaction and retention if the technology is used to complete low-value, repetitive, or onerous tasks", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p2", "text": "After 30 days with an AI scribe, clinician burnout fell from 52% to 39%, with less after-hours documentation.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "the share of participating clinicians reporting burnout fell from 52% to 39%", "kind": "scenario" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "less after-hours documentation time, and greater ability to focus on patients", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "AI absorbs drudge work while people keep the job, so the gain shows up as less strain rather than fewer jobs.", "basis": "inferred", "reasoning": "Augmentation with stable employment turns time savings into job quality.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No mechanism acts on their time.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Less paperwork and burnout, as with clinicians using AI scribes.", "basis": "inferred", "reasoning": "Extends the cited clinician result to other documentation-heavy professional work.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Care staff may gain slightly from better hospital staffing allocation.", "basis": "inferred", "reasoning": "We assume optimised staffing eases workloads for nurses and care staff.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "No mechanism acts on their time.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No mechanism acts on their time.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No mechanism acts on their time.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Relief builds as AI tools become standard over about three years.", "basis": "inferred", "reasoning": "Follows the diffusion path.", "rests_on": ["timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p2", "social_contract.time.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "In the displacement scenario, by contrast, the source links job disruption to political polarisation.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Significant displacement", "quote": "labor market disruptions that occurred as US manufacturing moved overseas found linkages to increased political polarization", "kind": "sibling" }] },
+          { "id": "social_contract.say.what.p2", "text": "Here, with little displacement, there is no such pressure; people's political voice is unchanged.", "basis": "inferred", "reasoning": "The polarising mechanism the source names needs job loss, which this scenario lacks; we assume nothing else shifts voice.", "rests_on": ["social_contract.say.what.p1", "economy.labour.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Stable employment and spread-out gains leave political power where it is.", "basis": "inferred", "reasoning": "Points to labour, gains and power.", "rests_on": ["economy.labour.p2", "economy.gains.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No concentration of power in this scenario.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "No change over the window.", "basis": "inferred", "reasoning": "No shock on this path.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI scribes and documentation tools can cut administrative burden in health care, freeing clinicians for patient care.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Gradual augmentation", "quote": "AI scribes and documentation tools in health care have the potential to reduce administrative burden", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "AI's benefits reach most people modestly, through their jobs and through health care. Ownership of the gains is not discussed.", "basis": "inferred", "reasoning": "Broad workplace use and health-care relief spread benefits; we assume no shift in who owns capital.", "rests_on": ["economy.gains.p2", "social_contract.progress.what.p1", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Augmentation spreads use across most employees, and gains are small and broad rather than captured.", "basis": "inferred", "reasoning": "Points to labour and gains.", "rests_on": ["economy.labour.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Mixed: younger people use AI most, but some lose the entry jobs where they would learn.", "basis": "inferred", "reasoning": "Higher adoption against the early-career hiring squeeze.", "rests_on": ["economy.gains.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain most, as the main users of AI at work.", "basis": "inferred", "reasoning": "More educated and higher earners adopt fastest.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain slightly as patients and from eased care workloads.", "basis": "inferred", "reasoning": "Health-care relief reaches them as users and staff.", "rests_on": ["social_contract.time.who.p3", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain slightly as patients and, in office jobs, from AI's boost to less experienced workers.", "basis": "inferred", "reasoning": "Novice-boost evidence plus health access.", "rests_on": ["economy.wages.p2", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain slightly as heavy users of health care.", "basis": "inferred", "reasoning": "We assume older people use more health care.", "rests_on": ["social_contract.essentials.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Gain modestly from productivity.", "basis": "inferred", "reasoning": "Slight productivity gains.", "rests_on": ["economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Benefits accumulate slowly over the window as tools become standard.", "basis": "inferred", "reasoning": "Follows the diffusion path.", "rests_on": ["timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The authors say whether AI augments or displaces depends on choices by businesses, educators and policymakers, not only on technology.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Conclusion", "quote": "will depend not only on what the technology can do but also on the choices that businesses, educators, and policymakers make", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p2", "text": "Use of AI for automation, rather than augmentation, has recently increased, and effects may grow as firms' AI abilities mature.", "basis": "cited", "evidence": [
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Adoption trends", "quote": "More recently, usage of AI for automation", "kind": "framing" },
+            { "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Employment Impacts", "quote": "as firm-level abilities increase, impacts may be more significant", "kind": "framing" }
+          ] },
+          { "id": "conditions.conditions.p3", "text": "The scenario holds while firms keep humans in the loop and lack the capacity to automate. If those brakes lift and automation use keeps growing, it tips toward uneven disruption or significant displacement.", "basis": "inferred", "reasoning": "The brakes are the scenario's stated cause; the cited automation trend and maturing firm capacity are what would remove them.", "rests_on": ["premise.adoption.p2", "conditions.conditions.p2", "source.set.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "The report notes AI developers' claims of existential risk and that many experts dispute them; the scenario itself is silent on safety.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Introduction", "quote": "prominent AI developers have likewise claimed that AI poses a potential existential threat to humanity", "kind": "framing" }] },
+          { "id": "other.other.p2", "text": "One in three US metro areas is in the top tier of AI preparedness, so take-up varies by place.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Adoption trends", "quote": "just about one-third of US metro areas in the top tier of AI preparedness", "kind": "framing" }] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Figures given for this scenario and the shared framing are listed below.", "basis": "cited", "evidence": [{ "source": "conference-board-ai-labor-force-2026", "file": "fulltext.txt", "locator": "section: Adoption trends", "quote": "about 18% of firms and 41% of workers reported using AI through the end of 2025", "kind": "framing" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Cognitive-workforce jobs that remain human-only within three years", "value": "15–25", "unit": "% of jobs", "year": 2029, "locator": "section: Gradual augmentation", "basis": "cited" },
+          { "label": "Cognitive-workforce jobs involving human–AI collaboration within three years", "value": "60–70", "unit": "% of jobs", "year": 2029, "locator": "section: Gradual augmentation", "basis": "cited" },
+          { "label": "Clinicians reporting burnout before an AI scribe", "value": 52, "unit": "%", "year": 2025, "locator": "section: Gradual augmentation", "basis": "cited" },
+          { "label": "Clinicians reporting burnout after 30 days with an AI scribe", "value": 39, "unit": "%", "year": 2025, "locator": "section: Gradual augmentation", "basis": "cited" },
+          { "label": "US firms using AI", "value": 18, "unit": "% of firms", "year": 2025, "locator": "section: Adoption trends", "basis": "cited" },
+          { "label": "US workers using AI", "value": 41, "unit": "% of workers", "year": 2025, "locator": "section: Adoption trends", "basis": "cited" },
+          { "label": "Peak projected AI boost to annual productivity growth", "value": 0.2, "unit": "percentage points a year", "year": "2030s", "locator": "section: Productivity", "basis": "cited" },
+          { "label": "Total factor productivity growth", "value": 0.8, "unit": "%", "year": 2025, "locator": "section: Productivity", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI quickly becomes a common workplace tool in the United States, but productivity gains and changes to jobs arrive slowly.", "refs": ["premise.summary.p1", "source.geography.p1"] },
+      { "text": "Within three years most cognitive-workforce jobs involve working alongside AI, while workers review its output and handle exceptions.", "refs": ["timeline.events.p2", "economy.labour.p1"] },
+      { "text": "Overall employment barely changes; the costs fall on workers who struggle with AI and early-career workers whose tasks it can do.", "refs": ["economy.labour.p2", "economy.labour.p3", "economy.labour.p4"] },
+      { "text": "For households this is close to business as usual: pay edges up, the safety net is untested, and some jobs become less draining.", "refs": ["premise.summary.p2", "economy.wages.p3", "social_contract.safety-net.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "A projection the report cites puts AI's boost to productivity growth at up to 0.2 points a year in the 2030s, and AI may relieve capacity constraints in sectors such as hospitals.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We read this as slightly faster growth in output and productivity, concentrated in knowledge work and health care.", "refs": ["economy.growth.p3", "economy.growth.gdp", "economy.growth.productivity"] }
+      ],
+      "labour": [
+        { "text": "AI does basic cognitive tasks while people review its output and manage exceptions, and employment barely moves.", "refs": ["premise.capabilities.p1", "economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Workers who struggle with AI do worse, and hiring shifts from early-career to longer-tenured staff, a shift already visible in 2022–2026 postings.", "refs": ["economy.labour.p3", "economy.labour.p4", "timeline.events.p3"] },
+        { "text": "We assume unemployment and hours stay roughly where they are.", "refs": ["economy.labour.p5"] }
+      ],
+      "wages": [
+        { "text": "Early studies find no significant negative wage effects in AI-exposed jobs, and AI's productivity boost goes mostly to novice and low-skilled workers.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "We infer typical real pay edges up, with inequality pulled both ways: compressed within jobs, widened between career stages.", "refs": ["economy.wages.p3", "economy.wages.median_wage", "economy.wages.wage_inequality"] }
+      ],
+      "gains": [
+        { "text": "Younger, more educated and higher-earning workers adopt AI fastest.", "refs": ["economy.gains.p1"] },
+        { "text": "Because most employees use AI and keep their jobs, we judge gains to be broadly spread among experienced staff, adopting firms, and health-care workers and patients.", "refs": ["economy.gains.p2", "economy.gains.distribution"] }
+      ],
+      "power": [
+        { "text": "The scenario is silent on power; with jobs stable and gains spread, we see no shift toward AI owners.", "refs": ["economy.power.p1", "economy.power.state_capture"] }
+      ],
+      "prices": [
+        { "text": "The source says nothing on prices; we assume the price level is roughly unchanged and that experienced workers who can manage AI become the scarce input.", "refs": ["economy.prices.p1"] }
+      ],
+      "public_finances": [
+        { "text": "The authors expect tax revenue to be neutral to positive if AI raises productivity and preserves jobs.", "refs": ["economy.public_finances.p1"] },
+        { "text": "With few extra claims, we see no fiscal strain and no response needed.", "refs": ["economy.public_finances.p2", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "The scenario covers only the US and says nothing about other countries.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world mainly through the content and quality of their jobs, entry-level hiring and health services, not through pay, prices or taxes.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work still pays for most, but the return now depends on using AI well.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Entrants face fewer openings where AI can do their tasks, while experienced professionals who manage AI gain.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p2"] },
+        { "text": "Older workers are mixed: tenure is valued, but those who find AI hard risk falling behind.", "refs": ["social_contract.effort.who.p5"] }
+      ],
+      "essentials": [
+        { "text": "AI tools help hospitals allocate staff and monitor patients remotely.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Otherwise we judge the cost of living against incomes to be roughly unchanged, with older people gaining slightly as heavy users of health care and entrants slightly squeezed.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.who.p5", "social_contract.essentials.who.p1"] }
+      ],
+      "safety-net": [
+        { "text": "Unemployment insurance today reaches only about 28% of laid-off workers and replaces about 40% of earnings.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "With little displacement the system is not tested; entrants who never land a first job are the most exposed to its gaps.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.who.p1"] }
+      ],
+      "time": [
+        { "text": "AI can take over repetitive or onerous tasks; after 30 days with an AI scribe, clinician burnout fell from 52% to 39%.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "We extend this to other paperwork-heavy professions, so time and job quality improve slightly for professionals, while most other groups see no change.", "refs": ["social_contract.time.who.p2", "social_contract.time.why.p1"] }
+      ],
+      "say": [
+        { "text": "The source links job disruption to polarisation only in its displacement scenario.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "Here, with little displacement, we judge political voice unchanged for every group.", "refs": ["social_contract.say.what.p2", "social_contract.say.why.p1"] }
+      ],
+      "progress": [
+        { "text": "AI scribes and documentation tools can cut administrative burden in health care.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We judge AI's benefits to reach most people modestly through jobs and health care, with professionals gaining most and entrants mixed.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.who.p2", "social_contract.progress.who.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise holds or improves slightly for the typical household; the one consistent loser is the entrant, whose first rung narrows, while experienced professionals gain most.", "refs": ["social_contract.effort.who.p1", "social_contract.progress.who.p2"] }
+    ],
+    "inference_notes": [
+      { "text": "The scenario text is short and cites tasks, employment, early-career hiring, burnout and health care; nearly all of the economy and household picture is our inference.", "refs": ["source.reading.p1", "premise.summary.p2"] },
+      { "text": "Assumed and low-confidence: pay, prices, finance, provider structure, and effects on older and low-income households.", "refs": ["economy.wages.p3", "economy.prices.p1", "economy.finance.p1", "premise.provision.p2"] },
+      { "text": "The fiscal and safety-net judgements lean on the authors' general commentary rather than this scenario's text.", "refs": ["economy.public_finances.p1", "premise.policy.p2"] }
+    ]
+  }
+}
