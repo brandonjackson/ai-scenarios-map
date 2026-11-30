@@ -1,0 +1,494 @@
+{
+  "id": "anthropic-modest",
+  "schema_version": "0.4.0",
+  "written": "2026-11-29",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "sha256": "c9aeb0f989efcf8619690782e19c217dc655e0fd71340dbc7ac3c3028a1b596f" }],
+  "baseline": "the same US economy in 2030 without AI (the model's no-AI counterfactual); labour shares are compared with today's 60/40 split",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full captured text of the Anthropic Institute's web explorer 'Scenarios for our Economic Future' (v1.0, September 2026). The technical report it summarises (Korinek et al., 2026) is not in the captured text, so model details and chart values not printed as text could not be read.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The explorer is unpaginated. Locators are its section headings.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "partial", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The authors present three scenarios chosen to capture distinct kinds of impact.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'There are many possible futures'", "quote": "The three scenarios we share capture distinct kinds of impact.", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "All three come from one model that treats jobs as bundles of tasks AI can augment, automate, leave alone or create.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'The economy is made out of tasks'", "quote": "This model represents all the jobs people do in the economy as bundles of tasks.", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "anthropic-substantial and anthropic-extreme: three settings of one task-based model of the US economy, spanning modest, substantial and extreme impact", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present a model of how AI might affect US jobs, growth and unemployment.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'What will our economic future look like?'", "quote": "a model of how AI might affect jobs, growth, and unemployment in the US in coming years", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "They ask readers to treat it as a thinking tool, not a forecast.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Disclaimer and thanks to reviewers'", "quote": "The scenario explorer should be viewed as a tool for thinking about what different technological developments would imply for the economy", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "model-result", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "Some external reviewers felt the modest scenario understates what is already visible in the data.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Disclaimer and thanks to reviewers'", "quote": "while others felt the most modest one understates what is already visible in the data", "kind": "commentary" }] },
+          { "id": "source.authors_likelihood.p2", "text": "The typical respondent to the authors' survey of over 10,000 Americans expects outcomes close to the substantial scenario, not this one.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'People’s expectations'", "quote": "GDP is 10% higher by 2030 than it would be without AI, and the overall unemployment rate has risen to around 5%", "kind": "survey" }] },
+          { "id": "source.authors_likelihood.p3", "text": "The authors themselves give no probability for any scenario.", "basis": "inferred", "reasoning": "The text reports reviewer and survey views but nowhere states the authors' own odds.", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "inferred", "rests_on": ["source.authors_likelihood.p3"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The model covers the US economy.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'From tasks to the economy'", "quote": "if you add up every single instance of tasks performed in the US", "kind": "framing" }] }
+        ],
+        "values": { "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] }, "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] } }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "Results describe the economy in 2030.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'What will our economic future look like?'", "quote": "The model will show you what the economy in 2030 might look like if your predictions come true", "kind": "framing" }] },
+          { "id": "timeline.horizon.p2", "text": "Outcomes are measured against the same economy without AI.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 3: Wages'", "quote": "Pay by occupation group, percent above the same economy without AI", "kind": "framing" }] },
+          { "id": "timeline.horizon.p3", "text": "We treat the scenario as a snapshot of 2030 against a no-AI counterfactual; the path from 2026 is mentioned but not described.", "basis": "inferred", "reasoning": "Every reported number is a 2030 level compared with the no-AI economy; only one sentence refers to change between 2026 and 2030.", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p3"] },
+          "window": { "value": "by 2030", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "From 2026 to 2030, jobs in knowledge work decline and jobs elsewhere grow.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 2: Job reallocation'", "quote": "the number of jobs available in occupations AI affects (knowledge work) decreases", "kind": "framing" }] },
+          { "id": "timeline.events.p2", "text": "In this scenario the gains arrive gradually.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'There are many possible futures'", "quote": "within the historical norm for new technologies, and they arrive gradually", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI has roughly the impact the internet had.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'There are many possible futures'", "quote": "In the modest scenario, AI has roughly the same kind of impact as the internet did.", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Its effect is hard to see in macroeconomic data.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'There are many possible futures'", "quote": "hard to see the effect of AI in macroeconomic data", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "By 2030 GDP is 1.6% above the no-AI path, and unemployment stays within its historical range while wages stay flat or rise by industry. Jobs change task by task rather than disappear.", "basis": "inferred", "reasoning": "Combines the scenario's GDP figure with the framing statement that covers scenarios from business as usual up to doubled growth.", "rests_on": ["economy.growth.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "In the model AI can speed up a task, automate it, leave it alone, or create new tasks.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'The economy is made out of tasks'", "quote": "AI can help people do a given task better or faster. It can automate the task.", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "No scenario includes hyper-capable robots.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'The future is not predetermined'", "quote": "we did not include scenarios where humanity develops hyper-capable robots", "kind": "framing" }] },
+          { "id": "premise.capabilities.p3", "text": "The substantial sibling has AI able to do half of all knowledge work by 2030; this scenario sits below that.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'There are many possible futures'", "quote": "AI is capable of doing half of all knowledge work by 2030, the majority of it autonomously", "kind": "sibling" }] },
+          { "id": "premise.capabilities.p4", "text": "AI here is a broad assistant for knowledge work, mostly augmenting people, with little physical capability.", "basis": "inferred", "reasoning": "Internet-scale impact and a capability level below the substantial sibling imply assistance rather than doing most cognitive work.", "rests_on": ["premise.summary.p1", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p4"] }, "physical": { "value": "little", "basis": "cited", "rests_on": ["premise.capabilities.p2"] } }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is gradual, within the historical norm for new technologies.", "basis": "inferred", "reasoning": "The source says gains arrive gradually and within historical norms; gradual gains imply gradual take-up.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The source does not say who supplies AI. We assume a few frontier providers, as at the time of writing.", "basis": "inferred", "reasoning": "Adds a fact about today's industry; the model itself has no AI-supplier sector.", "rests_on": ["source.set.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The model leaves out policy responses, business cycles, demand and financial disruptions, and catastrophic risks.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Disclaimer and thanks to reviewers'", "quote": "it leaves out policy responses, business cycles, potential aggregate demand or financial market disruptions, and possible catastrophic risks", "kind": "framing" }] },
+          { "id": "premise.policy.p2", "text": "Outside the scenario, the authors say the model will inform research on interventions for labour market disruption.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'The future is not predetermined'", "quote": "will inform the research Anthropic funds to identify effective interventions for labor market disruptions", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "US GDP in 2030 is $34.1 trillion, 1.6% above the no-AI path.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 1: GDP growth'", "quote": "+1.6%$34.1T GDP", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "GDP is measured at 2025 prices.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 1: GDP growth'", "quote": "*GDP is calculated at 2025 price levels", "kind": "framing" }] },
+          { "id": "economy.growth.p3", "text": "Productivity rises slightly, mostly where AI augments knowledge tasks.", "basis": "inferred", "reasoning": "With labour inputs roughly unchanged, a 1.6% higher output is a productivity gain of similar size, coming from augmented tasks.", "rests_on": ["economy.growth.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "slight", "figure": { "value": "+1.6", "unit": "% above no-AI GDP", "year": 2030, "locator": "section 'Finding 1: GDP growth'" }, "basis": "cited", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "From business as usual up to doubled growth, unemployment stays within its historical range.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'What will our economic future look like?'", "quote": "unemployment stays within the historical range and wages remain flat or rise depending on the industry", "kind": "framing" }] },
+          { "id": "economy.labour.p2", "text": "Across scenarios, unemployment rises in knowledge work and falls elsewhere.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 2: Job reallocation'", "quote": "Unemployment in knowledge work rises; in other occupations, it falls", "kind": "framing" }] },
+          { "id": "economy.labour.p3", "text": "Here the shift is small: few workers need to change occupation, total employment and unemployment barely move, and AI mostly augments tasks.", "basis": "inferred", "reasoning": "The source ties unemployment to the amount of occupational switching; internet-scale impact implies little switching.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.labour.p4", "text": "The source says nothing about hours; we assume they are unchanged.", "basis": "inferred", "reasoning": "Adds an assumption: the model adjusts through occupations and unemployment, not hours per worker.", "rests_on": ["source.set.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p1", "economy.labour.p3"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "mode": { "value": "mostly-augmentation", "basis": "inferred", "rests_on": ["economy.labour.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "In all three scenarios average wages rise, with the rise concentrated outside knowledge work.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 3: Wages'", "quote": "Across the three scenarios, average wages rise, but this increase is concentrated in occupations outside of knowledge work.", "kind": "framing" }] },
+          { "id": "economy.wages.p2", "text": "More productive knowledge work raises demand for manual work, such as construction.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 3: Wages'", "quote": "resulting in rising demand for construction workers, which pushes those wages higher", "kind": "framing" }] },
+          { "id": "economy.wages.p3", "text": "Labour takes 59.4% of GDP and capital 40.6%, up 0.6 points from today.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 4: Labor vs. capital share'", "quote": "59.4%to labor40.6%to capital (up 0.6 points)", "kind": "scenario" }] },
+          { "id": "economy.wages.p4", "text": "Total labour income is about 0.6% above the no-AI path and capital income about 3% above it.", "basis": "inferred", "reasoning": "Arithmetic: no-AI GDP is about $33.6T with 60% to labour ($20.1T); here 59.4% of $34.1T is $20.3T, and capital gets $13.8T against $13.4T.", "rests_on": ["economy.growth.p1", "economy.wages.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.wages.p5", "text": "Because gains tilt toward occupations outside knowledge work, the gap between high and low earners narrows slightly.", "basis": "inferred", "reasoning": "Adds the assumption that knowledge workers earn more on average than other workers.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p1", "economy.wages.p4"] },
+          "wage_inequality": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p5"] },
+          "labour_share": { "direction": "falls", "size": "slight", "figure": { "value": "59.4", "unit": "% of GDP to labour (about 60% today)", "year": 2030, "locator": "section 'Finding 4: Labor vs. capital share'" }, "basis": "cited", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The authors find that a larger share of prosperity may go to capital rather than workers.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 1: GDP growth'", "quote": "a larger share of that prosperity might go to the resources and technology used to create more wealth (capital) compared to workers", "kind": "framing" }] },
+          { "id": "economy.gains.p2", "text": "Here the tilt is small, so the modest gains are spread broadly: workers outside knowledge work and capital owners each gain a little.", "basis": "inferred", "reasoning": "Capital's share rises only 0.6 points, so labour and capital incomes both rise slightly.", "rests_on": ["economy.wages.p3", "economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "workers outside knowledge work and owners of capital, both slightly", "basis": "inferred", "rests_on": ["economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The source says nothing about power. With income shares nearly unchanged, we see no shift in who shapes the state.", "basis": "inferred", "reasoning": "Adds the assumption that political influence follows economic shares, which barely move here.", "rests_on": ["economy.wages.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p1"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Today about 60 cents of each dollar goes to workers and 40 to capital; when capital becomes more useful, its price rises.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Finding 4: Labor vs. capital share'", "quote": "If capital becomes more useful for more things, it will be in higher demand, which raises its price.", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "The source gives no consumer prices. With internet-scale change we assume the household basket costs about the same.", "basis": "inferred", "reasoning": "Adds the assumption that small productivity gains do not shift the basket's price noticeably.", "rests_on": ["economy.growth.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "little changes; capital slightly dearer", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The model has no public sector. With GDP slightly higher, labour income up a little and unemployment steady, revenue rises slightly and no new pressures appear.", "basis": "inferred", "reasoning": "Adds the assumption that tax rates and programmes stay as they are; revenue then tracks the slightly larger tax base.", "rests_on": ["premise.policy.p1", "economy.wages.p4", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial disruptions are outside the model; with small gains we assume markets stay stable.", "basis": "inferred", "reasoning": "Adds the assumption that an internet-scale change does not by itself destabilise finance.", "rests_on": ["premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The authors aim for AI's benefits to be shared in the US and around the world.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'The future is not predetermined'", "quote": "with the goal of ensuring that the economic benefits of AI are broadly shared across society, both in the US and around the world", "kind": "commentary" }] },
+          { "id": "economy.international.p2", "text": "Trade, capital flows, migration and other countries are not modelled.", "basis": "undetermined", "reason": "The model covers the US only and says nothing about other countries." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this economy mainly through pay by occupation and some job switching; capital income is a minor channel.", "basis": "inferred", "reasoning": "The model's outputs are wages by occupation, reallocation and the labour share; all move little here.", "rests_on": ["economy.wages.p1", "economy.labour.p3", "economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "wages by occupation; occupational switching; capital income (minor)", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work keeps its place. Jobs change task by task, and AI lets workers accomplish more.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'The economy is made out of tasks'", "quote": "As the nurse incorporates AI into her job, the nurse is able to oversee and accomplish more.", "kind": "framing" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Pay rises a little, a little more outside knowledge work; skills and credentials keep most of their value.", "basis": "inferred", "reasoning": "Small augmentation-led change leaves existing skills useful while wage gains tilt to other occupations.", "rests_on": ["economy.wages.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Driven by augmentation, small productivity gains and rising demand for manual work that complements knowledge work.", "basis": "inferred", "reasoning": "Points to the labour and wage mechanisms.", "rests_on": ["economy.labour.p3", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Entry routes barely change; knowledge-work openings grow a little more slowly.", "basis": "inferred", "reasoning": "Small decline in knowledge-work jobs.", "rests_on": ["timeline.events.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Pay flat or slightly up; AI helps with tasks rather than replacing them.", "basis": "inferred", "reasoning": "Wage gains concentrate outside knowledge work.", "rests_on": ["economy.wages.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Pay rises slightly as demand for manual work grows.", "basis": "inferred", "reasoning": "The source's complementarity mechanism, at modest scale.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Working members gain slightly, since many work in in-person jobs.", "basis": "inferred", "reasoning": "Adds the assumption that low-income workers are concentrated outside knowledge work.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Little change; little switching is needed late in careers.", "basis": "inferred", "reasoning": "Low reallocation means few forced mid-life switches.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Their returns come from capital, not effort; see progress.", "basis": "inferred", "reasoning": "Effort concerns returns to work.", "rests_on": ["economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["economy.wages.p5"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The cost of housing, food, energy and care against incomes barely changes.", "basis": "inferred", "reasoning": "Prices roughly steady and wages slightly up.", "rests_on": ["economy.prices.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Small productivity gains move neither prices nor incomes much.", "basis": "inferred", "reasoning": "Points to growth and prices.", "rests_on": ["economy.growth.p3", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] No noticeable change.", "basis": "inferred", "reasoning": "Prices and pay steady.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] No noticeable change; pay roughly flat against steady prices.", "basis": "inferred", "reasoning": "Flat pay, steady prices.", "rests_on": ["social_contract.effort.who.p2", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Slightly easier, as pay rises against steady prices.", "basis": "inferred", "reasoning": "Wage gain against steady prices.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] No noticeable change for those on benefits.", "basis": "inferred", "reasoning": "Benefits unchanged, prices steady.", "rests_on": ["economy.public_finances.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] No noticeable change.", "basis": "inferred", "reasoning": "Prices steady.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] No noticeable change.", "basis": "inferred", "reasoning": "Prices steady.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net faces no new strain: job losses stay within normal churn and the state's finances are unchanged.", "basis": "inferred", "reasoning": "Unemployment in its historical range means existing support copes.", "rests_on": ["economy.labour.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Little occupational switching and steady public finances.", "basis": "inferred", "reasoning": "Points to labour and public finances.", "rests_on": ["economy.labour.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No new strain on support.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Unchanged; a few more switch occupations and rely on short spells of support.", "basis": "inferred", "reasoning": "Knowledge-work unemployment edges up.", "rests_on": ["economy.labour.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Unchanged; unemployment in their occupations edges down.", "basis": "inferred", "reasoning": "Unemployment falls outside knowledge work.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "Programmes and finances steady.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "Programmes and finances steady.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No mechanism touches them.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "In the authors' nurse example, AI frees time for talking with patients.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'The economy is made out of tasks'", "quote": "She can spend more time talking with patients and helping them understand diagnoses.", "kind": "framing" }] },
+          { "id": "social_contract.time.what.p2", "text": "Hours stay as they are; some workers spend a little more of their working time on the human parts of their jobs.", "basis": "inferred", "reasoning": "Augmentation shifts time within jobs; hours are assumed unchanged.", "rests_on": ["social_contract.time.what.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Augmentation automates routine tasks within jobs without changing hours.", "basis": "inferred", "reasoning": "Points to the labour mechanism.", "rests_on": ["economy.labour.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Unchanged; routine tasks shrink a little.", "basis": "inferred", "reasoning": "Augmentation of knowledge tasks.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Slightly better: care workers like the nurse spend more time with people.", "basis": "inferred", "reasoning": "Generalises the source's nurse example to care work.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Nothing in this world changes who has a say. The source is silent, and income shares barely move.", "basis": "inferred", "reasoning": "Adds the assumption that political voice tracks economic shares.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "No shift in economic power and no policy changes in the model.", "basis": "inferred", "reasoning": "Points to power and policy.", "rests_on": ["economy.power.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Unchanged; capital's share rises only 0.6 points.", "basis": "inferred", "reasoning": "Small shift in income shares.", "rests_on": ["economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains are small and shared roughly as income is shared today: labour income about 0.6% higher, capital income about 3% higher.", "basis": "inferred", "reasoning": "Arithmetic from the scenario's GDP and labour-share figures.", "rests_on": ["economy.wages.p4", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Capital's share edges up as AI makes capital more useful, but only slightly at this scale.", "basis": "inferred", "reasoning": "Points to the source's capital-price mechanism and the scenario's shares.", "rests_on": ["economy.prices.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Slight gains as consumers and workers.", "basis": "inferred", "reasoning": "Average wages and output rise slightly.", "rests_on": ["economy.wages.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Little share of the gain; pay roughly flat, though they use AI tools.", "basis": "inferred", "reasoning": "Gains concentrate outside knowledge work.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Slight gain through higher pay.", "basis": "inferred", "reasoning": "Wage gains concentrate in their occupations.", "rests_on": ["economy.wages.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Slight gain where they work in in-person jobs.", "basis": "inferred", "reasoning": "Assumes low-income workers are concentrated outside knowledge work.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Slight gain through savings, as capital income rises about 3%.", "basis": "inferred", "reasoning": "Adds the assumption that older households hold more of their wealth in assets.", "rests_on": ["economy.wages.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Slight gain, as capital income rises about 3%.", "basis": "inferred", "reasoning": "Arithmetic from shares.", "rests_on": ["economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "Outcomes depend on what AI can do and how firms and workers adopt it.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'The future is not predetermined'", "quote": "depends on many factors, like what AI can do, and how companies and workers choose to adopt it", "kind": "framing" }] },
+        { "id": "conditions.conditions.p2", "text": "Reviewers argue the model may underestimate how far AI could accelerate technological progress itself.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Disclaimer and thanks to reviewers'", "quote": "we may be underestimating how much AI could accelerate technological progress itself", "kind": "commentary" }] },
+        { "id": "conditions.conditions.p3", "text": "This world needs AI capability and adoption to stay at internet scale. Stronger capabilities or wider adoption of knowledge-work automation would tip it toward the substantial scenario.", "basis": "inferred", "reasoning": "The siblings differ only in capability, autonomy and adoption settings of the same model.", "rests_on": ["source.set.p2", "premise.capabilities.p3", "conditions.conditions.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "The model omits the demand effects of the data centre buildout.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Disclaimer and thanks to reviewers'", "quote": "the model does not include the aggregate demand effects driven by the data center buildout", "kind": "commentary" }] },
+        { "id": "other.other.p2", "text": "It does not follow individual workers, so it gives only a coarse picture of displacement costs.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'Disclaimer and thanks to reviewers'", "quote": "the model does not follow individual workers, so it can only paint a very coarse picture of the costs of job displacement", "kind": "commentary" }] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The US economy produced over $30 trillion in the past year.", "basis": "cited", "evidence": [{ "source": "anthropic-economic-scenarios-2026", "file": "fulltext.txt", "locator": "section 'From tasks to the economy'", "quote": "over $30 trillion of value created over the past year", "kind": "framing" }] }
+        ],
+        "values": { "figures": [
+          { "label": "US GDP, past year (today)", "value": "over 30", "unit": "trillion US$", "year": 2026, "locator": "section 'From tasks to the economy'", "basis": "cited" },
+          { "label": "US GDP in 2030", "value": 34.1, "unit": "trillion US$ at 2025 prices", "year": 2030, "locator": "section 'Finding 1: GDP growth'", "basis": "cited" },
+          { "label": "GDP above no-AI path", "value": 1.6, "unit": "%", "year": 2030, "locator": "section 'Finding 1: GDP growth'", "basis": "cited" },
+          { "label": "Labour share of GDP today", "value": 60, "unit": "%", "year": 2026, "locator": "section 'Finding 4: Labor vs. capital share'", "basis": "cited" },
+          { "label": "Labour share of GDP", "value": 59.4, "unit": "%", "year": 2030, "locator": "section 'Finding 4: Labor vs. capital share'", "basis": "cited" },
+          { "label": "Capital share of GDP", "value": 40.6, "unit": "% (up 0.6 points)", "year": 2030, "locator": "section 'Finding 4: Labor vs. capital share'", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In Anthropic's modest scenario, AI has roughly the impact the internet had, and its effect is hard to see in macroeconomic data.", "refs": ["premise.summary.p1", "premise.summary.p2"] },
+      { "text": "By 2030 US GDP is $34.1 trillion, 1.6% above the path without AI, and the gains arrive gradually.", "refs": ["economy.growth.p1", "timeline.events.p2"] },
+      { "text": "Unemployment stays within its historical range, wages stay flat or rise by industry, and labour's share slips from 60% to 59.4%.", "refs": ["economy.labour.p1", "economy.wages.p3"] },
+      { "text": "For households little changes: work keeps its place, and the small gains are shared roughly as income is shared today.", "refs": ["social_contract.effort.what.p2", "social_contract.progress.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "GDP is 1.6% above the no-AI path in 2030, measured at 2025 prices.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We read this as a slight productivity gain from AI augmenting knowledge tasks.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "Across the authors' milder scenarios unemployment stays within its historical range; it rises in knowledge work and falls elsewhere.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "At this scale we infer little occupational switching, steady total employment and mostly augmentation; hours are assumed unchanged.", "refs": ["economy.labour.p3", "economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "Average wages rise, with the rise concentrated outside knowledge work as demand for complementary manual work grows.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "Labour takes 59.4% of GDP and capital 40.6%, up 0.6 points.", "refs": ["economy.wages.p3"] },
+        { "text": "By our arithmetic labour income is about 0.6% and capital income about 3% above the no-AI path, and the wage gap narrows slightly if knowledge workers earn more on average.", "refs": ["economy.wages.p4", "economy.wages.p5"] }
+      ],
+      "gains": [
+        { "text": "The authors warn that more of AI's prosperity may go to capital.", "refs": ["economy.gains.p1"] },
+        { "text": "Here the tilt is small, so the gains are broad: workers outside knowledge work and capital owners each gain a little.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "The source is silent on power; with income shares nearly unchanged we see no shift in who shapes the state.", "refs": ["economy.power.p1"] }
+      ],
+      "prices": [
+        { "text": "The source's one price mechanism is that capital becomes dearer as it becomes more useful.", "refs": ["economy.prices.p1"] },
+        { "text": "We assume the household basket costs about the same.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "The model has no public sector; we infer slightly higher revenue and no new pressures.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "The model covers the US only, though the authors hope AI's benefits will be shared around the world.", "refs": ["economy.international.p1", "economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world mainly through pay by occupation and some job switching; capital income is minor.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work keeps its place, and in the authors' nurse example AI lets workers accomplish more.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "We infer pay rises a little, slightly more for in-person workers than for professionals, whose pay is roughly flat.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.who.p2", "social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "We infer the cost of essentials against incomes barely changes; in-person workers find it slightly easier.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.who.p3"] }
+      ],
+      "safety-net": [
+        { "text": "We infer no new strain on the safety net, since job losses stay within normal churn.", "refs": ["social_contract.safety-net.what.p1"] }
+      ],
+      "time": [
+        { "text": "The authors' nurse spends more time talking with patients.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "We assume hours stay the same, with care workers gaining slightly in time for the human side of their work.", "refs": ["social_contract.time.what.p2", "social_contract.time.who.p3"] }
+      ],
+      "say": [
+        { "text": "Nothing in this world changes who has a say; the source is silent and income shares barely move.", "refs": ["social_contract.say.what.p1"] }
+      ],
+      "progress": [
+        { "text": "The small gains are shared roughly as income is today, with labour income up about 0.6% and capital income about 3%.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Professionals share least in the gain; in-person workers and savers gain slightly.", "refs": ["social_contract.progress.who.p2", "social_contract.progress.who.p3", "social_contract.progress.who.p5"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise holds roughly as today; the only consistent tilt is a slight shift of gains from knowledge workers toward in-person workers.", "refs": ["social_contract.effort.by_group", "social_contract.progress.what.p1"] }
+    ],
+    "inference_notes": [
+      { "text": "Cited material covers GDP, labour share and the direction of wage and unemployment shifts; the captured text is the web explorer, not the technical report.", "refs": ["source.reading.p1", "economy.growth.p1", "economy.wages.p3"] },
+      { "text": "Prices, public finances, power, time and voice are our assumptions, since the model leaves out policy and has no public sector.", "refs": ["economy.prices.p2", "economy.public_finances.p1", "economy.power.p1", "premise.policy.p1"] },
+      { "text": "Some reviewers think this scenario understates what is already visible in the data.", "refs": ["source.authors_likelihood.p1"] }
+    ]
+  }
+}
