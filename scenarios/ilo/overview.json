@@ -1,0 +1,700 @@
+{
+  "id": "ilo",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "ilo-work-transformed-2025", "file": "fulltext.txt", "sha256": "65b8ce2494384e4a1486e4b33fc33e8ba1b764e972970cd09ccfbf3265d6f59a" }],
+  "baseline": "the time of writing (2025)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "clerical", "name": "Clerical and administrative support workers (disproportionately women)", "splits": "professionals" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the 11-page ILO research brief (June 2025), including its three policy boxes and summary table; skipped only the bibliography. There is one version. Locators are the printed page numbers. The text was extracted from a two-column PDF, so quotes are taken from within one column.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The brief is a synthesis of research and policy advice, not a narrative scenario. This overview treats its central, policy-contingent outlook for work as the scenario. The three Cazzaniga et al. (2024) scenarios it reports are treated as conditions that tip the outcome, not as siblings.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The brief stands alone. Within its inequality section it reports three scenarios from another study, distinguished by how strongly AI complements labour and how widely it diffuses.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "productivity. They identify three possible scenarios:", "kind": "scenario" }] }
+        ],
+        "values": { "siblings": { "value": "None. The brief reports three Cazzaniga et al. (2024) scenarios (low complementarity; high complementarity with limited diffusion; high complementarity with widespread diffusion) as conditions.", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "It is a discussion paper written by the ILO's Qatar project for a 2025 conference on AI and human rights in Doha.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "This brief was prepared by the ILO Qatar Technical Cooperation Project as a Discussion Paper", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "It synthesises ILO and other research and closes every chapter with policy responses, ending in a table of insights matched to policies.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "This brief synthesizes the current global research", "kind": "framing" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "chapter includes a policy box, and a final summary brings", "kind": "framing" }
+          ] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors judge that AI is currently more likely to transform jobs than eliminate them, and cite ILO analysis that augmentation's benefits outweigh automation's risks.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "suppression and job losses—it is currently more likely to", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "transform jobs than eliminate them, primarily by altering", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "According to ILO analysis, the potential benefits of augmentation outweigh the risks of automation", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scope is global, with contrasts between low- and high-income countries and examples from Latin America, Brazil, Poland, the United States and Albania.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "According to an ILO study, an estimated 2.3%", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "of jobs globally have high automation potential.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "The world, contrasting low- and high-income countries", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The brief describes the present: AI's effect on employment so far is limited and adoption sits in large firms still experimenting.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "remains limited. Adoption has been largely concentrated", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "in large firms still in the experimental phase of", "kind": "scenario" }
+          ] },
+          { "id": "timeline.horizon.p2", "text": "It gives no dates for the future. We read it as a snapshot of the near-term outlook as adoption spreads beyond that experimental phase, with outcomes branching on policy rather than unfolding along a path.", "basis": "inferred", "reasoning": "The future claims are conditional ('will depend', 'could') and undated, so there is no sequence to follow; the window is the period in which present experimentation turns into wider use.", "rests_on": ["timeline.horizon.p1", "source.authors_likelihood.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "as AI adoption spreads over the coming years (undated)", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Now: firms adjust by hiring freezes and attrition rather than layoffs.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "companies are adjusting through hiring freezes and", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "As AI develops: demand for new products and services creates entirely new occupations.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "products and services will spur the creation of entirely new", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "Throughout: AI speeds up the rate at which knowledge becomes obsolete, and education systems struggle to keep pace.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Furthermore, AI is fundamentally disrupting skills", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "Implied order: task change and augmentation come first, displacement is absorbed by attrition, and new occupations appear later as demand builds.", "basis": "inferred", "reasoning": "Adds an ordering the brief does not state: new occupations depend on new demand, which takes time, while task change is already visible in experiments.", "rests_on": ["timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Generative AI spreads through the economy mainly by changing tasks within jobs. Most workers are augmented rather than replaced, and overall employment holds up. Clerical work, women's jobs (because women fill clerical roles) and developing countries carry the risks. Whether the gains are broad or narrow depends on skills, infrastructure and policy. The brief presents this as promise and peril, not a settled forecast.", "basis": "inferred", "reasoning": "Condenses the brief's main claims on exposure, augmentation, gender and the AI divide into one account.", "rests_on": ["source.authors_likelihood.p1", "economy.labour.p3", "other.other.p4", "economy.international.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Unlike earlier automation, AI reaches non-routine cognitive work done by white-collar professionals.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "what can be automated, including non-routine cognitive", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "work traditionally performed by white-collar professionals.", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "It is a general-purpose technology that could affect nearly every sector.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "has the potential to affect nearly every sector and", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "In physical work, robots and drones take over dangerous tasks and wearables monitor hazards.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "instance, collaborative robots and drones are being used to", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p4", "text": "The AI described is an assistant: it speeds up writing, coding and customer support but still needs humans for harder tasks. The brief does not discuss autonomous agents or AI doing most cognitive work.", "basis": "inferred", "reasoning": "Follows from the brief's evidence base (task experiments with assistants) and its exposure figures, in which few occupations have most tasks highly exposed.", "rests_on": ["economy.growth.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p4"] },
+          "physical": { "value": "some-tasks", "basis": "cited", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p2", "text": "Use lags awareness: in a Polish survey half of respondents never used generative AI.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "only a minority reported frequent use—50.1% said they", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "Developing countries lack the digital infrastructure for AI.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "temporarily shielded due to a lack of digital infrastructure,", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p4", "text": "Adoption is gradual: concentrated in large firms, experimental, held back by skills, infrastructure and low use, and faster in rich than poor countries.", "basis": "inferred", "reasoning": "Combines the present state of adoption with the brakes the brief names.", "rests_on": ["timeline.horizon.p1", "premise.adoption.p2", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p4"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The brief warns that unregulated AI could reinforce power asymmetries in concentrated digital markets, and that those who own and control AI could accumulate wealth.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "reinforce power asymmetries, especially in concentrated", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "own and control AI technologies accumulate wealth at the", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "It does not say who supplies AI. We take supply to sit with a few providers, as the reference to concentrated digital markets suggests.", "basis": "inferred", "reasoning": "Adds the assumption that frontier AI is supplied by a small number of firms; the brief only hints at this through its warning about concentrated markets.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The outcome depends heavily on policy, and AI must not shape society unchecked.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "Ultimately, the impact of AI on work will depend heavily on the policies adopted.", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "should not be hindered, it must not be allowed to shape", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "Inside the account, governments act little; the one example is an ILO-supported machine-learning system in Albania's labour inspectorate that finds undeclared work.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "undeclared work and other labour or occupational safety", "kind": "scenario" }] },
+          { "id": "premise.policy.p3", "text": "Recommendations (kept separate): AI-complementary skills, digital infrastructure, technology transfer, social protection and career transition support, algorithmic auditing, worker-centred design and global AI initiatives.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "Invest in AI-complementary skills development: Prioritize", "kind": "commentary" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "Social Protection measures: as AI adoption may lead to job", "kind": "commentary" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "Establish global AI initiatives: to promote collaboration and", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Augmentation can deliver widespread productivity gains.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "potential to deliver widespread productivity gains.", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "Experiments show coding 55.8% faster, writing 40% faster, and customer support 14% better, with a 34% gain for inexperienced and lower-skilled agents.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "using an AI coding assistant completed tasks 55.8% faster", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "writing tasks 40% faster and with higher quality output, and", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "14% improvement in performance. This was increasingly", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "experienced a 34% productivity increase.", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p3", "text": "In the scenarios the brief reports, national income rises by 10% with low complementarity and output by 16% with high complementarity and wide diffusion.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "increasing by only 10% due to gains in total factor", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "output of 16%. While there is still an increase in labour", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p4", "text": "Output rises moderately over the window. Gains show first in high-income countries and in occupations where AI complements workers.", "basis": "inferred", "reasoning": "Task-level gains spread through an economy only as fast as gradual adoption allows; the study's 10–16% range bounds the eventual level, and rich countries are better placed to capture it.", "rests_on": ["economy.growth.p2", "economy.growth.p3", "premise.adoption.p4", "economy.international.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p3", "economy.growth.p4"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI's effect on overall employment has so far been limited.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "remains limited. Adoption has been largely concentrated", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Past information technology shifted labour demand rather than reducing it, and similar effects are expected from AI.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "particularly in information technology—have generally shifted labour demand rather than reducing it.", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "Similar effects are anticipated with the adoption of AI,", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Only 2.3% of jobs worldwide have high automation potential, but clerical support workers have 24% of tasks highly and 58% moderately exposed.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "support workers are especially vulnerable, with 24% of their", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "tasks highly exposed and 58% moderately exposed to", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p4", "text": "About 10.4% of jobs in low-income and 13.4% in high-income countries could benefit from augmentation, far more than face automation.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "approximately 10.4% of jobs in low-income countries and", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "13.4% in high-income countries could benefit from", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p5", "text": "New work appears in data annotation, engineering and machine learning, and in occupations that do not yet exist.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "in areas such as data annotation, engineering, and", "kind": "scenario" }] },
+          { "id": "economy.labour.p6", "text": "Unemployment stays broadly unchanged. Displacement is concentrated in clerical work and absorbed through attrition, frozen hiring and moves to less exposed jobs.", "basis": "inferred", "reasoning": "If firms adjust by not replacing leavers and displaced workers move to low-exposure roles, job losses show up as fewer openings and downward moves rather than as open unemployment.", "rests_on": ["timeline.events.p1", "economy.labour.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ,
+          { "id": "economy.labour.p7", "text": "The brief says nothing about working hours. We take them to be unchanged, while the pace of work rises under algorithmic management.", "basis": "inferred", "reasoning": "Assumes no change in contracted hours, which the brief does not discuss; the intensity finding is its own.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p2"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p7"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "economy.labour.p4"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Jobs with high exposure and low complementarity face lower employment and wages; where complementarity is high, AI could raise wages, but only for workers with AI-related skills.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "risk of task automation, potentially reducing employment,", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "suggests that AI could boost productivity and wages—but", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "only for workers equipped with the necessary AI-related", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "In Brazil, younger college-educated workers move into high-complementarity roles at a wage premium; older and non-college workers move into low-exposure roles with fewer openings and higher risk of wage loss.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "to high-AI-complementarity roles, often receiving a wage", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "premium. In contrast, non-college-educated and older", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "roles, with fewer opportunities and higher risks of wage", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p3", "text": "An OECD study found no effect on wage inequality between occupations in 2014–2018, and lower inequality within occupations because low performers left.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "the OECD (2024) found no indication that AI has affected", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "associated with lower wage inequality within occupations,", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p4", "text": "The brief calls the effect on income inequality ambiguous. In the study it reports, labour income inequality rises in every scenario, and with limited diffusion capital income and wealth inequality also rise.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "The impact of AI on income inequality is ambiguous,", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "while capital income and wealth inequality continue to", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p5", "text": "The typical wage rises slightly in real terms as augmentation lifts output per worker for the majority whose jobs are lightly exposed or complemented.", "basis": "inferred", "reasoning": "Augmented workers become more productive and part of that reaches pay; the reported study gives low earners +2% and high earners +14% in the best case, so the median sits in between and above zero.", "rests_on": ["economy.wages.p1", "economy.labour.p4", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "economy.wages.p6", "text": "Labour's share of income slips slightly as returns on AI investment flow to capital.", "basis": "inferred", "reasoning": "Both complementarity scenarios the brief reports have capital income gains; if capital returns rise faster than wages, labour's share falls.", "rests_on": ["economy.wages.p4", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p5"] },
+          "wage_inequality": { "direction": "mixed", "size": "slight", "basis": "cited", "rests_on": ["economy.wages.p3", "economy.wages.p4"] },
+          "labour_share": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p6"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Women are more likely than men to hold jobs with augmentation potential (17.3% against 15.7%).", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "likely to hold jobs with augmentation potential—17.3%", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "AI could revive the middle class by letting non-elite workers make high-stakes decisions, narrowing the gap between inexperienced and expert workers.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "could reduce inequality by revitalizing the middle class", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "it, narrowing the divide between inexperienced and expert", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p3", "text": "Gains are mixed: owners of AI and AI-skilled workers in rich countries capture most, while middle-skilled workers gain through augmentation where they get the tools and training.", "basis": "inferred", "reasoning": "Combines the brief's wealth-concentration warning, the premium for AI-complementary skills and the rich-country advantage with its middle-class revival channel.", "rests_on": ["premise.provision.p1", "economy.wages.p2", "economy.gains.p2", "economy.international.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p3"] },
+          "main_winners": { "value": "Owners of AI, workers with AI-complementary skills (younger, college-educated), high-income countries", "basis": "inferred", "rests_on": ["economy.gains.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "In the workplace, power shifts to employers: algorithmic tools are used in hiring, performance management and scheduling without consultation, especially in non-union and platform work.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "deployed in hiring, performance management, and", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "especially in non-unionized and platform work contexts", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "The state keeps its capacity to act. The brief treats governments as able to regulate, train and protect, and names capture only as a risk if regulation fails.", "basis": "inferred", "reasoning": "Every recommendation assumes a capable state; the power-asymmetry warning is conditional on failure to regulate.", "rests_on": ["premise.policy.p1", "premise.policy.p3", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "AI may lower the cost of services by reducing reliance on expensive expert labour.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "costs by reducing reliance on expensive expert labour,", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "The household price level falls slightly through cheaper expert services. AI-relevant skills and digital infrastructure become scarce. The brief says nothing on energy, housing or asset prices.", "basis": "inferred", "reasoning": "Expert services are a modest share of a household budget, so cheaper expertise moves the overall price level only slightly; the scarcities are the brief's named brakes on adoption.", "rests_on": ["economy.prices.p1", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "AI-related skills; digital infrastructure in developing countries", "basis": "inferred", "rests_on": ["economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The brief is silent on taxes and debt. Its programme of training, social protection, transition support and infrastructure implies a slight rise in spending pressure.", "basis": "inferred", "reasoning": "The recommended programmes cost money, but displacement is limited, so the pressure is modest.", "rests_on": ["premise.policy.p3", "economy.labour.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.public_finances.p2", "text": "Revenue rises slightly with output, leaving the fiscal position broadly unchanged; how states pay is not said.", "basis": "inferred", "reasoning": "Assumes tax revenue tracks moderate growth, partly offset if gains go to lightly taxed capital; the brief gives no fiscal detail.", "rests_on": ["economy.growth.p4", "economy.wages.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The brief does not discuss financial markets. With gradual adoption and moderate gains, we assume no AI-driven instability.", "basis": "inferred", "reasoning": "Assumes markets stay stable because nothing in this world produces a sudden shock; the brief is silent.", "rests_on": ["premise.adoption.p4", "economy.growth.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Exposure rises with national income: 0.4% of the workforce is at risk of automation in low-income countries against 5.1% in high-income ones.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "just 0.4% of the workforce is at risk, compared to 5.1% in", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "An \"AI divide\" threatens to leave developing countries, particularly in Africa, behind; rich countries are better placed to gain, and poor ones are only temporarily shielded.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "developing countries, particularly in Africa, behind as they", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "positioned to reap the benefits of AI, including increased", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "but this could ultimately hinder their future prosperity.", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p3", "text": "The brief recommends technology transfer agreements between developed and developing countries.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "facilitate technology transfer agreements between", "kind": "commentary" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "AI reaches households mainly through the content of their jobs: which tasks are augmented or displaced, who gets the skill premium, and who can get training. Working conditions under algorithmic management and workplace voice come next. Prices and public finances matter little.", "basis": "inferred", "reasoning": "The brief's mechanisms all run through work; it says almost nothing about prices, taxes or assets.", "rests_on": ["economy.labour.p3", "economy.wages.p2", "economy.power.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and task content; skill premia and access to training; working conditions and voice under algorithmic management", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "With AI, middle-skilled workers could take on more complex work, closing skill gaps and improving job quality.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "improving overall productivity and job quality. Instead of", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Skills taught fall further behind what employers want, and older clerical workers most exposed to displacement often cannot get effective retraining.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "The result is a widening mismatch between what", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "workers in administrative and clerical roles—those most", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "exposed to displacement—frequently lack access to", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p3", "text": "For most workers, effort still pays: jobs change rather than vanish, and AI lifts the less experienced most. The return now depends on acquiring AI-complementary skills, which those with means do more easily.", "basis": "inferred", "reasoning": "Augmentation dominates and narrows experience gaps, but the wage premium goes to those who can retrain.", "rests_on": ["economy.labour.p2", "economy.growth.p2", "economy.wages.p1", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "The promise rests on exposure and complementarity: augmented, skilled workers gain a premium; highly exposed, low-complementarity clerical work loses openings; frozen hiring and attrition move the cost onto those trying to get in or move up.", "basis": "inferred", "reasoning": "Applies the brief's exposure–complementarity mechanism and the firms' adjustment route to careers.", "rests_on": ["economy.wages.p1", "economy.labour.p3", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Young graduates move into high-complementarity roles at a premium, and AI lifts novices most; but frozen hiring removes openings for newcomers. Mixed.", "basis": "inferred", "reasoning": "Hiring freezes fall on people not yet hired; adds the assumption that entry-level openings are the ones frozen.", "rests_on": ["economy.wages.p2", "economy.growth.p2", "timeline.events.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] High-exposure, high-complementarity roles such as lawyers and judges gain productivity and pay if workers hold AI skills.", "basis": "inferred", "reasoning": "The brief's high-exposure, high-complementarity quadrant applied to professionals.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Low exposure: AI barely touches the core of manual and care work, so the return to effort is largely unchanged.", "basis": "inferred", "reasoning": "In low-exposure roles AI is unlikely to affect essential functions, per the brief's framework.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lower-skilled workers gain most from AI assistance where they get it, but lack of training access and the move of low performers into less exposed jobs cut the other way.", "basis": "inferred", "reasoning": "Combines the 34% gain for lower-skilled agents with the selection effect and training barriers.", "rests_on": ["economy.growth.p2", "economy.wages.p3", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older and non-college workers drift to low-exposure jobs with fewer openings and higher risk of wage loss, and lack retraining.", "basis": "inferred", "reasoning": "Directly from the Brazil evidence and the retraining gap.", "rests_on": ["economy.wages.p2", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Firms gain the productivity without hiring, adjusting through freezes rather than paying for layoffs.", "basis": "inferred", "reasoning": "Productivity gains with stable headcount raise returns to firms.", "rests_on": ["timeline.events.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[clerical] The most exposed group: a quarter of tasks highly exposed. Effort in these roles buys less security, and women bear much of it.", "basis": "inferred", "reasoning": "High exposure with low complementarity means fewer jobs and lower wages in these roles.", "rests_on": ["economy.labour.p3", "economy.wages.p1", "other.other.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.what.p3"] },
+          "worst_off": { "value": "clerical", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.who.p5", "economy.wages.p4"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "clerical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The brief barely touches the cost of living. Expert services such as advice may get cheaper; nothing is said about housing, food or energy, so essentials stay about as affordable as before for most.", "basis": "inferred", "reasoning": "Only the expert-labour price channel is in the source; the rest is held at baseline.", "rests_on": ["economy.prices.p1", "economy.prices.p2", "economy.wages.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.what.p2", "text": "Whether data-centre build-out, which the brief recommends, raises energy prices.", "basis": "undetermined", "reason": "The brief recommends investing in data centres but says nothing about their demand for power or its effect on prices." }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Affordability moves through two channels: slightly cheaper expert services and slightly higher typical wages, against income losses for displaced clerical and older workers.", "basis": "inferred", "reasoning": "Essentials depend on prices against income; both move little here except for displaced groups.", "rests_on": ["economy.prices.p2", "economy.wages.p5", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] No clear change; the brief gives no channel to housing or living costs for the young.", "basis": "inferred", "reasoning": "No mechanism in the source; held at baseline.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Unchanged: modest pay gains, and they already afford expert services.", "basis": "inferred", "reasoning": "Small income gain, small price effect.", "rests_on": ["social_contract.effort.who.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Unchanged: incomes and costs barely move.", "basis": "inferred", "reasoning": "Low exposure and no price channel for their essentials.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Slightly better: cheaper expert advice reaches people previously priced out of it.", "basis": "inferred", "reasoning": "Assumes cheaper expertise matters most to those who could least afford it; the brief does not say so.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Slightly worse for older workers pushed into lower-paid, low-exposure jobs.", "basis": "inferred", "reasoning": "Wage loss on moving jobs reduces what income covers.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "Essentials are a small share of owners' spending.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p7", "text": "[clerical] Slightly worse where displacement or lower pay cuts household income.", "basis": "inferred", "reasoning": "Income falls while prices barely change.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "clerical", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "clerical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The brief calls for social protection and for career transition support, including counselling, training and financial assistance, for those displaced by AI. These are recommendations, not features of the world described.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "Career transition support: establish specific programs to", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "AI improves workplace safety by removing workers from hazardous settings and automating high-risk tasks.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "workplace safety by removing workers from hazardous", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "The net faces transitions rather than mass job loss. Its weak point is retraining, which the most exposed older workers cannot reach because of time, cost and digital literacy.", "basis": "inferred", "reasoning": "Displacement is absorbed by attrition, so income support is not stretched; the retraining gap is the brief's own finding.", "rests_on": ["economy.labour.p6", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Limited unemployment keeps cash support intact, while faster skills obsolescence and education systems that lag put the burden on retraining.", "basis": "inferred", "reasoning": "Links the labour outcome and skills disruption to the parts of the net each touches.", "rests_on": ["economy.labour.p6", "timeline.events.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Unchanged; young graduates transition most easily and need the net least.", "basis": "inferred", "reasoning": "Younger, college-educated workers move to complementary roles.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Unchanged; their exposure comes with complementarity.", "basis": "inferred", "reasoning": "Augmented roles need little support.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Slightly better: robots, drones and wearables cut injury risk in hazardous manual work.", "basis": "inferred", "reasoning": "Assumes fewer injuries mean less reliance on health and disability support; the brief speaks only of safety.", "rests_on": ["social_contract.safety-net.what.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Unchanged; temporary workers lack protection from AI monitoring, but no change to benefits is described.", "basis": "inferred", "reasoning": "The brief names a protection gap at work, not in benefits.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Slightly worse: they need retraining most and are least able to get it.", "basis": "inferred", "reasoning": "Structural barriers of time, cost and digital literacy.", "rests_on": ["social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "They do not rely on the net.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[clerical] Slightly worse: displaced clerical workers rely on transition support the brief only recommends.", "basis": "inferred", "reasoning": "Displacement risk meets support that is proposed, not in place.", "rests_on": ["economy.labour.p3", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p3"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "clerical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "AI systems that track, evaluate and allocate work often intensify workloads and cut recovery time; workers report more stress and less satisfaction.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "often leading to intensified workloads and reduced", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "recovery time (ILO, 2025). Workers report higher stress", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "New tools bring ergonomic strain, cognitive overload from constant alerts and social isolation; women and older workers suffer from poor device design, and temporary workers lack protection from monitoring.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "overload from continuous alerts, and social isolation.", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "Certain groups, such as women and older workers, may be", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "while temporary workers may lack adequate protection", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p3", "text": "Tasks get done faster, but the brief does not say the time saved returns to workers; under algorithmic management it is more likely absorbed as more work.", "basis": "inferred", "reasoning": "Speed-ups plus employer-controlled task allocation point to intensification rather than leisure.", "rests_on": ["economy.growth.p2", "social_contract.time.what.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Employers control how AI is deployed at work without consultation, so productivity gains turn into pace and monitoring rather than rest.", "basis": "inferred", "reasoning": "Who sets the terms of deployment decides whether time saved becomes leisure or output.", "rests_on": ["economy.power.p1", "social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Slightly worse: new hires start under algorithmic scheduling and performance tracking.", "basis": "inferred", "reasoning": "Assumes newcomers are placed straight into algorithmically managed roles.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Mixed: tasks finish faster, but continuous alerts bring cognitive overload.", "basis": "inferred", "reasoning": "Both effects are in the source; their balance is not.", "rests_on": ["economy.growth.p2", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Slightly worse: platform and shift workers face algorithmic allocation and scheduling.", "basis": "inferred", "reasoning": "Platform work is named as where tools are deployed without consultation.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Slightly worse: temporary and non-union workers get the most monitoring and the least protection.", "basis": "inferred", "reasoning": "Assumes temporary and platform work is concentrated among low-income households.", "rests_on": ["social_contract.time.what.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Slightly worse for older workers, hit by poorly designed devices; retirees unaffected.", "basis": "inferred", "reasoning": "The design finding applies to workers, not retirees.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "Managers and owners set rather than face algorithmic management.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.time.who.p7", "text": "[clerical] Slightly worse: office tasks are the most monitored and the most exposed.", "basis": "inferred", "reasoning": "Assumes heavily exposed clerical work is also heavily tracked.", "rests_on": ["economy.labour.p3", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p3"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.who.p2", "social_contract.time.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "clerical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Public attitudes are ambivalent; trust gaps are largest in low- and middle-income countries and among workers with lower digital literacy.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Public attitudes towards AI remain ambivalent: while a", "kind": "survey" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Trust gaps are largest in low- and middle-income countries", "kind": "survey" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "and among workers with lower digital literacy. These", "kind": "survey" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "Algorithmic decisions raise concerns about discrimination, and opaque data practices with no appeal deepen a sense of surveillance.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "The potential for discrimination embedded in algorithmic", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p3", "text": "The loss of voice is in the workplace, not the ballot box: decisions about hiring, pay and schedules move to systems workers were not consulted on, while governments keep their capacity to act.", "basis": "inferred", "reasoning": "The brief's voice findings are all about workplace governance; it describes no change in political institutions.", "rests_on": ["economy.power.p1", "economy.power.p2", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Employers deploy algorithmic management unilaterally, and the risk of power asymmetries grows in concentrated digital markets; voice depends on social dialogue the brief only recommends.", "basis": "inferred", "reasoning": "Unilateral deployment plus concentrated supply shifts decision power away from workers.", "rests_on": ["economy.power.p1", "premise.provision.p1", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Unchanged: higher digital familiarity offsets being screened by algorithmic hiring tools.", "basis": "inferred", "reasoning": "Assumes young people's digital familiarity narrows the trust gap; hiring tools cut the other way.", "rests_on": ["social_contract.say.what.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Unchanged: more say over how they use AI, little exposure to opaque management.", "basis": "inferred", "reasoning": "Augmented professionals use AI rather than being managed by it.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Slightly worse: platform workers are managed by algorithms without consultation.", "basis": "inferred", "reasoning": "Platform work is named as a site of unilateral deployment.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Slightly worse: lower digital literacy, the widest trust gaps, and non-union work with no appeal.", "basis": "inferred", "reasoning": "Assumes lower digital literacy and non-union work concentrate among low-income households.", "rests_on": ["social_contract.say.what.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Slightly worse: lower digital familiarity weakens their hand in AI-mediated decisions.", "basis": "inferred", "reasoning": "Assumes older workers have lower digital literacy, consistent with the brief's retraining barriers.", "rests_on": ["social_contract.say.what.p1", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Slightly stronger: those who control AI set the rules of its use.", "basis": "inferred", "reasoning": "The brief's warning about who controls AI and whose voices shape its rules.", "rests_on": ["premise.provision.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p7", "text": "[clerical] Slightly worse: their tasks are automated with little say, and women face biased algorithms.", "basis": "inferred", "reasoning": "High exposure plus the discrimination concern for women and affected groups.", "rests_on": ["economy.labour.p3", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p2", "social_contract.say.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "clerical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Benefiting from augmentation requires digital literacy, upskilling and infrastructure; without targeted investment the augmentation gap could widen existing inequalities.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "there is a risk that the augmentation gap will widen existing", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "AI's promise to personalise education and support teachers remains largely unmet, especially in low- and middle-income contexts.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "However, this promise remains largely unmet,", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "particularly in low- and middle-income contexts where", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p3", "text": "Even in the best case the brief reports, low-income workers' income rises 2% and high-income workers' nearly 14%.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "income rising by 2% and high-income workers seeing", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "nearly a 14% increase.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p4", "text": "Most households get some share of AI's gains, but the shares are unequal: everyone gains a little where diffusion is wide, and owners and the AI-skilled take most.", "basis": "inferred", "reasoning": "The brief's best case lifts all incomes but unequally; owners' wealth accumulation and the augmentation gap tilt shares further.", "rests_on": ["social_contract.progress.what.p3", "social_contract.progress.what.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Access to AI's benefits runs through skills, tools and infrastructure, which are unequally held; returns on AI capital go to its owners; diffusion decides whether gains are broad.", "basis": "inferred", "reasoning": "Combines the access condition, capital returns and the diffusion condition.", "rests_on": ["social_contract.progress.what.p1", "economy.wages.p4", "conditions.conditions.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Slightly better: young, educated and digitally fluent workers reach AI-complementary roles first.", "basis": "inferred", "reasoning": "From the Latin American and Brazilian evidence on who moves to high-complementarity roles.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Moderately better: high-income, high-complementarity workers capture the largest labour share of gains.", "basis": "inferred", "reasoning": "High-income workers gain nearly 14% in the best case.", "rests_on": ["social_contract.progress.what.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Unchanged: low exposure means little direct gain, aside from safer work.", "basis": "inferred", "reasoning": "Low exposure limits both risk and benefit.", "rests_on": ["social_contract.effort.who.p3", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Slightly better at best: a 2% income gain under wide diffusion, and cheaper expertise, but the weakest access to tools and training.", "basis": "inferred", "reasoning": "The best-case figure and access barriers bound their share.", "rests_on": ["social_contract.progress.what.p3", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Unchanged: little access to AI-complementary roles, offset for retirees by no direct loss.", "basis": "inferred", "reasoning": "Older non-college workers move away from AI-exposed roles.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Moderately better: capital income and wealth from AI investment rise.", "basis": "inferred", "reasoning": "Capital returns from AI investment rise in the brief's reported scenarios.", "rests_on": ["economy.wages.p4", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p7", "text": "[clerical] Slightly worse: the technology's gains arrive as threats to their jobs, unless they reach the augmentation side, where women are well placed.", "basis": "inferred", "reasoning": "High exposure dominates, though women's higher augmentation potential offers a route.", "rests_on": ["economy.labour.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p4"] },
+          "worst_off": { "value": "clerical", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.what.p3", "social_contract.progress.what.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "clerical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome hinges on how exposed jobs are and how far AI complements rather than replaces human skills.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "The effects of AI on employment and inequality will", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p2", "text": "Augmentation's benefits depend on workers having the skills and infrastructure; without them, those able to acquire skills thrive and others are left behind.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "not in place, the expansion of AI may exacerbate inequality,", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "as those with the means to acquire new skills may thrive", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p3", "text": "Inequality depends on how AI complements labour and whether policy spreads its benefits widely.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "how AI complements human labour and whether policies", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "can ensure broad diffusion of AI benefits.", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p4", "text": "If AI has low complementarity, labour is significantly displaced and income falls, especially at the top.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "significant displacement of labour and a decline in", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "income, especially at the top of the income", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p5", "text": "Countries and workers with the right skills, institutions and adaptive policies are likelier to use AI for productivity and inclusion rather than face displacement and inequality.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "leverage AI for productivity and inclusion, rather than face", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p6", "text": "The account holds if AI stays an assistant and adoption gradual. More capable AI that lowers complementarity, or skills and transition policy that fails, would tip it toward displacement and falling incomes at the top.", "basis": "inferred", "reasoning": "The brief's own low-complementarity branch is the alternative; its mild outcome rests on augmentation dominating.", "rests_on": ["conditions.conditions.p4", "premise.capabilities.p4", "premise.adoption.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Wearables detect fatigue, heat stress and toxic exposure in real time, and machine learning improves labour inspection.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "smart wearables detect fatigue, heat stress, or toxic", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "improving the accuracy and efficiency of identifying", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p2", "text": "Over-reliance on automation can degrade skills and create new inequalities.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "on automation can lead to skill degradation and new forms", "kind": "scenario" }] },
+          { "id": "other.other.p3", "text": "Unfair regulation could reinforce power asymmetries, especially in authoritarian settings.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "digital markets and authoritarian settings. The issue is not", "kind": "scenario" }] },
+          { "id": "other.other.p4", "text": "4.7% of women's jobs are at high risk of displacement against 2.4% of men's; in high-income countries 9.6% against 3.5%.", "basis": "cited", "evidence": [
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "global analysis reveals that 4.7% of jobs held by women are", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "only 2.4% of jobs held by men. This gender disparity is even", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "more stark in high-income countries, where 9.6% of", "kind": "scenario" },
+            { "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "potential, versus 3.5% for men. However, while women are", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The brief's figures come from cited studies (ILO, Cazzaniga et al., OECD, experiments) rather than its own modelling.", "basis": "cited", "evidence": [{ "source": "ilo-work-transformed-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "conducted by the International Labour Organisation (ILO),", "kind": "framing" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Jobs worldwide with high automation potential", "value": 2.3, "unit": "% of jobs", "year": "2023", "locator": "p. 2", "basis": "cited" },
+            { "label": "Workforce at risk of automation, low-income countries", "value": 0.4, "unit": "% of workforce", "year": "2023", "locator": "p. 2", "basis": "cited" },
+            { "label": "Workforce at risk of automation, high-income countries", "value": 5.1, "unit": "% of workforce", "year": "2023", "locator": "p. 2", "basis": "cited" },
+            { "label": "Clerical support tasks highly exposed", "value": 24, "unit": "% of tasks", "year": "2023", "locator": "p. 2", "basis": "cited" },
+            { "label": "Clerical support tasks moderately exposed", "value": 58, "unit": "% of tasks", "year": "2023", "locator": "p. 2", "basis": "cited" },
+            { "label": "Jobs that could benefit from augmentation, low-income countries", "value": 10.4, "unit": "% of jobs", "year": "2023", "locator": "p. 3", "basis": "cited" },
+            { "label": "Jobs that could benefit from augmentation, high-income countries", "value": 13.4, "unit": "% of jobs", "year": "2023", "locator": "p. 3", "basis": "cited" },
+            { "label": "Faster task completion with AI coding assistant", "value": 55.8, "unit": "%", "year": "2023", "locator": "p. 3", "basis": "cited" },
+            { "label": "Faster writing with ChatGPT", "value": 40, "unit": "%", "year": "2023", "locator": "p. 3", "basis": "cited" },
+            { "label": "Customer support performance gain, all agents", "value": 14, "unit": "%", "year": "2023", "locator": "p. 3", "basis": "cited" },
+            { "label": "Productivity gain, inexperienced and lower-skilled agents", "value": 34, "unit": "%", "year": "2023", "locator": "p. 3", "basis": "cited" },
+            { "label": "US jobs in 2018 in occupations that did not exist in the 1940s", "value": 60, "unit": "% of jobs", "year": "2018", "locator": "p. 3", "basis": "cited" },
+            { "label": "Women's jobs at high risk of displacement (global)", "value": 4.7, "unit": "% of women's jobs", "year": "2025", "locator": "p. 5", "basis": "cited" },
+            { "label": "Men's jobs at high risk of displacement (global)", "value": 2.4, "unit": "% of men's jobs", "year": "2025", "locator": "p. 5", "basis": "cited" },
+            { "label": "Women's employment with high automation potential, high-income countries", "value": 9.6, "unit": "%", "year": "2025", "locator": "p. 5", "basis": "cited" },
+            { "label": "Men's employment with high automation potential, high-income countries", "value": 3.5, "unit": "%", "year": "2025", "locator": "p. 5", "basis": "cited" },
+            { "label": "Women in jobs with augmentation potential (global)", "value": 17.3, "unit": "%", "year": "2025", "locator": "p. 5", "basis": "cited" },
+            { "label": "Men in jobs with augmentation potential (global)", "value": 15.7, "unit": "%", "year": "2025", "locator": "p. 5", "basis": "cited" },
+            { "label": "Polish respondents who never use generative AI", "value": 50.1, "unit": "%", "year": "2025", "locator": "p. 6", "basis": "cited" },
+            { "label": "Polish respondents expecting little or no impact on their jobs", "value": 56.7, "unit": "%", "year": "2025", "locator": "p. 6", "basis": "cited" },
+            { "label": "Rise in total national income, low-complementarity scenario (Cazzaniga et al.)", "value": 10, "unit": "%", "year": "2024", "locator": "p. 8", "basis": "cited" },
+            { "label": "Rise in output, high complementarity and widespread diffusion (Cazzaniga et al.)", "value": 16, "unit": "%", "year": "2024", "locator": "p. 8", "basis": "cited" },
+            { "label": "Income rise for low-income workers, widespread diffusion (Cazzaniga et al.)", "value": 2, "unit": "%", "year": "2024", "locator": "p. 8", "basis": "cited" },
+            { "label": "Income rise for high-income workers, widespread diffusion (Cazzaniga et al.)", "value": "nearly 14", "unit": "%", "year": "2024", "locator": "p. 8", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "This ILO research brief, written for a 2025 human-rights conference, synthesises research on AI and work and pairs each finding with policy advice.", "refs": ["source.framing.p1", "source.framing.p2"] },
+      { "text": "Its central judgement is that AI is currently more likely to transform jobs than eliminate them, and that augmentation's benefits outweigh automation's risks.", "refs": ["source.authors_likelihood.p1"] },
+      { "text": "Overall employment holds up, but clerical work, women's jobs and developing countries carry the risk, and older workers struggle to retrain.", "refs": ["premise.summary.p1", "social_contract.effort.what.p2"] },
+      { "text": "Whether gains are broad depends on skills, infrastructure and policy, which the brief says will heavily shape the outcome.", "refs": ["conditions.conditions.p2", "premise.policy.p1"] },
+      { "text": "For households, effort mostly still pays and essentials barely move, while workplace time and voice erode under algorithmic management and the gains are shared unequally.", "refs": ["social_contract.effort.what.p3", "social_contract.essentials.what.p1", "social_contract.time.why.p1", "social_contract.progress.what.p4"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Experiments show large task-level gains: coding 55.8% faster, writing 40% faster, and a 34% boost for inexperienced customer-support agents.", "refs": ["economy.growth.p2"] },
+        { "text": "The study the brief reports puts the eventual income or output gain at 10% to 16%, depending on complementarity and diffusion.", "refs": ["economy.growth.p3"] },
+        { "text": "We read this as a moderate rise in output over the window, reaching rich countries and complemented occupations first.", "refs": ["economy.growth.p4", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "So far AI's effect on overall employment is limited, and firms adjust through hiring freezes and attrition rather than layoffs.", "refs": ["economy.labour.p1", "timeline.events.p1"] },
+        { "text": "Only 2.3% of jobs worldwide have high automation potential, against 10.4% to 13.4% that could benefit from augmentation; clerical work, with 24% of tasks highly exposed, is the exception.", "refs": ["source.geography.p1", "economy.labour.p3", "economy.labour.p4"] },
+        { "text": "New work appears in data annotation, engineering and machine learning.", "refs": ["economy.labour.p5"] },
+        { "text": "We infer that unemployment stays broadly unchanged, with displacement showing up as fewer openings and downward moves.", "refs": ["economy.labour.p6"] }
+      ],
+      "wages": [
+        { "text": "Highly exposed, low-complementarity jobs face lower wages; complemented jobs could see higher pay, but only for workers with AI skills.", "refs": ["economy.wages.p1"] },
+        { "text": "In Brazil young graduates earn a premium in AI-complementary roles while older, non-college workers risk wage loss.", "refs": ["economy.wages.p2"] },
+        { "text": "The brief calls the inequality effect ambiguous: an OECD study found no rise between occupations, while the study it reports has labour income inequality rising in every scenario.", "refs": ["economy.wages.p3", "economy.wages.p4"] },
+        { "text": "We infer a slight rise in the typical wage and a slight fall in labour's share as returns on AI capital grow.", "refs": ["economy.wages.p5", "economy.wages.p6"] }
+      ],
+      "gains": [
+        { "text": "AI could revive the middle class by letting non-elite workers take on expert decisions, and women hold more jobs with augmentation potential than men.", "refs": ["economy.gains.p2", "economy.gains.p1"] },
+        { "text": "We judge the split mixed: owners of AI, AI-skilled workers and rich countries capture most, with middle-skilled workers gaining where they get tools and training.", "refs": ["economy.gains.p3"] }
+      ],
+      "power": [
+        { "text": "At work, power shifts to employers, who deploy algorithmic tools in hiring, appraisal and scheduling without consulting workers.", "refs": ["economy.power.p1"] },
+        { "text": "We infer the state keeps its capacity to act; the brief names capture only as a risk of failing to regulate.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "AI may lower the cost of services by reducing reliance on expensive experts.", "refs": ["economy.prices.p1"] },
+        { "text": "We infer a slight fall in the household price level, with AI skills and digital infrastructure the scarce inputs.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "The brief is silent on taxes and debt; we infer slightly higher spending on training and transition support, matched by slightly higher revenue, leaving the fiscal position unchanged.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "Exposure rises with income: 0.4% of the workforce in low-income countries is at risk of automation, against 5.1% in high-income ones.", "refs": ["economy.international.p1"] },
+        { "text": "An AI divide threatens to leave developing countries, especially in Africa, behind; their low exposure is only a temporary shield.", "refs": ["economy.international.p2"] },
+        { "text": "The brief recommends technology transfer and global AI initiatives.", "refs": ["economy.international.p3", "premise.policy.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "AI reaches households almost entirely through work: which tasks change, who gets the skill premium, who can retrain, and how algorithmic management changes working life.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "With AI, middle-skilled workers can take on more complex work, but the skills taught fall behind what employers need and older clerical workers rarely get effective retraining.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2"] },
+        { "text": "We judge that effort still pays for most, with the return now tied to AI-complementary skills.", "refs": ["social_contract.effort.what.p3", "social_contract.effort.typical"] },
+        { "text": "Clerical workers lose most, since a quarter of their tasks are highly exposed; professionals in complemented roles gain most; entrants are mixed, helped by AI but facing frozen hiring.", "refs": ["social_contract.effort.who.p7", "social_contract.effort.who.p2", "social_contract.effort.who.p1"] }
+      ],
+      "essentials": [
+        { "text": "The brief barely addresses the cost of living; we infer essentials stay about as affordable, with cheaper expert services the only channel.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Displaced clerical and older workers lose some ground through lower income, while low-income households may gain slightly from cheaper advice.", "refs": ["social_contract.essentials.who.p7", "social_contract.essentials.who.p5", "social_contract.essentials.who.p4"] },
+        { "text": "Whether data-centre build-out raises energy prices is not settled.", "refs": ["social_contract.essentials.what.p2"] }
+      ],
+      "safety-net": [
+        { "text": "Social protection and career transition support are recommendations, not features of this world.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We infer the net faces transitions rather than mass job loss, and its weak point is retraining, which older workers find hardest to reach.", "refs": ["social_contract.safety-net.what.p3", "social_contract.safety-net.who.p5"] },
+        { "text": "Workers in hazardous manual jobs gain slightly as robots and wearables cut injury risk.", "refs": ["social_contract.safety-net.who.p3"] }
+      ],
+      "time": [
+        { "text": "Algorithmic management intensifies workloads and cuts recovery time, and new tools bring cognitive overload and isolation.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "We infer that time saved by faster tasks is absorbed as more work, because employers control deployment.", "refs": ["social_contract.time.what.p3", "social_contract.time.why.p1"] },
+        { "text": "Temporary, platform and low-income workers fare worst; professionals see a mix of time saved and overload.", "refs": ["social_contract.time.who.p4", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "Trust in AI is lowest in poorer countries and among workers with low digital literacy, and algorithmic decisions raise concerns about discrimination.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer the loss of voice is in the workplace rather than in politics, falling hardest on low-income and non-union workers while those who control AI gain.", "refs": ["social_contract.say.what.p3", "social_contract.say.who.p4", "social_contract.say.who.p6"] }
+      ],
+      "progress": [
+        { "text": "Sharing in AI's gains requires digital literacy, training and infrastructure, and AI's promise in education is largely unmet in poorer countries.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "Even in the best case the brief reports, low-income workers gain 2% against nearly 14% for high earners.", "refs": ["social_contract.progress.what.p3"] },
+        { "text": "We infer that most households gain a little while owners and the AI-skilled take most, and clerical workers mainly feel the threat.", "refs": ["social_contract.progress.what.p4", "social_contract.progress.who.p7"] }
+      ]
+    },
+    "across": [
+      { "text": "The promises tied to work's rewards hold or improve slightly, while those tied to the conditions of work, time and voice, erode slightly, with clerical, older and low-income workers repeatedly at the bottom and AI-skilled professionals at the top.", "refs": ["social_contract.effort.typical", "social_contract.progress.typical", "social_contract.time.typical", "social_contract.say.typical", "social_contract.effort.worst_off", "social_contract.say.worst_off"] }
+    ],
+    "inference_notes": [
+      { "text": "Strongly cited: exposure and augmentation figures, the gender gap, the limited employment effect to date, task-level productivity gains, and the algorithmic-management findings.", "refs": ["economy.labour.p3", "economy.labour.p4", "other.other.p4", "economy.labour.p1", "economy.growth.p2", "social_contract.time.what.p1"] },
+      { "text": "Mostly ours: the timeline reading, every household change, prices, public finances and finance, on which the brief is silent or nearly so.", "refs": ["timeline.horizon.p2", "economy.public_finances.p2", "economy.finance.p1", "economy.prices.p2"] },
+      { "text": "The brief itself calls the inequality effect ambiguous, citing studies that point both ways.", "refs": ["economy.wages.p3", "economy.wages.p4"] },
+      { "text": "Because it is a synthesis rather than a narrative, its reported low-complementarity scenario is a live alternative that would make this world harsher.", "refs": ["source.reading.p2", "conditions.conditions.p4", "conditions.conditions.p6"] }
+    ]
+  }
+}
