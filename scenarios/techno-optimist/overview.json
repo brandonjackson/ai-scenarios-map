@@ -1,0 +1,613 @@
+{
+  "id": "techno-optimist",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "sha256": "4261658747465c7a2cdf35e746b29c441771f7bd9b43715616c51b1bf9f274d4" }],
+  "baseline": "the time of writing (2023)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full web text of Marc Andreessen's 'The Techno-Optimist Manifesto' (a16z, 16 October 2023), from its epigraphs to the 'Patron Saints' list; site navigation and disclaimers skipped. There is one version. The text is unpaginated, so locators name the manifesto's own section headings (e.g. 'section: Markets').", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A standalone manifesto: it sets out one desired future and no alternative scenarios. Stagnation and deceleration appear only as the 'enemy' it argues against.", "basis": "inferred", "reasoning": "The text presents a single vision and names stagnation and deceleration as what it opposes, not as worked-out alternative worlds.", "rests_on": ["source.framing.p1", "conditions.conditions.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "siblings": { "value": "none; stagnation and deceleration are named only as the enemy", "basis": "inferred", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author presents it as a call to adopt a creed and to build.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Truth", "quote": "It is time to be Techno-Optimists.", "kind": "commentary" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Future", "quote": "It’s time to build.", "kind": "commentary" } ] },
+          { "id": "source.framing.p2", "text": "He disclaims utopia: change comes at the margin, 'slouching toward Utopia'.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Not Utopia, But Close Enough", "quote": "We believe in not Utopia, but also not Apocalypse.", "kind": "framing" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Not Utopia, But Close Enough", "quote": "We believe change only happens on the margin", "kind": "framing" } ] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No likelihood is given. The future is presented as open and something to fight for, through a quote from David Deutsch.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Future", "quote": "Because the future is open, not predetermined and therefore cannot just be accepted", "kind": "commentary" } ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The vision is global (closing the world's energy gap, a population of 50 billion), with America and its allies as the main actors.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "We believe America and her allies should be strong and not weak.", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Energy", "quote": "The current gap in per-capita energy use between the smaller developed world and larger developing world is enormous.", "kind": "scenario" } ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "the world, led by America and allied liberal democracies", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "No dates and no path. The manifesto describes the end state it argues for (abundance, near-zero prices, rising wages) and an 'upward spiral' meant to continue forever. We treat it as a snapshot of that world.", "basis": "inferred", "reasoning": "The text gives no dates or phases, only a direction of travel and an aspired end state, so a snapshot of that state is the closest fit.", "rests_on": ["timeline.events.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "undated: the abundant future the manifesto argues for", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "The world is 'poised' for an intelligence takeoff, the techno-capital spiral is meant to continue without end.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Intelligence", "quote": "We believe we are poised for an intelligence takeoff that will expand our capabilities to unimagined heights.", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Techno-Capital Machine", "quote": "To ensure the techno-capital upward spiral continues forever.", "kind": "scenario" } ] },
+          { "id": "timeline.events.p2", "text": "Energy is to be raised in stages: everyone to the rich world's level, then 1,000 times more.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Energy", "quote": "We should raise everyone to the energy consumption level we have, then increase our energy 1,000x, then raise everyone else’s energy 1,000x as well.", "kind": "scenario" } ] },
+          { "id": "timeline.events.p3", "text": "Population expands to 50 billion or more, and later beyond Earth.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "We believe the global population can quite easily expand to 50 billion people or more, and then far beyond that as we ultimately settle other planets.", "kind": "scenario" } ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Free markets plus technology form a 'techno-capital machine' whose fuel is intelligence and energy.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Techno-Capital Machine", "quote": "We believe the cornerstone resources of the techno-capital upward spiral are intelligence and energy", "kind": "scenario" } ] },
+          { "id": "premise.summary.p2", "text": "AI and cheap nuclear energy drive prices towards zero, raising everyone's real income.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "We believe we should use the feedback loop of intelligence and energy to make everything we want and need abundant.", "kind": "scenario" } ] },
+          { "id": "premise.summary.p3", "text": "In this world work does not disappear: AI augments people, wages rise with productivity, jobs keep growing and there is no universal basic income. Regulation in the name of precaution is swept away, and growth pays for welfare, research and defence.", "basis": "inferred", "reasoning": "Summary of the cited labour, wage, policy and public-finance passages.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "premise.policy.p1", "premise.policy.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI is a universal problem solver and part of an 'intelligence takeoff'.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Intelligence", "quote": "We believe Artificial Intelligence is best thought of as a universal problem solver.", "kind": "scenario" } ] },
+          { "id": "premise.capabilities.p2", "text": "AI augments humans rather than standing apart from them.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Intelligence", "quote": "Intelligent machines augment intelligent humans, driving a geometric expansion of what humans can do.", "kind": "scenario" } ] },
+          { "id": "premise.capabilities.p3", "text": "AI is expected to fix many causes of death, through medicine and beyond.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Intelligence", "quote": "There are scores of common causes of death that can be fixed with AI, from car crashes to pandemics to wartime friendly fire.", "kind": "scenario" } ] },
+          { "id": "premise.capabilities.p4", "text": "With intelligence and energy 'too cheap to meter', all physical goods become as cheap as pencils.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "the ultimate result will be that all physical goods become as cheap as pencils", "kind": "scenario" } ] },
+          { "id": "premise.capabilities.p5", "text": "Cognitively, AI goes beyond human level ('takeoff', 'universal problem solver'). Robotics is never mentioned; goods as cheap as pencils implies much automated production, yet humans keep working, so we read physical AI as doing some tasks.", "basis": "inferred", "reasoning": "Takeoff and universal problem solving imply beyond-human cognition. Physical reach is assumed: the source names no robots, but near-free goods need automated production, while comparative advantage keeps people employed.", "rests_on": ["premise.capabilities.p1", "timeline.events.p1", "premise.capabilities.p4", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "inferred", "rests_on": ["premise.capabilities.p5"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p5"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The manifesto calls for accelerationism: deliberately speeding up technology.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Techno-Capital Machine", "quote": "We believe in accelerationism – the conscious and deliberate propulsion of technological development", "kind": "scenario" } ] },
+          { "id": "premise.adoption.p2", "text": "Slowing AI is condemned as costing lives; AI saves lives 'if we let it'.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Intelligence", "quote": "We believe any deceleration of AI will cost lives.", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Intelligence", "quote": "We believe Artificial Intelligence can save lives – if we let it.", "kind": "scenario" } ] },
+          { "id": "premise.adoption.p3", "text": "In this world, adoption is fast and unhindered by precautionary rules, spread through markets to everyone.", "basis": "inferred", "reasoning": "Acceleration plus the removal of precautionary regulation means few brakes on take-up; markets diffuse the same products to all buyers.", "rests_on": ["premise.adoption.p1", "premise.adoption.p2", "premise.policy.p1", "social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p3"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Markets are said to prevent monopolies, which the manifesto names as an enemy.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "Markets prevent monopolies and cartels.", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Enemy", "quote": "Our enemy is corruption, regulatory capture, monopolies, cartels.", "kind": "scenario" } ] },
+          { "id": "premise.provision.p2", "text": "The source never says who builds AI. We take its claim that markets prevent monopolies at face value: AI is supplied by competing private firms, constrained mainly by energy.", "basis": "inferred", "reasoning": "Follows the source's market mechanism; that energy is the binding input is drawn from its pairing of intelligence and energy.", "rests_on": ["premise.provision.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The Precautionary Principle must be scrapped.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Enemy", "quote": "It is deeply immoral, and we must jettison it with extreme prejudice.", "kind": "scenario" } ] },
+          { "id": "premise.policy.p2", "text": "Mass nuclear building is a choice that can be made at any time.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Energy", "quote": "Nixon was right; we didn’t build the plants then, but we can now, anytime we decide we want to.", "kind": "scenario" } ] },
+          { "id": "premise.policy.p3", "text": "A universal basic income is rejected.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "We believe a Universal Basic Income would turn people into zoo animals to be farmed by the state.", "kind": "scenario" } ] },
+          { "id": "premise.policy.p4", "text": "Central planning and statism are enemies.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Enemy", "quote": "Our enemy is statism, authoritarianism, collectivism, central planning, socialism.", "kind": "scenario" } ] },
+          { "id": "premise.policy.p5", "text": "The outcome depends on deliberate choices: dropping precautionary regulation, building nuclear plants and fusion, and not slowing AI. The policy is mostly removal of rules, not new redistribution.", "basis": "inferred", "reasoning": "The source makes AI's benefits and nuclear energy conditional on 'if we let it' and 'anytime we decide', so the world rests on deliberate (de)regulatory choices.", "rests_on": ["premise.policy.p1", "premise.policy.p2", "premise.adoption.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stance": { "value": "on", "basis": "inferred", "rests_on": ["premise.policy.p5"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Technology-driven productivity growth is the main driver of growth, wages and new jobs.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technology", "quote": "Productivity growth, powered by technology, is the main driver of economic growth, wage growth, and the creation of new industries and new jobs", "kind": "scenario" } ] },
+          { "id": "economy.growth.p2", "text": "AI-augmented productivity feeds wages, demand and new supply 'with no upper bound'.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Intelligence", "quote": "We believe Augmented Intelligence drives marginal productivity which drives wage growth which drives demand which drives the creation of new supply", "kind": "scenario" } ] },
+          { "id": "economy.growth.p3", "text": "Gains show up mostly as falling prices and new goods rather than measured output alone; with intelligence takeoff, 1,000x energy and a far larger population, output rises far above the 2023 trend.", "basis": "inferred", "reasoning": "Scaling of the cited takeoff, energy and population claims; the size is our judgement.", "rests_on": ["economy.growth.p1", "economy.growth.p2", "timeline.events.p2", "timeline.events.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Comparative advantage guarantees high employment whatever the technology.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "Comparative advantage in the context of a properly free market guarantees high employment regardless of the level of technology.", "kind": "scenario" } ] },
+          { "id": "economy.labour.p2", "text": "Technology increases the need for human work by widening what people can do.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "We believe technological change, far from reducing the need for human work, increases it, by broadening the scope of what humans can productively do.", "kind": "scenario" } ] },
+          { "id": "economy.labour.p3", "text": "Because wants are infinite, demand and job growth continue forever.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "economic demand is infinite, and job growth can continue forever", "kind": "scenario" } ] },
+          { "id": "economy.labour.p4", "text": "Unemployment stays low, as at the 2023 baseline. Hours are not cut: the source sees more need for work, not less. People shift into new tasks; some jobs change, but the source names no group displaced.", "basis": "inferred", "reasoning": "High employment is guaranteed, so unemployment stays near its low baseline; that hours hold steady is assumed from 'increases the need for human work', as the source never discusses hours.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.labour.p2", "economy.labour.p3"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["premise.capabilities.p2", "economy.labour.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Wages track marginal productivity, so technology raises them.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "Therefore technology – which raises productivity – drives wages up, not down.", "kind": "scenario" } ] },
+          { "id": "economy.wages.p2", "text": "Every price fall is a raise in buying power, the same as a raise in income.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "Every time a price falls, the universe of people who buy it get a raise in buying power, which is the same as a raise in income.", "kind": "scenario" } ] },
+          { "id": "economy.wages.p3", "text": "The claim that technology increases inequality is listed among the 'lies'.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Lies", "quote": "We are told that technology takes our jobs, reduces our wages, increases inequality", "kind": "scenario" } ] },
+          { "id": "economy.wages.p4", "text": "Real pay rises enormously, both from higher nominal wages and from collapsing prices. The source denies that inequality rises and gives no mechanism by which it would; we read wage inequality and labour's share as roughly unchanged, since all wages follow productivity.", "basis": "inferred", "reasoning": "Size from the 'stratosphere' claim for real incomes. That every group's wage tracks its own rising productivity, leaving the spread and labour share steady, is assumed: the source says nothing on dispersion.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p3", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p4"] },
+          "wage_inequality": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p4"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p4"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Citing Nordhaus, creators capture about 2% of the value of technology and 98% flows to society as social surplus.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "creators of technology are only able to capture about 2% of the economic value created by that technology", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "The other 98% flows through to society in the form of what economists call social surplus.", "kind": "scenario" } ] },
+          { "id": "economy.gains.p2", "text": "Falling prices benefit everyone who buys anything.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Techno-Capital Machine", "quote": "Falling prices benefit everyone who buys goods and services, which is to say everyone.", "kind": "scenario" } ] },
+          { "id": "economy.gains.p3", "text": "Consumers and workers take most gains; founders and owners take a small share of a vastly larger pie, which is still a large absolute gain. Energy-rich and developing countries gain as the energy gap closes.", "basis": "inferred", "reasoning": "Applies the cited 2%/98% split to a transformative rise in output: a small share of a much larger total is large in absolute terms.", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.growth.p3", "economy.international.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2"] },
+          "main_winners": { "value": "consumers and users of technology; workers through rising wages; founders via a small share of a huge pie", "basis": "inferred", "rests_on": ["economy.gains.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Bureaucracy, 'vetocracy', gerontocracy and the credentialed expert are enemies.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Enemy", "quote": "Our enemy is bureaucracy, vetocracy, gerontocracy, blind deference to tradition.", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Enemy", "quote": "Our enemy is the ivory tower, the know-it-all credentialed expert worldview", "kind": "scenario" } ] },
+          { "id": "economy.power.p2", "text": "Decisions should be made locally by those with actual information, through decentralised markets.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "We believe in local knowledge, the people with actual information making decisions, not in playing God.", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "We believe Hayek’s Knowledge Problem overwhelms any centralized economic system.", "kind": "scenario" } ] },
+          { "id": "economy.power.p3", "text": "Power shifts from regulators, experts and central institutions to markets, entrepreneurs and builders. The state shrinks to funding welfare, research and defence. The source treats regulatory capture as an enemy and does not describe tech firms steering the state, so we record no capture, with low confidence.", "basis": "inferred", "reasoning": "Follows the source's case against bureaucracy and for markets; 'no capture' assumes its claim that markets prevent monopolies holds.", "rests_on": ["economy.power.p1", "economy.power.p2", "premise.provision.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Abundance is measured by falling prices.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "We believe the measure of abundance is falling prices.", "kind": "scenario" } ] },
+          { "id": "economy.prices.p2", "text": "Nuclear power gives virtually unlimited clean energy.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Energy", "quote": "a technologically advanced society has unlimited clean energy for everyone", "kind": "scenario" } ] },
+          { "id": "economy.prices.p3", "text": "As many prices as possible fall to effectively zero.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "until as many prices are effectively zero as possible, driving income levels and quality of life into the stratosphere", "kind": "scenario" } ] },
+          { "id": "economy.prices.p4", "text": "Energy, intelligence and manufactured goods become abundant. The source is silent on land and housing; with population heading for 50 billion, land near cities stays scarce. Labour-intensive services (care, personal services) get relatively dearer as wages rise.", "basis": "inferred", "reasoning": "Land scarcity is assumed from population growth with no stated land supply. Dearer services follow Baumol's cost disease, assumed: rising wages raise the price of work that is still done by people.", "rests_on": ["economy.prices.p3", "timeline.events.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["economy.prices.p1", "economy.prices.p3"] },
+          "scarce": { "value": "land and housing near cities; human time in labour-intensive services (assumed)", "basis": "inferred", "rests_on": ["economy.prices.p4"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Markets generate the wealth that pays for research, welfare and defence.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "We believe markets are the way to generate societal wealth for everything else we want to pay for, including basic research, social welfare programs, and national defense.", "kind": "scenario" } ] },
+          { "id": "economy.public_finances.p2", "text": "There is no conflict between profits and a welfare system protecting the vulnerable.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "We believe there is no conflict between capitalist profits and a social welfare system that protects the vulnerable.", "kind": "scenario" } ] },
+          { "id": "economy.public_finances.p3", "text": "With output soaring and employment high, tax revenue rises. Spending pressure eases: few are jobless, prices of what the state buys fall, and no UBI is added. The fiscal position strengthens without new measures. Labour-intensive public services (care, health staff) cost relatively more, which we treat as a minor offset.", "basis": "inferred", "reasoning": "Assumes tax systems roughly as at baseline capture a share of higher output; employment and price effects follow cited claims; the service cost offset is our cost-disease assumption.", "rests_on": ["economy.public_finances.p1", "economy.growth.p3", "economy.labour.p1", "economy.prices.p3", "premise.policy.p3", "economy.prices.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "spending_pressure": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets, valuations and credit are not discussed. The manifesto embraces risk and variance, but says nothing about booms, busts or crises.", "basis": "undetermined", "reason": "The source has no material on finance, and nothing in its mechanisms settles whether an accelerating boom would be stable." }
+        ],
+        "values": { "stability": { "basis": "undetermined", "reason": "No material on finance in the source.", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The energy gap between rich and developing worlds closes, ideally by expansion.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Energy", "quote": "That gap will close – either by massively expanding energy production, making everyone better off, or by massively reducing energy production, making everyone worse off.", "kind": "scenario" } ] },
+          { "id": "economy.international.p2", "text": "Markets lift vast numbers out of poverty, even in totalitarian regimes.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "in fact, markets are by far the most effective way to lift vast numbers of people out of poverty, and always have been", "kind": "scenario" } ] },
+          { "id": "economy.international.p3", "text": "Technological strength underwrites the power of America and allied democracies against autocratic rivals.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "Technologically weak liberal democracies lose to their autocratic rivals, making everyone worse off.", "kind": "scenario" } ] },
+          { "id": "economy.international.p4", "text": "Talent comes from everywhere: anyone with a cheap laptop can contribute.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "Technology is built by a virtual United Nations of talent from all over the world.", "kind": "scenario" } ] },
+          { "id": "economy.international.p5", "text": "Poorer countries converge on the rich as energy and trade expand, while the strategic edge stays with technologically strong democracies. Trade grows with specialisation; migration is not discussed.", "basis": "inferred", "reasoning": "Combines cited energy convergence and market poverty reduction with the cited specialisation-and-trade mechanism.", "rests_on": ["economy.international.p1", "economy.international.p2", "economy.international.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The main channel is prices: falling costs raise everyone's buying power. The second is jobs and wages, which keep rising with productivity. Benefits matter less: welfare continues but no UBI is added, and the state's role shrinks. Voice runs mainly through markets.", "basis": "inferred", "reasoning": "Ranks the channels by the weight the source puts on each mechanism.", "rests_on": ["economy.wages.p2", "economy.prices.p3", "economy.wages.p1", "economy.labour.p1", "premise.policy.p3", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "prices (falling), then jobs and wages; benefits and the state secondary", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stays central and is meant to be: people should be useful, productive and proud, not supported by the state.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Markets", "quote": "Man was not meant to be farmed; man was meant to be useful, to be productive, to be proud.", "kind": "scenario" } ] },
+          { "id": "social_contract.effort.what.p2", "text": "Merit and achievement are prized, and anyone with a positive attitude and a cheap laptop can contribute.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "We believe in merit and achievement.", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "Anyone with a positive attitude and a cheap laptop can contribute.", "kind": "scenario" } ] },
+          { "id": "social_contract.effort.what.p3", "text": "People are expected to remake themselves: technical education, hands-on practical skills, teamwork.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Becoming Technological Supermen", "quote": "We believe this certainly means technical education, but it also means going hands on, gaining practical skills", "kind": "scenario" } ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Effort pays more because wages follow marginal productivity, AI augments workers, and comparative advantage keeps jobs plentiful. Credentials count for less than demonstrated competence, since the credentialed expert worldview is an enemy.", "basis": "inferred", "reasoning": "Combines the cited wage, augmentation and employment mechanisms with the cited hostility to credentialism.", "rests_on": ["economy.wages.p1", "premise.capabilities.p2", "economy.labour.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Gain most: a laptop and skills, not credentials or seniority, open the door, and jobs are plentiful.", "basis": "inferred", "reasoning": "Low entry barriers and anti-credentialism favour newcomers; assumed that entrants are best placed to retrain.", "rests_on": ["social_contract.effort.what.p2", "social_contract.effort.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] AI augmentation lifts their productivity and pay, though credentials alone carry less weight.", "basis": "inferred", "reasoning": "Augmentation raises marginal productivity; the discount on credentials comes from the source's hostility to experts.", "rests_on": ["premise.capabilities.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Comparative advantage keeps their work in demand, and wages rise with economy-wide productivity.", "basis": "inferred", "reasoning": "Assumes in-person wages rise with general productivity, as the source's wage mechanism implies for all workers.", "rests_on": ["economy.labour.p1", "economy.wages.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Plentiful work and rising wages give a route up, but the expectation to work rather than rely on support is firmer.", "basis": "inferred", "reasoning": "High employment opens jobs; rejection of UBI keeps work the main route.", "rests_on": ["economy.labour.p1", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Gain least: seniority counts for little in a culture against gerontocracy that asks workers to remake themselves.", "basis": "inferred", "reasoning": "Assumed that the call for constant self-transformation and hostility to gerontocracy weigh most on long-tenured workers.", "rests_on": ["economy.power.p1", "social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Entrepreneurs and builders are celebrated and rewarded for risk-taking, though they keep only a small share of value.", "basis": "inferred", "reasoning": "From the cited 2% capture and the manifesto's praise of builders.", "rests_on": ["economy.gains.p1", "economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Energy becomes cheap and clean, and physical goods as cheap as pencils.", "basis": "inferred", "reasoning": "Restates the cited energy and goods passages as households would experience them.", "rests_on": ["economy.prices.p2", "premise.capabilities.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.essentials.what.p2", "text": "The rich and poor consume the same things: a Coke is a Coke, and the same for the smartphone and the chatbot.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "A Coke is a Coke and no amount of money can get you a better Coke than the one the bum on the corner is drinking.", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "Same for the browser, the smartphone, the chatbot.", "kind": "scenario" } ] },
+          { "id": "social_contract.essentials.what.p3", "text": "Food, energy and goods become far more affordable. Housing and care, which the source never mentions, improve less.", "basis": "inferred", "reasoning": "Follows the cited price collapse; the weaker gain for housing and care rests on our assumed land scarcity and cost disease.", "rests_on": ["economy.prices.p3", "economy.prices.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Cheap intelligence and energy push the price of goods towards zero, while wages rise, so incomes cover essentials far more easily; the exceptions are land and human-delivered services.", "basis": "inferred", "reasoning": "Combines the price and wage mechanisms.", "rests_on": ["economy.prices.p3", "economy.wages.p1", "economy.prices.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Goods and energy are cheap, but rising demand for urban land keeps first homes relatively dear.", "basis": "inferred", "reasoning": "Relies on assumed land scarcity.", "rests_on": ["economy.prices.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Large gains in buying power from cheaper goods and higher pay.", "basis": "inferred", "reasoning": "Price and wage effects together.", "rests_on": ["economy.wages.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Large gains: cheaper goods and energy plus wages lifted by productivity and by the rising value of human services.", "basis": "inferred", "reasoning": "Cost disease raises the price of in-person services, which is income to those who provide them; assumed.", "rests_on": ["economy.prices.p4", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain most: they spend the largest share of income on food, energy and goods, the items whose prices collapse.", "basis": "inferred", "reasoning": "Assumes the usual budget shares, where poorer households spend more of their income on food, energy and goods.", "rests_on": ["economy.prices.p3", "social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Gain least: they buy more care and health services, whose labour costs rise, though AI medicine helps.", "basis": "inferred", "reasoning": "Assumes care-heavy budgets for older people and cost disease in care; partly offset by AI cures.", "rests_on": ["economy.prices.p4", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Gain, though essentials were already within reach for them.", "basis": "inferred", "reasoning": "Price falls matter less to those already able to afford essentials.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2", "social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "A welfare system protecting the vulnerable continues, paid for by market wealth.", "basis": "inferred", "reasoning": "Restates the cited public-finance passages from the household side.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.what.p2", "text": "There is no universal basic income, and statism is an enemy. Support is a backstop; work is the main source of security.", "basis": "inferred", "reasoning": "Follows from the cited rejection of UBI and statism and the guaranteed high employment.", "rests_on": ["premise.policy.p3", "premise.policy.p4", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "A stronger tax base can fund existing protection easily, and high employment means fewer need it. But the hostility to the state and to UBI rules out expansion, so the net stays roughly as it is in design while becoming easier to fund.", "basis": "inferred", "reasoning": "Combines the fiscal and labour mechanisms with the stated policy stance; that existing programmes are kept rather than cut is assumed from 'no conflict'.", "rests_on": ["economy.public_finances.p3", "economy.labour.p1", "premise.policy.p3", "premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little change: high employment means they seldom need support.", "basis": "inferred", "reasoning": "From guaranteed high employment.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Little change: work, not benefits, is their security.", "basis": "inferred", "reasoning": "From high employment and the work-first stance.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little change: steady demand for their work.", "basis": "inferred", "reasoning": "From comparative advantage keeping in-person work in demand.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Mixed: support continues and is easier to fund, but no UBI and a work-first ethos make it more conditional in spirit.", "basis": "inferred", "reasoning": "Welfare is kept but the manifesto's rejection of state support points to work conditions; assumed.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Slight gain: pensions and health support are easier to fund from a larger economy, and AI medicine adds care.", "basis": "inferred", "reasoning": "Assumes pensions are kept and benefit from higher revenue.", "rests_on": ["economy.public_finances.p3", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Little change: they rely on their own wealth.", "basis": "inferred", "reasoning": "Owners rarely depend on public support.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Material abundance opens space for religion, politics and choices of how to live.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Meaning of Life", "quote": "Material abundance from markets and technology opens the space for religion, for politics, and for choices of how to live, socially and individually.", "kind": "scenario" } ] },
+          { "id": "social_contract.time.what.p2", "text": "Meaning comes through work and striving: building something new, team camaraderie, flourishing through excellence. A life where work is a mere pastime (Nietzsche's 'Last Man') is the enemy.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "the satisfaction of building something new, the camaraderie of being on a team", "kind": "scenario" },
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Enemy", "quote": "One still works, for work is a pastime.", "kind": "scenario" } ] },
+          { "id": "social_contract.time.what.p3", "text": "The prized values include relentlessness.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "We believe in ambition, aggression, persistence, relentlessness – strength.", "kind": "scenario" } ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Collapsing prices mean fewer hours are needed to cover needs, freeing choice. But the demand for work grows and the culture prizes striving, so hours do not fall much: the gain is in freedom of choice, not in leisure.", "basis": "inferred", "reasoning": "Price falls raise real hourly pay (an income effect towards leisure), offset by the source's growing demand for work and its ethos; the balance is assumed.", "rests_on": ["economy.wages.p2", "economy.labour.p2", "economy.labour.p4", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Mixed: more opportunity to build, under a culture of relentless striving.", "basis": "inferred", "reasoning": "Opportunity from plentiful work; pressure from the striving ethos.", "rests_on": ["social_contract.time.what.p3", "social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Least gain: augmented, ambitious work keeps them busy, and the culture rewards relentlessness.", "basis": "inferred", "reasoning": "Assumes the striving ethos bites hardest on knowledge workers whose output AI multiplies.", "rests_on": ["social_contract.time.what.p3", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Slight gain: higher real pay means fewer hours needed for the same living.", "basis": "inferred", "reasoning": "Income effect of rising real wages.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Gain most: near-free essentials loosen the need for long or multiple jobs.", "basis": "inferred", "reasoning": "The price collapse bites hardest on their budgets, so the income effect towards free time is largest for them.", "rests_on": ["social_contract.essentials.who.p4", "social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Slight gain: abundance and AI medicine support active later life.", "basis": "inferred", "reasoning": "Cheaper living and better health; assumed.", "rests_on": ["premise.capabilities.p3", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged: builders are expected to keep building.", "basis": "inferred", "reasoning": "The ethos of relentless building applies most to founders.", "rests_on": ["social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "The author concedes that machines make decisions for us and remove choice.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Meaning of Life", "quote": "A common critique of technology is that it removes choice from our lives as machines make decisions for us.", "kind": "scenario" } ] },
+          { "id": "social_contract.say.what.p2", "text": "He holds that this is more than offset by the freedom that abundance brings.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Meaning of Life", "quote": "This is undoubtedly true, yet more than offset by the freedom to create our lives that flows from the material abundance created by our use of machines.", "kind": "scenario" } ] },
+          { "id": "social_contract.say.what.p3", "text": "Free speech and free inquiry are upheld; speech control is an enemy.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "We believe in free thought, free speech, and free inquiry.", "kind": "scenario" } ] },
+          { "id": "social_contract.say.what.p4", "text": "Public debates about risk ('existential risk', 'sustainability', 'trust and safety', 'tech ethics') are cast as a demoralization campaign.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Enemy", "quote": "Our present society has been subjected to a mass demoralization campaign for six decades", "kind": "scenario" } ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Voice moves from collective institutions to markets and individual choice. People gain choices as consumers and builders, but lose collective say over the pace and risks of technology, as precaution and expert-led regulation are removed and machines make more decisions.", "basis": "inferred", "reasoning": "Follows the cited shift of power to markets and the removal of precautionary regulation; that this reduces collective control over technology is our reading.", "rests_on": ["economy.power.p3", "premise.policy.p1", "social_contract.say.what.p1", "social_contract.say.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Gain voice as builders and in an open, free-speech information space.", "basis": "inferred", "reasoning": "Low entry barriers and free speech; assumed.", "rests_on": ["social_contract.effort.what.p2", "social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose most: credentialed experts lose their standing in public decisions and regulation.", "basis": "inferred", "reasoning": "The source names the credentialed expert as an enemy; experts are mostly professionals.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Slight gain: local knowledge and decentralised decisions are favoured over central planners.", "basis": "inferred", "reasoning": "Assumes 'local knowledge' empowers front-line workers.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Mixed: more market choice, but a weaker state and less collective action reduce their main route to influence.", "basis": "inferred", "reasoning": "Assumes low-income households rely more on collective and state channels for voice.", "rests_on": ["social_contract.say.why.p1", "premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Slight loss: gerontocracy and deference to tradition are enemies.", "basis": "inferred", "reasoning": "From the cited hostility to gerontocracy.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain: builders and entrepreneurs gain influence as regulators and experts lose it.", "basis": "inferred", "reasoning": "Power shifts to markets and builders.", "rests_on": ["economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "gap": { "value": "reorders", "basis": "inferred", "rests_on": ["social_contract.say.who.p2", "social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Technological progress leads to material abundance for everyone.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Abundance", "quote": "We believe technological progress therefore leads to material abundance for everyone.", "kind": "scenario" } ] },
+          { "id": "social_contract.progress.what.p2", "text": "The best products, the chatbot included, are the same for rich and poor.", "basis": "inferred", "reasoning": "Restates the cited Warhol passage for access to AI.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.what.p3", "text": "AI saves lives through new cures; most of technology's value flows to users rather than creators.", "basis": "inferred", "reasoning": "Restates cited capability and gains passages from the household side.", "rests_on": ["premise.capabilities.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.what.p4", "text": "The goal is stated as making everyone rich.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technological Values", "quote": "We believe in making everyone rich, everything cheap, and everything abundant.", "kind": "scenario" } ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Progress is shared through use, not ownership: competitive markets pass 98% of value to users as lower prices and better products, while wages rise. Ownership of the capital and AI firms is not discussed and stays with founders and investors.", "basis": "inferred", "reasoning": "From the cited social-surplus and price mechanisms; that ownership stays concentrated is assumed from the source's silence on it.", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.wages.p1", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Large gains: AI tools and cheap goods from the start of working life.", "basis": "inferred", "reasoning": "Universal access plus rising wages.", "rests_on": ["social_contract.progress.what.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain least: the same chatbot that serves everyone commoditises some of their expertise, though augmentation lifts their pay.", "basis": "inferred", "reasoning": "Assumes universally available AI narrows the edge expertise once gave, relative to others' gains.", "rests_on": ["social_contract.progress.what.p2", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Large gains: cheap goods, AI services and higher wages.", "basis": "inferred", "reasoning": "Price and wage channels.", "rests_on": ["economy.gains.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most: they get the same goods, chatbot and cures as the rich, from a much lower start.", "basis": "inferred", "reasoning": "Equal access to identical products is a larger relative gain for those starting lowest.", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Large gains from AI medicine.", "basis": "inferred", "reasoning": "Cures matter most to those with most health needs; assumed.", "rests_on": ["premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Large absolute gains from a small share of a vastly larger economy.", "basis": "inferred", "reasoning": "From the 2% share of transformative growth.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p4"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "Fusion and fission must not be blocked again by the ideas that 'effectively outlawed fission'.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Energy", "quote": "The same bad ideas that effectively outlawed fission are going to try to outlaw fusion.", "kind": "scenario" } ] },
+          { "id": "conditions.conditions.p2", "text": "Growth must continue; without it comes stagnation and zero-sum conflict.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technology", "quote": "We believe not growing is stagnation, which leads to zero-sum thinking, internal fighting, degradation, collapse, and ultimately death.", "kind": "scenario" } ] },
+          { "id": "conditions.conditions.p3", "text": "Stagnation and deceleration are named as the enemy.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: The Enemy", "quote": "Our enemy is stagnation.", "kind": "scenario" } ] },
+          { "id": "conditions.conditions.p4", "text": "The household outcomes rest on four claims holding: comparative advantage keeps humans employed even beside beyond-human AI; wages keep tracking productivity; competition stops monopolies and passes gains to users; and energy is built at scale. If AI could do nearly all work more cheaply, or a few firms captured AI, wages and the shared gains would not follow. Deceleration would tip the world into the stagnation the manifesto fears.", "basis": "inferred", "reasoning": "Identifies the cited mechanisms each outcome depends on; the failure cases are our standard counter-mechanisms, not the source's.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "premise.provision.p1", "premise.policy.p2", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Existential risk and AI safety are dismissed as part of a 'demoralization campaign'; loss of control is not considered.", "basis": "inferred", "reasoning": "Restates the cited enemy list, which includes 'existential risk' and 'trust and safety'.", "rests_on": ["social_contract.say.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "other.other.p2", "text": "Technology is the solution to environmental degradation.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Energy", "quote": "We believe technology is the solution to environmental degradation and crisis.", "kind": "scenario" } ] },
+          { "id": "other.other.p3", "text": "Population is shrinking in developed societies today; the vision reverses this towards 50 billion people and settling other planets.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Technology", "quote": "Developed societies are depopulating all over the world", "kind": "framing" } ] },
+          { "id": "other.other.p4", "text": "Geopolitics is framed as liberal democracies needing technological strength against autocratic rivals (see economy.international).", "basis": "inferred", "reasoning": "Cross-reference to the cited passage.", "rests_on": ["economy.international.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The manifesto's few numbers: the Nordhaus 2%/98% split of technology's value; 1,000x energy; a 50-billion population; Nixon's 1,000 nuclear plants by 2000.", "basis": "cited", "evidence": [
+            { "source": "andreessen-techno-optimist-manifesto-2023", "file": "fulltext.txt", "locator": "section: Energy", "quote": "the construction of 1,000 nuclear power plants by the year 2000", "kind": "framing" } ] }
+        ],
+        "values": { "figures": [
+          { "label": "Share of technology's economic value captured by its creators (Nordhaus)", "value": "about 2", "unit": "%", "year": "historical", "locator": "section: Markets", "basis": "cited" },
+          { "label": "Share of technology's value flowing to society as social surplus", "value": "98", "unit": "%", "year": "historical", "locator": "section: Markets", "basis": "cited" },
+          { "label": "Aspired increase in energy use", "value": "1,000", "unit": "times current rich-world level", "year": "undated", "locator": "section: Energy", "basis": "cited" },
+          { "label": "Global population the planet could support", "value": "50 billion or more", "unit": "people", "year": "undated", "locator": "section: Abundance", "basis": "cited" },
+          { "label": "Nuclear plants called for by Nixon's Project Independence", "value": "1,000", "unit": "plants", "year": "2000", "locator": "section: Energy", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "The Techno-Optimist Manifesto is a prescription, not a forecast: a call to accelerate technology inside free markets.", "refs": ["source.framing.p1", "premise.adoption.p1"] },
+      { "text": "Intelligence and energy are the fuel; AI is a universal problem solver that augments people, and nuclear power gives unlimited clean energy.", "refs": ["premise.summary.p1", "premise.capabilities.p1", "premise.capabilities.p2", "economy.prices.p2"] },
+      { "text": "Prices are pushed towards zero, wages rise with productivity, and comparative advantage keeps employment high.", "refs": ["economy.prices.p3", "economy.wages.p1", "economy.labour.p1"] },
+      { "text": "In our reading, households gain mainly as consumers and workers, with no universal basic income, a smaller role for the state and less collective say over technology.", "refs": ["economy.to_households.p1", "premise.policy.p3", "social_contract.say.why.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The manifesto makes technology-driven productivity the main driver of growth, wages and new jobs, and says augmented intelligence feeds demand 'with no upper bound'.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "With an intelligence takeoff, 1,000x energy and a far larger population, we judge output transformatively above trend, showing up largely as falling prices.", "refs": ["economy.growth.p3", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Comparative advantage is said to guarantee high employment whatever the technology, and technology to increase the need for human work.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Because wants are infinite, job growth continues forever; AI mostly augments.", "refs": ["economy.labour.p3", "economy.labour.mode"] },
+        { "text": "We read unemployment as staying low and hours as roughly unchanged; the source never discusses hours.", "refs": ["economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "Wages track marginal productivity, so technology drives them up, and every price fall is a raise in buying power.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "The manifesto calls the claim that technology increases inequality a lie; we assume wage dispersion and labour's share stay roughly unchanged.", "refs": ["economy.wages.p3", "economy.wages.p4"] }
+      ],
+      "gains": [
+        { "text": "Citing Nordhaus, creators capture about 2% of a technology's value and 98% flows to society, and falling prices benefit everyone.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "A small share of a vastly larger economy still makes founders and owners much richer in absolute terms.", "refs": ["economy.gains.p3"] }
+      ],
+      "power": [
+        { "text": "Bureaucracy, credentialed experts and central planning are enemies; decisions should rest with local knowledge and markets.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We read power shifting from regulators and experts to markets and builders, with no capture of the state, a low-confidence call resting on the claim that markets prevent monopoly.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Abundance is measured by falling prices: the aim is to make as many prices as possible effectively zero and all physical goods as cheap as pencils.", "refs": ["economy.prices.p1", "economy.prices.p3", "premise.capabilities.p4"] },
+        { "text": "The source is silent on land and housing; we assume they stay scarce as population grows, and that human-delivered services get relatively dearer.", "refs": ["economy.prices.p4"] }
+      ],
+      "public_finances": [
+        { "text": "Markets are said to generate the wealth that pays for welfare, research and defence, with no conflict between profits and protecting the vulnerable.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "We infer rising revenue, easing spending pressure and a stronger fiscal position without new measures.", "refs": ["economy.public_finances.p3"] }
+      ],
+      "international": [
+        { "text": "The energy gap between rich and developing worlds closes through expansion, and markets lift vast numbers out of poverty.", "refs": ["economy.international.p1", "economy.international.p2"] },
+        { "text": "Technological strength underpins America and allied democracies against autocratic rivals.", "refs": ["economy.international.p3"] },
+        { "text": "We read poorer countries converging while the strategic edge stays with the technologically strong.", "refs": ["economy.international.p5"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Falling prices are the main channel, then jobs and rising wages; benefits and the state matter less, and voice runs mainly through markets.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stays central: people are 'meant to be useful', merit is prized, and anyone with a laptop can contribute.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2"] },
+        { "text": "Effort pays more because wages follow productivity, AI augments workers and jobs stay plentiful; credentials count for less.", "refs": ["social_contract.effort.why.p1"] },
+        { "text": "We judge entrants gain most, since skills rather than seniority open doors, and older workers least, in a culture hostile to gerontocracy.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p5"] }
+      ],
+      "essentials": [
+        { "text": "Energy becomes cheap and clean, goods as cheap as pencils, and rich and poor consume the same products.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p2"] },
+        { "text": "Low-income households gain most, as food, energy and goods take the largest share of their budgets.", "refs": ["social_contract.essentials.who.p4"] },
+        { "text": "Housing and care, which the source does not address, improve less, so older people who rely on care gain least.", "refs": ["social_contract.essentials.what.p3", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Welfare for the vulnerable continues, paid for by market wealth, but there is no UBI and the state is distrusted.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"] },
+        { "text": "We judge the net unchanged in design but easier to fund, with fewer needing it.", "refs": ["social_contract.safety-net.why.p1"] },
+        { "text": "Low-income households see a mixed change, as support becomes more work-conditioned in spirit; older people gain slightly from better-funded pensions and health.", "refs": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "Abundance opens space for choices of how to live, but meaning comes through striving, and a life where work is a pastime is the enemy.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2", "social_contract.time.what.p3"] },
+        { "text": "We read a gain in freedom of choice rather than in leisure, as demand for work grows.", "refs": ["social_contract.time.why.p1"] },
+        { "text": "Low-income households gain most room as near-free essentials ease long hours; professionals gain least under a culture of relentlessness.", "refs": ["social_contract.time.who.p4", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "The author concedes machines make decisions for us, but says abundance more than offsets the lost choice; free speech is upheld and risk debates are dismissed as demoralization.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2", "social_contract.say.what.p3", "social_contract.say.what.p4"] },
+        { "text": "We read voice moving from collective institutions to markets: more individual choice, less collective control over technology's pace and risks.", "refs": ["social_contract.say.why.p1"] },
+        { "text": "Credentialed professionals lose most standing and builders gain, a reordering of influence.", "refs": ["social_contract.say.who.p2", "social_contract.say.who.p6", "social_contract.say.gap"] }
+      ],
+      "progress": [
+        { "text": "Progress is meant to bring material abundance for everyone and make everyone rich.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p4"] },
+        { "text": "The same chatbot and goods reach rich and poor, and most value flows to users; ownership of AI is not discussed.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.what.p3", "social_contract.progress.why.p1"] },
+        { "text": "We judge low-income households gain most from equal access and professionals least, as universal AI commoditises some expertise.", "refs": ["social_contract.progress.who.p4", "social_contract.progress.who.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "Material promises (essentials, progress, effort) improve strongly and gaps narrow through prices; the institutional promises (safety net, say) stand still or shift power from experts and the state to markets and builders.", "refs": ["social_contract.essentials.typical", "social_contract.progress.typical", "social_contract.effort.typical", "social_contract.safety-net.typical", "social_contract.say.typical"] }
+    ],
+    "inference_notes": [
+      { "text": "The mechanisms (wages tracking productivity, comparative advantage, falling prices, the 2%/98% split, no UBI) are strongly cited; the manifesto is a statement of belief, not a modelled scenario.", "refs": ["economy.wages.p1", "economy.labour.p1", "economy.prices.p3", "economy.gains.p1", "premise.policy.p3"] },
+      { "text": "Nearly all group-level outcomes, the scarcity of land and care, the fiscal position and the treatment of hours are ours and assumed; finance is undetermined.", "refs": ["economy.prices.p4", "economy.public_finances.p3", "economy.labour.p4", "economy.finance.p1"] },
+      { "text": "A tension the source does not resolve: it expects beyond-human AI yet guarantees human employment through comparative advantage, and concedes machines take decisions while dismissing the loss.", "refs": ["premise.capabilities.p5", "conditions.conditions.p4", "social_contract.say.what.p1", "social_contract.say.what.p2"] }
+    ]
+  }
+}
