@@ -1,0 +1,667 @@
+{
+  "id": "chiang",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "sha256": "9bb09e5a64284810e9c53477de0b9e779db46d986123d12299698f9ad25f2139" }],
+  "baseline": "the time of writing (2023), United States",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of Ted Chiang's New Yorker essay (4 May 2023), 31 body paragraphs. There is one version. The essay is unpaginated web text, so locators are paragraph numbers counted from the first paragraph of the body; site navigation and the list of related stories are excluded.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The essay is an argument, not a narrative. The scenario followed here is the one it warns of: AI deployed as it is now, strengthening capital against labour over the next few decades with no new distributive policy.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The essay is a single piece, but it poses two possible futures for the next few decades: one where capital is more powerful than now, one where labour is.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 17", "quote": "In one, management and the forces of capital are even more powerful than they are now.", "kind": "framing" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 17", "quote": "In the other, labor is more powerful than it is now.", "kind": "sibling" }
+          ] },
+          { "id": "source.set.p2", "text": "The author implies AI, as currently deployed, pushes towards the first.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 17", "quote": "And, as it’s currently deployed, which one is A.I. pushing us toward?", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "None catalogued; the essay contrasts this capital-empowered path with an uncatalogued labour-empowered alternative.", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author offers a metaphor for AI's risks: AI as a management-consulting firm like McKinsey.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 2", "quote": "I suggest that we think about A.I. as a management-consulting firm, along the lines of McKinsey & Company.", "kind": "framing" }
+          ] },
+          { "id": "source.framing.p2", "text": "He names the outcome he fears as a doomsday scenario: corporations supercharged by AI destroying the environment and the working class.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 13", "quote": "It’s A.I.-supercharged corporations destroying the environment and the working class in their pursuit of shareholder value.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "No probability is given. The author implies current deployment is heading this way, and calls a return to golden-age corporate values unlikely.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 27", "quote": "Is there a way to get back to those values? It seems unlikely", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The evidence and examples are American: the US middle class, US income data since 1980.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 18", "quote": "In the United States, per-capita G.D.P. has almost doubled since 1980, while the median household income has lagged far behind.", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenario runs over the next few decades, with no dates.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 17", "quote": "consider two possible scenarios for the next few decades", "kind": "framing" }
+          ] },
+          { "id": "timeline.horizon.p2", "text": "We treat it as an undated path: a trend that worsens before any correction.", "basis": "inferred", "reasoning": "The essay describes a sequence (concentration of wealth, then pain, then possible government intervention) rather than a single moment.", "rests_on": ["timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "over the next few decades", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Now: AI is already deployed to replace people and makes layoffs easier.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 23", "quote": "The version of A.I. that’s currently being developed makes it easier for companies to lay people off.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Next: wealth concentrates to the point where only government intervention avoids collapse; things get very bad for a long time first.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 12", "quote": "increasing the concentration of wealth to such extreme levels that the only way to avoid societal collapse", "kind": "scenario" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 12", "quote": "there will be significant pain and suffering in the short and medium term", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "The historical analogy: the first Gilded Age reached the post-war golden age only through the Great Depression and two World Wars.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 27", "quote": "in between the first Gilded Age and the golden age we had the Great Depression and two World Wars", "kind": "commentary" }
+          ] },
+          { "id": "timeline.events.p4", "text": "Inferred phases: early on, layoffs and stagnant median income; in the medium term, wider hardship and pressure on government; any correction late and of uncertain timing.", "basis": "inferred", "reasoning": "Orders the cited sequence; the source gives no dates and says the length of the bad period is unknowable.", "rests_on": ["timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI is built and sold to analyse tasks people do and replace them, so it serves capital at labour's expense.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 7", "quote": "As a result, A.I. assists capital at the expense of labor.", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p2", "text": "Like consultants, AI also gives managers an escape from accountability: they can say they did what the algorithm said.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 3", "quote": "A.I. has become a way for a company to evade responsibility by saying that it’s just doing what “the algorithm” says", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p3", "text": "Without policies to share the gains, AI raises profits but not the median income, and wealth concentrates further.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 21", "quote": "there is no reason to think that forthcoming advances in A.I. will raise the median income", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "The essay considers AI both as cost-cutting technologies sold to firms and as semi-autonomous software that solves problems people set it.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 4", "quote": "if you imagine A.I. as a semi-autonomous software program that solves problems that humans ask it to solve", "kind": "framing" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "It is cheap enough to replace workers.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 2", "quote": "Just as A.I. promises to offer managers a cheap replacement for human workers", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p3", "text": "We read this as broad assistance with many cognitive tasks, not most cognitive work. The essay is silent on robotics; we assume AI does some physical tasks.", "basis": "inferred", "reasoning": "Semi-autonomous problem solving that replaces some workers fits broad assistance; the essay makes no claim of general superiority. Physical capability is assumed, as the source does not address it.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Firms adopt AI to cut costs, and choose the AI that maximises shareholder value over any constrained by pro-social principles.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 5", "quote": "most companies will prefer to use that A.I. instead of one constrained by your principles", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Adoption is gradual: AI extends a forty-year pattern of cost-cutting management rather than a sudden break.", "basis": "inferred", "reasoning": "The essay frames AI as continuing the information-technology era's pattern and gives no sign of an abrupt shift.", "rests_on": ["premise.adoption.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Anyone can build AI that pursues shareholder value, and firms will buy it rather than a pro-social alternative.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 5", "quote": "It will always be possible to build A.I. that pursues shareholder value above all else", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "Supply is competitive: providers compete to serve corporate buyers, which is why pro-social providers lose. Control rests with the buyers, management and capital, not with any one provider.", "basis": "inferred", "reasoning": "The mechanism is market selection among AI suppliers by shareholder value, which implies many competing suppliers.", "rests_on": ["premise.provision.p1", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenario happens without new policy: the distributive policies needed have been absent for forty years.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 21", "quote": "economic policies in place to distribute the benefits of technology appropriately", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "Inside the story, government is expected eventually to step in, once problems are bad enough; universal basic income does not yet exist.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 9", "quote": "when those problems become bad enough, the government will have no choice but to step in", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p3", "text": "Recommendations (commentary): tame capitalism by regulation and resist it through activism and unions, and find uses of AI that empower unions and worker-owned co-operatives.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 24", "quote": "Roughly speaking, taming capitalism means government regulation, and resisting capitalism means grassroots activism and labor unions.", "kind": "commentary" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 24", "quote": "Is there a way for A.I. to empower labor unions or worker-owned coöperatives?", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p4", "text": "The author is sceptical of AI developers proposing UBI, calling it passing the buck to government.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 9", "quote": "expressing support for it seems like a way for the people developing A.I. to pass the buck to the government", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "AI cuts labour costs and raises corporate profits.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 21", "quote": "A.I. will certainly reduce labor costs and increase profits for corporations", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "The essay does not forecast output. By analogy with the PC era, when per-capita GDP almost doubled, we infer productivity and output rise moderately, with gains showing up in profits.", "basis": "inferred", "reasoning": "Cost-cutting automation raises output per worker; the size is assumed from the essay's historical analogy, not stated for AI.", "rests_on": ["economy.growth.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI is aimed at replacing the human doing a task, which is what management wants.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 7", "quote": "A.I. often amounts to an effort to analyze a task that human beings perform and figure out a way to replace the human being", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Augmentation alone would not help workers either: PC-era productivity gains did not raise living standards.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 20", "quote": "That’s a worthy goal, but, by itself, it won’t improve people’s economic fortunes.", "kind": "commentary" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Easier layoffs reduce employment and raise unemployment moderately; no new work is described. Hours for those still employed are assumed unchanged.", "basis": "inferred", "reasoning": "Replacement-oriented AI plus easier layoffs lowers labour demand; the size and the hours judgement are assumed, as the essay gives no figures.", "rests_on": ["economy.labour.p1", "timeline.events.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "There is no reason to expect AI to raise the median income without distributive policy.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 21", "quote": "there is no reason to think that forthcoming advances in A.I. will raise the median income", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "The precedent: US per-capita GDP almost doubled since 1980 while median household income lagged far behind.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 18", "quote": "In the United States, per-capita G.D.P. has almost doubled since 1980, while the median household income has lagged far behind.", "kind": "commentary" }
+          ] },
+          { "id": "economy.wages.p3", "text": "With labour costs cut and profits up, labour's share falls and the gap between top and median widens.", "basis": "inferred", "reasoning": "Stated mechanism: AI lowers labour costs and raises profits while the median stays flat, so income shifts to capital and the top.", "rests_on": ["economy.growth.p1", "economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "median_wage": { "direction": "unchanged", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Savings from efficiency go to shareholders.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 16", "quote": "What is the point of greater efficiency, if the money being saved isn’t going anywhere except into shareholders’ bank accounts?", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Mass layoffs serve stock prices and executive pay; in the PC era the gains went to the top one per cent of the top one per cent.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 2", "quote": "helped normalize the practice of mass layoffs as a way of increasing stock prices and executive compensation", "kind": "framing" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 18", "quote": "has mostly served to increase the wealth of the top one per cent of the top one per cent", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2"] },
+          "main_winners": { "value": "Shareholders and executives of AI-adopting corporations; the very top of the wealth distribution", "basis": "cited", "rests_on": ["economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Power lies with those who have money over those who work, and AI strengthens it.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 6", "quote": "people who have lots of money get to wield power over people who actually work", "kind": "framing" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 8", "quote": "it’s not the job of A.I. to strengthen capitalism, either. Yet that is what it currently does.", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "There is no counterweight serving workers, and new tools make harmful policy decisions easier to carry out.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 7", "quote": "There isn’t really anything like a labor-consulting firm that furthers the interests of workers.", "kind": "scenario" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 23", "quote": "harmful policy decisions are more likely to be made when consulting firms—or new technologies—offer ways to implement them", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p3", "text": "Capitalism resists being switched off, mainly by stopping people considering alternatives.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 13", "quote": "Capitalism is the machine that will do whatever it takes to prevent us from turning it off", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p4", "text": "Some state capture: capital shapes the agenda, but the state keeps the capacity to step in, as the essay expects it eventually must.", "basis": "inferred", "reasoning": "The essay describes capital's ideological dominance yet treats government intervention as still possible, which fits partial rather than full capture.", "rests_on": ["economy.power.p1", "economy.power.p3", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p4"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The precedent: housing, college tuition and health care rose faster than inflation, while online conveniences got cheaper and easier.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 19", "quote": "real-estate prices, college tuition, and health-care costs have all risen faster than inflation", "kind": "commentary" }
+          ] },
+          { "id": "economy.prices.p2", "text": "We infer the pattern continues: AI makes digital goods cheaper but not housing, education or health care, and the overall basket is roughly unchanged. Asset prices rise with profits.", "basis": "inferred", "reasoning": "The essay treats AI as repeating the PC era; that essentials keep outpacing incomes, and that share prices rise, are assumed from that analogy and the profit mechanism.", "rests_on": ["economy.prices.p1", "economy.growth.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "Housing, college education and health care, relative to incomes", "basis": "inferred", "rests_on": ["economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "AI developers expect government to absorb the costs of displacement; the essay says government will have no choice but to step in.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 9", "quote": "It would be different if we already had universal basic income, but we don’t", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Spending pressure rises with unemployment while the labour tax base shrinks and profits grow; revenue is mixed and finances strained. How the state pays is not said.", "basis": "inferred", "reasoning": "Falling employment and labour share narrow payroll and income taxes while profits rise; the net effect and fiscal strain are assumed, as the essay gives no fiscal detail.", "rests_on": ["economy.public_finances.p1", "economy.labour.p3", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets are not discussed. We infer valuations rise with profits and buybacks-style layoffs, with no crisis described; the Great Depression appears only as a historical warning.", "basis": "inferred", "reasoning": "Layoffs are cited as a way of raising stock prices; stability is assumed because the essay describes no financial event in its scenario.", "rests_on": ["economy.gains.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Not addressed.", "basis": "undetermined", "reason": "The essay discusses only the United States and offers no mechanism bearing on trade, capital flows or other countries." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The main channels are jobs (layoffs), flat median income, and the cost of housing, education and health care; share ownership decides who gains.", "basis": "inferred", "reasoning": "These are the channels the essay names for AI and for its PC-era precedent; their ranking is ours.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.prices.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "Jobs and layoffs; stagnant median income; cost of housing, college and health care; share ownership", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "AI makes it easier for firms to lay people off.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 23", "quote": "The version of A.I. that’s currently being developed makes it easier for companies to lay people off.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "Even where AI augments workers, higher personal productivity is not matched by a higher standard of living.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 20", "quote": "the increased personal productivity brought about by the personal computer wasn’t matched by an increased standard of living", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.effort.what.p3", "text": "Work becomes a weaker pathway: jobs are less secure and working harder or more productively does not lift pay.", "basis": "inferred", "reasoning": "Replacement plus a flat median means effort is rewarded less and job security falls.", "rests_on": ["social_contract.effort.what.p1", "social_contract.effort.what.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AI is built to replace tasks, firms choose the shareholder-value version, and savings flow to shareholders rather than wages.", "basis": "inferred", "reasoning": "Combines the replacement, adoption and gains mechanisms.", "rests_on": ["economy.labour.p1", "premise.adoption.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Fewer openings as firms cut headcount, and the single-income family route the essay says is now rare stays out of reach.", "basis": "inferred", "reasoning": "Headcount cuts reduce hiring; we assume this falls on new hires.", "rests_on": ["social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit hardest: AI analyses and replaces the tasks of office and knowledge work, extending the consultancy-driven layoffs that hollowed out the middle class.", "basis": "inferred", "reasoning": "Assumes semi-autonomous problem-solving software targets office tasks first, following the essay's McKinsey analogy of middle-class layoffs.", "rests_on": ["economy.labour.p1", "economy.gains.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Less directly replaced, but weaker bargaining power as labour loses ground keeps pay flat.", "basis": "inferred", "reasoning": "Assumes limited physical automation; the general shift of power to capital still holds pay down.", "rests_on": ["premise.capabilities.p3", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Work pays no better; displacement from other groups adds competition for low-paid jobs.", "basis": "inferred", "reasoning": "Displaced workers move down the job ladder; this is an assumed behavioural response.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Workers laid off late in their careers struggle to find equivalent work; retirees are not affected through work.", "basis": "inferred", "reasoning": "Assumes older displaced workers find re-employment hardest.", "rests_on": ["social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain: lower labour costs raise profits, stock prices and executive pay.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 21", "quote": "A.I. will certainly reduce labor costs and increase profits for corporations", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Erosion begins now and deepens over the short and medium term; any recovery waits on government action of unknown timing.", "basis": "inferred", "reasoning": "Follows the essay's sequence of pain first, intervention later.", "rests_on": ["timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The precedent: homes, college and hospital care have become hard to afford, and a single income rarely supports a family.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 19", "quote": "In 1980, it was common to support a family on a single income; now it’s rare.", "kind": "commentary" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 19", "quote": "send their kids to college without running up lifelong debt", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.essentials.what.p2", "text": "Digital conveniences get cheaper, but essentials keep slipping further out of reach as incomes stay flat.", "basis": "inferred", "reasoning": "Applies the PC-era pattern the essay cites to AI; continuation is assumed.", "rests_on": ["economy.prices.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Flat median income against essentials that AI does not cheapen, plus lost jobs, erode affordability.", "basis": "inferred", "reasoning": "Combines wages, prices and labour mechanisms.", "rests_on": ["economy.wages.p1", "economy.prices.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Hit hardest: they must buy a first home and pay for college as prices outpace flat starting pay.", "basis": "inferred", "reasoning": "Housing and tuition, the costs the essay names, fall mainly on people starting out; continuation is assumed.", "rests_on": ["social_contract.essentials.what.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Those displaced lose income and may struggle with mortgages and health costs.", "basis": "inferred", "reasoning": "Job loss against fixed housing and health costs.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Flat pay against rising housing and health costs; a slow squeeze.", "basis": "inferred", "reasoning": "Flat wages, assumed continuing price trend.", "rests_on": ["economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Already stretched; little change in benefits while essentials rise.", "basis": "inferred", "reasoning": "No new support in the window; assumed price trend.", "rests_on": ["premise.policy.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Homeowners are shielded from housing costs and may gain from rising house and share prices; health costs still bite.", "basis": "inferred", "reasoning": "Assumes many older households own homes and assets.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Comfortable: rising profits more than cover essentials.", "basis": "inferred", "reasoning": "Profits and asset prices rise.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "A gradual squeeze through the window, continuing the forty-year trend.", "basis": "inferred", "reasoning": "Assumed continuation of the cited trend.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "There is no universal basic income; developers who propose it are passing the buck to a government that will eventually have no choice but to step in.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 9", "quote": "when those problems become bad enough, the government will have no choice but to step in", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "AI must be judged against the existing imbalance between capital and labour, not a hypothetical world with UBI.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 22", "quote": "we can’t evaluate A.I. by imagining how helpful it will be in a world with U.B.I.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p3", "text": "The existing net, built for temporary job loss, has to cope with lasting displacement for a long period before any expansion.", "basis": "inferred", "reasoning": "Intervention comes only once problems are bad enough, so the net lags displacement; that the current net is built for short spells is assumed.", "rests_on": ["social_contract.safety-net.what.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Rising unemployment raises need while finances are strained and no policy is enacted in advance.", "basis": "inferred", "reasoning": "Combines labour, fiscal and policy mechanisms.", "rests_on": ["economy.labour.p3", "economy.public_finances.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little entitlement built up; out-of-work young people get thin cover.", "basis": "inferred", "reasoning": "Assumes contribution-based benefits favour those with work histories.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Hit hardest: displaced mid-career workers face lasting job loss that a net built for short spells does not cover.", "basis": "inferred", "reasoning": "They lose most from displacement, and the net lags.", "rests_on": ["social_contract.effort.who.p2", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Less displaced, so less reliant on the net; slight loss from strained provision.", "basis": "inferred", "reasoning": "Follows their lower exposure in effort.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Existing benefits continue but stretch thinner as claimants grow.", "basis": "inferred", "reasoning": "Assumes benefits are rationed as demand rises under strained finances.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions largely continue; older workers displaced before retirement fall through gaps.", "basis": "inferred", "reasoning": "Assumes pensions are protected while working-age support is strained.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Do not rely on the net.", "basis": "inferred", "reasoning": "Rising wealth makes public support irrelevant to them.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Weakens in the short and medium term; may improve later if government steps in, at an unknown date.", "basis": "inferred", "reasoning": "Follows the essay's pain-then-intervention sequence.", "rests_on": ["timeline.events.p4", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "The author's ideal, a century away, is a world where no one is forced into work they dislike; this scenario moves away from it.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 17", "quote": "no one is forced to work at any job they dislike", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "No gain in free time: households still need two incomes, and those laid off get involuntary idleness and insecurity rather than leisure.", "basis": "inferred", "reasoning": "Flat incomes and rising essentials keep household working time high; job loss without support is not free time. Both are assumed from the essay's precedent.", "rests_on": ["social_contract.essentials.what.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Productivity gains go to profits, not shorter hours, and insecurity rises with layoffs.", "basis": "inferred", "reasoning": "Gains mechanism plus labour mechanism.", "rests_on": ["economy.gains.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Long hours to cover housing and student debt; little change.", "basis": "inferred", "reasoning": "Assumed from essentials pressures.", "rests_on": ["social_contract.essentials.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Hit hardest: displacement brings unwanted idleness, loss of work identity and insecurity.", "basis": "inferred", "reasoning": "Most exposed to layoffs; assumes job loss reduces wellbeing rather than adding leisure.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change to hours or rest.", "basis": "inferred", "reasoning": "Lower exposure to AI replacement.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little change; still juggling work and care.", "basis": "inferred", "reasoning": "No new support or hours change.", "rests_on": ["premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees unaffected; some older workers pushed into early, unplanned retirement.", "basis": "inferred", "reasoning": "Assumes late-career layoffs become early exits.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Wealth buys more free time.", "basis": "inferred", "reasoning": "Rising wealth relaxes the need to work.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Insecurity grows over the short and medium term; no point in the window where hours fall.", "basis": "inferred", "reasoning": "Follows the timeline's sequence.", "rests_on": ["timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Firms use AI to escape accountability, saying they are only following the algorithm.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 3", "quote": "A.I. has become a way for a company to evade responsibility by saying that it’s just doing what “the algorithm” says", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "Capital's most successful weapon is a campaign to stop people considering alternatives; critics are smeared as Luddites.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 13", "quote": "the most successful weapon in its arsenal has been its campaign to prevent us from considering any alternatives", "kind": "scenario" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 16", "quote": "technology has become conflated with capitalism, which has in turn become conflated with the very notion of progress", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.say.what.p3", "text": "Workers lose voice at work and in politics as power tilts to capital, and responsibility for harm becomes harder to pin on anyone.", "basis": "inferred", "reasoning": "Diffused accountability and a narrower range of thinkable alternatives reduce what voters and workers can change.", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "AI strengthens capital over labour, there is no worker-side counterweight, and new tools make harmful decisions easier to execute.", "basis": "inferred", "reasoning": "Combines the power mechanisms.", "rests_on": ["economy.power.p1", "economy.power.p2", "economy.power.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Enter a workplace with weaker unions and less bargaining power.", "basis": "inferred", "reasoning": "General shift of power to capital.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose leverage as their tasks become replaceable; decisions about them are made by algorithm.", "basis": "inferred", "reasoning": "Replaceability lowers bargaining power.", "rests_on": ["social_contract.effort.who.p2", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Hit hardest: the working class the essay says AI-supercharged corporations destroy loses collective power.", "basis": "inferred", "reasoning": "The essay names the working class as the target; we read that as a loss of organised voice.", "rests_on": ["source.framing.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Less voice as attention goes to shareholder value.", "basis": "inferred", "reasoning": "General shift of power to capital.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Retain electoral weight; slight loss.", "basis": "inferred", "reasoning": "Assumes older voters keep political influence.", "rests_on": ["economy.power.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain power over those who work.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 6", "quote": "people who have lots of money get to wield power over people who actually work", "kind": "framing" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Power shifts steadily to capital through the window; government may eventually act, so voice may recover late.", "basis": "inferred", "reasoning": "Follows the timeline's sequence.", "rests_on": ["timeline.events.p4", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's efficiency gains flow into shareholders' accounts; lower costs and higher profits are not a better standard of living.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 16", "quote": "What is the point of greater efficiency, if the money being saved isn’t going anywhere except into shareholders’ bank accounts?", "kind": "scenario" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 21", "quote": "but that is entirely different from improving our standard of living", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "The claim that better technology necessarily raises living standards is, the author says, no longer credible; households get conveniences, not homes or debt-free college.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 19", "quote": "the claim that better technology will necessarily improve people’s standard of living is no longer credible", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.progress.what.p3", "text": "For the median household, AI's benefits amount to conveniences; ownership of the wealth it creates concentrates further.", "basis": "inferred", "reasoning": "Flat median income plus concentrated gains, by analogy with the PC era the essay describes.", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains are captured by shareholders and the very top because there are no policies to distribute them.", "basis": "inferred", "reasoning": "Combines gains mechanism and absent policy.", "rests_on": ["economy.gains.p1", "economy.gains.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Get the conveniences but little of the wealth; no share ownership to benefit from.", "basis": "inferred", "reasoning": "Assumes entrants own few assets.", "rests_on": ["social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Hit hardest: their work generates the gains through replacement, and those displaced lose income.", "basis": "inferred", "reasoning": "Most exposed to replacement; gains go elsewhere.", "rests_on": ["social_contract.effort.who.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Little share of gains; little direct loss.", "basis": "inferred", "reasoning": "Lower exposure, no ownership.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Little share of gains; conveniences only.", "basis": "inferred", "reasoning": "No ownership and no distributive policy.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Those with pensions or shares get a small slice through rising stock prices.", "basis": "inferred", "reasoning": "Assumes older households hold some shares through pensions.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture most of the gains, especially at the very top.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 6", "quote": "the ever-growing concentration of wealth among an ever-smaller number of people", "kind": "framing" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Concentration grows through the window until, perhaps, government steps in.", "basis": "inferred", "reasoning": "Follows the timeline's sequence.", "rests_on": ["timeline.events.p2", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.what.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on the absence of policies that distribute technology's benefits.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 21", "quote": "economic policies in place to distribute the benefits of technology appropriately", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p2", "text": "It would tip towards the labour-empowered alternative if AI strengthened regulation, unions or worker co-operatives, as in the 1976 Lucas Plan.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 17", "quote": "In the other, labor is more powerful than it is now.", "kind": "sibling" },
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 25", "quote": "the shop stewards produced a document known as the Lucas Plan", "kind": "commentary" }
+          ] },
+          { "id": "conditions.conditions.p3", "text": "A return to golden-age corporate culture, when firms put employment security first, would also change it, though the author calls this unlikely.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 26", "quote": "maximizing employment security is a prime company goal", "kind": "commentary" }
+          ] },
+          { "id": "conditions.conditions.p4", "text": "The other exit is the accelerationist one: collapse-level concentration forcing government to step in, after long hardship.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 12", "quote": "things can get very bad, and stay very bad for a long time, before they get better", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p5", "text": "Whether AI makes things better or worse depends on technologists' willingness to examine their own role.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 31", "quote": "will determine whether A.I. leads to a better world or a worse one", "kind": "commentary" }
+          ] }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "The author doubts AI will develop its own goals and resist shutdown; the danger is capitalism, not loss of control.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 13", "quote": "I’m not very convinced by claims that A.I. poses a danger to humanity because it might develop goals of its own", "kind": "commentary" }
+          ] },
+          { "id": "other.other.p2", "text": "AI-supercharged corporations also destroy the environment.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 13", "quote": "It’s A.I.-supercharged corporations destroying the environment and the working class in their pursuit of shareholder value.", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p3", "text": "Machine learning already keeps users glued to social-media feeds, a harm to the information ecosystem and to attention.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 2", "quote": "Social-media companies use machine learning to keep users glued to their feeds.", "kind": "framing" }
+          ] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "US per-capita GDP has almost doubled since 1980 while median household income lagged.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 18", "quote": "In the United States, per-capita G.D.P. has almost doubled since 1980, while the median household income has lagged far behind.", "kind": "commentary" }
+          ] },
+          { "id": "figures.figures.p2", "text": "Wealth inequality today is about the same as in 1913.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 27", "quote": "Right now we’re living in a second Gilded Age, in which wealth inequality is about the same as it was back in 1913", "kind": "commentary" }
+          ] },
+          { "id": "figures.figures.p3", "text": "McKinsey works with ninety per cent of the Fortune 100.", "basis": "cited", "evidence": [
+            { "source": "chiang-new-mckinsey-2023", "file": "fulltext.txt", "locator": "para. 2", "quote": "a consulting firm that works with ninety per cent of the Fortune 100", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Growth in US per-capita GDP since 1980", "value": "almost doubled", "unit": "ratio", "year": 2023, "locator": "para. 18", "basis": "cited" },
+            { "label": "Year with wealth inequality similar to today's", "value": 1913, "unit": "year", "year": 2023, "locator": "para. 27", "basis": "cited" },
+            { "label": "Share of Fortune 100 companies McKinsey works with", "value": 90, "unit": "%", "year": 2023, "locator": "para. 2", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Ted Chiang's essay warns that AI, like McKinsey, is becoming capital's tool: built to analyse what people do and replace them, it assists capital at the expense of labour.", "refs": ["source.framing.p1", "premise.summary.p1"] },
+      { "text": "It also lets firms evade responsibility by saying they are only doing what the algorithm says.", "refs": ["premise.summary.p2"] },
+      { "text": "Without policies to share the gains, AI raises profits but not the median income, as the personal computer failed to before it.", "refs": ["premise.summary.p3", "economy.wages.p2"] },
+      { "text": "Wealth concentrates until, at some unknown point, government has no choice but to step in, after a long period of pain.", "refs": ["timeline.events.p2", "premise.policy.p2"] },
+      { "text": "The essay is a warning set in the United States over the next few decades, with no dates or probabilities.", "refs": ["source.framing.p2", "source.geography.p1", "timeline.horizon.p1", "source.authors_likelihood.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The essay says AI will reduce labour costs and increase corporate profits.", "refs": ["economy.growth.p1"] },
+        { "text": "It does not forecast output; we infer moderate gains in productivity and GDP, by analogy with the PC era, showing up mainly in profits.", "refs": ["economy.growth.p2", "economy.growth.gdp", "economy.growth.productivity"] }
+      ],
+      "labour": [
+        { "text": "AI is aimed at replacing the human doing a task, and makes layoffs easier.", "refs": ["economy.labour.p1", "timeline.events.p1"] },
+        { "text": "Augmentation alone would not help either, since PC-era productivity did not raise living standards.", "refs": ["economy.labour.p2"] },
+        { "text": "We infer employment falls and unemployment rises moderately, with no new work described.", "refs": ["economy.labour.p3", "economy.labour.employment", "economy.labour.unemployment"] }
+      ],
+      "wages": [
+        { "text": "The essay sees no reason for AI to raise the median income, just as US median household income lagged far behind per-capita GDP after 1980.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "With labour costs down and profits up, we infer labour's share falls and wage inequality rises.", "refs": ["economy.wages.p3", "economy.wages.labour_share", "economy.wages.wage_inequality"] }
+      ],
+      "gains": [
+        { "text": "Efficiency savings go into shareholders' bank accounts, and layoffs serve stock prices and executive pay.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "In the PC era, the gains went to the top one per cent of the top one per cent.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "Those with money wield power over those who work, AI strengthens this, and nothing like a labour-consulting firm serves workers.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "Capitalism resists being switched off by stopping people considering alternatives.", "refs": ["economy.power.p3"] },
+        { "text": "We read this as some state capture, since the essay still expects government to be able to step in.", "refs": ["economy.power.p4"] }
+      ],
+      "prices": [
+        { "text": "Since 1980, housing, college tuition and health care have risen faster than inflation while online conveniences got cheaper.", "refs": ["economy.prices.p1"] },
+        { "text": "We assume AI repeats this: digital goods cheaper, essentials still scarce relative to flat incomes, asset prices rising with profits.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "There is no universal basic income, and the essay says AI developers are passing the buck to government.", "refs": ["economy.public_finances.p1", "premise.policy.p4"] },
+        { "text": "We infer rising spending pressure and a shrinking labour tax base leave finances strained, with no stated response.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "The essay is about the United States and says nothing about other countries.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this through layoffs, a flat median income, the cost of housing, college and health care, and whether they own shares.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "AI makes it easier for firms to lay people off, and even augmented workers saw no rise in living standards in the PC era.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2"] },
+        { "text": "We infer work becomes a weaker pathway: less secure, and harder work does not lift pay.", "refs": ["social_contract.effort.what.p3", "social_contract.effort.why.p1"] },
+        { "text": "Following the McKinsey analogy, we assume mid-career office workers are hit hardest, while in-person workers lose least.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "The essay notes that a single income rarely supports a family now, and that college means lifelong debt.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We assume essentials keep slipping out of reach as incomes stay flat, hitting entrants hardest and shielding older homeowners.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.who.p1", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "There is no UBI, and government steps in only when problems become bad enough.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We infer the existing net has to cope with lasting displacement for a long time first, leaving displaced professionals worst off.", "refs": ["social_contract.safety-net.what.p3", "social_contract.safety-net.who.p2"] }
+      ],
+      "time": [
+        { "text": "The author's ideal of no one forced into work they dislike lies a century away.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "We infer no gain in free time: gains go to profits, not shorter hours, and the displaced get insecurity rather than leisure.", "refs": ["social_contract.time.what.p2", "social_contract.time.why.p1"] }
+      ],
+      "say": [
+        { "text": "Firms hide behind the algorithm, and capital campaigns to stop people considering alternatives.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer workers lose voice at work and in politics, with the working class the essay names hit hardest.", "refs": ["social_contract.say.what.p3", "social_contract.say.who.p3"] }
+      ],
+      "progress": [
+        { "text": "AI's efficiency gains flow to shareholders, and lower costs are not a better standard of living; the author calls automatic progress no longer credible.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "We infer median households get conveniences while ownership concentrates.", "refs": ["social_contract.progress.what.p3"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise erodes or stalls for workers while owners gain, because AI's gains go to capital and no policy redistributes them.", "refs": ["social_contract.effort.why.p1", "social_contract.progress.why.p1", "premise.policy.p1"] }
+    ],
+    "inference_notes": [
+      { "text": "The essay is cited on direction: replacement, flat median income, concentrated gains, and power shifting to capital.", "refs": ["economy.labour.p1", "economy.wages.p1", "economy.gains.p1", "economy.power.p1"] },
+      { "text": "Sizes, prices, public finances and almost all group-by-group answers are ours and assumed, largely by analogy with the PC era the essay describes.", "refs": ["economy.growth.p2", "economy.prices.p2", "economy.public_finances.p2", "social_contract.effort.who.p2"] },
+      { "text": "Which group is worst off is unsettled: the essay speaks of both the middle class and the working class being destroyed.", "refs": ["economy.gains.p2", "source.framing.p2"] }
+    ]
+  }
+}
