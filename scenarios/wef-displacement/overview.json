@@ -1,0 +1,591 @@
+{
+  "id": "wef-displacement",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "sha256": "893563627d2920f556bb8055bab51a837aa1622a33ab7952db96132c03496db3" }],
+  "baseline": "today's global baseline (2025 values in the paper's Table 1)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the 20-page WEF white paper (January 2026): framing, Table 1, the four in-depth narratives (pp. 8-13), business implications (pp. 14-15) and no-regret strategies (p. 16). Followed the in-depth narrative of Scenario 2 (pp. 10-11); the executive summary and at-a-glance text repeat its headline paragraph.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Table 1 and the scenario's indicator panel show directions only as arrows, which the extracted text does not carry, so no direction was taken from them. Locators are printed page numbers.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1", "source.reading.p2"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "One of four scenarios built by crossing two vectors: AI advancement (exponential or incremental) and workforce readiness (widespread or limited). This one is exponential AI with limited readiness.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 6", "quote": "Combining these two vectors generates four", "kind": "framing" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 6", "quote": "consider widespread and limited AI readiness.", "kind": "framing" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "Exponential AI advancement, limited", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "Supercharged Progress (wef-supercharged), Co-Pilot Economy (wef-copilot), Stalled Progress (wef-stalled)", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present stylized, exploratory scenarios for business strategy dialogue, drawn from workshops with the Forum's Chief Strategy Officers Community and experts.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 7", "quote": "The four scenarios aim to provide stylized narratives from a complex global outlook.", "kind": "framing" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 14", "quote": "The narratives of these four exploratory scenarios", "kind": "framing" }
+          ] }
+        ],
+        "values": { "framing": { "value": "planning-scenario", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call the four futures plausible and the indicator directions illustrative; they give no likelihood for any scenario.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 6", "quote": "plausible futures, each with different implications for", "kind": "framing" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "pp. 8, 10, 11, 12", "quote": "The directionality is illustrative and for scenario-building purposes only", "kind": "framing" }
+          ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario is global; indicators are global unless stated, and the pace of decline varies across regions and sectors.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 8", "quote": "All values are at the global level unless specified", "kind": "framing" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "globally, but the pace varies across regions", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "the world", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenarios describe the world of work in 2030, with indicator directions set relative to today's baseline. Each narrative is a picture of 2030 with a little back-story.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 3", "quote": "trajectories until 2030, could shape the future", "kind": "framing" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 7", "quote": "direction of these characteristics by 2030 relative", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "by 2030", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Rising AI capital commitments in the late 2020s lower deployment barriers; by 2030 labour mobility has nearly dried up and opportunities for human-AI complementarity are drying out.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "late 2020s have drastically lowered barriers to AI", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "Labour mobility has nearly dried out by", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "AI complementarity drying out by 2030. Many", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI advances at breakneck speed but education and training systems fail to produce adaptive talent; businesses and governments automate as a stopgap and displace workers at scale.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "In this scenario, AI advances at a breakneck speed,", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "technology and displacing workers at scale.", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p2", "text": "Economies race ahead technologically but fracture socially: unemployment spikes, consumer confidence erodes and governments face mounting instability.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "pp. 3, 10", "quote": "unemployment spikes, consumer confidence erodes and governments face mounting societal risks and instability.", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Fully autonomous systems scale; technology absorbs over half of all tasks and nearly 90% in high-exposure sectors.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "AI agents and fully autonomous systems scale fast.", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "surpassed 50%, approaching 90% in high-", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "Human-centric roles are not immune either, as AI absorbs new tasks and robotics advances.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "roles are not immune to automation as AI", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "further advancements in robotics.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "some-tasks", "basis": "cited", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Automation becomes pervasive and cheaper than mass reskilling; talent shortages push some firms to hand decisions to AI agents with little or no human oversight.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "Automation has become significantly cheaper than", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "making to AI agents with limited to no oversight", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "A handful of state-like companies control foundational models, compute and proprietary data, set the cost of automation and control access to and governance of AI.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "driven by a handful of state-like companies", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "cost of automation and control access to – and", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "Many sectors localize digital infrastructure and adopt sovereign AI stacks but lack the talent to run them well.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "sovereign AI stacks, but ultimately lack talent", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Some governments try to regulate mass deployment, but competition makes restrictions untenable. Some seek balance by taxing AI; harmonizing safety standards deadlocks.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "competition renders restrictions economically and", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "governments seek a new balance through taxation", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "agentic governance and data frameworks face", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The scenario happens through policy failure, not new policy: education systems fail to adapt and regulation proves untenable.", "basis": "inferred", "reasoning": "Its drivers are the absence of effective education reform and regulation.", "rests_on": ["premise.summary.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "premise.policy.p3", "text": "The authors advise businesses to institutionalize human oversight, diversify AI providers and engage regulators.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 15", "quote": "Institutionalize human-centric roles and decision-making frameworks to ensure oversight and control over critical", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "AI delivers immense productivity gains, but the global economy is strained by the depth of disruption, and volatility rises.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "have delivered immense productivity gains, the", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "global economy has been strained by the depth", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Productivity rises sharply, but collapsing consumer confidence and mass unemployment weigh on demand, so GDP against trend is mixed: supply expands while spending tightens.", "basis": "inferred", "reasoning": "Output capacity grows, but falling wages and confidence curb consumption; the authors advise businesses to plan for tightening consumption. The net level is not stated.", "rests_on": ["economy.growth.p1", "economy.finance.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Mass displacement and tightening employment pathways hit all skill levels; displacement is no longer transitory and entire occupational families shrink or vanish.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "and tightening employment pathways across all", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "Workforce displacement is no longer transitory.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "New AI-complementary occupations emerge, but the workforce struggles to reskill into them.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "but the workforce has struggled to reskill and", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Human-centric jobs and gig work attract displaced workers but cannot absorb them all.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "attracted displaced talent, but cannot absorb", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p4", "text": "Employment falls and unemployment rises sharply. Hours for those still working are not described; more gig work points to fewer, less regular hours.", "basis": "inferred", "reasoning": "Non-transitory displacement that human-centric and gig work cannot absorb means persistent joblessness; the hours judgement is assumed from the shift to gig work.", "rests_on": ["economy.labour.p1", "economy.labour.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["premise.summary.p2"] },
+          "hours": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1", "premise.adoption.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Wages decline globally at varying pace, and income inequality and poverty reach historic levels.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "and sectors. Income inequality and poverty", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Human-centric workers are more immune at first but are squeezed by oversaturated labour markets.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "initial disruption, but are ultimately squeezed by", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p3", "text": "With margins up and wages down globally, labour's share of income falls sharply.", "basis": "inferred", "reasoning": "Rising profit margins and falling wages move income from labour to capital.", "rests_on": ["economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Corporate profit margins rise, driven by a handful of state-like companies controlling models, compute and data.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "increased. Corporate profit margins increase,", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1", "premise.provision.p1"] },
+          "main_winners": { "value": "a handful of state-like AI companies controlling models, compute and data", "basis": "cited", "rests_on": ["premise.provision.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The AI companies gain unchecked influence in the global economy and over AI governance; governments grapple with democratic oversight when key decisions are outsourced to autonomous systems.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "proprietary datasets. They gain unchecked", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "grapple with the question of democratic oversight", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "The authors see concentrated power in a few platforms and governments distorting markets and regulatory frameworks.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 15", "quote": "Concentration of power in a handful of technology platforms and governments distorts markets and", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "state_capture": { "value": "substantial", "basis": "cited", "rests_on": ["economy.power.p1", "economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "AI deployment and data-centre workloads grow faster than grid capacity, intensifying energy and environmental pressures.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "workloads grows faster than grid capacity,", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Cheap automation lowers the cost of many goods and services, while energy grows scarce; with demand weak, the typical basket is roughly flat but energy dearer.", "basis": "inferred", "reasoning": "Productivity and weak demand push prices down; grid scarcity pushes energy up. The net is assumed.", "rests_on": ["economy.prices.p1", "economy.growth.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "grid capacity and energy; jobs; access to compute and AI networks", "basis": "cited", "rests_on": ["economy.prices.p1", "economy.labour.p3", "premise.provision.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Tax bases shrink while mass unemployment, retraining and basic services raise fiscal burdens; some governments tax AI.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "–     Policy and regulatory landscape: Tax bases", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "burdens from mass unemployment, retraining", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Safety nets stretch beyond capacity; the authors list collapse of safety nets among top risks.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "media sources. Social safety nets stretch", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 15", "quote": "Breakdown of societal and economic foundations following mass unemployment, collapse of social safety nets,", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "crisis", "basis": "cited", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+          "fiscal_response": { "value": "tax-more", "basis": "cited", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Volatility and uncertainty rise; consumer confidence falls below its historical low of 44; outages and compute restrictions cause economy-wide instability.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "of disruption. Volatility and uncertainty have", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "falling below the historical low of 44", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "economy-wide instability. Many governments", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "cited", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Geopolitical restrictions on compute and AI access drive instability; sectors adopt sovereign AI stacks; countries that fail to adapt welfare systems see persistent unemployment and polarization.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "vulnerabilities. Outages, geopolitical restrictions", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "networks. Countries that fail to adapt welfare", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households are reached first through jobs and wages (mass displacement, falling pay), then through an overstretched safety net and public services, then through voice, as power shifts to AI companies and autonomous systems.", "basis": "inferred", "reasoning": "The scenario's household detail is concentrated in labour markets and fiscal strain, with governance as a third theme.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.public_finances.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages; benefits and public services; voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Effort stops being a reliable path: employment pathways tighten at every skill level, displacement is permanent and labour mobility has nearly dried up.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "been severely disrupted by mass displacement", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "2030. Human-centric jobs and gig work have", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Automation is cheaper than reskilling, so firms replace rather than retrain; the displaced crowd into human-centric and gig work, depressing returns there too.", "basis": "inferred", "reasoning": "Relative costs drive replacement; crowding drives down pay in the remaining jobs.", "rests_on": ["premise.adoption.p1", "economy.labour.p3", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit hardest: education systems failed to give them adaptive skills, entry pathways tighten and mobility has dried up, so many never get a foothold.", "basis": "inferred", "reasoning": "Failed education reform falls first on new cohorts; tightening pathways and no mobility block entry.", "rests_on": ["premise.summary.p1", "economy.labour.p1", "timeline.events.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Entire occupational families vanish as AI takes key cognitive tasks; few reskill into AI-complementary roles.", "basis": "inferred", "reasoning": "High task absorption plus struggle to reskill.", "rests_on": ["premise.capabilities.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Relatively immune at first, then squeezed by oversaturated labour markets and advancing robotics.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "roles have been relatively more immune to the", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Pushed into gig work that cannot absorb everyone; poverty reaches historic levels.", "basis": "inferred", "reasoning": "From gig crowding and historic poverty.", "rests_on": ["economy.labour.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Displaced mid-to-late career workers struggle to reskill and face near-zero mobility.", "basis": "inferred", "reasoning": "Assumes older workers find reskilling harder, compounding the general reskilling failure.", "rests_on": ["economy.labour.p2", "timeline.events.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Owners of the dominant AI firms see margins rise.", "basis": "inferred", "reasoning": "From rising margins.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "in-person", "basis": "cited", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "With wages falling and poverty at historic levels, essentials slip out of reach for many; energy is under strain and governments struggle to supply basic services.", "basis": "inferred", "reasoning": "Falling incomes against roughly flat prices and dearer energy cut affordability.", "rests_on": ["economy.wages.p1", "economy.prices.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "The income channel dominates: displacement and falling pay outweigh any price relief from automation.", "basis": "inferred", "reasoning": "Wage and job losses are large; price effects are small and mixed.", "rests_on": ["economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Without a foothold in work, many depend on family or strained services.", "basis": "inferred", "reasoning": "Assumed from blocked entry.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Lost salaries make housing and other fixed costs hard to carry.", "basis": "inferred", "reasoning": "Assumes commitments sized to former incomes.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Squeezed wages erode what they can afford, though jobs last longer.", "basis": "inferred", "reasoning": "From the wage squeeze.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Hit hardest as poverty reaches historic levels and safety nets overflow.", "basis": "inferred", "reasoning": "From historic poverty and overstretched nets.", "rests_on": ["economy.wages.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees on pensions avoid the job shock but face service cuts and energy pressure.", "basis": "inferred", "reasoning": "Assumes pensions are paid but services strained.", "rests_on": ["economy.public_finances.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected or better off.", "basis": "inferred", "reasoning": "From rising margins.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Safety nets stretch beyond capacity while tax bases shrink, and polarization erodes informal support networks too.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "beyond capacity and polarization erodes informal", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Systems built for temporary job loss meet permanent displacement, with falling wage-tax revenue; AI taxes in some countries are the only stated offset.", "basis": "inferred", "reasoning": "From non-transitory displacement and the fiscal squeeze.", "rests_on": ["economy.labour.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Few contributions on record and blocked entry leave them reliant on overstretched basic support.", "basis": "inferred", "reasoning": "Assumes contribution-based systems.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Unemployment insurance designed for short spells runs out against permanent displacement; retraining systems cannot cope.", "basis": "inferred", "reasoning": "From permanent displacement and failing training systems.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Rely more on support as gig work replaces stable jobs, just as it overflows.", "basis": "inferred", "reasoning": "From gig crowding.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Most dependent on benefits and informal networks, both eroding.", "basis": "inferred", "reasoning": "From overstretched formal and informal support.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions face pressure from shrinking tax bases but are likely protected longer than working-age support.", "basis": "inferred", "reasoning": "Assumes pensions are politically protected.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] May face new AI taxes.", "basis": "inferred", "reasoning": "From AI taxation.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Many have time without work rather than time for what matters: joblessness and gig work bring insecurity, and polarization erodes the informal networks of community life.", "basis": "inferred", "reasoning": "Involuntary idleness and eroding social networks reduce the value of free time; the source does not discuss hours.", "rests_on": ["economy.labour.p4", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Mass unemployment and gig work fragment working time, and falling incomes make free time costly.", "basis": "inferred", "reasoning": "From labour and wage mechanisms.", "rests_on": ["economy.labour.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Long spells without a first job, with little structure.", "basis": "inferred", "reasoning": "From blocked entry.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Sudden, permanent loss of work identity and routine.", "basis": "inferred", "reasoning": "Assumed from permanent displacement.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Competing for scarce shifts in oversaturated markets means less predictable time.", "basis": "inferred", "reasoning": "From oversaturation.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Juggling gig work and eroding support leaves the least control over time.", "basis": "inferred", "reasoning": "From gig crowding and eroding networks.", "rests_on": ["economy.labour.p3", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees' time is least affected, though community networks erode around them.", "basis": "inferred", "reasoning": "Outside the labour market.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little changed.", "basis": "inferred", "reasoning": "Insulated by rising returns.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Trust in institutions declines amid misinformation and AI-generated content overtaking traditional media, and key decisions move to autonomous systems beyond democratic oversight.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "declines amid rising misinformation and a surge", "kind": "scenario" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "in a world where key decisions are outsourced to", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "State-like AI companies hold unchecked influence, regulation proves untenable and polarization rises, so citizens' votes move fewer levers.", "basis": "inferred", "reasoning": "Power concentration plus failed regulation reduce what elected governments can deliver.", "rests_on": ["economy.power.p1", "premise.policy.p1", "economy.international.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Shut out of work and facing a polluted information space, they have little stake or voice.", "basis": "inferred", "reasoning": "Assumed from blocked entry and misinformation.", "rests_on": ["social_contract.effort.who.p1", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose workplace voice as decisions move to AI agents with little human oversight.", "basis": "inferred", "reasoning": "From outsourced decision-making.", "rests_on": ["premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Oversaturated labour markets strip bargaining power.", "basis": "inferred", "reasoning": "From oversaturation.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Most reliant on public services decided by autonomous systems, with least recourse.", "basis": "inferred", "reasoning": "Assumes automated public decisions weigh most on service users.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Keep voting weight but share declining trust and exposure to misinformation.", "basis": "inferred", "reasoning": "Assumed.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Owners of the dominant AI firms gain unchecked influence.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "influence in the global economy, determine the", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains flow to the few companies that control models, compute and data, which also control access to AI; most households see the costs of progress, not its benefits.", "basis": "inferred", "reasoning": "Concentrated control of access and rising margins against falling wages and historic poverty.", "rests_on": ["premise.provision.p1", "economy.gains.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Limited readiness means few workers can complement AI, so gains accrue to capital rather than labour.", "basis": "inferred", "reasoning": "Complementarity is the route by which workers share gains; it dries out by 2030.", "rests_on": ["timeline.events.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Without AI-ready skills, they are spectators of the gains.", "basis": "inferred", "reasoning": "From failed education.", "rests_on": ["premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] The few in scarce AI design and oversight roles share gains; most do not.", "basis": "inferred", "reasoning": "The authors list shortages in AI design and oversight talent.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain little and face rising automation and robotics.", "basis": "inferred", "reasoning": "From capabilities.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Poverty at historic levels means least access to AI's benefits.", "basis": "inferred", "reasoning": "From poverty and controlled access.", "rests_on": ["economy.wages.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Some benefit from AI-enabled services but share in no gains through work.", "basis": "inferred", "reasoning": "Assumed.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture the gains.", "basis": "inferred", "reasoning": "From concentrated margins.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The outcome rests on exponential AI meeting a workforce that education and training failed to prepare, and on automation being cheaper than reskilling. With widespread readiness, the same AI gives Supercharged Progress.", "basis": "cited", "evidence": [
+          { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 10", "quote": "mass upskilling and reskilling of workers.", "kind": "scenario" },
+          { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 9", "quote": "systems has enabled the workforce to adapt", "kind": "sibling" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "Countries that adapt welfare systems avoid the worst; the authors also see an opening for structural redesign of work, education and redistribution.", "basis": "cited", "evidence": [
+          { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "systems to the AI-centric economy see persistent", "kind": "scenario" },
+          { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 15", "quote": "Structural redesign of approaches to work, education, value creation and redistribution", "kind": "commentary" }
+        ] }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Dependence on AI creates systemic vulnerabilities: outages and compute restrictions; over-reliance on agents risks blind spots and cognitive manipulation; energy and environmental impacts grow.", "basis": "cited", "evidence": [
+          { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 11", "quote": "deadlock. This dependency introduces systemic", "kind": "scenario" },
+          { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 15", "quote": "Decision-making blind spots, over-reliance on agentic AI systems and lack of oversight increase systemic risks and", "kind": "commentary" }
+        ] }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Scenario figures: technology absorbs over 50% of tasks, near 90% in high-exposure sectors; consumer confidence below the historical low of 44. Baselines: unemployment 5%, consumer confidence 48.8, D9/D1 ratio 16.8.", "basis": "cited", "evidence": [
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 8", "quote": "Consumer confidence index 48.8", "kind": "framing" },
+            { "source": "wef-four-futures-jobs-2030", "file": "fulltext.txt", "locator": "p. 8", "quote": "Unemployment rate, % 5%", "kind": "framing" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "Share of tasks absorbed by technology", "value": "over 50", "unit": "%", "year": "2030", "locator": "p. 10", "basis": "cited" },
+          { "label": "Share of tasks absorbed by technology in high-exposure sectors", "value": "approaching 90", "unit": "%", "year": "2030", "locator": "p. 10", "basis": "cited" },
+          { "label": "Consumer confidence falls below historical low", "value": 44, "unit": "index", "year": "2030", "locator": "p. 10", "basis": "cited" },
+          { "label": "Baseline consumer confidence index", "value": 48.8, "unit": "index", "year": "2025", "locator": "p. 8", "basis": "cited" },
+          { "label": "Baseline unemployment rate", "value": 5, "unit": "%", "year": "2025", "locator": "p. 8", "basis": "cited" },
+          { "label": "Baseline wage polarization, D9/D1 earnings ratio", "value": 16.8, "unit": "ratio", "year": "2025", "locator": "p. 8", "basis": "cited" },
+          { "label": "Baseline S&P 500 operating margin", "value": 12.6, "unit": "% quarterly", "year": "2025", "locator": "p. 8", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In the Age of Displacement, AI advances at breakneck speed while education and training fail to produce adaptive talent, so businesses and governments automate as a stopgap and displace workers at scale.", "refs": ["premise.summary.p1"] },
+      { "text": "Technology absorbs over half of all tasks and automation becomes cheaper than reskilling.", "refs": ["premise.capabilities.p1", "premise.adoption.p1"] },
+      { "text": "Productivity surges and margins rise for a handful of state-like AI companies, but unemployment spikes, wages fall globally and poverty reaches historic levels.", "refs": ["economy.growth.p1", "economy.gains.p1", "premise.summary.p2", "economy.wages.p1"] },
+      { "text": "Tax bases shrink, safety nets stretch beyond capacity and trust in institutions declines.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2", "social_contract.say.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "AI delivers immense productivity gains, but the depth of disruption strains the global economy.", "refs": ["economy.growth.p1"] },
+        { "text": "We judge GDP against trend mixed, as expanding supply meets collapsing confidence and spending.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "Displacement is permanent and hits every skill level; entire occupational families vanish and the workforce struggles to reskill into new roles.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Human-centric and gig work cannot absorb all the displaced, and unemployment spikes.", "refs": ["economy.labour.p3", "economy.labour.unemployment"] }
+      ],
+      "wages": [
+        { "text": "Wages decline globally, income inequality and poverty reach historic levels, and human-centric workers are squeezed by oversaturated labour markets.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "Labour's share of income falls sharply.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Profit margins rise, driven by a handful of state-like companies that control models, compute and data and set the cost of automation.", "refs": ["economy.gains.p1", "premise.provision.p1"] }
+      ],
+      "power": [
+        { "text": "These companies gain unchecked influence over the economy and AI governance, and governments grapple with democratic oversight as key decisions move to autonomous systems.", "refs": ["economy.power.p1", "economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Data-centre demand outruns grid capacity, intensifying energy pressures.", "refs": ["economy.prices.p1"] },
+        { "text": "We judge other prices roughly flat as cheap automation meets weak demand.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Tax bases shrink while unemployment, retraining and basic services raise burdens; some governments turn to taxing AI.", "refs": ["economy.public_finances.p1"] },
+        { "text": "Safety nets stretch beyond capacity, and the authors warn of their collapse.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "Geopolitical restrictions on compute and sovereign AI stacks fragment the system, and countries that fail to adapt welfare systems see persistent unemployment and polarization.", "refs": ["economy.international.p1", "premise.provision.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through lost jobs and falling pay first, then an overstretched safety net, then a loss of voice.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Employment pathways tighten at every skill level and labour mobility nearly dries up.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Human-centric workers are relatively immune at first but are squeezed later.", "refs": ["social_contract.effort.who.p3"] },
+        { "text": "We judge new entrants worst off, failed by education systems and blocked from a first foothold.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.why.p1"] }
+      ],
+      "essentials": [
+        { "text": "With wages falling and poverty at historic levels, essentials slip out of reach for many, low-income households most.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.who.p4"] }
+      ],
+      "safety-net": [
+        { "text": "Safety nets stretch beyond capacity and polarization erodes informal support networks.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "Systems built for temporary job loss meet permanent displacement on a shrinking tax base.", "refs": ["social_contract.safety-net.why.p1"] }
+      ],
+      "time": [
+        { "text": "We judge that many gain time without work rather than time for what matters, as joblessness, gig work and eroding community networks spread.", "refs": ["social_contract.time.what.p1", "social_contract.time.who.p4"] }
+      ],
+      "say": [
+        { "text": "Trust declines amid misinformation and AI-generated content, and key decisions move to autonomous systems beyond democratic oversight.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "State-like AI firms gain unchecked influence while citizens' votes move fewer levers.", "refs": ["social_contract.say.who.p6", "social_contract.say.why.p1"] }
+      ],
+      "progress": [
+        { "text": "AI's gains flow to the few firms that control models, compute and access; few workers can complement AI, so most households bear progress's costs rather than share its benefits.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.why.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens, and the losses compound: lost work, an overwhelmed safety net and shrinking voice reinforce one another while gains concentrate in a few AI firms.", "refs": ["social_contract.effort.what.p1", "social_contract.safety-net.what.p1", "social_contract.say.what.p1", "social_contract.progress.what.p1"] }
+    ],
+    "inference_notes": [
+      { "text": "Displacement, falling wages, historic inequality, fiscal strain, concentrated power and declining trust are all cited; this is the paper's most fully described scenario for households.", "refs": ["economy.labour.p1", "economy.wages.p1", "economy.public_finances.p1", "economy.power.p1"] },
+      { "text": "The GDP level, prices, hours and most group rankings are our inference; ranking entrants worst off on effort rests on failed education falling first on new cohorts.", "refs": ["economy.growth.p2", "economy.prices.p2", "social_contract.effort.who.p1"] },
+      { "text": "The paper's arrow indicators could not be read from the text.", "refs": ["source.reading.p2"] }
+    ]
+  }
+}
