@@ -1,0 +1,659 @@
+{
+  "id": "doctorow",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "reverse-centaur-2025", "file": "fulltext.txt", "sha256": "f3eea4b68ba710e15da09c5655d6d4a144843155d698a87d8f2001ec1c178890" }],
+  "baseline": "the time of writing (December 2025), at the height of the AI investment boom",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "creative-workers", "name": "Illustrators, writers, photographers and other creative workers", "splits": "professionals" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full Pluralistic post of 5 December 2025: the text of Doctorow's University of Washington lecture, which previews his book due in June 2026. The blog's link lists, appearances and colophon after the lecture were skipped. There is one version, and it was followed.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are paragraph numbers (para. N), counting each non-empty paragraph from the post's first body paragraph ('Last night, I gave a speech'), skipping bare URLs and the '==' and '#' dividers.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A single lecture with no sibling scenarios; it condenses the thesis of Doctorow's forthcoming book.", "basis": "cited", "evidence": [{ "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 1", "quote": "it's based on the manuscript for my next book", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "none", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "Doctorow disclaims prediction and calls his work parables about present arrangements.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 4", "quote": "What I don't do is predict the future.", "kind": "framing" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 3", "quote": "make up futuristic parables about our current techno-social arrangements", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "The lecture is a call to action: it describes a harmful bubble so critics can deflate it.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 140", "quote": "Pop it, as quickly as we can.", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "Despite disclaiming prediction, Doctorow states flatly that the bubble will burst and most AI firms will fail. The two stances sit side by side.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 132", "quote": "AI is a bubble and it will burst. Most of the companies will fail.", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 4", "quote": "What I don't do is predict the future.", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The examples and laws are American: US radiologists, the Taft-Hartley Act, the US Copyright Office.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 50", "quote": "re-home America's 32,000 radiologists", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 125", "quote": "That's been illegal for most workers since the late 1940s, when the Taft-Hartley Act outlawed it.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "An undated path: the present AI bubble and its firings, then a burst, then cleanup lasting a generation or more.", "basis": "inferred", "reasoning": "The lecture orders events (bubble, burst, aftermath) without dates; the aftermath's length is the one stated span.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "from the 2025 AI bubble through its burst and the aftermath of 'a generation or more'", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "inferred", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Now: hundreds of billions flow into AI, and bosses mass-fire productive workers and replace them with unreliable AI.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 138", "quote": "Bosses are mass-firing productive workers and replacing them with janky AI", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Then the bubble bursts: most AI companies fail and most data centres close.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 132", "quote": "Most of the data-centers will be shuttered or sold for parts.", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "Fired workers cannot be found and re-hired, so firms go from dysfunctional AI to nothing.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 138", "quote": "we're going to go from dysfunctional AI systems to nothing", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "The cleanup lasts a generation or more; AI is likened to asbestos in the walls.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 139", "quote": "We will be excavating it for a generation or more.", "kind": "scenario" }] },
+          { "id": "timeline.events.p5", "text": "What survives the burst: cheap GPUs, statistics-savvy coders and open source models on laptops and phones.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 133", "quote": "These will run on our laptops and phones", "kind": "scenario" }] },
+          { "id": "timeline.events.p6", "text": "We assume the burst comes within a few years of 2025; the source gives no date.", "basis": "inferred", "reasoning": "Assumed timing: Stein's Law and the circular $100b IOU imply the boom cannot last long, but no date is given.", "rests_on": ["economy.finance.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Tech monopolies, needing to look like growth stocks, inflate an AI bubble whose pitch to investors is that AI will do workers' jobs and let bosses keep part of the wage bill. AI cannot actually do those jobs, but salesmen persuade bosses to fire high-wage workers anyway, leaving a few as blame-taking 'reverse centaurs'. Products get worse and dearer. The bubble bursts, wiping out savings, most AI firms and most data centres, and the fired experts cannot be re-hired. What remains is cheap hardware and modest open source tools.", "basis": "inferred", "reasoning": "Condenses the cited events and economy passages.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "timeline.events.p3", "timeline.events.p5", "economy.wages.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI cannot do people's jobs; it can help, without saving money.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 44", "quote": "But AI can't do your job. It can help you do your job, but that doesn't mean it's going to save anyone money.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "Its errors are subtle and hard to spot, and human overseers suffer automation blindness.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 58", "quote": "the errors it makes are especially subtle and hard to spot", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 53", "quote": "the physical impossibility of remaining vigilant for things that rarely occur", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "Physical work stays human: the delivery van cannot drive itself or carry a parcel to the porch.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 17", "quote": "The driver is in that van because the van can't drive itself and can't get a parcel from the curb to your porch.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p4", "text": "Scaling will not make AI sentient; superintelligence is fiction.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 143", "quote": "Throwing more words and GPUs into the word-guessing program won't make it sentient.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "cognitive": { "value": "narrow-tools", "basis": "cited", "rests_on": ["premise.capabilities.p1", "timeline.events.p5"] },
+          "physical": { "value": "little", "basis": "cited", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is driven by sales pitch, not capability: a salesman convinces the boss to replace a worker with AI that cannot do the job.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 49", "quote": "an AI salesman can convince your boss to fire you and replace you with an AI that can't do your job", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Monopolists need a succession of bubbles to keep growth-stock valuations, which is why they hype AI.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 36", "quote": "growth stock companies are always desperately pumping up one bubble or another", "kind": "scenario" }] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["timeline.events.p1", "premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "A few giant firms dominate: seven AI companies are over a third of the stock market.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 137", "quote": "Seven AI companies currently account for more than a third of the stock market", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 24", "quote": "tech companies are gigantic and they don't compete, they just take over whole sectors", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "After the burst, big foundation models disappear as data centres become uneconomic, leaving open source models on commodity hardware.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 136", "quote": "most of those models are going to disappear, because it just won't be economical to keep the data-centers running", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 133", "quote": "the open source models that run on commodity hardware", "kind": "scenario" }] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Existing policy matters: the US Copyright Office holds that AI-generated works cannot be copyrighted, and wins in court.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 120", "quote": "AI-generated works cannot be copyrighted, because copyright is exclusively for humans", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 121", "quote": "they've defended it vigorously in court, repeatedly winning judgments to uphold this principle", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "Doctorow recommends restoring sectoral bargaining rather than extending copyright to AI training.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 125", "quote": "we should campaign to restore sectoral bargaining, not to expand copyright", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "The bubble, firings and burst need no new policy; the story unfolds under existing law, and the recommendations sit outside it.", "basis": "inferred", "reasoning": "Every event is driven by market valuation and boss behaviour; the only state actions described are existing rules.", "rests_on": ["premise.adoption.p2", "premise.policy.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p3"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Hundreds of billions are spent on loss-making foundation models; Doctorow calls it wasted capital.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 135", "quote": "Big foundation models that lose billions of dollars every year.", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 147", "quote": "the hundreds of billions in wasted capital that are being spent to put us all on the breadline", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "Output ends below trend: replacing productive workers with AI that cannot do the work lowers productivity, and the burst destroys a third of market value and most AI firms, which we assume brings a recession.", "basis": "inferred", "reasoning": "Productivity falls by the stated mechanism (janky AI, unre-hirable workers). Assumed: a crash of this size cuts investment and spending enough to cause a downturn; the source does not discuss GDP.", "rests_on": ["timeline.events.p1", "timeline.events.p3", "economy.finance.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.growth.p2", "premise.capabilities.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Tech firms have fired 500,000 workers in three years and make the rest pick up their work by reviewing AI code.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 57", "quote": "they've fired 500,000 over the past three years", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "The investor pitch is to fire nine in ten radiologists and keep the rest as an accountability sink that takes the blame for AI errors.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 46", "quote": "you fire 9/10s of your radiologists, saving $20m/year, you give us $10m/year, and you net $10m/year", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 48", "quote": "The radiologist's job isn't really to oversee the AI's work, it's to take the blame for the AI's mistakes.", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "Replacement targets high-wage, experienced workers, such as senior coders, because that is where AI's value lies.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 63", "quote": "For AI to be valuable, it has to replace high-wage workers", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 62", "quote": "But guess who tech bosses want to preferentially fire and replace with AI? Senior coders.", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Illustrators and other creatives are fired too, though their wages are trivial to AI's economics; firing them is advertising.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 87", "quote": "But bosses have and will fire illustrators, because they fantasize about being able to dispense with creative professionals and just prompt an AI.", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "Employment falls and unemployment rises through the bubble, and does not recover at the burst because fired experts cannot be found and re-hired. Remaining workers carry more work each.", "basis": "inferred", "reasoning": "Firings are cited; non-recovery follows from the stated re-hiring failure. Size is our judgement; heavier loads follow from the rest picking up the fired workers' work.", "rests_on": ["economy.labour.p1", "economy.labour.p3", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "hours": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p2", "timeline.events.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The promise to investors is that a boss who replaces a worker keeps half the salary and gives half to the AI company.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 40", "quote": "he will keep half of your salary for himself, and give the other half to the AI company", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Creative workers' share of media income is already at a record low, because a few firms control creative labour markets.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 102", "quote": "the share of media industry income that goes to creative workers is lower than its ever been", "kind": "scenario" }] },
+          { "id": "economy.wages.p3", "text": "Labour's share falls as wage bills are diverted to bosses and AI firms. Because the highest earners are the main targets, the gap among earners narrows by levelling down; median pay slips as displaced experts compete for fewer jobs.", "basis": "inferred", "reasoning": "Labour share follows from the stated salary split. Narrowing follows from targeting high earners. Assumed: displaced workers depress pay where they seek work.", "rests_on": ["economy.wages.p1", "economy.labour.p3", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "wage_inequality": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p1", "economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Bubbles move ordinary people's retirement savings to the wealthiest.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 128", "quote": "Bubbles transfer the life's savings of normal people who are just trying to have a dignified retirement", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 128", "quote": "to the wealthiest and most unethical people in our society", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Media monopolies want a cut of AI investment for training rights, then to use the models against their own workers.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 116", "quote": "Getty will absolutely use its models to bankrupt as many photographers as it possibly can", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "After the burst, cheap GPUs benefit effects artists and climate scientists.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 133", "quote": "We'll have a lot of cheap GPUs, which'll be good news for, say, effects artists and climate scientists", "kind": "scenario" }] },
+          { "id": "economy.gains.p4", "text": "Gains are concentrated: insiders and the wealthiest capture the bubble's transfer and bosses capture wage savings, while most AI firms themselves fail. Modest, broad benefits come only from the wreckage.", "basis": "inferred", "reasoning": "Combines the stated transfer, salary split and failure of most firms.", "rests_on": ["economy.gains.p1", "economy.wages.p1", "timeline.events.p2", "economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "inferred", "rests_on": ["economy.gains.p4"] },
+          "main_winners": { "value": "the wealthiest investors and tech and media bosses during the bubble; users of cheap GPUs and open models after it", "basis": "inferred", "rests_on": ["economy.gains.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "A few firms control creative and tech markets, and industry and government trade staff: the RIAA chief once slipped a musician-impoverishing amendment into law.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 110", "quote": "Glazier snuck an amendment into an unrelated bill", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "Most workers have been barred from sectoral bargaining since Taft-Hartley; writers, who can use it, beat the studios.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 124", "quote": "The writers brought the studios to their knees.", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 124", "quote": "whereby all the workers in a sector can negotiate a contract with every employer in the sector", "kind": "scenario" }] },
+          { "id": "economy.power.p3", "text": "Corporate power shapes law and rhetoric, but the state keeps capacity to act: the public forced Congress to reverse the amendment, and the Copyright Office resists AI firms in court.", "basis": "inferred", "reasoning": "Weighs the cited influence of monopolies against cited cases of state independence.", "rests_on": ["economy.power.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "AI-made products are substandard and the public is charged more for worse things.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 52", "quote": "That they are going to get charged more for worse things.", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "After the burst, compute is abundant: GPUs sell at pennies on the dollar and useful models run on laptops.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 133", "quote": "These will run on our laptops and phones", "kind": "scenario" }] },
+          { "id": "economy.prices.p3", "text": "Quality-adjusted prices of AI-touched services rise slightly; the source says nothing of housing, food or energy. Experienced workers become the scarce input.", "basis": "inferred", "reasoning": "Follows from 'charged more for worse things' and the failure to re-hire experts. Assumed: other essentials are unaffected beyond the downturn.", "rests_on": ["economy.prices.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p3"] },
+          "scarce": { "value": "experienced workers with process knowledge; compute becomes abundant after the burst", "basis": "inferred", "rests_on": ["economy.prices.p2", "economy.prices.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The source says nothing about taxes or public spending. We infer that a market crash and job losses cut revenue and raise claims, straining finances; the response is unknown.", "basis": "inferred", "reasoning": "Assumed: standard fiscal effects of a stock crash and rising unemployment.", "rests_on": ["economy.finance.p1", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The collapse will be ugly: seven AI firms are over a third of the market and pass round the same $100b IOU.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 137", "quote": "The collapse of the AI bubble is going to be ugly.", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 137", "quote": "they endlessly pass around the same $100b IOU", "kind": "scenario" }] },
+          { "id": "economy.finance.p2", "text": "Growth-stock valuations are fragile: Facebook lost $240b in a day in 2022 on slightly slower growth.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 33", "quote": "They staged a one-day, $240B sell off.", "kind": "framing" }] }
+        ],
+        "values": { "stability": { "value": "crisis", "basis": "cited", "rests_on": ["economy.finance.p1", "timeline.events.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The lecture is about the United States and says nothing on trade, capital flows or other countries.", "basis": "undetermined", "reason": "No international content beyond a passing Austrian anecdote." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The main channels are jobs (firings that are not reversed), assets (retirement savings lost in the burst) and the quality of services (worse, dearer AI output). Workplace voice and bargaining power come next.", "basis": "inferred", "reasoning": "Ranks the channels by how directly the cited mechanisms hit households.", "rests_on": ["economy.labour.p5", "economy.gains.p1", "economy.prices.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs, retirement savings, quality and price of services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Experience stops paying: the experts with process knowledge are the ones fired.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 63", "quote": "For AI to be valuable, it has to replace high-wage workers, and those are precisely the experienced workers, with process knowledge, and hard won intuition", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Those kept do the dullest part of the job.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 57", "quote": "the most boring, soul-crushing part of the job: reviewing the AIs' code", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p3", "text": "When the bubble bursts, most fired workers are not re-hired.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 138", "quote": "no one will be able to find and re-hire most of those workers", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "The investor case is to capture wages, so the costliest, most experienced workers go first, regardless of whether AI can do their work.", "basis": "inferred", "reasoning": "Salary capture rewards replacing high earners; capability does not enter the decision.", "rests_on": ["economy.wages.p1", "economy.labour.p3", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Starting jobs shrink to reviewing AI output, and the seniors who would train them are gone, so the ladder to experience thins.", "basis": "inferred", "reasoning": "Assumed: juniors learn from seniors and varied tasks; the source does not discuss entrants.", "rests_on": ["social_contract.effort.what.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] The main targets: radiologists, senior coders and other high earners are fired or turned into blame-takers.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 62", "quote": "But guess who tech bosses want to preferentially fire and replace with AI? Senior coders.", "kind": "scenario" }] },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Physical jobs survive because AI cannot do them, but workers are surveilled and pushed to quota.", "basis": "inferred", "reasoning": "From the cited delivery-driver example; jobs persist but conditions worsen.", "rests_on": ["premise.capabilities.p3", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Not directly targeted; some extra competition for jobs from displaced workers.", "basis": "inferred", "reasoning": "Assumed spillover from displaced workers into lower-paid jobs.", "rests_on": ["economy.labour.p3", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Experienced workers are preferentially fired and are unlikely to work in their trade again.", "basis": "inferred", "reasoning": "Experience is what makes workers targets; the burst brings no re-hiring.", "rests_on": ["social_contract.effort.what.p1", "social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Bosses claw back wages during the bubble but are left with broken systems after it.", "basis": "inferred", "reasoning": "Salary capture first, then the stated move from dysfunctional AI to nothing.", "rests_on": ["economy.wages.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[creative-workers] Already among the most precarious workers, illustrators are fired anyway as an advertisement for AI.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 68", "quote": "They are already one of the most immiserated, precarized groups of workers out there.", "kind": "scenario" }] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Losses build through the bubble and are not reversed at the burst; recovery takes the generation-long cleanup.", "basis": "inferred", "reasoning": "Firings precede the burst, and re-hiring fails after it.", "rests_on": ["timeline.events.p1", "timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1", "economy.labour.p5"] },
+          "worst_off": { "value": "professionals", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p2", "economy.labour.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["economy.wages.p3", "social_contract.effort.who.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "creative-workers": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p7", "economy.labour.p4"] }
+          }
+        }
+      },
+
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Services that use AI get worse: an AI radiology system is usually right but sometimes catastrophically wrong, overseen by a few vigilant-in-name humans.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 46", "quote": "despite the fact that the AI is usually right, except when it's catastrophically wrong", "kind": "scenario" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "The source is silent on housing, food and energy; we take their cost as unchanged apart from the downturn.", "basis": "inferred", "reasoning": "Assumed: no AI-specific effect on these essentials, as the source names none.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Swapping skilled workers for AI with hard-to-spot errors lowers service quality while prices hold or rise, so households pay more for worse care and products.", "basis": "inferred", "reasoning": "Combines the stated substitution with automation blindness and the stated price effect.", "rests_on": ["economy.labour.p2", "premise.capabilities.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Light users of health care; little change beyond pricier, worse services.", "basis": "inferred", "reasoning": "Assumed: young adults use diagnostics less.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Lost jobs make essentials harder to afford.", "basis": "inferred", "reasoning": "Income loss from firings.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Incomes hold, but services they buy get worse.", "basis": "inferred", "reasoning": "Jobs survive; quality falls for all.", "rests_on": ["social_contract.effort.who.p3", "social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Face the same worse services with less margin to pay for alternatives.", "basis": "inferred", "reasoning": "Assumed: lower incomes leave less room to buy human-delivered services.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Heaviest users of diagnostics like radiology, and hit by lost savings, so care is both worse and harder to afford.", "basis": "inferred", "reasoning": "Assumed: older people use diagnostics most; savings loss from the burst.", "rests_on": ["social_contract.essentials.what.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Essentials stay within easy reach.", "basis": "inferred", "reasoning": "Wealth far exceeds essential spending.", "rests_on": ["economy.gains.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p7", "text": "[creative-workers] Already poor and now losing work, essentials grow harder to afford.", "basis": "inferred", "reasoning": "Income loss on top of low pay.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Quality falls during the bubble; after the burst, the AI goes but the workers do not return, so services stay degraded.", "basis": "inferred", "reasoning": "From the stated move from dysfunctional AI to nothing.", "rests_on": ["timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1", "social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "creative-workers": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Ordinary people put retirement savings into the bubble.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 42", "quote": "normies are also getting sucked in, risking their retirement savings and their family's financial security", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "The burst takes those savings with it.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 128", "quote": "every bubble eventually bursts, taking their savings with it", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Public support appears only as a bystander's aside about job training or UBI; the scenario describes no safety net.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 50", "quote": "I fully support getting them job training or UBI or whatever", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Private retirement security falls with the crash while job losses raise need, and strained public finances leave the public net unreinforced.", "basis": "inferred", "reasoning": "Savings loss is cited; the public side rests on our assumed fiscal strain.", "rests_on": ["social_contract.safety-net.what.p2", "economy.labour.p5", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little saved to lose and decades to rebuild.", "basis": "inferred", "reasoning": "Assumed: young workers hold few retirement assets.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Lose both jobs and invested savings.", "basis": "inferred", "reasoning": "Firings plus the savings channel.", "rests_on": ["social_contract.effort.who.p2", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Keep jobs; lose whatever retirement savings were invested.", "basis": "inferred", "reasoning": "Savings channel only.", "rests_on": ["social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Hold few market savings but depend on benefits that a strained state may not expand.", "basis": "inferred", "reasoning": "Assumed fiscal strain; the source is silent on benefits.", "rests_on": ["economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Those seeking a dignified retirement lose their life's savings with little time to recover.", "basis": "inferred", "reasoning": "The cited transfer falls on retirement savers; size is our judgement.", "rests_on": ["economy.gains.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] The wealthiest gain from the bubble's transfer, though failed AI firms take some fortunes down.", "basis": "inferred", "reasoning": "Cited transfer to the wealthiest, offset by the failure of most firms.", "rests_on": ["economy.gains.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[creative-workers] Precarious and poorly paid, with little cushion when fired.", "basis": "inferred", "reasoning": "Low pay implies little savings to fall back on.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Savings are drawn in during the bubble and lost at the burst.", "basis": "inferred", "reasoning": "Order of cited events.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "creative-workers": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Reverse centaurs are watched and driven: a delivery driver may not even sing.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 16", "quote": "monitors the driver's mouth because singing isn't allowed on the job", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 17", "quote": "the van drives the driver, at superhuman speed, demanding superhuman endurance", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p2", "text": "Used as a centaur, AI could free time for the satisfying part of work; bosses choose the reverse.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 56", "quote": "Tasks like these can genuinely make coders more efficient and give them more time to do the fun part of coding", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 18", "quote": "these tools are created and funded for the express purpose of creating reverse-centaurs", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "AI is funded to make workers machine appendages, so work becomes more monitored, intense and meaningless, with fewer people carrying the load.", "basis": "inferred", "reasoning": "From the stated purpose of the tools and the heavier load on remaining workers.", "rests_on": ["social_contract.time.what.p2", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Enter jobs that are mostly checking AI output.", "basis": "inferred", "reasoning": "Assumed that the review role falls to those hired after the firings.", "rests_on": ["social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Newly made into vigilance workers and blame-takers, losing the creative core of their work.", "basis": "inferred", "reasoning": "From the radiologist and coder examples.", "rests_on": ["economy.labour.p2", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Already reverse centaurs; surveillance and pace tighten further.", "basis": "inferred", "reasoning": "The driver example is present-day; spread of such tools is assumed.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little direct change described.", "basis": "inferred", "reasoning": "No mechanism in the source reaches their time.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Those fired gain unwanted free time; those kept face vigilance work.", "basis": "inferred", "reasoning": "Preferential firing of experienced staff.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "No mechanism touches owners' time.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[creative-workers] Lose paid work they care about, the source of meaning that made them exploitable.", "basis": "inferred", "reasoning": "Vocational awe means the loss is of meaning as well as income.", "rests_on": ["social_contract.effort.who.p7", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Intensification peaks during the bubble; after it, the remaining tools are small 'plugins' that need not drive workers.", "basis": "inferred", "reasoning": "The reverse-centaur systems are the expensive models that disappear at the burst.", "rests_on": ["premise.provision.p2", "timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "creative-workers": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Tech bosses claim there is no alternative to their way of using technology.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 19", "quote": "Tech bosses want us to believe that there is only one way a technology can be used.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p2", "text": "Bosses try to set the public against workers.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 51", "quote": "They want to forge a class alliance between AI deployers and the people who enjoy the fruits of the reverse centaurs' labor.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p3", "text": "Collective action still works where allowed: writers' sectoral bargaining beat the studios; Doctorow says workers and the public share a side.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 124", "quote": "The writers brought the studios to their knees.", "kind": "scenario" },
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 146", "quote": "workers and the public they serve are on one side of this fight, and bosses and their investors are on the other side", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Monopolies shape law and opinion, most workers cannot bargain sectorally, and firing outspoken senior staff removes workplace dissent; public institutions like the Copyright Office are the counterweight.", "basis": "inferred", "reasoning": "Combines cited power and labour passages.", "rests_on": ["economy.power.p1", "economy.power.p2", "economy.power.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Join workplaces with fewer experienced colleagues to organise with.", "basis": "inferred", "reasoning": "Assumed: seniors lead workplace organising.", "rests_on": ["social_contract.say.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] The senior coders who would lead walkouts are the ones fired first.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 62", "quote": "The kind of coder who'd lead a walkout over the company building drone-targeting systems for the Pentagon", "kind": "scenario" }] },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Barred from sectoral bargaining as before; little changes.", "basis": "inferred", "reasoning": "Taft-Hartley's ban is longstanding.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Lose some voice as monopoly power grows.", "basis": "inferred", "reasoning": "Assumed general effect of concentrated power.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Experienced workers lose workplace standing when fired.", "basis": "inferred", "reasoning": "Preferential firing of experienced staff.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Tech and media bosses gain influence over law and the public story.", "basis": "inferred", "reasoning": "From cited revolving door and the no-alternative rhetoric.", "rests_on": ["economy.power.p1", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p7", "text": "[creative-workers] Split: unionised screenwriters win through sectoral bargaining; illustrators without it have no leverage, and extra copyright would go to their bosses.", "basis": "inferred", "reasoning": "Contrasts the writers' strike with the lunch-money argument about copyright.", "rests_on": ["social_contract.say.what.p3", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Corporate power peaks with the bubble; the burst weakens AI firms, but the source does not say voice recovers.", "basis": "inferred", "reasoning": "Most AI firms fail; the media monopolies are not said to.", "rests_on": ["timeline.events.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "creative-workers": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "The bubble wants expensive, disruptive things rather than cheap useful ones.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 135", "quote": "The bubble doesn't want cheap useful things.", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "AI could improve care, such as catching tumours radiologists miss, but the market bets on cutting cost instead.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 44", "quote": "there's some evidence that AIs can sometimes identify solid-mass tumors that some radiologists miss", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p3", "text": "After the burst, useful open source tools run on everyone's laptops and phones, and cheap GPUs reach effects artists and climate scientists.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 133", "quote": "We'll have a lot of cheap GPUs, which'll be good news for, say, effects artists and climate scientists", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p4", "text": "AI-generated works are in the public domain, so anyone may copy and share them.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 122", "quote": "anyone else can take those works, copy them, sell them, or give them away for free", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "During the bubble, gains flow to the wealthiest and savers lose; the burst then turns costly infrastructure into cheap, widely held tools.", "basis": "inferred", "reasoning": "Cited transfer and cited post-burst residue.", "rests_on": ["economy.gains.p1", "economy.prices.p2", "premise.provision.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Cheap hardware and open models favour those learning applied statistics, with few savings lost.", "basis": "inferred", "reasoning": "Assumed: entrants are best placed to use the residue; source names 'coders who are really good at applied statistics'.", "rests_on": ["social_contract.progress.what.p3", "timeline.events.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Lose jobs and savings, though gain the leftover tools.", "basis": "inferred", "reasoning": "Losses from firings and the burst against modest tool gains.", "rests_on": ["social_contract.effort.who.p2", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Little gain or loss in access.", "basis": "inferred", "reasoning": "No mechanism reaches them strongly.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Get free phone-based tools but no share of AI wealth.", "basis": "inferred", "reasoning": "Open tools are cheap; ownership gains go elsewhere.", "rests_on": ["social_contract.progress.what.p3", "economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Retirement savers fund the bubble and lose its proceeds.", "basis": "inferred", "reasoning": "The cited transfer falls on savers.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Take the bubble's transfer, but most AI firms fail.", "basis": "inferred", "reasoning": "Cited transfer offset by cited failures.", "rests_on": ["economy.gains.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p7", "text": "[creative-workers] Illustrators lose work, but effects artists get cheap GPUs and editing tools, and human authorship keeps copyright.", "basis": "inferred", "reasoning": "Cited losses and cited post-burst gains for effects artists, plus the copyright rule.", "rests_on": ["economy.labour.p4", "social_contract.progress.what.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Sharing is worst during the bubble and improves only after the burst, as cheap tools spread.", "basis": "inferred", "reasoning": "Order of cited events.", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "creative-workers": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on the myth that AI can do high-wage jobs and on monopolists' need for successive bubbles.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 146", "quote": "the myth that AI can do your job, especially if you get high wages that your boss can claw back", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p2", "text": "If AI could really do the jobs, the problem would become technological unemployment instead, a different world.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 43", "quote": "if AI could do your job, this would still be a problem", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p3", "text": "If firms used AI as centaurs, as in the second-opinion radiology example, services would be more accurate but dearer, and workers kept.", "basis": "inferred", "reasoning": "From the cited centaur alternative; requires employers to choose quality over savings, which the source says investors do not fund.", "rests_on": ["social_contract.progress.what.p2", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "conditions.conditions.p4", "text": "A worker-public coalition, restored sectoral bargaining and the human-only copyright rule could pop the bubble sooner and push firms toward centaur use.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 123", "quote": "the only way these companies can get a copyright is to pay humans to do creative work. This is a recipe for centaurhood.", "kind": "commentary" }] }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Security suffers: attackers publish malicious libraries under names AI predictably hallucinates.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 60", "quote": "that library will get automatically sucked into your program, and it will do things like steal user data", "kind": "scenario" }] },
+          { "id": "other.other.p2", "text": "Deepfake porn, election disinformation and slop are harmful but peripheral to the bubble's economics.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 141", "quote": "They are peripheral, residual uses: flashy, but unimportant to the bubble.", "kind": "scenario" }] },
+          { "id": "other.other.p3", "text": "Signals degrade: reference letters become padded LLM output that readers shrink back to bullet points.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 77", "quote": "you generate a reference letter by feeding three bullet points to an LLM", "kind": "scenario" }] },
+          { "id": "other.other.p4", "text": "Loss-of-control fears are dismissed: scaling will not make AI sentient.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 143", "quote": "Throwing more words and GPUs into the word-guessing program won't make it sentient.", "kind": "scenario" }] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The source gives figures on AI's investment case, firings and market concentration.", "basis": "cited", "evidence": [
+            { "source": "reverse-centaur-2025", "file": "fulltext.txt", "locator": "para. 42", "quote": "That's the $13T growth story that MorganStanley is telling.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "AI growth story told by Morgan Stanley", "value": "13", "unit": "trillion US dollars", "year": "2025", "locator": "para. 42", "basis": "cited" },
+            { "label": "Share of radiologists the AI pitch proposes to fire", "value": "9/10", "unit": "share", "year": "2025", "locator": "para. 46", "basis": "cited" },
+            { "label": "Radiology pitch: wage saving / paid to AI firm / net saving", "value": "20 / 10 / 10", "unit": "million US dollars per year", "year": "2025", "locator": "para. 46", "basis": "cited" },
+            { "label": "US radiologists", "value": "32000", "unit": "people", "year": "2025", "locator": "para. 50", "basis": "cited" },
+            { "label": "Tech workers fired over the past three years", "value": "500000", "unit": "people", "year": "2022-2025", "locator": "para. 57", "basis": "cited" },
+            { "label": "AI companies accounting for more than a third of the stock market", "value": "7", "unit": "companies", "year": "2025", "locator": "para. 137", "basis": "cited" },
+            { "label": "IOU passed around among AI companies", "value": "100", "unit": "billion US dollars", "year": "2025", "locator": "para. 137", "basis": "cited" },
+            { "label": "Facebook one-day sell-off", "value": "240", "unit": "billion US dollars", "year": "2022", "locator": "para. 33", "basis": "cited" },
+            { "label": "Anthropic settlement over pirated training books", "value": "1.5", "unit": "billion US dollars", "year": "2025", "locator": "para. 96", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "Doctorow describes an AI bubble, not an AI revolution: tech monopolies hype AI to keep growth-stock valuations, selling investors the idea that AI will let bosses keep part of every wage bill.", "refs": ["premise.adoption.p2", "economy.wages.p1"] },
+      { "text": "AI cannot do the jobs, but salesmen persuade bosses to fire high-wage experts anyway, keeping a few as blame-taking 'reverse centaurs'.", "refs": ["premise.capabilities.p1", "premise.adoption.p1", "economy.labour.p2", "economy.labour.p3"] },
+      { "text": "The bubble bursts, most AI firms and data centres go, and the fired workers cannot be re-hired; cleanup takes a generation.", "refs": ["timeline.events.p2", "timeline.events.p3", "timeline.events.p4"] },
+      { "text": "What survives is cheap hardware and modest open source tools.", "refs": ["timeline.events.p5"] },
+      { "text": "Households lose jobs, savings and service quality, with experienced professionals and retirement savers hit hardest.", "refs": ["economy.to_households.p1", "social_contract.effort.worst_off", "social_contract.safety-net.worst_off"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Hundreds of billions go into loss-making foundation models that Doctorow calls wasted capital.", "refs": ["economy.growth.p1"] },
+        { "text": "We infer output ends below trend: productive workers are replaced by AI that cannot do the work, and the crash that follows probably brings a recession.", "refs": ["economy.growth.p2", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Tech firms have fired 500,000 workers in three years, and the pitch to hospitals is to fire nine in ten radiologists.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "The targets are high earners with the most experience, and illustrators are fired too as an advertisement for AI.", "refs": ["economy.labour.p3", "economy.labour.p4"] },
+        { "text": "We infer employment falls moderately and does not recover after the burst, while those kept carry heavier loads.", "refs": ["economy.labour.p5", "economy.labour.employment"] }
+      ],
+      "wages": [
+        { "text": "The investor promise is that a boss keeps half a fired worker's salary and pays the other half to the AI company.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer labour's share falls and, because high earners are targeted, the pay gap among workers narrows by levelling down.", "refs": ["economy.wages.p3", "economy.wages.labour_share", "economy.wages.wage_inequality"] }
+      ],
+      "gains": [
+        { "text": "Bubbles move ordinary people's retirement savings to the wealthiest, and media monopolies want a cut of AI money while using models against their workers.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "After the burst, cheap GPUs benefit effects artists and climate scientists.", "refs": ["economy.gains.p3"] },
+        { "text": "Overall we judge gains concentrated, with broad benefits only from the wreckage.", "refs": ["economy.gains.p4"] }
+      ],
+      "power": [
+        { "text": "A few firms control tech and creative markets, and industry and Congress trade staff; most workers have been barred from sectoral bargaining since Taft-Hartley.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We judge the state partly but not wholly captured: the Copyright Office still wins against AI firms in court.", "refs": ["economy.power.p3", "premise.policy.p1"] }
+      ],
+      "prices": [
+        { "text": "The public is charged more for worse AI-made products, and after the burst compute becomes cheap.", "refs": ["economy.prices.p1", "economy.prices.p2"] },
+        { "text": "We infer experienced workers become the scarce input; the source is silent on housing, food and energy.", "refs": ["economy.prices.p3"] }
+      ],
+      "public_finances": [
+        { "text": "The source says nothing about public finances; we assume a crash and job losses strain them, with the response unknown.", "refs": ["economy.public_finances.p1"] }
+      ],
+      "international": [
+        { "text": "The lecture is about the United States and says nothing about other countries.", "refs": ["economy.international.p1", "source.geography.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world mainly through firings that are not reversed, retirement savings lost in the burst, and worse, dearer services.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Experience stops paying: the experts with process knowledge are fired first, and those kept review AI output.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2", "social_contract.effort.who.p2"] },
+        { "text": "Already-precarious illustrators are fired too, and when the bubble bursts the fired are not re-hired.", "refs": ["social_contract.effort.who.p7", "social_contract.effort.what.p3"] },
+        { "text": "We infer in-person workers lose least because AI cannot do physical jobs, and that the gap among workers narrows by levelling down.", "refs": ["social_contract.effort.who.p3", "social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "AI-run services such as radiology are usually right but sometimes catastrophically wrong.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer households pay more for worse care, with older people, the heaviest users and biggest savings losers, worst off.", "refs": ["social_contract.essentials.why.p1", "social_contract.essentials.who.p5"] },
+        { "text": "The source is silent on housing, food and energy.", "refs": ["social_contract.essentials.what.p2"] }
+      ],
+      "safety-net": [
+        { "text": "Ordinary people put retirement savings into the bubble, and the burst takes them.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"] },
+        { "text": "Public support appears only as an aside about job training or UBI.", "refs": ["social_contract.safety-net.what.p3"] },
+        { "text": "We infer retirees lose most and entrants least, since they have little saved.", "refs": ["social_contract.safety-net.who.p5", "social_contract.safety-net.who.p1"] }
+      ],
+      "time": [
+        { "text": "Reverse centaurs are watched and driven: a delivery driver may not even sing, and AI that could free time for satisfying work is funded to do the opposite.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "We infer professionals lose most as they become vigilance workers and blame-takers.", "refs": ["social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "Tech bosses insist there is no alternative and try to set the public against workers, but writers using sectoral bargaining beat the studios.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2", "social_contract.say.what.p3"] },
+        { "text": "The senior coders who would lead walkouts are fired first.", "refs": ["social_contract.say.who.p2"] },
+        { "text": "We infer voice shifts toward tech and media owners.", "refs": ["social_contract.say.who.p6", "social_contract.say.gap"] }
+      ],
+      "progress": [
+        { "text": "The bubble wants expensive disruption, not cheap useful tools, even where AI could catch missed tumours.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "After the burst, open source tools run on everyone's phones, cheap GPUs spread, and AI output is in the public domain.", "refs": ["social_contract.progress.what.p3", "social_contract.progress.what.p4"] },
+        { "text": "We infer retirement savers lose most and entrants gain most from the leftover tools.", "refs": ["social_contract.progress.who.p5", "social_contract.progress.who.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens during the bubble, and the burst brings cheap tools but not the lost jobs or savings back.", "refs": ["social_contract.effort.typical", "social_contract.safety-net.typical", "social_contract.progress.typical", "timeline.events.p3"] },
+      { "text": "Unusually, the hardest hit are high-earning, experienced professionals and older savers, not the low-paid.", "refs": ["social_contract.effort.worst_off", "social_contract.safety-net.worst_off", "social_contract.progress.worst_off"] }
+    ],
+    "inference_notes": [
+      { "text": "Strongly cited: the bubble's logic, the targeting of high earners, the burst, and what survives it.", "refs": ["premise.adoption.p2", "economy.labour.p3", "timeline.events.p2", "timeline.events.p5"] },
+      { "text": "Mostly ours and assumed: GDP, public finances, essentials beyond services, and most group-by-group sizes.", "refs": ["economy.growth.p2", "economy.public_finances.p1", "social_contract.essentials.what.p2"] },
+      { "text": "Doctorow disclaims prediction yet states flatly that the bubble will burst.", "refs": ["source.authors_likelihood.p1"] }
+    ]
+  }
+}
