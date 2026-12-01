@@ -1,0 +1,577 @@
+{
+  "id": "autor",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "sha256": "c0ca72e2c449b5c3cb8f07e5347cc63c7c18c7f3e014325652beff279e2ef518" }],
+  "baseline": "the time of writing (the US labour market in early 2024)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "elite-experts", "name": "Elite experts with college or graduate degrees (doctors, lawyers, software engineers, professors)", "splits": "professionals" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of NBER Working Paper 32140 (February 2024), the 16-page essay; the reference list was skipped. The paper was drafted for NOEMA Magazine; the magazine version listed as related was not read, and the working paper was followed as the complete version.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are page numbers as printed at the foot of each page. The essay sets out one scenario, a path where AI extends expertise to more workers; a contrasting world where expertise is devalued is used only to define it.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The essay presents a single scenario, explicitly labelled as such.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "A Scenario, Not a Forecast", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "It is defined against a feared alternative: not a jobless future but one where expertise is devalued.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "AI poses a real risk to labor markets, but not that of a technologically jobless future.", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "None; contrasted informally with a world where AI devalues expertise and wealth goes to owners of AI", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "Autor says his thesis is not a forecast but a claim about what is attainable.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "My thesis is not a forecast but a claim about what is attainable.", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "He argues for the path as plausible, coherent and morally compelling, and urges readers to choose it.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 16", "quote": "technologically plausible, economically coherent and morally compelling", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "Autor gives no probability; he says only that the path is not inevitable.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 16", "quote": "This alternative path is not an inevitable or intrinsic consequence of AI development.", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The scenario is about the US labour market.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 2", "quote": "restoring the middle-skill, middle-class heart of the U.S. labor market", "kind": "framing" }] },
+          { "id": "source.geography.p2", "text": "Its labour-shortage backdrop extends across the industrialised world, including China.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "a comparable labor shortage is unfolding across the industrialized world", "kind": "framing" }] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States, with the ageing industrialised world in view", "basis": "cited", "rests_on": ["source.geography.p1", "source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "AI's expert judgment becomes more reliable and accessible in the years ahead.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "As AI’s facility in expert judgment becomes more reliable, incisive and accessible in the years ahead", "kind": "scenario" }] },
+          { "id": "timeline.horizon.p2", "text": "The demographic backdrop runs for decades.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 12", "quote": "Facing decades ahead of stagnating population growth", "kind": "framing" }] },
+          { "id": "timeline.horizon.p3", "text": "The essay describes what a labour market with AI used well would look like, not a sequence of events, so it is treated as a snapshot of an undated future.", "basis": "inferred", "reasoning": "Apart from the infancy of AI today and a possibly wrenching adjustment, no phases or dates are given; the argument compares the resulting labour market with today's.", "rests_on": ["timeline.horizon.p1", "timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p3"] },
+          "window": { "value": "over the coming years and decades (undated)", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "At the time of writing, AI's capacity for expert judgment is in its infancy.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "Though only in its infancy, this is a superpower.", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "The transition creates winners and losers and may be wrenching.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "These countervailing effects will create winners and losers, and the adjustment may be wrenching.", "kind": "scenario" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI supplies decision support that lets more workers with foundational training take on high-stakes tasks now reserved for elite experts.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 8", "quote": "AI could enable a larger set of workers possessing complementary knowledge to perform some of the higher-stakes", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "This improves jobs for workers without college degrees and moderates earnings inequality.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 8", "quote": "This would improve the quality of jobs for workers without college degrees, moderate earnings inequality", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "It also lowers the cost of healthcare, education and legal services.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 8", "quote": "lower the cost of key services such as healthcare, education and legal expertise", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "All this happens in rich countries that are running out of workers, not jobs.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "the U.S. and other rich countries will run out of workers before we run out of jobs", "kind": "framing" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI is good at tacit knowledge but unreliable with facts and rules.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "AI is not trustworthy with facts and numbers — it does not respect rules.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "Its main role is to advise, coach and alert human decision-makers.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "Its primary role will be to advise, coach and alert decision-makers as they apply expert judgment.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "It helps workers who already have a foundation of expertise; without that foundation it is a hazard.", "basis": "cited", "evidence": [
+            { "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 13", "quote": "But it can enable workers with an appropriate foundation of expertise to level up.", "kind": "scenario" },
+            { "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 13", "quote": "Absent this footing, it is a structural hazard.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p4", "text": "Cost-effective robots for physical work in unpredictable settings remain distant.", "basis": "cited", "evidence": [
+            { "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 13", "quote": "it is feasible and cost-effective to deploy robots to perform physically demanding tasks in unpredictable real-world environments", "kind": "scenario" },
+            { "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 13", "quote": "rather than in tightly controlled factory settings, remains distant", "kind": "scenario" }] }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"] },
+          "physical": { "value": "little", "basis": "cited", "rests_on": ["premise.capabilities.p4"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "AI becomes a near-ubiquitous presence in working life.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "it will emerge as a near-ubiquitous presence in our working lives", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Effective use needs training; radiologists given AI did not improve because they used it badly.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 11", "quote": "its broad, complementary use will require training and the acquisition of additional expertise", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "The nurse practitioner precedent shows that reallocating expert tasks needed new training, certification and a fight over scope-of-practice rules.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 9", "quote": "winning a change in the scope of medical practice regulations after a hard-fought", "kind": "commentary" }] },
+          { "id": "premise.adoption.p4", "text": "Adoption as a tool is wide, but the shift of tasks to new workers is likely gradual, paced by training and regulatory change.", "basis": "inferred", "reasoning": "The scenario's gains depend on workers acquiring foundational training and on rules allowing them to do expert tasks; both move slowly, as the NP case took decades. Assumed: AI task reallocation faces similar frictions.", "rests_on": ["premise.adoption.p1", "premise.adoption.p2", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p4"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "In the contrasting world where expertise is devalued, most wealth accrues to owners of AI patents.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "most wealth would accrue to owners of Artificial Intelligence patents", "kind": "sibling" }] },
+          { "id": "premise.provision.p2", "text": "The essay does not say who supplies AI in this scenario or how concentrated supply is.", "basis": "undetermined", "reason": "No discussion of AI firms, markets or compute; only the contrasting world mentions owners of AI." }
+        ],
+        "values": { "concentration": { "basis": "undetermined", "reason": "The source is silent on AI supply in this scenario.", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Outcomes depend on collective choices by industry, governments, universities, worker organisations and others.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "How AI is deployed, and who gains and loses out in the process, will depend upon the collective (and conflicting) choices", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "How technology is used is set foremost by institutions and incentives.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "are determined foremost by the institutions in which they were created and the incentives", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "Specific recommendations are left to other work by Acemoglu, Autor and Johnson.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "practical ideas on how to target these goals", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "No government action is described inside the story; by analogy with nurse practitioners, it likely needs new training programmes, certification and wider scope-of-practice rules.", "basis": "inferred", "reasoning": "The essay's only worked example of expert tasks moving to less elite workers required institutional change. Assumed: the AI path needs the same kinds of reform.", "rests_on": ["premise.adoption.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Programmers with Copilot finished a task 56% faster.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "completed the required programming task about 56% faster than the control group", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "Professionals using ChatGPT cut writing time by 40%.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "Time spent on the task fell across the board by 40%.", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Customer service agents with AI were about 14% more productive.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "roughly 14% improvement in productivity", "kind": "scenario" }] },
+          { "id": "economy.growth.p4", "text": "AI raises the share of high-productivity jobs while easing labour shortages.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 12", "quote": "boosting the share of high-productivity jobs while mitigating demographic labor market pressures", "kind": "scenario" }] },
+          { "id": "economy.growth.p5", "text": "Output rises moderately above trend: task-level gains spread through large service sectors and more of a shrinking workforce does high-productivity work.", "basis": "inferred", "reasoning": "Task-level productivity gains of 14-56% in coding, writing and service, plus a shift of workers into higher-productivity jobs, raise output per worker. Assumed: economy-wide gains are much smaller than task-level ones, so moderate, not large.", "rests_on": ["economy.growth.p1", "economy.growth.p2", "economy.growth.p3", "economy.growth.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p5"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p2", "economy.growth.p3", "economy.growth.p4", "economy.growth.p5"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Jobs remain plentiful.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "The industrialized world is awash in jobs, and it’s going to stay that way.", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "In the studies cited, AI supplemented expertise rather than displacing experts.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "In all three instances, AI tools supplemented expertise rather than displaced experts.", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "Demand for healthcare, education and code is near-limitless, so productivity there need not cut jobs.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 11", "quote": "Demand for healthcare, education and computer code appears almost limitless", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "In other domains, rapid productivity growth erodes employment.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 11", "quote": "But in other domains, yes, rapid productivity growth will erode employment", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "AI automates some occupations' core tasks and eliminates others.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "AI will automate the core tasks of some occupations, eliminate others and dramatically reshape", "kind": "scenario" }] },
+          { "id": "economy.labour.p6", "text": "It also creates new goods, services and demands for expertise.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "It will simultaneously instantiate new goods and services, generate new demands for expertise", "kind": "scenario" }] },
+          { "id": "economy.labour.p7", "text": "Employment is set by a shrinking labour supply, not by demand, so it and unemployment stay near today's levels; hours are not discussed and are taken as unchanged.", "basis": "inferred", "reasoning": "With more jobs than workers, displaced workers find other work and AI's role is to stretch scarce labour. Assumed: no change in working hours, which the essay does not mention.", "rests_on": ["economy.labour.p1", "premise.summary.p4", "economy.labour.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p7"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p7"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p7"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["economy.labour.p2", "premise.capabilities.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "With ChatGPT, the gap between adequate and excellent writers shrank.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "so the productivity gap between adequate and excellent writers shrank", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Gains were largest among novice customer service agents.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "these gains were most pronounced among novice workers", "kind": "scenario" }] },
+          { "id": "economy.wages.p3", "text": "AI tempers the monopoly power of doctors, lawyers, engineers and professors.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 8", "quote": "It would simultaneously temper the monopoly power that doctors hold over medical care", "kind": "scenario" }] },
+          { "id": "economy.wages.p4", "text": "The model occupation, nurse practitioner, paid a median $125,900 in 2022.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 9", "quote": "the median Nurse Practitioner earned an annual salary of $125,900", "kind": "commentary" }] },
+          { "id": "economy.wages.p5", "text": "Median real pay rises moderately as non-college workers move into middle-skill expert jobs and essential services get cheaper; the premium of elite experts narrows.", "basis": "inferred", "reasoning": "Expertise commands a premium when necessary and scarce; spreading it to more workers raises their pay and lowers elite rents, and cheaper services raise what pay buys. Assumed: the shift is large enough to move the median.", "rests_on": ["premise.summary.p2", "premise.summary.p3", "economy.wages.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.wages.p6", "text": "Labour's share is not discussed; it is taken as roughly unchanged, since expertise keeps its value and the essay rules out wealth flowing mainly to AI owners only in the contrasting world.", "basis": "inferred", "reasoning": "Rents move from elite experts to other workers, both labour income. Assumed: AI providers do not capture a much larger share in this world.", "rests_on": ["economy.wages.p5", "premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p5"] },
+          "wage_inequality": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["premise.summary.p2", "economy.wages.p1", "economy.wages.p5"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p6"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The path restores quality, stature and agency to workers who lost them.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 16", "quote": "but it could also help restore the quality, stature and agency that has been lost to too many workers and jobs", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Those whose expertise AI displaces are unlikely to be those whose expertise it makes valuable.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "it is unlikely that workers whose expertise will be displaced by AI will be the same ones", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "Gains go broadly to non-college workers with foundational training and to users of healthcare, education and legal services; elite experts lose some scarcity rents; workers whose specific expertise is automated lose.", "basis": "inferred", "reasoning": "Follows the scenario's mechanism: AI spreads expertise, cutting scarcity premia and service prices. Whether AI owners also gain is not said.", "rests_on": ["premise.summary.p1", "premise.summary.p3", "economy.wages.p3", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p3"] },
+          "main_winners": { "value": "Non-college workers with foundational training who move into expert decision-making; consumers of healthcare, education and legal services", "basis": "inferred", "rests_on": ["economy.gains.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Autor says the stakes include political power and civil rights.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "The stakes are staggering, affecting not only economic efficiency but also income distribution, political power and civil rights.", "kind": "commentary" }] },
+          { "id": "economy.power.p2", "text": "Professional guilds resist sharing their tasks, as physicians' lobby did against nurse practitioners.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 9", "quote": "battle with the physicians’ primary lobbying arm, the American Medical Association", "kind": "commentary" }] },
+          { "id": "economy.power.p3", "text": "Power shifts somewhat from professional guilds to a wider middle tier of workers; the state keeps its capacity to set rules, and no capture by AI owners is described.", "basis": "inferred", "reasoning": "The path requires institutions to win scope-of-practice fights against guilds, implying a state able to act. Assumed: AI providers do not dominate politics, which the essay does not discuss for this world.", "rests_on": ["economy.power.p2", "premise.policy.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Over four decades, healthcare and education prices rose about 200% and 600% relative to household incomes.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 8", "quote": "the prices of healthcare and education rose by around 200 and 600%, respectively, relative to U.S. household incomes", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "AI can bring these costs down by reducing the scarcity of expert labour.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 8", "quote": "But AI has the potential to bring these costs down by reducing scarcity", "kind": "scenario" }] },
+          { "id": "economy.prices.p3", "text": "The typical basket gets slightly cheaper: expert services fall in price, while housing, food and energy are not discussed and taken as unaffected. Workers stay scarce.", "basis": "inferred", "reasoning": "Healthcare, education and legal services are a large but partial share of spending. Assumed: no change in other prices, which the essay does not discuss.", "rests_on": ["economy.prices.p2", "premise.summary.p3", "premise.summary.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p3"] },
+          "scarce": { "value": "Workers, as ageing shrinks labour forces; expert services become less scarce", "basis": "inferred", "rests_on": ["economy.prices.p3", "premise.summary.p4"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Rich countries face a rising share of citizens long past retirement.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 12", "quote": "a rising share of citizens who are long past retirement", "kind": "framing" }] },
+          { "id": "economy.public_finances.p2", "text": "The essay is silent on public finances. Revenue likely rises slightly with more higher-paid jobs; ageing raises spending pressure while cheaper healthcare and education ease it, leaving the fiscal position roughly unchanged.", "basis": "inferred", "reasoning": "Higher median pay widens the income tax base; public health and education budgets fall with service costs. Assumed: these effects roughly offset ageing costs.", "rests_on": ["economy.wages.p5", "economy.prices.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The essay says nothing about financial markets, valuations or credit.", "basis": "undetermined", "reason": "No financial mechanism is described, and none follows from the labour-market argument." }
+        ],
+        "values": { "stability": { "basis": "undetermined", "reason": "The source is silent on financial markets.", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Ageing Japan already copes with labour shortages through shorter hours, avatars and foreign students.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 12", "quote": "Japanese retailers have shortened operating hours, installed avatars and hired foreign students", "kind": "framing" }] },
+          { "id": "economy.international.p2", "text": "The worker shortfall holds unless immigration policy changes massively.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "Barring a massive change in immigration policy", "kind": "framing" }] },
+          { "id": "economy.international.p3", "text": "Some states export AI surveillance to other autocracies.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "they are rapidly exporting these capabilities to like-minded autocracies", "kind": "framing" }] },
+          { "id": "economy.international.p4", "text": "Rich ageing countries use AI to stretch scarce workers rather than rely on migration; effects on poorer countries are not discussed.", "basis": "inferred", "reasoning": "AI that extends expertise substitutes for importing workers. Assumed: immigration stays near current levels.", "rests_on": ["economy.international.p1", "economy.international.p2", "economy.growth.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through jobs (access to middle-skill expert work), wages, and the prices of healthcare, education and legal services.", "basis": "inferred", "reasoning": "These are the three channels the scenario's mechanism runs through; taxes, benefits and assets are not discussed.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "Jobs and job quality, wages, prices of expert services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Workers with foundational training can use AI to do higher-value work.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "For workers with foundational training and experience, AI can help to leverage expertise so they can do higher-value work.", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Novices reach experienced levels far faster.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "AI tools helped novice workers attain the capabilities of experienced agents in three months rather than 10.", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p3", "text": "Elite experts who learn to use AI become more valuable, not redundant.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 11", "quote": "radiologists will become both faster and more accurate at diagnosis, and hence more valuable as experts", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p4", "text": "Some hard-won expertise is made obsolete, as navigation apps did to London cabbies.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "smartphone navigation apps have made this hard-earned expertise technologically obsolete and economically superfluous", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Effort pays more because training plus AI opens expert decision-making to non-college workers, in a labour market short of workers; it pays less where AI automates a specific expertise.", "basis": "inferred", "reasoning": "Combines the scenario's augmentation mechanism, its labour shortage and its acknowledged automation of some expertise.", "rests_on": ["premise.summary.p1", "economy.labour.p7", "economy.wages.p5", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Gain: AI gives the largest boost to novices and shortens the climb to experienced performance.", "basis": "inferred", "reasoning": "Novices gained most in the cited studies.", "rests_on": ["social_contract.effort.what.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Mixed: many level up with AI, but those whose specific expertise is automated lose and are unlikely to be the new winners.", "basis": "inferred", "reasoning": "Augmentation for some, automation for others.", "rests_on": ["social_contract.effort.what.p1", "social_contract.effort.what.p4", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Gain most: non-college service workers get a route back into middle-skill expert work, if they acquire foundational training.", "basis": "inferred", "reasoning": "The scenario's purpose is restoring middle-skill jobs for those shunted into low-paid service work. Assumed: training is accessible to them.", "rests_on": ["premise.summary.p2", "premise.capabilities.p3", "figures.figures.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Gain where they can get foundational training; those without it are not helped, since AI is a hazard without a footing.", "basis": "inferred", "reasoning": "AI complements a foundation of expertise but does not replace it.", "rests_on": ["premise.capabilities.p3", "economy.wages.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Mixed: experienced workers can master new tools with AI, but those whose expertise is displaced face a wrenching adjustment.", "basis": "inferred", "reasoning": "Assumed: displaced expertise is disproportionately held by longer-serving workers.", "rests_on": ["timeline.events.p2", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Not discussed for this world.", "basis": "undetermined", "reason": "The essay says nothing about returns to owners in this scenario." },
+          { "id": "social_contract.effort.who.p7", "text": "[elite-experts] Lose some monopoly rents as others share their tasks, but AI-augmented judgment stays valuable.", "basis": "inferred", "reasoning": "Scarcity premia fall as more workers do expert tasks; augmentation partly offsets. Size is our judgement.", "rests_on": ["economy.wages.p3", "social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1", "economy.wages.p5"] },
+          "worst_off": { "value": "elite-experts", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "narrows", "basis": "cited", "rests_on": ["premise.summary.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "basis": "undetermined", "reason": "Not discussed for this world." },
+            "elite-experts": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Healthcare, education and legal help, whose prices outran incomes for decades, become cheaper as more workers can provide them. Housing, food, energy and childcare are not discussed.", "basis": "inferred", "reasoning": "Restates the scenario's price mechanism as households would feel it.", "rests_on": ["economy.prices.p1", "economy.prices.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Lower scarcity of expert labour cuts the cost of expert services, and rising middle-skill pay adds to what incomes buy.", "basis": "inferred", "reasoning": "Price and wage channels together.", "rests_on": ["economy.prices.p2", "economy.wages.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Gain: cheaper higher education and rising entry pay.", "basis": "inferred", "reasoning": "Education is among the services that get cheaper. Assumed: young people are heavy users of it.", "rests_on": ["economy.prices.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Gain modestly from cheaper services.", "basis": "inferred", "reasoning": "Price falls benefit all users; higher incomes make the share smaller.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Gain from both cheaper services and better-paid work.", "basis": "inferred", "reasoning": "Both channels apply.", "rests_on": ["social_contract.essentials.why.p1", "social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain: health and education costs take a large share of their budgets; housing and food costs are untouched.", "basis": "inferred", "reasoning": "Assumed: expert services weigh heavily in low-income budgets or the public programmes they rely on.", "rests_on": ["economy.prices.p2", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Gain most: they use the most healthcare, the service AI makes cheaper.", "basis": "inferred", "reasoning": "Assumed: older households spend most on healthcare.", "rests_on": ["economy.prices.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Gain slightly as consumers; little at stake.", "basis": "inferred", "reasoning": "Price falls are small relative to their wealth.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p7", "text": "[elite-experts] Gain least: cheaper services matter little to them, and part of the fall comes out of their fees.", "basis": "inferred", "reasoning": "Lower service prices partly reflect their lost scarcity rents.", "rests_on": ["economy.wages.p3", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1", "social_contract.essentials.why.p1"] },
+          "worst_off": { "value": "elite-experts", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1", "premise.summary.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "elite-experts": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Autor rejects a future of guaranteed income without valuable work as an ungovernable nightmare.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "in which human labor has no economic value is, in my view, an ungovernable nightmare", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "The safety net is otherwise not discussed; it stays much as it is, with security coming mainly from plentiful work rather than new benefits.", "basis": "inferred", "reasoning": "In a labour-short economy, job loss is followed by re-employment; no new support for displaced workers is described. Assumed: benefits and pensions are unchanged.", "rests_on": ["economy.labour.p7", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "A tight labour market cushions job loss, cheaper healthcare eases the cost of care, and fiscal pressure from ageing is roughly offset; but displaced workers face a wrenching adjustment without named support.", "basis": "inferred", "reasoning": "Combines the labour, price and public-finance passages.", "rests_on": ["economy.labour.p7", "economy.prices.p2", "economy.public_finances.p2", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little change; plentiful jobs are their main security.", "basis": "inferred", "reasoning": "Labour shortage favours job seekers.", "rests_on": ["economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Those whose expertise is automated face a wrenching adjustment with no new support described.", "basis": "inferred", "reasoning": "Displacement without named retraining or income support.", "rests_on": ["timeline.events.p2", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Slightly more secure: better jobs in a tight market.", "basis": "inferred", "reasoning": "Job quality and demand for their work rise.", "rests_on": ["social_contract.effort.who.p3", "economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Little change; benefits are not discussed, though cheaper healthcare may stretch public programmes.", "basis": "inferred", "reasoning": "Assumed: public health programmes pass on lower costs.", "rests_on": ["economy.prices.p2", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Mixed: cheaper healthcare helps retirees, but displaced older workers bear the adjustment.", "basis": "inferred", "reasoning": "Assumed: displaced expertise is concentrated among longer-serving workers.", "rests_on": ["social_contract.essentials.who.p5", "social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Not discussed.", "basis": "undetermined", "reason": "The essay says nothing on this." },
+          { "id": "social_contract.safety-net.who.p7", "text": "[elite-experts] Little change; their augmented work stays in demand.", "basis": "inferred", "reasoning": "Augmentation keeps their skills valuable.", "rests_on": ["social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p2", "social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "basis": "undetermined", "reason": "Not discussed." },
+            "elite-experts": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "For the lucky, work provides purpose, community and veneration; the path extends this to more workers.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 16", "quote": "For the lucky among us, work provides purpose, community and veneration.", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p2", "text": "AI-assisted agents faced less customer rage and quit less.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 10", "quote": "quit rates among new agents also fell substantially, likely due to less customer rage", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p3", "text": "Automation's benefit comes as time saved on tasks.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 11", "quote": "The benefit of automation was paid in time savings.", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Better, less hostile and more meaningful jobs improve working life; time saved goes into more output rather than shorter hours, because workers are scarce.", "basis": "inferred", "reasoning": "Labour shortage means firms use saved time for output. Assumed: hours do not fall.", "rests_on": ["economy.gains.p1", "economy.labour.p7", "social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Gain: novices face less hostility and quit less.", "basis": "inferred", "reasoning": "Direct from the customer service study.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Little change in hours; less routine drafting.", "basis": "inferred", "reasoning": "AI writes first drafts; hours assumed unchanged.", "rests_on": ["social_contract.time.what.p3", "economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Gain most: more workers move into jobs with stature, purpose and agency.", "basis": "inferred", "reasoning": "The path restores job quality to those who lost it.", "rests_on": ["economy.gains.p1", "social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Slight gain where better jobs reach them.", "basis": "inferred", "reasoning": "Depends on foundational training.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No mechanism in the essay reaches their time specifically.", "rests_on": ["economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Not discussed.", "basis": "undetermined", "reason": "The essay says nothing on this." },
+          { "id": "social_contract.time.who.p7", "text": "[elite-experts] Little change; more time on judgment, less on gathering information.", "basis": "inferred", "reasoning": "Extends the essay's account of tools freeing experts for decisions. Hours assumed unchanged.", "rests_on": ["social_contract.effort.what.p3", "economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.time.why.p1", "social_contract.time.who.p3"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "basis": "undetermined", "reason": "Not discussed." },
+            "elite-experts": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Autor warns that believing in technological inevitability robs citizens of agency over collective decisions.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "deprives citizens of agency in making, or even recognizing, the collective decisions that will shape the future", "kind": "commentary" }] },
+          { "id": "social_contract.say.what.p2", "text": "Elsewhere, AI is used for mass surveillance and to punish dissent.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "Some nations already use AI to heavily surveil their populations", "kind": "framing" }] },
+          { "id": "social_contract.say.what.p3", "text": "In this world, citizens and worker organisations shape how AI is used, and non-college workers regain stature; professional guilds lose some control over who may do expert work.", "basis": "inferred", "reasoning": "The path exists only if collective choices steer AI; restored stature and narrower inequality support voice. Assumed: these translate into political voice.", "rests_on": ["premise.policy.p1", "economy.gains.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Voice rises with narrower inequality, restored job stature and institutions able to override guild resistance.", "basis": "inferred", "reasoning": "Links the power and wage passages to political influence.", "rests_on": ["economy.power.p3", "economy.wages.p5", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Slight gain in standing as entry jobs improve.", "basis": "inferred", "reasoning": "Follows better job quality.", "rests_on": ["social_contract.effort.who.p1", "social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Little change.", "basis": "inferred", "reasoning": "No mechanism alters their voice.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Gain most: restored stature and agency at work.", "basis": "inferred", "reasoning": "The scenario restores agency lost to non-college workers.", "rests_on": ["economy.gains.p1", "social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Slight gain where better jobs reach them.", "basis": "inferred", "reasoning": "Depends on access to training.", "rests_on": ["social_contract.effort.who.p4", "social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No mechanism reaches them specifically.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Not discussed for this world.", "basis": "undetermined", "reason": "The essay links AI owners to power only in the contrasting world." },
+          { "id": "social_contract.say.who.p7", "text": "[elite-experts] Lose some influence: guilds no longer control who may do their tasks.", "basis": "inferred", "reasoning": "Scope-of-practice battles go against them, as with physicians and nurse practitioners.", "rests_on": ["economy.power.p2", "economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p3", "social_contract.say.why.p1"] },
+          "worst_off": { "value": "elite-experts", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "basis": "undetermined", "reason": "Not discussed for this world." },
+            "elite-experts": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains are shared through cheaper key services and narrower earnings inequality.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 16", "quote": "Not only could this dampen earnings inequality and lower the costs of key services like healthcare and education", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "AI already provides free, customised tutoring to struggling learners.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "customized tutoring to struggling learners and precocious autodidacts", "kind": "framing" }] },
+          { "id": "social_contract.progress.what.p3", "text": "It also advances drug discovery.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "are used to advance medical drug discovery", "kind": "framing" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains spread because AI is used to extend expertise to more workers and to cut the price of expert services, not to concentrate wealth among AI owners.", "basis": "inferred", "reasoning": "The contrast with the devalued-expertise world defines who gains.", "rests_on": ["economy.gains.p3", "premise.provision.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain: cheaper education and faster skill-building.", "basis": "inferred", "reasoning": "Tutoring and faster learning curves.", "rests_on": ["social_contract.progress.what.p2", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain moderately as users of AI tools and cheaper services.", "basis": "inferred", "reasoning": "Augmentation and lower prices.", "rests_on": ["social_contract.effort.what.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain most: a share of AI's gains through better jobs and cheaper services.", "basis": "inferred", "reasoning": "Both channels reach them.", "rests_on": ["social_contract.effort.who.p3", "social_contract.essentials.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain through cheaper services and free tutoring, less through jobs without training.", "basis": "inferred", "reasoning": "AI helps those with a foundation of expertise.", "rests_on": ["social_contract.progress.what.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain from cheaper healthcare and new treatments.", "basis": "inferred", "reasoning": "Healthcare is where they spend most (assumed).", "rests_on": ["social_contract.essentials.who.p5", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Not discussed for this world.", "basis": "undetermined", "reason": "The essay gives owners most wealth only in the contrasting world." },
+          { "id": "social_contract.progress.who.p7", "text": "[elite-experts] Gain least: AI augments them, but their share of rewards falls as others take on their tasks.", "basis": "inferred", "reasoning": "Loss of scarcity rents offsets augmentation.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.why.p1"] },
+          "worst_off": { "value": "elite-experts", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "gap": { "value": "narrows", "basis": "cited", "rests_on": ["social_contract.progress.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "basis": "undetermined", "reason": "Not discussed for this world." },
+            "elite-experts": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The alternative is a world where expertise is devalued and everyone supplies generic labour.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "A future where humans supply only generic, undifferentiated labor is one where no one is an expert because everyone is an expert.", "kind": "sibling" }] },
+          { "id": "conditions.conditions.p2", "text": "That world would be politically a hellscape.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "The political contours of such a world would be a hellscape", "kind": "sibling" }] },
+          { "id": "conditions.conditions.p3", "text": "Recent evidence shows automation outpacing new work creation, a headwind for the path.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "recent evidence indicates that the former is outpacing the latter", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p4", "text": "The outcome rests on: AI built and used for decision support; workers getting foundational training; institutions widening who may do expert tasks; persistent labour shortage; and robots staying far from unpredictable physical work. If AI is used mainly to automate, or capability reaches autonomous systems that outperform humans at most work, the world tips into the devalued-expertise alternative.", "basis": "inferred", "reasoning": "Each condition is a mechanism the scenario relies on; the tipping point is the contrast Autor draws.", "rests_on": ["premise.capabilities.p2", "premise.capabilities.p3", "premise.capabilities.p4", "premise.adoption.p3", "premise.summary.p4", "premise.policy.p1", "conditions.conditions.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "AI enables real-time translation of spoken languages.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "enable real-time translation of spoken languages", "kind": "framing" }] },
+          { "id": "other.other.p2", "text": "Leading tech firms have faltered at autonomous driving, a sign of how hard unpredictable environments are.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 13", "quote": "the leading technology companies of our era have faltered in delivering autonomous driving", "kind": "commentary" }] },
+          { "id": "other.other.p3", "text": "AI safety, loss of control, the environment and the information ecosystem are not discussed.", "basis": "undetermined", "reason": "The essay confines itself to labour markets, with surveillance in autocracies as its only other dynamic." }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Nurse practitioner employment nearly tripled from 2011 to 2022.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 9", "quote": "Between 2011 and 2022, NP employment nearly tripled to approximately 224,000", "kind": "commentary" }] },
+          { "id": "figures.figures.p2", "text": "Air traffic controllers earn nearly four times what crossing guards do.", "basis": "cited", "evidence": [
+            { "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "air traffic controllers were paid a median annual salary of $132,250", "kind": "framing" },
+            { "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "$33,380 median annual pay of crossing guards", "kind": "framing" }] },
+          { "id": "figures.figures.p3", "text": "Agriculture fell from about 35% of US employment in 1900 to about 1% in 2022.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 11", "quote": "In 1900, about 35% of U.S. employment was in agriculture", "kind": "commentary" }] },
+          { "id": "figures.figures.p4", "text": "The 60% of adults without a bachelor's degree were pushed into low-paid service jobs by computerisation.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 2", "quote": "the 60% of adults without a bachelor’s degree have been relegated to non-expert, low-paid service jobs", "kind": "framing" }] },
+          { "id": "figures.figures.p5", "text": "Three in four US adults expect AI to reduce jobs.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 1", "quote": "75% of U.S. adults believe AI will lead to fewer jobs", "kind": "framing" }] },
+          { "id": "figures.figures.p6", "text": "NP employment is projected to grow about 40% over the next decade.", "basis": "cited", "evidence": [{ "source": "autor-rebuild-middle-class-jobs-2024", "file": "fulltext.txt", "locator": "p. 9", "quote": "projected to grow by around 40% over the next decade", "kind": "commentary" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Speed-up in a programming task with GitHub Copilot", "value": 56, "unit": "% faster", "year": "2023", "locator": "p. 10", "basis": "cited" },
+            { "label": "Reduction in time on writing tasks with ChatGPT", "value": 40, "unit": "%", "year": "2023", "locator": "p. 10", "basis": "cited" },
+            { "label": "Productivity gain for customer service agents with AI", "value": 14, "unit": "%", "year": "2023", "locator": "p. 10", "basis": "cited" },
+            { "label": "Time for novice agents to reach experienced capability, with AI vs without", "value": "3 vs 10", "unit": "months", "year": "2023", "locator": "p. 10", "basis": "cited" },
+            { "label": "Rise in healthcare prices relative to household incomes over four decades", "value": 200, "unit": "%", "year": "c. 1980-2020", "locator": "p. 8", "basis": "cited" },
+            { "label": "Rise in education prices relative to household incomes over four decades", "value": 600, "unit": "%", "year": "c. 1980-2020", "locator": "p. 8", "basis": "cited" },
+            { "label": "Nurse practitioner employment", "value": "81,000 to 224,000", "unit": "workers", "year": "2011-2022", "locator": "p. 9", "basis": "cited" },
+            { "label": "Projected growth in NP employment over the next decade", "value": 40, "unit": "%", "year": "2022-2032", "locator": "p. 9", "basis": "cited" },
+            { "label": "Median nurse practitioner salary", "value": 125900, "unit": "USD per year", "year": "2022", "locator": "p. 9", "basis": "cited" },
+            { "label": "Median air traffic controller salary", "value": 132250, "unit": "USD per year", "year": "2022", "locator": "p. 1", "basis": "cited" },
+            { "label": "Median crossing guard pay", "value": 33380, "unit": "USD per year", "year": "2022", "locator": "p. 1", "basis": "cited" },
+            { "label": "Share of US employment in agriculture", "value": "35 (1900) to about 1 (2022)", "unit": "%", "year": "1900-2022", "locator": "p. 11", "basis": "cited" },
+            { "label": "Share of US adults without a bachelor's degree", "value": 60, "unit": "%", "year": "2024", "locator": "p. 2", "basis": "cited" },
+            { "label": "US adults who believe AI will lead to fewer jobs", "value": 75, "unit": "%", "year": "2023", "locator": "p. 1", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Autor sets out a path he calls attainable, not forecast: AI is used as decision support so that more workers with foundational training can do high-stakes tasks now reserved for doctors, lawyers, engineers and professors.", "refs": ["source.framing.p1", "premise.summary.p1"] },
+      { "text": "This improves jobs for workers without college degrees, moderates earnings inequality and lowers the cost of healthcare, education and legal services.", "refs": ["premise.summary.p2", "premise.summary.p3"] },
+      { "text": "It unfolds in a United States and an industrialised world that are running out of workers, not jobs.", "refs": ["premise.summary.p4", "source.geography.p1"] },
+      { "text": "The path is not inevitable: it depends on collective choices and institutions, and its alternative is a world where expertise is devalued and wealth flows to owners of AI.", "refs": ["source.authors_likelihood.p1", "premise.policy.p1", "premise.provision.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Experiments show large task-level gains: 56% faster coding, 40% less writing time and 14% higher productivity for customer service agents.", "refs": ["economy.growth.p1", "economy.growth.p2", "economy.growth.p3"] },
+        { "text": "AI raises the share of high-productivity jobs while easing demographic labour pressure.", "refs": ["economy.growth.p4"] },
+        { "text": "We judge the rise in output moderate, since economy-wide gains are smaller than task-level ones.", "refs": ["economy.growth.p5", "economy.growth.gdp"] }
+      ],
+      "labour": [
+        { "text": "Jobs stay plentiful, and in the studies cited AI supplemented experts rather than displacing them.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Where demand is near-limitless, as in healthcare, education and code, productivity need not cut jobs; elsewhere it erodes employment, and some occupations are automated while new work appears.", "refs": ["economy.labour.p3", "economy.labour.p4", "economy.labour.p5", "economy.labour.p6"] },
+        { "text": "Because labour supply is the binding constraint, we take employment, unemployment and hours as roughly unchanged.", "refs": ["economy.labour.p7"] }
+      ],
+      "wages": [
+        { "text": "AI narrowed gaps between weaker and stronger workers in experiments and tempers the monopoly power of elite professions.", "refs": ["economy.wages.p1", "economy.wages.p2", "economy.wages.p3"] },
+        { "text": "We infer that median real pay rises moderately as non-college workers move into middle-skill expert jobs, while labour's share is roughly unchanged.", "refs": ["economy.wages.p5", "economy.wages.p6"] }
+      ],
+      "gains": [
+        { "text": "The path restores quality, stature and agency to workers who lost them, though those whose expertise AI displaces are unlikely to be the new winners.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "We read the gains as broad: to trained non-college workers and to users of expert services, at some cost to elite experts' rents.", "refs": ["economy.gains.p3"] }
+      ],
+      "power": [
+        { "text": "Autor stresses that political power and civil rights are at stake, and that professional guilds fight to keep their tasks.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We infer power shifts somewhat from guilds to a wider middle tier, with no capture by AI owners described.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Healthcare and education prices rose about 200% and 600% relative to incomes over four decades, and AI can reverse this by reducing the scarcity of expert labour.", "refs": ["economy.prices.p1", "economy.prices.p2"] },
+        { "text": "Other prices are not discussed, so we judge the typical basket only slightly cheaper; workers remain the scarce resource.", "refs": ["economy.prices.p3"] }
+      ],
+      "public_finances": [
+        { "text": "The essay is silent on public finances beyond an ageing population; we infer slightly higher revenue and offsetting pressures, leaving the position roughly unchanged.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "Ageing countries such as Japan already struggle for workers, and the shortfall holds unless immigration changes massively.", "refs": ["economy.international.p1", "economy.international.p2"] },
+        { "text": "Some autocracies export AI surveillance.", "refs": ["economy.international.p3"] },
+        { "text": "We infer rich countries use AI to stretch scarce workers; poorer countries are not discussed.", "refs": ["economy.international.p4"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world mainly through access to better jobs, through wages, and through the prices of healthcare, education and legal help.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Workers with foundational training use AI to do higher-value work, and novices reach experienced performance in three months rather than ten.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2"] },
+        { "text": "Some hard-won expertise is made obsolete, as with London cabbies.", "refs": ["social_contract.effort.what.p4"] },
+        { "text": "We judge non-college service workers the biggest winners, provided they can train, and elite experts the main losers of scarcity rents, though AI keeps their judgment valuable.", "refs": ["social_contract.effort.who.p3", "social_contract.effort.who.p7"] },
+        { "text": "Earnings inequality narrows.", "refs": ["social_contract.effort.gap", "premise.summary.p2"] }
+      ],
+      "essentials": [
+        { "text": "Healthcare, education and legal help become cheaper as more workers can provide them; housing, food, energy and childcare are not discussed.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We judge older households, the heaviest healthcare users, to gain most and elite experts least, since part of the fall comes out of their fees.", "refs": ["social_contract.essentials.who.p5", "social_contract.essentials.who.p7"] }
+      ],
+      "safety-net": [
+        { "text": "Autor calls a future of income without valuable work an ungovernable nightmare.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "Benefits are otherwise not discussed; we infer security comes mainly from plentiful work, while workers whose expertise is automated face a wrenching adjustment with no new support described.", "refs": ["social_contract.safety-net.what.p2", "social_contract.safety-net.why.p1", "social_contract.safety-net.who.p2"] }
+      ],
+      "time": [
+        { "text": "Work gives purpose and community to the lucky, AI-assisted agents faced less customer rage and quit less, and automation pays off in time saved.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2", "social_contract.time.what.p3"] },
+        { "text": "We infer working life improves slightly but hours do not fall, because scarce workers' saved time goes into output.", "refs": ["social_contract.time.why.p1"] }
+      ],
+      "say": [
+        { "text": "Autor warns that belief in technological inevitability robs citizens of agency, and notes AI surveillance elsewhere.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer voice rises slightly in this world as stature returns to non-college workers, while professional guilds lose some control.", "refs": ["social_contract.say.what.p3", "social_contract.say.who.p7"] }
+      ],
+      "progress": [
+        { "text": "The path dampens earnings inequality and lowers the cost of key services; AI also offers free tutoring and faster drug discovery.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2", "social_contract.progress.what.p3"] },
+        { "text": "We infer the gains are widely shared because AI extends expertise rather than concentrating wealth among its owners.", "refs": ["social_contract.progress.why.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Across the promises, the pattern is a rare compression: non-college workers gain most and elite experts gain least or lose a little, with effort, essentials and progress improving clearly and the safety net roughly unchanged.", "refs": ["social_contract.effort.best_off", "social_contract.essentials.typical", "social_contract.progress.gap", "social_contract.safety-net.typical"] }
+    ],
+    "inference_notes": [
+      { "text": "Strongly cited: the augmentation mechanism, the experimental productivity evidence, narrower inequality, cheaper expert services and the labour shortage.", "refs": ["premise.summary.p1", "economy.growth.p1", "premise.summary.p2", "premise.summary.p3", "premise.summary.p4"] },
+      { "text": "Mostly ours and assumed: sizes of change, public finances, the safety net, time and voice, and anything about AI owners, which the essay discusses only for the contrasting world.", "refs": ["economy.public_finances.p2", "social_contract.safety-net.what.p2", "social_contract.say.what.p3", "premise.provision.p2"] },
+      { "text": "Not settled: AI supply, financial markets and safety are not discussed.", "refs": ["premise.provision.p2", "economy.finance.p1", "other.other.p3"] }
+    ]
+  }
+}
