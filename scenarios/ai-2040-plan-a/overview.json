@@ -1,0 +1,766 @@
+{
+  "id": "ai-2040-plan-a",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [
+    { "slug": "ai-2040-plan-a-2026", "file": "fulltext.txt", "sha256": "80e14ce0bfaa9e7f6e3edc31889aa11d800db3e350b5f9a8d2ed35491a0a3d57" },
+    { "slug": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "sha256": "03e4ca49f9f3b4553ff752efdcc3dca223abd477931080c8162d326c8f799c2f" }
+  ],
+  "baseline": "the US economy at the time of writing (2026); the source states money in real 2025 dollars",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "fulltext.txt holds only the landing page, the shared 2027 and 2028 chapters and the 2029 choice of plans. The Plan A chapters (2029–2040), the 2041–2050 epilogue and the shared footnotes were extracted from the captured source.html into related-scenario.txt and read in full; it is registered in source.json. Locators are chapter headings and footnote numbers (fn.).", "basis": "record" },
+          { "id": "source.reading.p2", "text": "We followed the main Plan A storyline and read its branch boxes (covert Chinese project, flawed safety case, deal dissolution) as alternatives, not the main path. The shorter 'Public's Perspective' and 'Insider's Perspective' stories and the online supplements (economics, compute, verification) were not read.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1", "source.reading.p2"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "Plan A is one of five plans for how the US could respond to superintelligence; the others are Plans B (Fight China), C (Burn the Lead), D (Race to ASI) and S (Shut it all down). It also contrasts with the authors' earlier AI 2027.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "intro", "quote": "We contrast Plan A with 4 alternative plans (B, C, D, and S), which correspond to the main ways the US could respond", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "Plans B (Fight China), C (Burn the Lead), D (Race to ASI) and S (Shut it all down), which branch from a shared 2027–2029 story; AI 2027 as predecessor", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors call Plan A their positive vision for avoiding AI catastrophe, and a recommendation rather than a prediction.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "intro", "quote": "Plan A is our positive vision for how humanity can avoid AI-driven existential catastrophe and reach a flourishing future.", "kind": "commentary" },
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "intro", "quote": "Plan A is primarily a recommendation, not a prediction. This scenario is not our best guess as to what the future will actually look like.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors do not expect Plan A to be implemented, but present its effects, once implemented, as predictions. Some figures, such as aid to the poorest non-Americans, are flagged as recommendations rather than predictions.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "intro", "quote": "While the implementation of Plan A is a recommendation and not what we actually expect to happen, the subsequent effects depicted are predictions.", "kind": "commentary" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 175", "quote": "This is unrealistically high as a prediction, and is instead our recommendation", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The story is global (a US–China-led Consortium), but its economic and household detail is American: the Citizen's Dividend goes to all American adults.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "distributes the majority of compute and robot permit fees as a Citizen’s Dividend, distributed to all American adults.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States, inside a global US–China-led Consortium", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "A dated path: a US–China deal in 2029, scaling within the human range to 2035, a pause at top-expert AI, and an unpause to superintelligence in 2040. A speculative epilogue runs to 2050.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "intro", "quote": "In 2029, the US and China agree to avoid a reckless race to superintelligence.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "intro", "quote": "In 2040, we unpause and scale to superintelligence.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "2029 to 2040", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "2027–2028 (shared with siblings): AI agents form a second workforce; most white-collar professions are disrupted; power concentrates in the President and a few tech CEOs.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "2027: The Writing on the Wall", "quote": "America has two workforces now. The first is people, 165 million of them.", "kind": "framing" },
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "2028: AI on the Ballot", "quote": "Power is concentrating in the US, and in particular in the President plus a handful of tech CEOs.", "kind": "framing" }
+          ] },
+          { "id": "timeline.events.p2", "text": "2029: the US and China halt AI training while verification is set up; most of the world joins the Consortium by year end.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2029: Plan A (Verified Slowdown)", "quote": "For the rest of 2029, they put a temporary halt to AI training, because that’s relatively easy to verify.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2029: Plan A (Verified Slowdown)", "quote": "By the end of the year, most of the world has joined what is now called the Consortium.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "2030: training restarts under Plan A, with total research transparency and new datacenters placed in rival-exposed host countries. 2031: a third of cognitive labour is done by AIs and safety cases become mandatory.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2030: Plan A is Established", "quote": "a compromise takes shape: AI development will continue, but in a more cautious, more transparent, more distributed way.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2031: Safety Cases", "quote": "By mid-year, a third of all cognitive labor is done by AIs.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p4", "text": "2032: real GDP grows about 50%; robot and compute production is capped and permits are auctioned. 2033: permit fees fund a Citizen's Dividend.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "This year, real GDP growth will be about 50%!", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "Permits to build robots or compute are sold to the highest bidder and can be freely traded.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p5", "text": "2035: AI equals or surpasses top human experts in every field, and capabilities are paused there. 2036: only 26% of Americans have jobs.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2035: Pause at Top Expert AI", "quote": "So the Consortium pauses AI capabilities at the maximum level they think they can control, which turns out to be top-human-expert level.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "By now, only 26% of Americans have jobs.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p6", "text": "2037–2039: science runs 10x–1000x faster, lie detectors arrive, and alignment becomes a science. 2040: control is handed to AIs and capabilities scale again.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2037: The Apocalyptic Arrival of Truth on Earth", "quote": "This causes scientific progress to go 10x-1000x faster than without AIs, depending on the field.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2040: Passing the Torch to AIs", "quote": "such that it’s no longer true that humans could shut it all down if they wanted to", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "In 2029 the US and China strike a verified deal to slow AI: all AI research becomes public, dozens of companies catch up, and new compute sits where a rival could destroy it. AI is scaled within the human range to top-expert level by 2035 and held there until alignment is judged solved in 2040. Robot and compute production are capped and permits auctioned, keeping growth to about 100% a year. Permit revenue pays a Citizen's Dividend that rises from $45,000 to $10M a year per American as paid work largely disappears.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "intro", "quote": "humanity delays the development of superintelligence until 2040, makes all AI research public, allows dozens of companies globally to catch up to the frontier", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2039: Beginning to Trust AIs", "quote": "The Citizen’s Dividend is now $10M/yr for Americans (inflation-adjusted!), and even the poorest non-Americans get about $1M.", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "By 2035 the best AIs equal or surpass top human experts in every field; AI can automate 95% of cognitive labour by 2035 and robots the same share of physical labour by 2036. From 2040 they scale beyond human level.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2035: Pause at Top Expert AI", "quote": "The most powerful AIs now equal or surpass top human experts in every field.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 150", "quote": "by 2035, AI is capable of automating 95% of human cognitive labor and by 2036 the same is true for robots with physical labor.", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "AI work is plentiful and fast: by early 2036 there are 200 million AIs and 2 billion robots, and AIs run far faster than humans.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "2 billion robots with some mixture of humanoid and other specialized form factors.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is fast: AI does a third of cognitive labour by mid-2031, and the value-weighted share of labour done by AIs and robots rises from about 20% in 2032 to about 85% in 2035.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "the share of labor done by AIs and robots (weighted by economic value) increases from ~20% in 2032 to ~85% in 2035.", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "The pace is held down deliberately: robot and compute production is capped at 4x a year, and new AI is released to the public before it is used internally for AI research.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "to cap their total robot and compute production at ‘only’ 4x annual growth.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AI becomes a commodity: algorithms are public, dozens of companies reach the frontier, and margins fall. Supply is constrained by the production caps and permit system.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2030: Plan A is Established", "quote": "Artificial intelligence is becoming a commodity—a more competitive market, with margins trending downwards.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "Three years ago there were only a handful of frontier AI companies; now, thanks to the deal, there are dozens.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The world depends on new policy: an international deal, total research transparency, mandatory safety cases, production caps with auctioned permits, and a Citizen's Dividend. The authors expect leading AI companies to oppose it.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2030: Plan A is Established", "quote": "Make almost all AI research fully visible to the public.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2029: Plan A (Verified Slowdown)", "quote": "For these reasons, we expect strong opposition to Plan A from the leading AI companies.", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The authors also recommend near-term steps (transparency, enforced export controls, verification R&D, compute tracking, government AI capacity), limits and taxes on AI persuasion, and delaying hand-off until alignment is robust.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2039: Beginning to Trust AIs", "quote": "Overall, we strongly recommend delaying handoff until there is an extremely robust alignment solution in place.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Growth is explosive but capped: about 50% in 2032 and about 100% a year from 2032 to 2037, with real US output up about 200x over the decade.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "Explosive GDP growth averaging around 100% from 2032 to 2037", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2034: Mutually Assured Compute Destruction", "quote": "Real US output grows by a factor of ~200x over the decade, representing nearly two centuries of growth at today’s rate.", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "The source of growth is the AI and robot workforce: in 2032 US firms run 3 billion human-equivalent AI workers, and output becomes tied to the number of AIs and robots. Without the caps, the authors expect a one-month doubling time by 2033.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "In 2032, US companies are able to run 3 billion human-equivalent AI workers, 30x more than the US cognitive labor force.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "we’d see something like a 1 month doubling time by 2033, i.e., >1000x economic growth in that year.", "kind": "commentary" }
+          ] },
+          { "id": "economy.growth.p3", "text": "The authors warn that measured GDP maps poorly onto 2025 purchasing power, because consumption shifts from food, cars and health care toward land and positional goods.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 97", "quote": "Therefore, the real growth numbers can’t be directly mapped onto 2025 purchasing power", "kind": "commentary" }
+          ] },
+          { "id": "economy.growth.p4", "text": "Output per human worker rises transformatively, since AIs and robots supply most work and only a quarter of Americans still have jobs by 2036.", "basis": "inferred", "reasoning": "Arithmetic: output up about 200x while human employment falls sharply, so output per worker and per hour rises by more than output.", "rests_on": ["economy.growth.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "transformative", "figure": { "value": "~200x", "unit": "real US output over the 2030s", "year": "2040", "locator": "2034: Mutually Assured Compute Destruction" }, "basis": "cited", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p4"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "In 2032 white-collar work is transformed; many lose jobs but mostly find new work doing things AIs cannot do or are not trusted to do.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "White-collar professions have been transformed; many people have lost their jobs", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "mostly have been able to get new jobs doing things AIs still can’t do or aren’t trusted to do", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Displaced white-collar workers turn to physical work building the robot supply chain, but these jobs are temporary; by 2036 robots are also replacing humans in service jobs.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "White collar employees who have lost their jobs to AIs increasingly turn to physical work, but it’s clear that these positions are temporary.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "By 2036 only 26% of Americans have jobs. People leave work for the Citizen's Dividend despite early stigma.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "When the Citizen’s Dividend was first passed, people found it shameful to quit their job and live off government largesse.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "By now, only 26% of Americans have jobs.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p4", "text": "New tasks appear, such as monitoring and auditing in the special economic zones, and the 5% of tasks only humans can do still command a large wage bill.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 108", "quote": "This is 95% of the actual tasks in the economy in 2035, which includes new tasks that didn’t exist before, like monitoring and auditing jobs in the SEZs.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p5", "text": "Most of the fall in employment shows up as people leaving the labour force rather than as measured job-seeking, and hours worked per person fall sharply.", "basis": "inferred", "reasoning": "The dividend gives everyone a high income regardless of work, so displaced people have little reason to keep searching for work; we assume they leave the labour force rather than count as unemployed.", "rests_on": ["economy.labour.p3", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "transformative", "figure": { "value": "26%", "unit": "share of Americans with jobs", "year": "2036", "locator": "2036: Life After Work" }, "basis": "cited", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "hours": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p2", "economy.labour.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Labour's share collapses: the wage bill falls to about 10% of the economy from about 55%, with owners of AI and robots taking the difference.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 108", "quote": "the wage bill is now only around 10% of the economy, down from around 55%", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "The remaining human wage bill would pay $120K per person in the US, but may be concentrated in those able to do the last 5% of tasks.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 108", "quote": "still commands a wage bill which in total would be enough to pay $120K per person in the US", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 108", "quote": "The problem is that this income may be very concentrated in the people able to do the remaining 5% of tasks", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p3", "text": "Pay for the few still employed is mixed: those in scarce human-only roles likely earn far more in real terms, while many displaced professionals take temporary physical work before leaving the labour market.", "basis": "inferred", "reasoning": "A 200x economy spends a 10% wage share on a small human workforce, raising pay for scarce human tasks; displaced white-collar workers meanwhile move into temporary lower-skill work. We assume the median employed worker sits between these.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "figure": { "value": "~55% to ~10%", "unit": "wage bill as share of the economy", "year": "2035", "locator": "fn. 108" }, "basis": "cited", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Market income flows to AI and robot owners, who are likely concentrated; the authors say this would be a power-concentration problem without the Citizen's Dividend.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 108", "quote": "With AI and robot ownership likely to also be very concentrated, there would be a large power-concentration problem without the Citizen’s Dividend.", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Permit fees capture much of the scarcity rent and are paid out equally: every US citizen owns a share of a Compute Dividend Corporation. By 2035 everyone has at least $1M of income, but a long tail of investors are much richer.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 107", "quote": "Each US citizen owns one share of this corporation, and profits are paid out as dividends, equally divided among citizens.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "there’s still a long tail of people with large enough investments that they are much richer than the baseline.", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p3", "text": "Margins for AI providers fall as AI is commoditised, and chip-supply-chain firms capture about half of 2031 AI investment of $8T.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 89", "quote": "AI investment in 2031 is $8T, and the top three companies in the chip supply chain capture around half of this.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2"] },
+          "main_winners": { "value": "owners of AI, robots and permits; landowners; US citizens through the Citizen's Dividend; chip-supply-chain firms", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.gains.p3", "economy.prices.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The deal is designed to stop power concentrating in a few CEOs and politicians; by 2040 power over the best AIs is far more evenly spread than in 2026.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2040: Passing the Torch to AIs", "quote": "Power over the best AIs is distributed far more evenly than it was in 2026. Public epistemics are better than ever.", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "Normal people lose economic leverage, and a drift toward techno-oligarchy remains possible.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "These AIs say that normal people no longer have significant economic leverage over the future; human labor is largely obsolete.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "There’s still a chance that things will trend towards techno-oligarchy as corporations, politicians, and wealthy shareholders get in bed with each other", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p3", "text": "The state keeps and grows its capacity to act: it sets caps, collects permit fees above the AI companies' revenue, and regulates through public safety cases. Some influence from AI firms and wealthy shareholders persists.", "basis": "inferred", "reasoning": "Permit revenue ten times the 2025 federal budget and a regime of transparency make the state stronger than the AI firms, while the risk of oligarchy the source names implies some capture remains.", "rests_on": ["economy.power.p1", "economy.power.p2", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Goods and services generally fall in price, while land, positional goods and human-bottlenecked outputs rise; real interest rates reach about 100%.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "Relative prices in the economy shift, with goods and services generally falling in price, while land, positional goods and human-bottlenecked outputs rise.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "There are high real interest rates around 100% and depending on monetary policy choices, either massive deflation or massive money creation", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Land prices soar; some spend 30% of a $1M income on central San Francisco rent, while others pay about $50k for a luxury apartment in a new tower.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 149", "quote": "This does lead to some people grumpily spending 30% of their $1M yearly income on rent", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 149", "quote": "can spend only (say) $50k of their yearly income to have a gigantic luxury apartment in a brand-new skyscraper complex", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p3", "text": "Compute becomes abundant (20 million H100-equivalents in 2026, 60 billion by 2034) but stays permit-limited; AI compute uses more power than all 2025 electricity.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2034: Mutually Assured Compute Destruction", "quote": "there were about 20 million H100-equivalents of compute in the world. Now there are 60 billion.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2034: Mutually Assured Compute Destruction", "quote": "By 2034 there is 5 TW of AI compute in the world", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p4", "text": "The price of a typical 2026 household basket falls a lot in real terms, though land takes a larger share of spending.", "basis": "inferred", "reasoning": "Food, goods and services, most of a 2026 basket, are automated and fall in price; land rises but is a minority of that basket.", "rests_on": ["economy.prices.p1", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.prices.p4"] },
+          "scarce": { "value": "land, positional goods, human-bottlenecked outputs, and compute and robot permits", "basis": "cited", "rests_on": ["economy.prices.p1", "economy.public_finances.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The old tax base collapses: income and payroll taxes fall as jobs go, and firms expense their huge capital spending so pay almost no corporate tax.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "This revenue source is collapsing as more and more humans are put out of a job.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "Without reform, the tax base will collapse as a fraction of GDP.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Auctioned robot and compute permits raise about ten times 2025 federal revenue ($50T in FY2032) and $180T in 2034.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "allowing the US government to collect roughly ten times the 2025 US federal revenue in permit fees (a total of $50T in FY2032).", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2032: Controlled Explosive Growth", "quote": "In 2034, when the AIs and robots will be even more capable and valuable, the permits generate $180T.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p3", "text": "Most of the new wealth goes on the Citizen's Dividend: $45,000 per person in 2032, about $1M by 2035 and $10M a year by 2039. The dividend's share of compute permit fees rises from 25% to 75%.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "This starts at $45,000 per person (inflation-adjusted) in 2032 but climbs to ~$1M per person by 2035.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 107", "quote": "The fraction of compute permit fees given to the Dividend Corporation starts at 25% in 2032 and increases to 75% in 2035.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p4", "text": "Other spending includes about $1T a year worldwide on hardening against new weapons, and tens of trillions of dollars on safety research by the mid-2030s.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "on the order of $1T/year, or 0.2% of the world economy.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p5", "text": "Public finances end far stronger: permit revenue more than covers the dividend and other spending, so no borrowing or cuts are needed. The fix is a new levy, the permit auction.", "basis": "inferred", "reasoning": "Revenue rises from about $5T to $50T–$180T while spending is set as a share of that revenue, so the budget balances by construction.", "rests_on": ["economy.public_finances.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "transformative", "figure": { "value": "$50T", "unit": "US permit fees (real 2025 dollars)", "year": "2032", "locator": "2032: Controlled Explosive Growth" }, "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.public_finances.p3", "economy.public_finances.p4"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p5"] },
+          "fiscal_response": { "value": "tax-more", "basis": "inferred", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p5"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets gyrate when the deal is struck in 2029 but calm by year end.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2029: Plan A (Verified Slowdown)", "quote": "The stock market is gyrating wildly up and down in response to news and commentary about the momentous actions being taken.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2029: Plan A (Verified Slowdown)", "quote": "The market will calm down by the end of the year, but the screaming will continue.", "kind": "scenario" }
+          ] },
+          { "id": "economy.finance.p2", "text": "Finance in the 2030s is unusual rather than in crisis: real interest rates near 100% and either massive deflation or massive money creation. No crash is described on the main path; in the deal-dissolution branch, trillions of dollars of value are lost in days.", "basis": "inferred", "reasoning": "The source describes no crisis on the main path, but 100% real rates, huge relative price swings and the standing risk of deal collapse imply volatile asset values.", "rests_on": ["economy.finance.p1", "economy.prices.p1", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p1", "economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The US, China and the rest of the world split robot and compute allocations 35/20/45, and middle powers grow about as fast as the US and China.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 104", "quote": "Ultimately, the US, China, and the rest of the world agree to a 35/20/45 split on both robots and compute.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2039: Beginning to Trust AIs", "quote": "Middle powers have grown at roughly the same rate as the US and China", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p2", "text": "The US pays aid to about 4 billion adults outside China: $1,200 a year in 2032, $10k by 2035; the poorest non-Americans receive about $1M by 2039. Americans get more as a concession to politics.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "In 2032 they begin distributing an average of $1,200 per person per year to the rest of the world’s adult population", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 109", "quote": "not because we think that’s best or fair, but as a concession to political reality", "kind": "commentary" }
+          ] },
+          { "id": "economy.international.p3", "text": "New datacenters are built in Canada (China's) and Mongolia (America's), whose hosts are paid with money, jobs and a share of the AI economy.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2030: Plan A is Established", "quote": "with both hosts compensated via monetary payments, jobs, and a share in the new AI economy", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households are reached mainly through the Citizen's Dividend, which replaces wages as the main income; then through job loss, falling goods prices and rising land prices, public goods (biodefence, cures), and voice.", "basis": "inferred", "reasoning": "With 74% of Americans out of work and a dividend of $1M or more, transfers dominate income; prices and public goods shape what that income buys.", "rests_on": ["economy.labour.p3", "economy.public_finances.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "Citizen's Dividend (taxes and benefits); job loss; falling goods prices and rising land prices; public services and cures; voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stops being the path to a better life. By 2036 only 26% of Americans have jobs, and income comes mainly from the dividend, not effort.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "What is life like for the majority of Americans now living off their dividend?", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "Skills and credentials lose their value as AI reaches top-expert level; the remaining human jobs are a scarce niche.", "basis": "inferred", "reasoning": "AI that equals top experts in every field removes the premium on professional skill; only the 5% of human-only tasks pay, and those go to few people.", "rests_on": ["premise.capabilities.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Driven by replacement of most cognitive and then physical tasks, the collapse of labour's share, and a dividend large enough that working adds little.", "basis": "inferred", "reasoning": "Replacement cuts job numbers; the 10% wage share and $1M dividend make earnings a small part of most incomes.", "rests_on": ["economy.labour.p2", "economy.wages.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Face a world where first jobs are scarce from the early 2030s; little career path to build, but a dividend from adulthood.", "basis": "inferred", "reasoning": "Falling employment and AI covering entry-level cognitive work; the dividend goes to all adults.", "rests_on": ["economy.labour.p3", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit first and hardest: white-collar work transformed by 2032, many move to temporary physical work, and expertise loses its premium.", "basis": "inferred", "reasoning": "The source puts white-collar disruption first; professionals had the largest returns to skill to lose.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Gain demand briefly as the robot buildout needs hands, then are replaced as robots reach 95% of physical tasks by 2036.", "basis": "inferred", "reasoning": "Physical work lags cognitive automation, so it holds up longer, then follows.", "rests_on": ["economy.labour.p2", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose low-paid work, but its return was small; effort matters little once the dividend lifts everyone above any wage they had.", "basis": "inferred", "reasoning": "A $1M floor exceeds any previous low wage, so the loss of work costs income little.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Least exposed: near or past retirement, they had less career ahead to lose.", "basis": "inferred", "reasoning": "We assume retirees and late-career workers rely less on future returns to effort.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain: returns shift from labour to AI and robot capital.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 108", "quote": "the wage bill is now only around 10% of the economy, down from around 55%", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "White-collar disruption from 2028; job losses with re-employment by 2032; the dividend from 2032–33; only 26% employed by 2036.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "fulltext.txt", "locator": "2028: AI on the Ballot", "quote": "Most white-collar professions are seeing disruption like software engineering saw in 2026; such jobs now heavily involve managing AI agents.", "kind": "framing" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.what.p1", "economy.labour.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.effort.what.p2", "social_contract.effort.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials come easily within reach: malnutrition, lack of medicine and homelessness are nearly banished, and even the poorest can afford luxuries.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "Malnutrition, lack of medicine, and homelessness are nearly banished. Many diseases have been cured. Crime rates are lower than ever before.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "And of course even the poorest people can now afford exotic vacations, amazing games, and enthralling entertainment.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.essentials.what.p2", "text": "Housing is the exception: land in desirable places becomes dear, though new towers make large homes cheap for those flexible about location.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "land prices are soaring, and governments that have tried everything else grudgingly give in", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Automation cuts the cost of goods and services while the dividend raises every income; land, which cannot be multiplied, absorbs a larger share.", "basis": "inferred", "reasoning": "Falling goods prices plus a $1M+ floor income raise purchasing power over essentials; fixed land supply turns some of it into higher rents.", "rests_on": ["economy.prices.p1", "economy.prices.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Gain greatly: a dividend from adulthood buys housing young people could not afford in 2026, if they live outside prime areas.", "basis": "inferred", "reasoning": "Dividend and cheap new towers; prime land stays dear.", "rests_on": ["economy.prices.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Gain, but least in proportion: they started with high pay and often want central urban homes where rents soar.", "basis": "inferred", "reasoning": "A flat dividend is a smaller multiple of a high former salary; we assume professionals favour prime locations.", "rests_on": ["economy.prices.p2", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Gain greatly from the dividend and cheaper goods, after a period of temporary physical work.", "basis": "inferred", "reasoning": "Same mechanism as for low-income households, from a modest starting income.", "rests_on": ["economy.public_finances.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain most: from a $50k-median world to a $1M floor by 2035; hunger and homelessness are nearly gone.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "In 2030 (green), US income has a wide distribution with a median of about $50k/year per person.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Gain from the dividend and cheaper care and medicine; homeowners also gain from rising land values.", "basis": "inferred", "reasoning": "Older households are more often homeowners, so we assume rising land prices add to their gains.", "rests_on": ["economy.prices.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Gain, especially landowners, as land and positional goods rise in price.", "basis": "inferred", "reasoning": "Rising land prices raise landowners' wealth.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Little change until the dividend starts in 2032; essentials become easily affordable as it reaches $1M by 2035 and $10M by 2039.", "basis": "inferred", "reasoning": "Follows the dividend schedule.", "rests_on": ["economy.public_finances.p3", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "cited", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1", "social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net becomes a universal, unconditional dividend paid to every American adult, built for permanent job loss.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "Most of this newfound wealth is spent addressing soon-to-be-rising unemployment.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Health security improves: biodefence for every American, rapid vaccines, and many diseases cured.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "If there were to be a pandemic, it would be detected quickly, lockdowns would be more effective and less painful", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p3", "text": "The net rests on the deal and on politics: it is paid from permit fees, so a deal collapse that destroys compute and robots would cut its base.", "basis": "inferred", "reasoning": "The dividend is a share of permit fees on compute and robots; the dissolution branch destroys both.", "rests_on": ["economy.public_finances.p3", "conditions.conditions.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Permit auctions replace a collapsing income-tax base and are paid out through a dividend corporation like Alaska's fund.", "basis": "inferred", "reasoning": "The source links tax-base collapse, permit revenue and the dividend.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Covered from adulthood without having to qualify through work.", "basis": "inferred", "reasoning": "The dividend goes to all adults.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Large gain in security after job loss; early on some feel stigma at living off the dividend.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "When the Citizen’s Dividend was first passed, people found it shameful to quit their job and live off government largesse.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Protected when robots take physical work after 2032.", "basis": "inferred", "reasoning": "Universal dividend covers later displacement.", "rests_on": ["social_contract.safety-net.what.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain most: a means-tested net is replaced by an equal share worth far more than past benefits.", "basis": "inferred", "reasoning": "We assume 2026 benefits were far below $45,000 per person, let alone $1M.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Gain, though less in proportion: they already had pensions and health cover; the dividend and cures add to these.", "basis": "inferred", "reasoning": "We assume existing pensions made their starting security higher.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Receive the same dividend; their main security is their assets.", "basis": "inferred", "reasoning": "The dividend is equal per citizen.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "The dividend starts in 2032 at $45,000 and reaches about $1M by 2035, just as the AI and robot share of labour reaches 85%.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "This starts at $45,000 per person (inflation-adjusted) in 2032 but climbs to ~$1M per person by 2035.", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.safety-net.what.p1", "economy.public_finances.p3"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Most people gain free time and spend it on family, romance, hobbies, competitions and learning.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "People are wealthier and have more free time, plus there are new technologies that help, like AI matchmakers, better medicine, and AI tutors.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Meaning from being useful is harder to find; people look for it in politics, volunteering and giving.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "People used to get meaning from feeling like they were useful, like they were contributing something to society. That feeling is harder to come by these days.", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Falling employment and the dividend free time; the loss of paid work removes a source of purpose.", "basis": "inferred", "reasoning": "Hours fall as employment falls, with income kept up by transfers.", "rests_on": ["economy.labour.p5", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Gain free time but grow up without work as a source of identity.", "basis": "inferred", "reasoning": "Few first jobs; dividend income.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Gain time but lose most in meaning, since their identity was most tied to skilled work.", "basis": "inferred", "reasoning": "We assume professional identity is more tied to work than for other groups.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Gain most: freed from long, tiring physical and shift work once robots take over.", "basis": "inferred", "reasoning": "We assume in-person work had the longest and least flexible hours.", "rests_on": ["social_contract.time.why.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Gain time no longer spent juggling low-paid jobs and making ends meet.", "basis": "inferred", "reasoning": "A high floor income removes the need for multiple jobs.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Gain from better medicine and longer healthy lives; less change in working time.", "basis": "inferred", "reasoning": "Cures and better medicine; most already retired.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Gain free time like everyone else.", "basis": "inferred", "reasoning": "AI runs firms and work is optional.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Through 2031 the pace of change feels relentless rather than freeing; free time arrives with the dividend and the fall in jobs from 2033 to 2036.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2031: Safety Cases", "quote": "Although it’s supposed to be a slowdown, it doesn’t feel like one.", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.time.who.p3", "social_contract.time.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Voice becomes the main lever left to ordinary people, and democracy works better: honest AI advisers, privacy-preserving audits and lie detectors make voters well informed and politicians more accountable.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "Your vote is your most important asset.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "During the 2036 election season, voters are unprecedentedly well-informed", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2037: The Apocalyptic Arrival of Truth on Earth", "quote": "The result is a somewhat better breed of politicians", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "But people lose economic leverage, and by 2040 institutions and militaries are handed to AIs that humans could no longer shut down.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2040: Passing the Torch to AIs", "quote": "Soon many of the world’s militaries are autonomous, run by AIs sworn to uphold various constitutions and treaties.", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Transparency and many competing AI providers stop hidden agendas and keep power dispersed; labour's obsolescence removes the economic basis of political leverage.", "basis": "inferred", "reasoning": "The source ties dispersed power to transparency and diffusion, and lost leverage to obsolete labour.", "rests_on": ["economy.power.p1", "economy.power.p2", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Grow up with honest AI advisers and good information, but no labour leverage.", "basis": "inferred", "reasoning": "Applies the general mechanisms.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose the influence that came from holding scarce expertise.", "basis": "inferred", "reasoning": "Expert AI at scale removes the leverage of professional knowledge.", "rests_on": ["social_contract.say.why.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Lose labour leverage, such as strikes, once robots do physical work.", "basis": "inferred", "reasoning": "Replacement removes bargaining power.", "rests_on": ["social_contract.say.why.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Gain: with time and better information, they take part more equally in politics.", "basis": "inferred", "reasoning": "The source says freedom from daily struggle improves discourse; this benefits most those who had least.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Keep their vote; benefit from better information, with little labour leverage to lose.", "basis": "inferred", "reasoning": "Mostly retired.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Keep outsize influence; the source names wealthy shareholders as a possible oligarchy, though lie detectors and transparency check them.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "There’s still a chance that things will trend towards techno-oligarchy as corporations, politicians, and wealthy shareholders get in bed with each other", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Power concentrates until the 2028 election; the deal and transparency disperse it in the 2030s; voice peaks around 2036–2037; from 2040 control passes to AIs.", "basis": "inferred", "reasoning": "Orders the cited events.", "rests_on": ["timeline.events.p1", "social_contract.say.what.p1", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "cited", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.why.p1", "social_contract.say.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Progress is widely shared: disease cures, cheap clean energy, AI tutors and medicine reach everyone, and the dividend gives each American an equal share of AI rents.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2037: The Apocalyptic Arrival of Truth on Earth", "quote": "Everyone is grateful for the new disease cures and cheap clean energy, but in other ways this explosion of ideas is profoundly destabilizing.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "Ownership stays unequal: investors form a long tail far above the dividend floor, and non-Americans get less by political choice.", "basis": "inferred", "reasoning": "The source shows a long tail above the floor and higher dividends for Americans.", "rests_on": ["economy.gains.p2", "economy.international.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Public permit auctions channel AI rents to citizens; open research and commoditised AI pass gains to users; private capital still earns the rest.", "basis": "inferred", "reasoning": "Combines the dividend, commoditisation and capital-share mechanisms.", "rests_on": ["economy.gains.p1", "economy.gains.p2", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain a full share from the start of adult life.", "basis": "inferred", "reasoning": "Equal dividend per adult.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain in absolute terms but lose their relative income advantage.", "basis": "inferred", "reasoning": "An equal dividend swamps former salary differences.", "rests_on": ["economy.gains.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain greatly from an equal share of rents and cheaper goods.", "basis": "inferred", "reasoning": "Equal dividend from a lower starting income.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most in proportion; the floor rises from far below the $50k median to $10M a year.", "basis": "inferred", "reasoning": "Equal dividend from the lowest starting point.", "rests_on": ["economy.gains.p2", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain from cures and the dividend; savers also gain from high real interest rates.", "basis": "inferred", "reasoning": "We assume older households hold more savings, which earn around 100% real rates.", "rests_on": ["economy.prices.p1", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Gain most in absolute terms: owners of AI and robots take the capital share, which rises to about 90%.", "basis": "inferred", "reasoning": "Wage share falls to 10%, so capital earns the rest less permit fees.", "rests_on": ["economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Shared gains start with the dividend in 2032 and grow with it to 2039; scientific gains surge from about 2037.", "basis": "inferred", "reasoning": "Orders the cited dividend schedule and the science chapter.", "rests_on": ["economy.public_finances.p3", "timeline.events.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.progress.what.p1", "economy.public_finances.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome needs a verifiable US–China deal that most of the world joins, and safety cases that are not wrongly approved; the authors' main worry is approving one unsafe design too many.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2031: Safety Cases (branch: Flawed safety case is approved)", "quote": "the failure mode we are most concerned about is that the companies and governments approve one too many unsafe AI designs/deployments.", "kind": "commentary" }
+          ] },
+          { "id": "conditions.conditions.p2", "text": "If the deal dissolves, for example in a war over Taiwan, compute is destroyed, a billion cloud-run robots stop, and the race resumes as in Plans B–D.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2034: Mutually Assured Compute Destruction (branch: Deal Dissolution)", "quote": "Trillions of dollars of economic value, lost in days.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2034: Mutually Assured Compute Destruction (branch: Deal Dissolution)", "quote": "Around the world, a billion robots go limp like the droid army in Star Wars.", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p3", "text": "A covert Chinese project is judged to have under a 10% chance of reaching top-expert AI undetected before 2043.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2029: Plan A (branch: China attempts a covert AGI project)", "quote": "the chance of a covert project reaching TED-AI undetected will remain below 10% until 2043.", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p4", "text": "The household outcome also needs the US to keep paying out most permit revenue as an equal dividend; otherwise the 90% capital share would go to concentrated owners.", "basis": "inferred", "reasoning": "The source says power would concentrate without the dividend; the dividend is a political choice that could be reversed.", "rests_on": ["economy.gains.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "AIs stay misaligned but controlled until the mid-2030s; alignment becomes a science by 2038, and misaligned AIs are paid to cooperate.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2035: Pause at Top Expert AI", "quote": "AIs these days are not exactly citizens, but they have a stake in the system.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2038: AI Alignment Is Now a Science", "quote": "Unless the alignment science is somehow all wrong, typical AIs are now more virtuous than the most virtuous humans.", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p2", "text": "Military R&D is held far behind general science, and compute is placed where rivals could destroy it ('Mutually Assured Compute Destruction').", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2034: Mutually Assured Compute Destruction", "quote": "In Plan A, military-relevant R&D is deliberately held far behind the pace of general scientific progress.", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p3", "text": "AI persuasion is capped and heavily taxed, truth-seeking AIs curate information, and fast science upends ideologies and political coalitions.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2033: The Citizen’s Dividend", "quote": "We aim to limit AI capabilities at symmetric persuasion to well below the best humans", "kind": "commentary" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2037: The Apocalyptic Arrival of Truth on Earth", "quote": "Political coalitions and fault lines have dissolved, and new ones have formed and dissolved and formed again.", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p4", "text": "Industry moves into special economic zones and onto the ocean and later space; 99% of the world becomes historic and nature preserve.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2036: Life After Work", "quote": "Historic & Nature Preserves: Everything else, i.e., 99% of the world.", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p5", "text": "In the epilogue beyond the window, every human gets an equal share of space beyond the solar system, though trading lets the wealthy gain disproportionate control.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2041 epilogue", "quote": "every human gets the rights to one ten-billionth of space resources beyond our solar system.", "kind": "scenario" },
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "2041 epilogue", "quote": "Somewhat uncomfortably, this leads to the wealthy having disproportionate control over cosmic resources.", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The source gives figures for growth, labour, the dividend, permit revenue, compute and aid, all in real 2025 dollars.", "basis": "cited", "evidence": [
+            { "source": "ai-2040-plan-a-2026", "file": "related-scenario.txt", "locator": "fn. 105", "quote": "All of the dollar amounts in the scenario are denominated in real 2025 dollars.", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Real GDP growth", "value": "~50%", "unit": "per year", "year": "2032", "locator": "2032: Controlled Explosive Growth", "basis": "cited" },
+            { "label": "Average GDP growth", "value": "~100%", "unit": "per year", "year": "2032–2037", "locator": "2036: Life After Work", "basis": "cited" },
+            { "label": "Growth of real US output", "value": "~200x", "unit": "over the decade", "year": "2030s", "locator": "2034: Mutually Assured Compute Destruction", "basis": "cited" },
+            { "label": "Share of cognitive labour done by AIs", "value": "one third", "unit": "share", "year": "2031", "locator": "2031: Safety Cases", "basis": "cited" },
+            { "label": "Share of labour done by AIs and robots, value-weighted", "value": "~20% to ~85%", "unit": "share", "year": "2032–2035", "locator": "2033: The Citizen’s Dividend", "basis": "cited" },
+            { "label": "Americans with jobs", "value": "26%", "unit": "share of Americans", "year": "2036", "locator": "2036: Life After Work", "basis": "cited" },
+            { "label": "Wage bill as share of economy", "value": "~55% to ~10%", "unit": "share", "year": "2035", "locator": "fn. 108", "basis": "cited" },
+            { "label": "Median US income", "value": "~$50k", "unit": "per person per year", "year": "2030", "locator": "2033: The Citizen’s Dividend", "basis": "cited" },
+            { "label": "Citizen's Dividend", "value": "$45,000", "unit": "per American adult per year", "year": "2032", "locator": "2033: The Citizen’s Dividend", "basis": "cited" },
+            { "label": "Citizen's Dividend", "value": "~$1M", "unit": "per American adult per year", "year": "2035", "locator": "2033: The Citizen’s Dividend", "basis": "cited" },
+            { "label": "Citizen's Dividend", "value": "$10M", "unit": "per American per year", "year": "2039", "locator": "2039: Beginning to Trust AIs", "basis": "cited" },
+            { "label": "US permit fee revenue", "value": "$50T", "unit": "per year", "year": "FY2032", "locator": "2032: Controlled Explosive Growth", "basis": "cited" },
+            { "label": "US permit fee revenue", "value": "$180T", "unit": "per year", "year": "2034", "locator": "2032: Controlled Explosive Growth", "basis": "cited" },
+            { "label": "US federal revenue", "value": "~$5T", "unit": "per year", "year": "2025", "locator": "fn. 89", "basis": "cited" },
+            { "label": "Robot and compute production cap", "value": "4x", "unit": "annual growth", "year": "2032–2035", "locator": "2032: Controlled Explosive Growth", "basis": "cited" },
+            { "label": "Robot and compute allocation US/China/rest of world", "value": "35/20/45", "unit": "percent", "year": "2032", "locator": "fn. 104", "basis": "cited" },
+            { "label": "US aid to the rest of the world", "value": "$1,200 rising to $10k", "unit": "per adult per year", "year": "2032–2035", "locator": "2033: The Citizen’s Dividend", "basis": "cited" },
+            { "label": "World compute", "value": "60 billion", "unit": "H100-equivalents", "year": "2034", "locator": "2034: Mutually Assured Compute Destruction", "basis": "cited" },
+            { "label": "Biodefence and hardening spending", "value": "~$1T (0.2% of world economy)", "unit": "per year", "year": "2033", "locator": "2033: The Citizen’s Dividend", "basis": "cited" },
+            { "label": "AIs and robots", "value": "200 million AIs; 2 billion robots", "unit": "count", "year": "2036", "locator": "2036: Life After Work", "basis": "cited" }
+          ],
+          "basis": "cited",
+          "rests_on": ["figures.figures.p1"]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "AI 2040: Plan A is the AI Futures Project's prescription, not a forecast: in 2029 the US and China strike a verified deal to slow the race to superintelligence.", "refs": ["source.framing.p1", "timeline.horizon.p1"] },
+      { "text": "All AI research becomes public, dozens of companies reach the frontier, AI is scaled to top-expert level by 2035 and held there until alignment is judged solved in 2040.", "refs": ["premise.summary.p1", "timeline.events.p5"] },
+      { "text": "Capped robot and compute production still yields growth of about 100% a year and roughly 200x real US output over the decade.", "refs": ["economy.growth.p1", "premise.adoption.p2"] },
+      { "text": "Auctioned permits fund a Citizen's Dividend that rises from $45,000 to $10M a year per American, while only 26% of Americans still have jobs by 2036.", "refs": ["economy.public_finances.p3", "premise.summary.p1", "economy.labour.p3"] },
+      { "text": "For households, work fades as the path to a better life, but income, essentials, security and free time rise to levels hard to imagine today.", "refs": ["social_contract.effort.what.p1", "social_contract.essentials.what.p1", "social_contract.time.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Real GDP grows about 50% in 2032 and averages about 100% a year from 2032 to 2037, as output becomes tied to the number of AIs and robots.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "The caps hold growth down: without them the authors expect a one-month doubling time by 2033.", "refs": ["economy.growth.p2"] },
+        { "text": "The authors warn the growth figures map poorly onto today's purchasing power, as spending shifts toward land and positional goods.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "White-collar work is transformed first; by 2032 many have lost jobs but most find new work AIs cannot or may not do, often temporary physical work in the robot buildout.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "By 2036 only 26% of Americans have jobs, as people leave work for the dividend despite early stigma.", "refs": ["economy.labour.p3"] },
+        { "text": "We read most of this as people leaving the labour force rather than searching for work, with hours falling sharply.", "refs": ["economy.labour.p5"] }
+      ],
+      "wages": [
+        { "text": "The wage bill falls from about 55% to about 10% of the economy, with owners of AI and robots taking the difference.", "refs": ["economy.wages.p1"] },
+        { "text": "The remaining human-only tasks still pay a wage bill worth $120K per American, but it may go to a few.", "refs": ["economy.wages.p2"] },
+        { "text": "We judge pay for those still working as mixed: high for scarce human roles, low and temporary for many displaced professionals.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Market income flows to owners of AI and robots, and the authors say this would concentrate power without the dividend.", "refs": ["economy.gains.p1"] },
+        { "text": "Permit fees capture much of the rent and are paid out equally through a Compute Dividend Corporation, though a long tail of investors stays much richer.", "refs": ["economy.gains.p2"] },
+        { "text": "AI providers' margins fall as AI becomes a commodity.", "refs": ["premise.provision.p1"] }
+      ],
+      "power": [
+        { "text": "Transparency and many competing AI providers spread power over the best AIs far more evenly than in 2026.", "refs": ["economy.power.p1"] },
+        { "text": "Yet ordinary people lose economic leverage, and the authors keep techno-oligarchy open as a risk.", "refs": ["economy.power.p2"] },
+        { "text": "We judge the state stronger than the AI firms, with some capture remaining.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Goods and services fall in price while land, positional goods and human-bottlenecked outputs rise, and real interest rates reach about 100%.", "refs": ["economy.prices.p1"] },
+        { "text": "Some pay 30% of a $1M income for central San Francisco rent, while others get a luxury apartment for about $50k a year.", "refs": ["economy.prices.p2"] },
+        { "text": "We judge a typical 2026 basket to cost far less in real terms.", "refs": ["economy.prices.p4"] }
+      ],
+      "public_finances": [
+        { "text": "Income and payroll taxes collapse with jobs, and firms expensing huge capital spending pay little corporate tax.", "refs": ["economy.public_finances.p1"] },
+        { "text": "Auctioned robot and compute permits raise $50T in FY2032 and $180T in 2034, against about $5T of federal revenue in 2025.", "refs": ["economy.public_finances.p2"] },
+        { "text": "Most of this is paid out as the Citizen's Dividend, and we judge the public finances far stronger as a result.", "refs": ["economy.public_finances.p3", "economy.public_finances.p5"] }
+      ],
+      "international": [
+        { "text": "The US, China and the rest of the world split robot and compute capacity 35/20/45, and middle powers grow about as fast as the two leaders.", "refs": ["economy.international.p1"] },
+        { "text": "US aid to about 4 billion adults rises from $1,200 to $10k a year by 2035, deliberately less than Americans receive.", "refs": ["economy.international.p2"] },
+        { "text": "Canada and Mongolia host the rivals' datacenters in return for payments, jobs and a share of the AI economy.", "refs": ["economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this mainly through the dividend, which replaces wages, then through job loss, cheap goods and dear land, public goods and their vote.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stops being the path to a better life: by 2036 most Americans live off the dividend.", "refs": ["social_contract.effort.what.p1", "economy.labour.p3"] },
+        { "text": "Skills and credentials lose their premium once AI equals top experts, so professionals lose most.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.who.p2"] },
+        { "text": "In-person workers get a brief boost from the robot buildout before robots take physical work too.", "refs": ["social_contract.effort.who.p3"] },
+        { "text": "Retirees lose least, and low-income workers lose jobs that paid less than the dividend.", "refs": ["social_contract.effort.who.p5", "social_contract.effort.who.p4"] }
+      ],
+      "essentials": [
+        { "text": "Malnutrition, lack of medicine and homelessness are nearly banished, and even the poorest afford luxuries.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Housing is the exception: land prices soar, though new towers make large homes cheap away from prime areas.", "refs": ["social_contract.essentials.what.p2", "economy.prices.p2"] },
+        { "text": "Low-income households gain most, moving from a $50k-median world to a $1M floor.", "refs": ["social_contract.essentials.who.p4"] },
+        { "text": "Professionals gain least in proportion, by our reading, because they started richer.", "refs": ["social_contract.essentials.who.p2"] }
+      ],
+      "safety-net": [
+        { "text": "The safety net becomes an unconditional dividend for every American adult, designed for permanent job loss.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "Biodefence, fast vaccines and cures add health security.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "It depends on the deal holding: collapse would destroy the compute and robots whose permits fund it.", "refs": ["social_contract.safety-net.what.p3"] },
+        { "text": "Low-income households gain most; older people, who already had pensions, gain least in proportion.", "refs": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "People gain free time for family, hobbies, competitions and learning.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "But meaning from being useful is harder to find.", "refs": ["social_contract.time.what.p2"] },
+        { "text": "We judge in-person workers to gain most and professionals to lose most in meaning.", "refs": ["social_contract.time.who.p3", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "The vote becomes people's main asset, and voters in 2036 are unusually well informed, helped by honest AI advisers, audits and lie detectors.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "But people lose economic leverage, and from 2040 militaries and institutions pass to AIs humans could no longer shut down.", "refs": ["social_contract.say.what.p2", "economy.power.p2"] },
+        { "text": "We judge professionals and in-person workers to lose the leverage of their work, while low-income households gain voice.", "refs": ["social_contract.say.who.p2", "social_contract.say.who.p3", "social_contract.say.who.p4"] }
+      ],
+      "progress": [
+        { "text": "Cures, cheap clean energy and AI services reach everyone, and the dividend gives each American an equal share of AI rents.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Ownership stays unequal: investors remain far above the floor and non-Americans get less.", "refs": ["social_contract.progress.what.p2"] },
+        { "text": "We judge the gap between top and bottom roughly unchanged, as both scale with output.", "refs": ["social_contract.progress.who.p6", "social_contract.progress.who.p4"] }
+      ]
+    },
+    "across": [
+      { "text": "Five of six promises improve sharply because policy turns AI rents into an equal dividend; only the link between effort and reward breaks, and voice is a trade of better information for lost leverage and eventual hand-off to AIs.", "refs": ["social_contract.effort.typical", "social_contract.essentials.typical", "social_contract.say.typical", "conditions.conditions.p4"] }
+    ],
+    "inference_notes": [
+      { "text": "Growth, employment, the dividend, permit revenue and the labour share are strongly cited, mostly from the main text and footnotes.", "refs": ["economy.growth.p1", "economy.labour.p3", "economy.public_finances.p3", "economy.wages.p1"] },
+      { "text": "Group-by-group effects, median wages, unemployment and hours are ours and largely assumed.", "refs": ["economy.wages.p3", "economy.labour.p5", "social_contract.time.who.p3"] },
+      { "text": "The authors flag their own uncertainty: GDP maps poorly onto today's purchasing power, and aid figures are recommendations, not predictions.", "refs": ["economy.growth.p3", "source.authors_likelihood.p1"] },
+      { "text": "The captured fulltext held only the landing page; the scenario was read from text extracted from the archived page.", "refs": ["source.reading.p1"] }
+    ]
+  }
+}
