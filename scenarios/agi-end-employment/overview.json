@@ -1,0 +1,642 @@
+{
+  "id": "agi-end-employment",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "sha256": "810395db8410c8efbfa03a7639c96df101206c4582b39f69c802965db5c63de9" }],
+  "baseline": "the human-labour economy at the time of writing (2025), before AGI",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the arXiv v1 paper (dated January 2025, seven pages plus references). References were skipped. Equations were read but not quoted. Locators are printed page numbers.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The paper builds three production models (AGI as capital; AGI as labour; both) and a human economic power index. All converge on one outcome, so they are treated as one scenario: the path from AGI complementing human labour to AGI replacing it.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The paper is a single theoretical argument built from successive Cobb-Douglas models of AGI capital and AGI labour; it presents no alternative scenarios.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "This paper develops a novel production model that incorporates AGI-driven capital and labor.", "kind": "framing" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "Section 2 introduces the foundational model integrating AGI capital, while Section 3 extends the framework to include AGI labor.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "None; Models I to III and the power index are variants of one scenario", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author presents the outcome as the result of formal production models and as a warning that motivates policy: the paper explores the interventions needed to prevent collapse.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "the policy interventions necessary to prevent systemic collapse", "kind": "framing" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "the inevitability of AGI-driven automation is not a catastrophe—it is a challenge of governance, policy, and economic design", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "model-result", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The author treats the transition as mathematically inevitable and urgent, while holding that its harms can still be averted by policy.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "The mathematical inevitability of this transition underscores an urgent reality: the window for intervention is rapidly closing.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The paper names no country or region. Its models describe a generic competitive market economy.", "basis": "inferred", "reasoning": "No place is mentioned anywhere in the text; the models are abstract production functions.", "rests_on": ["source.reading.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "scope": { "value": "unspecified", "basis": "inferred", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "Not specified (a generic market economy)", "basis": "inferred", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "No dates are given. The paper describes a transition phase leading to a long-run equilibrium in which human labour is redundant.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "This implies that in the long-run equilibrium, human labor is redundant, as firms fully replace workers with AGI-driven capital.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.events.p1", "timeline.events.p2", "timeline.events.p3"] },
+          "window": { "value": "the long run: from AGI's emergence to its full replacement of human labour (undated)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Phase 1: AGI complements human labour. Human wages initially rise and human economic power stays relatively high.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "human wages initially rise if AGI labor complements human labor", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "Initially, AGI labor functions as a complement to human labor, sustaining a relatively high level of human economic power", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Phase 2: AGI shifts from complement to substitute. Firms replace human workers and the decline in human economic power accelerates.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "as AGI moves from augmentation to substitution, human labor becomes increasingly redundant", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "At sufficiently high levels of AGI labor, human economic power rapidly vanishes, as firms prioritize AGI over human workers", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "Phase 3: full centralisation. Human wages reach zero, demand collapses and social instability pushes the economy toward collapse.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "social instability emerges, as mass unemployment and rising inequality drive the economy toward potential collapse", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p4", "text": "How many years each phase takes is not settled.", "basis": "undetermined", "reason": "The paper gives no dates or durations; only that the window for intervention is closing rapidly." }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AGI, working at near-zero marginal cost, first complements and then replaces human labour, cognitive and physical. Human wages fall toward zero and wage employment disappears. All income and economic power pass to the owners of AGI capital. With no alternative income mechanism, aggregate demand collapses into a Keynesian crisis and social instability.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Since AGI labor can work at near-zero marginal cost, the marginal productivity of human labor declines over time, driving wages toward zero.", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "economic power concentrates entirely in the hands of AGI capital owners, reinforcing extreme inequality", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "the economy faces a self-reinforcing collapse in demand, triggering a Keynesian-style economic crisis", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AGI performs cognitive and physical tasks at a superhuman level and can fully replace both kinds of labour.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "as AGI becomes capable of performing cognitive and physical tasks at a superhuman level", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "AGI possesses the capability to fully replace both cognitive and physical labor", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "It runs at near-zero marginal cost, improves itself, and needs no wages, benefits or rest, though it depreciates and needs investment and maintenance like machinery.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "near-zero marginal cost and continuously improving through self-learning, AGI offers firms an overwhelmingly efficient alternative to human workers", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "Unlike human labor, AGI operates without wages, benefits, or rest", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "AGI-based autonomous systems undergo depreciation and require continuous investment, updates, and maintenance", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p1"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "AGI emerges rapidly and the shift of power away from workers is nonlinear and accelerating.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "The rapid emergence of Artificial General Intelligence (AGI) marks a paradigm shift in production", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "demonstrating a nonlinear and accelerating shift in economic power", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Firms adopt AGI to cut costs: because it needs no wages, replacing workers entirely is their optimal choice.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "Since AGI does not demand wages, the optimal decision for firms is to substitute human workers entirely", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "AGI is a capital asset owned, controlled and deployed by firms, not a wage earner.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "characterized by its ownership, control, and economic function as a deployable asset rather than a wage-earning entity", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "The models assume competitive factor markets, yet the author expects the benefits to be monopolised by a privileged few.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "In a competitive market, wages are determined by the marginal productivity of labor", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "Without proactive intervention, we risk a technological aristocracy, where the benefits of AI-driven production are monopolized by a privileged few", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p3", "text": "We read ownership of AGI as held by a small group of capital owners, whether or not they compete as providers.", "basis": "inferred", "reasoning": "The source never describes the AI supply market; it describes ownership concentrated among a privileged few. We add that this amounts to few providers.", "rests_on": ["premise.provision.p1", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p3"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenario is what happens without new policy: AGI replaces labour with no alternative income distribution such as UBI or AI taxation. Governments take no action inside the story.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "if AGI fully replaces human labor without alternative income distribution models", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "Without proactive policy responses, unchecked AGI-driven automation risks economic stagnation, extreme wealth polarization, and widespread social disruption.", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The author recommends (outside the scenario) a universal basic income, public or cooperative AGI ownership, and progressive taxation of AGI capital.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "which would distribute AGI-generated wealth to all citizens, ensuring a baseline income regardless of employment status", "kind": "commentary" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "where AGI-driven profits are collectively shared rather than concentrated among a small group of capital owners", "kind": "commentary" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "progressive AGI capital taxation could be introduced to tax AGI-driven wealth accumulation and redistribute the gains", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Productive capacity rises without limit: AGI capital grows indefinitely and may significantly raise total factor productivity.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "As AGI improves, its effective capital stock grows indefinitely.", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "its ability to dynamically adjust these elasticities in real time could significantly enhance total factor productivity TFP", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "But with no wage income, demand collapses: firms produce goods they cannot sell, a Keynesian crisis.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "This creates a Keynesian crisis where firms produce goods but cannot sell them.", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p3", "text": "Realised GDP is therefore mixed: potential output soars, but sales and output actually produced can fall in the demand collapse. The supply-side model has no demand side, so the net level is not computed.", "basis": "inferred", "reasoning": "Combines the paper's supply-side result (output grows with AGI capital) with its asserted demand collapse; which dominates is not modelled.", "rests_on": ["economy.growth.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AGI first augments human workers, then shifts from complement to substitute and firms gradually replace them.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "However, as AGI transitions from complementarity to substitutability, firms gradually replace", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "At the end, demand for human workers vanishes: wage employment is completely displaced, with structural, mass unemployment. No new human work appears.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "the demand for human workers vanishes, leading to the complete displacement of traditional wage-based employment", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "the decline of human labor results in structural unemployment, social instability, and demand collapse", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Hours of paid human work fall toward zero, since human labour input itself goes to zero in every model.", "basis": "inferred", "reasoning": "Human labour input tending to zero implies hours worked fall to zero; the paper does not separate hours from headcount.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "unemployment": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "hours": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p2"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Human wages fall to zero as the marginal product of human labour collapses, making human employment unviable.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "This result indicates that human wages drop to zero, rendering human employment unviable in the long run.", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Humans' share of labour income, the author's measure of human economic power, falls from all of it to almost none; all income goes to AGI capital owners.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "as the fraction of total labor income received by humans", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "Since labor no longer earns wages, all income is concentrated among AGI capital owners, leading to extreme wealth inequality.", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p3", "text": "Pay buys less and less: consumers' purchasing power erodes, so fewer can afford what firms produce.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "firms produce more using AGI, but there are fewer consumers who can afford to buy goods", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p4", "text": "Wage inequality among humans compresses at the end, because all human wages approach zero together. The models have a single type of human labour, so the order in which occupations lose pay is not specified.", "basis": "inferred", "reasoning": "With one human labour input whose wage tends to zero, any remaining spread between earners shrinks toward nothing; the transition order is not modelled.", "rests_on": ["economy.wages.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p4"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Owners of AGI and capital capture the entire economic surplus; only capital owners benefit from output.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "extreme wealth concentration, where the owners of AGI and capital accumulate all economic surplus", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "With AGI as a form of capital, only capital owners benefit from economic output.", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "A stark divide opens between AGI capital owners and those excluded from economic participation.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "create a stark divide between AGI capital owners and those excluded from economic participation", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p3", "text": "Which sectors, regions or countries gain is not discussed.", "basis": "undetermined", "reason": "The models have one aggregate sector and no geography." }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "Owners of AGI and other capital", "basis": "cited", "rests_on": ["economy.gains.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Economic power moves from a decentralised human workforce to a centralised structure where AGI owners control all productive output. Ownership of AGI, not labour, decides wealth and power.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "capital owners of AGI control all productive output", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "ownership of AGI assets—rather than human labor—becomes the primary determinant of wealth and power", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "Humans lose economic agency; their part in economic decision-making shrinks until human economic power collapses.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Without an alternative income mechanism, humans lose economic agency.", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "human agency in economic decision-making diminishes, ultimately leading to a complete collapse of human economic power", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p3", "text": "The state is not discussed. We infer some capture: a 'technological aristocracy' holding all output would gain political influence, but the author still sees room for governments to act now.", "basis": "inferred", "reasoning": "Adds the assumption that concentrated economic power turns into political influence; the author's call for timely intervention implies the state keeps capacity for now.", "rests_on": ["economy.power.p1", "premise.provision.p2", "source.authors_likelihood.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Prices are not discussed. Production at near-zero marginal cost and a collapse in demand both push the price of a typical basket down.", "basis": "inferred", "reasoning": "Assumes cost savings pass through to prices in competitive markets and that a demand collapse is deflationary; the paper says neither.", "rests_on": ["premise.capabilities.p2", "premise.provision.p2", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.prices.p2", "text": "Goods become abundant; what becomes scarce is purchasing power and ownership of AGI capital, whose returns absorb all income.", "basis": "inferred", "reasoning": "Follows from output rising while wage income vanishes and all surplus accrues to AGI owners.", "rests_on": ["economy.growth.p1", "economy.wages.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.prices.p1"] },
+          "scarce": { "value": "Wage income and purchasing power; ownership of AGI capital", "basis": "inferred", "rests_on": ["economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Public finances are not discussed. As wages go to zero, taxes on labour income and wage-financed consumption shrink, and revenue falls sharply.", "basis": "inferred", "reasoning": "Assumes today's tax base rests largely on wages and consumption and that no AGI tax is introduced (the scenario has no new policy).", "rests_on": ["economy.wages.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.public_finances.p2", "text": "Spending pressure rises with permanent mass unemployment and social instability, while the scenario adds no new income mechanism. Public finances head into crisis.", "basis": "inferred", "reasoning": "Assumes existing unemployment and welfare spending respond to joblessness; combined with falling revenue this produces a fiscal crisis.", "rests_on": ["economy.labour.p2", "timeline.events.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "crisis", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["premise.policy.p1", "economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The wage-demand paradox threatens to destabilise markets and disrupt market equilibrium.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "This dynamic threatens to destabilize markets, deepen economic inequality", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "The absence of employment-driven income further weakens consumer purchasing power", "kind": "scenario" }
+          ] },
+          { "id": "economy.finance.p2", "text": "Financial markets as such are not described; a Keynesian demand collapse with firms unable to sell implies a financial crisis rather than mere volatility.", "basis": "inferred", "reasoning": "Unsold output and collapsing demand would impair firms' revenues and borrowers' ability to repay; the paper describes the macro crisis but not credit or asset markets.", "rests_on": ["economy.finance.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "crisis", "basis": "inferred", "rests_on": ["economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Relations between countries are not addressed.", "basis": "undetermined", "reason": "The paper models a single closed economy and says nothing on trade, capital flows, migration or development." }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The economy reaches households almost entirely through jobs and wages, which vanish, and through the loss of economic agency. Prices, assets, taxes and services are not modelled; asset ownership is the dividing line between winners and losers.", "basis": "inferred", "reasoning": "The models' only household income is wages, and the only other income is returns to capital; so jobs, wages and ownership are the channels that matter.", "rests_on": ["economy.wages.p1", "economy.gains.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages (lost); ownership of AGI capital; economic agency", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stops being a route to a living: employment-based earnings become obsolete and social mobility falls.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "a wage collapse occurs as human labor income falls to zero", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Wealth concentrates among those who own AGI capital, leading to rising inequality and reduced social mobility.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "The author asks how to redefine participation when labour is no longer the foundation of individual agency.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "How do we redefine economic participation in a world where labor is no longer the foundation of individual agency?", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AGI substitutes for human labour at near-zero cost, so the marginal product of effort and skill falls to zero, while wealth comes from owning AGI rather than working.", "basis": "inferred", "reasoning": "Direct consequence of the wage mechanism and the shift of power to ownership.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Never get a first job at a positive wage, and have no route from work to ownership, which now decides wealth.", "basis": "inferred", "reasoning": "Human labour demand vanishes and wealth follows ownership.", "rests_on": ["economy.labour.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Superhuman cognitive AGI wipes out the return on credentials and experience; they lose the highest earnings and the most invested human capital.", "basis": "inferred", "reasoning": "AGI is superhuman at cognitive work; we assume professionals had the highest wage and skill returns to lose.", "rests_on": ["premise.capabilities.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] AGI does physical work too, so manual, trade and care work gives no shelter; their wages go to zero like everyone's.", "basis": "inferred", "reasoning": "The source states AGI replaces physical as well as cognitive labour.", "rests_on": ["premise.capabilities.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose the low wages they had; because work made up less of their income, their loss on this promise is smaller, though no new route opens.", "basis": "inferred", "reasoning": "Assumes benefit-reliant households drew a smaller share of income from wages.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers lose late-career earnings; retirees, already out of work, lose little on this promise.", "basis": "inferred", "reasoning": "Assumes retirees' incomes do not come from current wages.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Their returns rise, but through owning AGI capital rather than through effort.", "basis": "inferred", "reasoning": "All surplus accrues to AGI owners.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Early on, effort pays more as AGI complements workers and wages rise. As substitution takes over, returns to work fall at an accelerating rate, reaching nothing at the end.", "basis": "inferred", "reasoning": "Maps the paper's three phases onto returns to work.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.effort.what.p1", "economy.gains.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Firms produce more than ever, yet fewer consumers can afford to buy goods.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "firms achieve unprecedented productivity while consumer purchasing power erodes due to mass unemployment", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.essentials.what.p2", "text": "Essentials may get cheaper to produce, but without wages or new transfers households lose the means to buy them. Housing, energy and care are not discussed.", "basis": "inferred", "reasoning": "Falling prices cannot offset income falling toward zero; adds the assumption that cost savings reach prices.", "rests_on": ["economy.prices.p1", "economy.wages.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "The wage collapse removes purchasing power; cheaper goods do not make up for it, and the scenario provides no transfers.", "basis": "inferred", "reasoning": "Affordability is income against prices; income falls far faster than prices.", "rests_on": ["economy.wages.p1", "economy.wages.p3", "economy.prices.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] No wages, no savings and usually no home of their own: the most exposed to losing all income.", "basis": "inferred", "reasoning": "Assumes young people hold few assets and rent.", "rests_on": ["economy.labour.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Lose high incomes; savings and owned homes cushion them for a while.", "basis": "inferred", "reasoning": "Assumes professionals hold more savings and housing than average.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Lose wages just as fully, with thinner savings to fall back on.", "basis": "inferred", "reasoning": "AGI replaces physical work; assumes lower savings than professionals.", "rests_on": ["premise.capabilities.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Keep some income if existing benefits survive, but nothing new is added and public finances are in crisis.", "basis": "inferred", "reasoning": "Assumes existing benefits continue in part despite the fiscal squeeze.", "rests_on": ["economy.public_finances.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees with pensions and owned homes keep access longest, if pensions and assets hold their value.", "basis": "inferred", "reasoning": "Assumes retirees rely on pensions and owned housing rather than wages.", "rests_on": ["economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Income rises and goods get cheaper, so essentials are easily within reach.", "basis": "inferred", "reasoning": "All surplus accrues to owners.", "rests_on": ["economy.gains.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Essentials get easier to afford while AGI complements workers and wages rise, then harder as wages fall toward zero.", "basis": "inferred", "reasoning": "Follows the wage path across the three phases.", "rests_on": ["timeline.events.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Systems that distribute income through employment fail, and there is no alternative income mechanism to replace them.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "With no employment income, social instability arises. Traditional economic models based on employment income distribution fail.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "The author's remedy, a UBI paid regardless of employment, lies outside the scenario.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "which would distribute AGI-generated wealth to all citizens, ensuring a baseline income regardless of employment status", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Job loss is permanent, not cyclical, while the wage tax base that funds support shrinks and demands on it grow.", "basis": "inferred", "reasoning": "Insurance built for temporary unemployment cannot cover permanent displacement, and its funding depends on wages.", "rests_on": ["economy.labour.p2", "economy.public_finances.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] No contribution record and no prospect of work, so contributory insurance gives them nothing.", "basis": "inferred", "reasoning": "Assumes support is largely contributory.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Have some contributory rights and private savings, but these were built for short spells out of work.", "basis": "inferred", "reasoning": "Assumes higher savings and contribution records.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Have contributory rights like professionals but thinner savings, so exhaust them sooner.", "basis": "inferred", "reasoning": "Assumes lower savings than professionals.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Rely most on benefits, which a collapsing tax base can no longer fund, and nothing replaces them.", "basis": "inferred", "reasoning": "Assumes benefits depend on wage-based revenue that falls.", "rests_on": ["economy.public_finances.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pay-as-you-go pensions lose their contributors, while funded pensions hold capital claims that may gain.", "basis": "inferred", "reasoning": "Assumes a mix of pay-as-you-go and funded pensions.", "rests_on": ["economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Need no safety net; their wealth grows.", "basis": "inferred", "reasoning": "All surplus accrues to owners.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Strain grows with displacement in the substitution phase; by the end no wage-funded system can work.", "basis": "inferred", "reasoning": "Follows displacement across the phases.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.why.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Paid work disappears and most people are relegated to economic irrelevance; the author frames the stakes as work, wealth and human dignity.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "while the rest are relegated to economic irrelevance", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "the future of work, wealth, and human dignity", "kind": "commentary" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Households gain time as paid hours fall to zero, but without income or the role work played in giving life meaning.", "basis": "inferred", "reasoning": "Hours fall with labour input; assumes work supplied meaning and status the scenario does not replace.", "rests_on": ["economy.labour.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Human labour input goes to zero and wages with it, so free time rises while the income to use it collapses.", "basis": "inferred", "reasoning": "Joint effect of the hours and wage mechanisms.", "rests_on": ["economy.labour.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Unlimited time but no first job, income or work-based identity.", "basis": "inferred", "reasoning": "Labour demand vanishes before they enter.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Shed long, demanding hours but also the status and identity built on expertise that AGI now surpasses.", "basis": "inferred", "reasoning": "Assumes professional identity rests heavily on work.", "rests_on": ["premise.capabilities.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Shed shift and physical work and gain time, but lose the income to use it.", "basis": "inferred", "reasoning": "AGI replaces physical work; time freed, income gone.", "rests_on": ["premise.capabilities.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Those already out of work gain little time; falling support limits what they can do with it.", "basis": "inferred", "reasoning": "Assumes many were already outside paid work.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees are largely unchanged; older workers are pushed into early retirement.", "basis": "inferred", "reasoning": "Retirees are already out of paid work.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Free from work and able to buy leisure and care.", "basis": "inferred", "reasoning": "Owners' income rises while no human work is needed.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Little changes while AGI complements work; forced idleness spreads through the substitution phase and is near total at the end.", "basis": "inferred", "reasoning": "Follows labour input across the phases.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.what.p2", "social_contract.time.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.who.p6", "social_contract.time.who.p1"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "People lose economic agency: their part in economic decisions shrinks until human economic power collapses.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "economic power becomes increasingly concentrated in the hands of those who control AGI-driven production", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "The author warns of a technological aristocracy that monopolises the benefits of AI production.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "Without proactive intervention, we risk a technological aristocracy, where the benefits of AI-driven production are monopolized by a privileged few", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Human economic power is measured as humans' share of labour income; as it goes to zero, control passes to AGI owners. We add that political voice follows economic power.", "basis": "inferred", "reasoning": "Assumes economic leverage (bargaining, income, tax base) underpins political influence.", "rests_on": ["economy.wages.p2", "economy.power.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Reach adulthood with no economic leverage; their voice rests wholly on votes.", "basis": "inferred", "reasoning": "No labour to withhold or income to deploy.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose the leverage that scarce expertise gave them in firms and policy.", "basis": "inferred", "reasoning": "Superhuman cognitive AGI removes expertise scarcity.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Lose collective bargaining, since unions have no labour left to withhold.", "basis": "inferred", "reasoning": "Assumes in-person sectors held most remaining union power; AGI replaces physical work.", "rests_on": ["premise.capabilities.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Had little economic leverage to begin with, so lose less of it.", "basis": "inferred", "reasoning": "Change measured from a low starting point.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Retirees keep their votes and some assets, and lose least.", "basis": "inferred", "reasoning": "Assumes retirees' influence rests on voting and assets rather than work.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Control all productive output and gain economic power.", "basis": "inferred", "reasoning": "Restates the cited shift of power to AGI owners.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Human economic power stays fairly high while AGI complements work, then falls exponentially and vanishes.", "basis": "inferred", "reasoning": "Restates the power index path.", "rests_on": ["timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.say.what.p1", "premise.provision.p2"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Boundless productive capacity coexists with widespread economic exclusion; unchecked, the trajectory fosters extreme inequality.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "boundless productive capacity coexists with widespread economic exclusion", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "If left unchecked, this trajectory fosters extreme inequality, eroding social mobility", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "The author's alternative, shared public or cooperative ownership of AGI, lies outside the scenario.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "where AGI-driven profits are collectively shared rather than concentrated among a small group of capital owners", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "All output accrues to AGI capital, so non-owners could share in progress only through transfers or ownership, and the scenario has neither.", "basis": "inferred", "reasoning": "Follows from the cited distribution of surplus and the absence of policy.", "rests_on": ["economy.gains.p1", "economy.wages.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] No assets and no wages: shut out of both routes to AGI's gains.", "basis": "inferred", "reasoning": "Assumes young people hold few assets.", "rests_on": ["economy.gains.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Lose the large wage share of output they held; any shares or pension assets recover only part of it.", "basis": "inferred", "reasoning": "Assumes professionals held the largest wage share and some financial assets.", "rests_on": ["economy.wages.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Lose their wage share, with fewer financial assets to offset it.", "basis": "inferred", "reasoning": "Assumes lower asset holdings.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Had a small share of output and no assets; they remain excluded and lose comparatively little.", "basis": "inferred", "reasoning": "Change measured from a small starting share.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Savings and funded pensions hold equity that may include AGI firms, giving a partial share of the gains.", "basis": "inferred", "reasoning": "Assumes retirees hold diversified capital through pensions.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture all economic surplus.", "basis": "inferred", "reasoning": "Restates the cited distribution of gains.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Gains are shared while AGI complements labour; the share going to non-owners then shrinks toward nothing.", "basis": "inferred", "reasoning": "Follows the power index from the complement phase to centralisation.", "rests_on": ["timeline.events.p1", "timeline.events.p3", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.progress.what.p1", "economy.gains.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The outcome requires AGI to move from complementing to substituting for human labour; while it complements, human wages rise.", "basis": "cited", "evidence": [
+          { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "it raises the productivity of all labor inputs but accelerates the substitution of human labor", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "It requires the absence of new income mechanisms. UBI, public or cooperative AGI ownership, or progressive AGI capital taxation would sustain demand and tip the economy toward a stable post-labour order.", "basis": "cited", "evidence": [
+          { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "if AGI fully replaces human labor without alternative income distribution models", "kind": "scenario" },
+          { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "time to act is not when systemic collapse is upon us, but now", "kind": "commentary" }
+        ] },
+        { "id": "conditions.conditions.p3", "text": "The result rests on the Cobb-Douglas form and the assumption that human labour input goes to zero; the demand collapse is asserted rather than modelled, and the paper also says AGI's own 'wage' tends to zero, which leaves unclear what income the power index divides.", "basis": "inferred", "reasoning": "Reading of the paper's own model structure; no demand side or income-spending loop is specified.", "rests_on": ["economy.growth.p3", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Social instability accompanies the end of employment and is the author's main concern beyond economics.", "basis": "cited", "evidence": [
+          { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "social instability emerges, as mass unemployment and rising inequality drive the economy toward potential collapse", "kind": "scenario" }
+        ] },
+        { "id": "other.other.p2", "text": "Safety and loss of control, geopolitics, the information ecosystem, health and the environment are not discussed.", "basis": "undetermined", "reason": "The paper confines itself to production models and distribution." }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The power index runs from 1 in the human-only economy (initial wage normalised to 1) to about 0 when AGI does all labour.", "basis": "cited", "evidence": [
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "the initial human wage, normalized to 1 in a decentralized system", "kind": "scenario" },
+            { "source": "stiefenhofer-agi-end-of-employment-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "human labor serves as the sole productive force, ensuring that economic power remains entirely within the domain of human workers", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Initial human wage in the human-only (decentralised) economy", "value": 1, "unit": "normalised wage", "year": "model, undated", "locator": "p. 6", "basis": "cited" },
+            { "label": "Human economic power (human share of labour income) with no AGI labour", "value": 1, "unit": "share", "year": "model, undated", "locator": "p. 6", "basis": "cited" },
+            { "label": "Human economic power when AGI does all labour (large decay constant)", "value": "about 0", "unit": "share", "year": "model, undated", "locator": "p. 6", "basis": "cited" },
+            { "label": "Human wage once AGI fully replaces human labour", "value": 0, "unit": "wage", "year": "model, undated", "locator": "p. 4", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "In this model-based scenario, AGI working at near-zero marginal cost first complements and then replaces human labour, cognitive and physical alike.", "refs": ["premise.summary.p1", "premise.capabilities.p1", "source.framing.p1"] },
+      { "text": "Human wages fall toward zero, wage employment disappears, and all income and economic power pass to the owners of AGI capital.", "refs": ["economy.wages.p1", "economy.labour.p2", "economy.gains.p1"] },
+      { "text": "Because no alternative income mechanism is introduced, demand collapses into a Keynesian crisis and social instability.", "refs": ["premise.policy.p1", "economy.growth.p2", "timeline.events.p3"] },
+      { "text": "The author calls the transition mathematically inevitable but argues a renegotiated social contract, through UBI, shared AGI ownership or AGI capital taxes, could avert collapse.", "refs": ["source.authors_likelihood.p1", "premise.policy.p2"] },
+      { "text": "The path is undated and set in an unnamed generic economy.", "refs": ["timeline.horizon.p1", "source.geography.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "AGI capital grows indefinitely and may sharply raise total factor productivity, so productive capacity soars.", "refs": ["economy.growth.p1"] },
+        { "text": "Yet with no wages, firms produce goods they cannot sell.", "refs": ["economy.growth.p2"] },
+        { "text": "We read realised GDP as mixed, since the supply-side model never computes demand.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "AGI augments workers at first, then substitutes for them until demand for human labour vanishes and mass, structural unemployment follows.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "Hours of paid human work fall toward zero.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "Human wages drop to zero and humans' share of labour income falls from all to almost none.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "Purchasing power erodes, so fewer consumers can afford what is produced.", "refs": ["economy.wages.p3"] },
+        { "text": "Wage gaps among humans compress at the end because every human wage approaches zero.", "refs": ["economy.wages.p4"] }
+      ],
+      "gains": [
+        { "text": "Owners of AGI and capital accumulate the entire economic surplus, opening a stark divide with everyone excluded from participation.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "Sectors and regions are not distinguished.", "refs": ["economy.gains.p3"] }
+      ],
+      "power": [
+        { "text": "Power moves from a decentralised human workforce to AGI owners who control all productive output, and humans lose economic agency.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "The state is not discussed; we infer some capture by a technological aristocracy, with governments still able to act for now.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "The paper is silent on prices; we infer that near-zero-cost production and a demand collapse push the price of a typical basket down.", "refs": ["economy.prices.p1"] },
+        { "text": "Goods become abundant while purchasing power and AGI ownership become scarce.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Public finances are not discussed; we infer that a vanishing wage tax base cuts revenue while permanent mass unemployment raises spending pressure.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "With no new policy in the scenario, this points to a fiscal crisis with no clear response.", "refs": ["economy.public_finances.p2", "premise.policy.p1"] }
+      ],
+      "international": [
+        { "text": "The paper models a single closed economy and says nothing about relations between countries.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world almost entirely through lost jobs and wages and lost economic agency, with asset ownership dividing winners from losers.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Employment-based earnings become obsolete and social mobility falls.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Because AGI does physical as well as cognitive work, no occupation offers shelter; professionals lose most, as superhuman AGI erases returns to their credentials and experience.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p3", "social_contract.effort.worst_off"] },
+        { "text": "Retirees, already outside work, lose least, while owners' returns rise through ownership rather than effort.", "refs": ["social_contract.effort.who.p5", "social_contract.effort.who.p6"] },
+        { "text": "Effort pays more in the early complementary phase before its return falls at an accelerating rate.", "refs": ["social_contract.effort.when.p1"] }
+      ],
+      "essentials": [
+        { "text": "Firms produce more than ever while fewer consumers can afford to buy goods.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Cheaper production cannot offset incomes falling toward zero, and no transfers are added.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.why.p1"] },
+        { "text": "Entrants, with no wages, savings or homes, are most exposed; retirees with pensions and owned homes keep access longest.", "refs": ["social_contract.essentials.who.p1", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Systems that distribute income through employment fail, and nothing replaces them.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We infer that permanent job loss overwhelms insurance built for short spells while its wage-based funding shrinks.", "refs": ["social_contract.safety-net.why.p1"] },
+        { "text": "Benefit-reliant low-income households are hit hardest; professionals' savings buffer them longest.", "refs": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p2"] }
+      ],
+      "time": [
+        { "text": "Paid work disappears and most people are relegated to economic irrelevance.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "We infer that households gain time but lose income and the meaning work provided; professionals, whose identity rests on expertise, lose most, and retirees are largely unchanged.", "refs": ["social_contract.time.what.p2", "social_contract.time.who.p2", "social_contract.time.who.p5"] }
+      ],
+      "say": [
+        { "text": "Economic power concentrates in the hands of those who control AGI, and human economic power collapses.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "We assume political voice follows economic power, so in-person workers lose the collective bargaining they had, while retirees, relying on votes and assets, lose least.", "refs": ["social_contract.say.why.p1", "social_contract.say.who.p3", "social_contract.say.who.p5"] }
+      ],
+      "progress": [
+        { "text": "Boundless productive capacity coexists with widespread economic exclusion.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "With no transfers or shared ownership, non-owners share in progress only through any assets they hold; professionals lose the largest wage share and retirees' funded pensions recover some gains.", "refs": ["social_contract.progress.why.p1", "social_contract.progress.who.p2", "social_contract.progress.who.p5"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise weakens for every non-owner group, because the single mechanism of human wages going to zero removes both income and leverage; the gap to AGI owners widens on all six.", "refs": ["economy.wages.p1", "economy.gains.p1", "social_contract.effort.gap", "social_contract.progress.gap"] },
+      { "text": "Unusually, those with most to lose from work, professionals, fare worst on several promises, while retirees outside the labour market fare best.", "refs": ["social_contract.effort.worst_off", "social_contract.time.worst_off", "social_contract.progress.best_off"] }
+    ],
+    "inference_notes": [
+      { "text": "The wage collapse, displacement, concentration of gains and loss of economic power are strongly cited from the paper's models.", "refs": ["economy.wages.p1", "economy.labour.p2", "economy.gains.p1", "economy.power.p2"] },
+      { "text": "Prices, public finances, financial markets, the state and all group-level outcomes are ours, mostly resting on assumptions about who holds assets and how welfare is funded.", "refs": ["economy.prices.p1", "economy.public_finances.p1", "economy.finance.p2", "economy.power.p3"] },
+      { "text": "The paper assumes competitive markets yet expects a monopolising few, asserts a demand collapse its supply-side model does not derive, and lets AGI's own wage also tend to zero.", "refs": ["premise.provision.p2", "conditions.conditions.p3"] },
+      { "text": "Timing and geography are not settled.", "refs": ["timeline.events.p4", "source.geography.p1"] }
+    ]
+  }
+}
