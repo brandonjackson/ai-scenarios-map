@@ -1,0 +1,521 @@
+{
+  "id": "toloui-titans",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "toloui-titans-swarms-2025", "file": "fulltext.txt", "sha256": "30568a7b8c77a72c85098b49e0e19da0066098d51fa6ffd800b5b8945298afb0" }],
+  "baseline": "the time of writing (2025), in the United States",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of Ramin Toloui's essay 'Titans, Swarms, or Human Renaissance?' (Digitalist Papers Vol. 2, web page, December 2025), skipping the endnotes. There is one version.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are the essay's section headings with the paragraph number inside that section; pull-quotes are not counted, and where a quoted sentence is repeated as a pull-quote both places are listed. The text before the first heading is called 'Introduction'. The four historical sub-sections are marked '(history)'.", "basis": "record" },
+          { "id": "source.reading.p3", "text": "The essay gives each quadrant a one-sentence definition, a historical analogue (feudal mill monopolies and colonial Bengal) and a one-line policy challenge. It says nothing directly about households in the AI-era quadrant, so most of this overview is inference guided by the analogues.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "Titan's Dominion is one quadrant of a 2x2 matrix built from two attributes: winner-take-all versus fast-follower market dynamics, and labour-replacing versus labour-augmenting technology.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 3", "quote": "The first attribute is the extent to which a technology displays winner-take-all versus fast-follower dynamics.", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 6", "quote": "The second attribute is the extent to which a technology exhibits labor-replacing versus labor-augmenting characteristics.", "kind": "framing" } ] },
+          { "id": "source.set.p2", "text": "It is the monopoly, labour-replacing quadrant. Its siblings are Copilot Empire (monopoly, augmenting), Disruption Swarm (fast-follower, replacing) and Promethean Fire (fast-follower, augmenting).", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 11", "quote": "The upper-left quadrant, in which monopoly power dominates a technology that is massively labor-replacing, is labeled Titan’s Dominion.", "kind": "scenario" } ] }
+        ],
+        "values": { "siblings": { "value": "Copilot Empire (and its constructive form), Disruption Swarm, Promethean Fire; quadrants of a winner-take-all/fast-follower by replacing/augmenting matrix", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author presents Titan's Dominion as the peril to steer away from.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Conclusion, para. 4; pull-quote after § Conclusion", "quote": "whether AI tends toward the promise of Promethean Fire or the peril of Titan’s Dominion", "kind": "commentary" } ] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The author gives no likelihood for the AI era; which quadrant arrives is open. Historically, he says, this quadrant has been rare, especially as a market outcome.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 16", "quote": "The bottom line is that the jury is out on which quadrant a transformative AI future will occupy.", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Titan's Dominion (history), para. 1", "quote": "Monopolistic control of a broadly labor-replacing technology is rare in human history, particularly as a market outcome.", "kind": "scenario" } ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The policies discussed are US federal ones, set within an AI race between the United States and China; the author also warns of a foreign-led Titan's Dominion.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Complicating Factors, para. 3", "quote": "the race to achieve transformative AI and harvest its benefits is not only among companies but among countries, particularly the United States and China", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, heading", "quote": "mitigates the risk of foreign-led Titan’s Dominion or Disruption Swarm", "kind": "commentary" } ] },
+          { "id": "source.geography.p2", "text": "The quadrant is not placed anywhere; we read it as the US economy, where the policies are aimed, while noting the colonial analogue implies a version imposed on a country from outside.", "basis": "inferred", "reasoning": "Every recommendation is a US federal measure; the Bengal analogue and the 'foreign-led' warning point to a cross-border version.", "rests_on": ["source.geography.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "inferred", "rests_on": ["source.geography.p2"] },
+          "place": { "value": "United States, within a US-China AI race", "basis": "inferred", "rests_on": ["source.geography.p1", "source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The essay dates nothing in the AI quadrants. It speaks of consolidation 'in the years ahead' and a shrinking labour force 'in the decades ahead'.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 5", "quote": "One possibility is that the current intense competition gives way to consolidation in the years ahead", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 15", "quote": "meaning that the labor force will be shrinking in the decades ahead", "kind": "framing" } ] },
+          { "id": "timeline.horizon.p2", "text": "The quadrants are end states compared side by side, with no path described between today and any of them.", "basis": "inferred", "reasoning": "The matrix defines regimes by two attributes and illustrates each with a past era; it never narrates how the AI economy reaches one.", "rests_on": ["source.set.p1", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "the era of transformative AI, undated (years to decades ahead)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "The route the author sketches into concentration: today's competition consolidates if frontier costs keep rising, as US railways did.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 5", "quote": "This pattern would be reminiscent of the railways buildout in the United States in the 19th century, which was initially highly competitive but then consolidated.", "kind": "framing" } ] },
+          { "id": "timeline.events.p2", "text": "In the opening analogue, Bengal's weaving population collapsed within a few generations.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "Introduction, para. 1", "quote": "Deprived of purpose, the population collapses within a few generations.", "kind": "scenario" } ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Titan's Dominion is the quadrant where monopoly power controls a massively labour-replacing technology.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 11", "quote": "The upper-left quadrant, in which monopoly power dominates a technology that is massively labor-replacing", "kind": "scenario" } ] },
+          { "id": "premise.summary.p2", "text": "Its analogues are feudal lords' enforced monopolies on water mills and colonial policies that protected British textiles while stifling Bengal's ability to adapt.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Titan's Dominion (history), para. 2", "quote": "In the medieval period, feudal lords enforced monopolies on water mills", "kind": "scenario" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Titan's Dominion (history), para. 3", "quote": "the technological monopoly of the imperial power is supported and sustained by deliberate policies that restrict who benefits", "kind": "scenario" } ] },
+          { "id": "premise.summary.p3", "text": "The examples show exploitative alliances between labour-replacing technology and political elites.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Titan's Dominion (history), para. 4", "quote": "These examples illustrate the potential for exploitative alliances between labor-replacing technology and political elites.", "kind": "scenario" } ] },
+          { "id": "premise.summary.p4", "text": "In this world one or a few firms own AI that can do most work, and ally with government to protect their position. Workers are displaced across the economy, everyone pays the owners for access, and the gains flow to the firms and their political allies. Democratic control of AI is lost.", "basis": "inferred", "reasoning": "Applies the feudal and colonial analogues to the AI era, using the author's named challenge of forestalling alliances between government and AI interests.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "premise.summary.p3", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Transformative AI in the essay aims to surpass human intelligence in many fields.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "Introduction, para. 8", "quote": "Transformative AI aims to surpass human intelligence across multiple fields.", "kind": "framing" } ] },
+          { "id": "premise.capabilities.p2", "text": "The breadth of what AI can replicate could give it an absolute advantage over so many tasks that demand for labour at prevailing wages collapses.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 8", "quote": "creating an absolute advantage across so many tasks that demand for human labor at prevailing wages collapses", "kind": "framing" } ] },
+          { "id": "premise.capabilities.p3", "text": "AI here outperforms people across most cognitive tasks; physical capability is not discussed, and AI may lack physical presence.", "basis": "inferred", "reasoning": "A massively labour-replacing transformative AI implies an absolute advantage in cognitive work; we assume robotics lags because the essay never discusses it.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "AI capabilities are expanding at unprecedented speed, and firms and AI providers may find replacing workers the easiest way to earn returns.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 8", "quote": "The speed with which AI capabilities are expanding is also unprecedented, giving the economy and labor market less time to adjust", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 8", "quote": "AI providers may find worker replacement the most straightforward way to monetize their technology", "kind": "framing" } ] },
+          { "id": "premise.adoption.p2", "text": "Adoption is fast where it replaces labour, pushed by the monopolist's interest in selling replacement; but the owner, not users, decides how AI is deployed.", "basis": "inferred", "reasoning": "A monopoly provider monetising through replacement drives fast take-up of replacement uses; we assume the pace is fast.", "rests_on": ["premise.adoption.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "inferred", "rests_on": ["premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Frontier costs could put AI out of reach of all but a few giant corporations; huge fixed costs, proprietary models and data flywheels create formidable barriers.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 5; pull-quote in the same section", "quote": "putting it out of reach of all but a few giant corporations", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 2", "quote": "All of these factors create formidable barriers to new entrants and create strong first-mover advantages.", "kind": "framing" } ] },
+          { "id": "premise.provision.p2", "text": "Winner-take-all firms can establish a dominant ecosystem or achieve regulatory capture.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 4", "quote": "establishes a dominant ecosystem with proprietary technology, or achieves regulatory capture", "kind": "framing" } ] },
+          { "id": "premise.provision.p3", "text": "Supply is constrained by energy and semiconductors.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, para. 2", "quote": "The most important physical bottlenecks for AI deployment are energy and semiconductors.", "kind": "commentary" } ] }
+        ],
+        "values": { "concentration": { "value": "near-monopoly", "basis": "cited", "rests_on": ["premise.summary.p1", "premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "In the analogues, the monopoly was imposed or sustained by the political order: private milling was banned, and colonial policy restricted who benefited.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Titan's Dominion (history), para. 2", "quote": "There are historical examples of a political order imposing such a technological monopoly by decree.", "kind": "scenario" } ] },
+          { "id": "premise.policy.p2", "text": "The author names this quadrant's challenge as keeping AI under democratic governance and forestalling exploitative alliances between government and AI firms. His recommendations are kept apart from the scenario.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Five Major Policy Implications, para. 1", "quote": "In Titan’s Dominion, the priority is maintaining democratic governance of AI, forestalling exploitative alliances between government and AI corporate interests", "kind": "commentary" } ] },
+          { "id": "premise.policy.p3", "text": "The quadrant combines market consolidation with state action that protects the monopoly; protective new policy for workers is absent.", "basis": "inferred", "reasoning": "The author says this quadrant is rare as a market outcome and historically rested on decree, so state complicity is part of it.", "rests_on": ["premise.policy.p1", "source.authors_likelihood.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stance": { "value": "mixed", "basis": "inferred", "rests_on": ["premise.policy.p3"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "In the mill analogue, lords appropriated the gains through high fees, and feudal rules blocked the channels through which augmentation could have shared gains.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Titan's Dominion (history), para. 2", "quote": "Peasants were compelled to pay high fees to use the mills, allowing feudal lords to appropriate the economic gains.", "kind": "scenario" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Titan's Dominion (history), para. 2", "quote": "Feudal rules controlling prices and labor services inhibited channels through which augmentation dynamics might have otherwise operated", "kind": "scenario" } ] },
+          { "id": "economy.growth.p2", "text": "Productivity rises sharply but output less: the monopolist restricts access to keep prices high, and collapsing wage income holds back demand.", "basis": "inferred", "reasoning": "Monopoly pricing limits use below the efficient level; falling labour income damps consumption. Sizes are our judgement.", "rests_on": ["economy.growth.p1", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Early evidence: young workers' employment has fallen in AI-exposed occupations where AI automates tasks.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 9", "quote": "employment for young workers has declined in AI-exposed occupations, especially in jobs where AI automates tasks", "kind": "framing" } ] },
+          { "id": "economy.labour.p2", "text": "Employment falls and unemployment rises sharply as cognitive work is replaced across the economy; unlike in the Swarm, the new-industry channel is weak because the owner controls who may build on AI.", "basis": "inferred", "reasoning": "Massive replacement plus monopoly control of complementary uses blocks the usual creation of new work, as feudal rules did.", "rests_on": ["premise.capabilities.p2", "economy.growth.p1", "premise.provision.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "hours": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p2"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["premise.summary.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Typical real wages fall sharply as labour demand collapses at prevailing wages, and monopoly prices on AI-made goods stop cheaper production from offsetting it. Wage inequality and labour's share move sharply against workers.", "basis": "inferred", "reasoning": "Absolute advantage across tasks collapses labour demand; the owner appropriates cost savings as the lords did through fees.", "rests_on": ["premise.capabilities.p2", "economy.growth.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The gains are concentrated in the dominant AI firm or firms and their political allies, as with feudal lords and the imperial power; workers, consumers and dependent countries lose.", "basis": "inferred", "reasoning": "Monopoly over a replacing technology plus policies restricting who benefits.", "rests_on": ["economy.growth.p1", "premise.summary.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "inferred", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "the dominant AI firm(s) and allied political elites", "basis": "inferred", "rests_on": ["economy.gains.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The author warns of exploitative alliances between government and AI corporate interests.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Five Major Policy Implications, para. 1", "quote": "forestalling exploitative alliances between government and AI corporate interests", "kind": "scenario" } ] },
+          { "id": "economy.power.p2", "text": "The AI owners and the state are allied: policy protects the monopoly and restricts who benefits, so the state keeps capacity but uses it for the owners.", "basis": "inferred", "reasoning": "The analogues' defining feature is a political order serving the technology's owners.", "rests_on": ["economy.power.p1", "premise.policy.p1", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "substantial", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Electricity demand from AI will be enormous.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, para. 2", "quote": "electricity demands for the training of frontier models and for inference in the application of AI tools will be enormous in the coming years", "kind": "commentary" } ] },
+          { "id": "economy.prices.p2", "text": "Costs fall but prices do not: the owner charges high fees for AI and AI-made services, as lords did for mills. The typical basket's price is roughly unchanged; access to AI, compute and energy is scarce.", "basis": "inferred", "reasoning": "A monopolist keeps cost savings as margin rather than passing them on.", "rests_on": ["economy.growth.p1", "premise.provision.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "access to AI, compute, energy and semiconductors", "basis": "inferred", "rests_on": ["economy.prices.p2", "premise.provision.p3"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Under today's code, profits, dividends and capital gains face low effective rates.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 1, para. 1", "quote": "Profits, dividends, and capital gains face low effective tax rates", "kind": "commentary" } ] },
+          { "id": "economy.public_finances.p2", "text": "Revenue falls as wages collapse and the allied owners avoid heavier taxes; spending pressure rises sharply; public finances are strained and the state's response serves the owners more than households.", "basis": "inferred", "reasoning": "Labour tax base shrinks; a captured state is unlikely to tax its allies. We assume no reform.", "rests_on": ["economy.public_finances.p1", "economy.wages.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets are stable at the top: the monopolist's profits are protected by policy. Household credit stress rises with unemployment.", "basis": "inferred", "reasoning": "Protected rents secure valuations; we add household debt stress from job loss.", "rests_on": ["economy.power.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "In colonial Bengal, the technology devastated a civilisation of weavers, and Dhaka's population fell from 200,000 to 50,000.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "Introduction, para. 5", "quote": "it devastated an entire civilization of weavers", "kind": "scenario" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "Introduction, para. 5", "quote": "The population of Dhaka fell from 200,000 to 50,000.", "kind": "scenario" } ] },
+          { "id": "economy.international.p2", "text": "Countries without their own AI are exposed as Bengal was: the country hosting the dominant firm gains while others lose their industries and the means to adapt. If the dominant firm is foreign, the US itself is in Bengal's position.", "basis": "inferred", "reasoning": "Applies the colonial analogue and the author's 'foreign-led' warning to cross-border AI dominance.", "rests_on": ["economy.international.p1", "source.geography.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world through job loss and falling pay, fees for access to AI, a strained safety net, and loss of political voice.", "basis": "inferred", "reasoning": "Follows the labour, price, fiscal and power mechanisms.", "rests_on": ["economy.labour.p2", "economy.prices.p2", "economy.public_finances.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages; fees for AI access; taxes and benefits; political voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Effort no longer leads to a better life for most: work is replaced across the economy, the new-work channel is blocked by the owner's control, and the opening vignette's population 'deprived of purpose' is the image.", "basis": "inferred", "reasoning": "Massive replacement without augmentation channels.", "rests_on": ["economy.labour.p2", "economy.wages.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Driven by AI's absolute advantage, monopoly control of its uses, and appropriation of the gains.", "basis": "inferred", "reasoning": "Points to capabilities, labour and growth.", "rests_on": ["premise.capabilities.p2", "economy.labour.p2", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Lose heavily: entry-level cognitive work is automated first and few new routes open.", "basis": "inferred", "reasoning": "Early evidence on young workers; blocked new work.", "rests_on": ["economy.labour.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit hardest: their skilled work is replaced wholesale, like Bengal's weavers.", "basis": "inferred", "reasoning": "The analogue's losers were skilled producers whose craft the technology replicated.", "rests_on": ["economy.international.p1", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Lose least: AI lacks physical presence, but displaced workers crowd in.", "basis": "inferred", "reasoning": "Physical work is less exposed; labour supply rises.", "rests_on": ["premise.capabilities.p3", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose moderately: routine work goes and competition for low-paid jobs rises.", "basis": "inferred", "reasoning": "Crowding.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Lose moderately: late-career displacement with little chance to retrain; retirees are not directly exposed.", "basis": "inferred", "reasoning": "Shorter horizons; we add that assumption.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Owners of the dominant AI gain enormously; other business owners pay fees and gain less.", "basis": "inferred", "reasoning": "The monopolist appropriates gains, as lords did through fees.", "rests_on": ["economy.growth.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p1", "social_contract.effort.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials slip out of reach: incomes fall while monopoly fees keep the prices of AI-made goods and services high, and AI's power demand presses on energy.", "basis": "inferred", "reasoning": "Falling wages against prices held up by monopoly.", "rests_on": ["economy.wages.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Driven by monopoly pricing and collapsing labour income.", "basis": "inferred", "reasoning": "Points to prices and wages.", "rests_on": ["economy.prices.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Much worse: little income.", "basis": "inferred", "reasoning": "Blocked entry.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Worse: large income falls against costs set by past incomes.", "basis": "inferred", "reasoning": "Largest income loss; we assume committed costs adjust slowly.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Worse: pay held down by crowding.", "basis": "inferred", "reasoning": "Crowding.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Hit hardest: lost work, a strained safety net and fees for essential services.", "basis": "inferred", "reasoning": "Like peasants compelled to pay mill fees, those with least must pay the owner for necessities.", "rests_on": ["economy.growth.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Least affected: retirees' incomes do not depend on wages, though pensions face pressure.", "basis": "inferred", "reasoning": "Insulation from labour market.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Little change.", "basis": "inferred", "reasoning": "Small budget share.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net erodes: need soars, revenue falls, and a state allied with the AI owners has little interest in taxing them to pay for support.", "basis": "inferred", "reasoning": "Strained finances plus captured priorities.", "rests_on": ["economy.public_finances.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Driven by a shrinking labour tax base and state capture.", "basis": "inferred", "reasoning": "Points to public finances and power.", "rests_on": ["economy.public_finances.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Much worse: little contribution history and few jobs.", "basis": "inferred", "reasoning": "We assume eligibility depends on past work.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Much worse: support replaces little of lost pay.", "basis": "inferred", "reasoning": "Capped benefits against large losses.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Worse as services are stretched.", "basis": "inferred", "reasoning": "General strain.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Hit hardest: most reliant on support as it erodes.", "basis": "inferred", "reasoning": "Greatest reliance.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Worse, but pensions are cut last.", "basis": "inferred", "reasoning": "We assume pensions are politically protected.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected; their taxes stay low.", "basis": "inferred", "reasoning": "Captured policy.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Time is freed but meaning is lost: forced idleness without income, the condition the essay's opening calls being 'deprived of purpose'.", "basis": "inferred", "reasoning": "Mass displacement without income or new roles.", "rests_on": ["timeline.events.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Driven by large-scale replacement and the blocked creation of new work.", "basis": "inferred", "reasoning": "Points to labour.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Worse: no route into working life.", "basis": "inferred", "reasoning": "Blocked entry.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Hit hardest: loss of occupational identity.", "basis": "inferred", "reasoning": "Largest displacement.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Slightly worse: more precarious, crowded work.", "basis": "inferred", "reasoning": "Crowding.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Worse: precarious work and declining communities.", "basis": "inferred", "reasoning": "Displacement and fiscal strain.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Least affected; retirees are outside the labour market.", "basis": "inferred", "reasoning": "Insulation.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Votes count for much less: AI owners and government form an exploitative alliance, democratic governance of AI is lost, and policy restricts who benefits, as in the feudal and colonial analogues.", "basis": "inferred", "reasoning": "The quadrant's defining risk is the government-AI alliance.", "rests_on": ["economy.power.p1", "economy.power.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Driven by concentrated control of the economy's key technology, converted into political power.", "basis": "inferred", "reasoning": "Points to power.", "rests_on": ["economy.power.p2", "premise.provision.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Much less voice.", "basis": "inferred", "reasoning": "General disempowerment plus weak economic standing.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Less voice, but education and networks let them resist somewhat.", "basis": "inferred", "reasoning": "We assume resources sustain some voice.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Much less voice as bargaining power falls.", "basis": "inferred", "reasoning": "Labour surplus.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Hit hardest: dependent on a state that serves the owners, like peasants under the lords.", "basis": "inferred", "reasoning": "Greatest dependence on captured institutions.", "rests_on": ["social_contract.say.what.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Much less voice.", "basis": "inferred", "reasoning": "General disempowerment.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] AI owners gain dominant influence.", "basis": "inferred", "reasoning": "The alliance.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Progress is not shared: what AI makes possible is available only on the owner's terms and fees, and the wealth it creates goes to the owners and their allies.", "basis": "inferred", "reasoning": "Monopoly access fees and appropriation, as with the mills.", "rests_on": ["economy.growth.p1", "economy.gains.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Driven by monopoly control and policies that restrict who benefits.", "basis": "inferred", "reasoning": "Points to gains and power.", "rests_on": ["economy.gains.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Worse: little income to pay for access.", "basis": "inferred", "reasoning": "Access depends on income.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Worse: the technology takes their livelihood.", "basis": "inferred", "reasoning": "Largest income loss.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Slightly worse.", "basis": "inferred", "reasoning": "Smaller income loss, fees for access.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Hit hardest: priced out of AI-enabled health, advice and education.", "basis": "inferred", "reasoning": "Fees exclude those with least.", "rests_on": ["economy.prices.p2", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Slightly worse: some access to AI services, paid from pensions.", "basis": "inferred", "reasoning": "Insulated income, fees for access.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] AI owners capture nearly all the gains.", "basis": "inferred", "reasoning": "Appropriation.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "It needs consolidation: scaling laws hold and efficiency gains stall, so only a few giants can afford the frontier.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 5", "quote": "while gains from algorithmic and systems efficiency slow or plateau", "kind": "framing" } ] },
+          { "id": "conditions.conditions.p2", "text": "It needs the political system to serve the owners; the author stresses that outcomes came from technology interacting with the political system, not technology alone.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Titan's Dominion (history), para. 4; pull-quote in the same section", "quote": "the interaction of that technology with the prevailing political system and the interests that system was organized", "kind": "scenario" } ] },
+          { "id": "conditions.conditions.p3", "text": "Democratic governance rules, antitrust triggers and capital taxation are the author's levers against it; augmentation would turn it into Copilot Empire, and diffusion into Disruption Swarm.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 4, heading", "quote": "Promotes safe diffusion in Promethean Fire and responsible use in Copilot Empire & reduces harms in Disruption Swarm and Titan’s Dominion", "kind": "commentary" } ] }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Misalignment is a stated risk in every quadrant.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Complicating Factors, para. 2; pull-quote in the same section", "quote": "Technologists warn that the complexity and opacity of AI systems mean there is a meaningful risk", "kind": "framing" } ] },
+          { "id": "other.other.p2", "text": "AI leadership offers military superiority as well as economic dynamism, raising the stakes of who holds the monopoly.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Complicating Factors, para. 3", "quote": "Leadership in transformative AI offers the promise of economic dynamism, military superiority, and centrality as a global partner to other nations.", "kind": "framing" } ] },
+          { "id": "other.other.p3", "text": "With control concentrated and the state allied, independent checks on safety and bias are weak.", "basis": "inferred", "reasoning": "A captured state is unlikely to police its ally.", "rests_on": ["economy.power.p2", "other.other.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The essay gives the cost of frontier training and infrastructure, and Dhaka's population collapse in the colonial analogue.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 2", "quote": "initial training for a new model running into the hundreds of millions of dollars", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "Introduction, para. 5", "quote": "The population of Dhaka fell from 200,000 to 50,000.", "kind": "scenario" } ] }
+        ],
+        "values": { "figures": [
+          { "label": "Initial training cost of a new frontier model", "value": "hundreds of millions", "unit": "US dollars", "year": 2025, "locator": "§ Which Quadrant Is Our AI Future?, para. 2", "basis": "cited" },
+          { "label": "Computational infrastructure to train and serve models", "value": "hundreds of billions", "unit": "US dollars", "year": 2025, "locator": "§ Which Quadrant Is Our AI Future?, para. 2", "basis": "cited" },
+          { "label": "Population of Dhaka during the collapse of Bengal's textile industry (historical analogue)", "value": "200,000 to 50,000", "unit": "people", "year": "18th-19th century", "locator": "Introduction, para. 5", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Titan's Dominion is the quadrant of Toloui's matrix where monopoly power controls a massively labour-replacing AI.", "refs": ["premise.summary.p1", "source.set.p2"] },
+      { "text": "Its analogues are feudal mill monopolies and colonial policy toward Bengal, where technology allied with political elites devastated a civilisation of weavers.", "refs": ["premise.summary.p2", "premise.summary.p3", "economy.international.p1"] },
+      { "text": "We read it as a world where a few AI owners, allied with government, replace work across the economy, charge for access and keep the gains.", "refs": ["premise.summary.p4"] },
+      { "text": "The author presents it as the peril to avoid, rare in history as a market outcome; he gives no likelihood for the AI era.", "refs": ["source.framing.p1", "source.authors_likelihood.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "In the mill analogue, lords appropriated the gains through fees, and feudal rules blocked the channels that might have shared them.", "refs": ["economy.growth.p1"] },
+        { "text": "We infer productivity rises sharply but output less, held back by monopoly pricing and collapsing wage income.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "Young workers' employment is already falling in AI-exposed jobs.", "refs": ["economy.labour.p1"] },
+        { "text": "We infer employment falls sharply, with the usual creation of new work blocked by the owner's control.", "refs": ["economy.labour.p2"] }
+      ],
+      "wages": [
+        { "text": "We infer typical real wages fall sharply and labour's share collapses, since monopoly prices stop cheaper production from reaching households.", "refs": ["economy.wages.p1"] }
+      ],
+      "gains": [
+        { "text": "Gains concentrate in the dominant AI firms and their political allies.", "refs": ["economy.gains.p1", "economy.gains.distribution"] }
+      ],
+      "power": [
+        { "text": "The author's named danger is an exploitative alliance between government and AI interests.", "refs": ["economy.power.p1"] },
+        { "text": "We infer substantial state capture, with policy protecting the monopoly.", "refs": ["economy.power.p2", "economy.power.state_capture"] }
+      ],
+      "prices": [
+        { "text": "We infer costs fall but prices do not, as the owner charges fees for AI, like the mill lords; access to AI, compute and energy is scarce.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Profits are already lightly taxed.", "refs": ["economy.public_finances.p1"] },
+        { "text": "We infer revenue falls and spending pressure rises sharply, with a captured state reluctant to tax its allies.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "In colonial Bengal, Dhaka's population fell from 200,000 to 50,000.", "refs": ["economy.international.p1"] },
+        { "text": "We infer countries without their own AI face Bengal's fate, including the US if the dominant firm is foreign, as the author warns.", "refs": ["economy.international.p2", "source.geography.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through job loss, fees for AI access, an eroding safety net and loss of political voice.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Effort no longer leads to a better life for most, as work is replaced and new routes are blocked.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Professionals are hit hardest, like Bengal's weavers; in-person workers lose least because AI lacks physical presence.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p3"] }
+      ],
+      "essentials": [
+        { "text": "Essentials slip out of reach as incomes fall while monopoly fees keep prices up.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Low-income households are hit hardest; retirees least.", "refs": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "The safety net erodes as need soars and a state allied with AI owners declines to tax them.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "Low-income households lose most.", "refs": ["social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "Time is freed but purpose lost, the condition the essay's opening describes.", "refs": ["social_contract.time.what.p1", "timeline.events.p2"] },
+        { "text": "Displaced professionals lose most; retirees least.", "refs": ["social_contract.time.who.p2", "social_contract.time.who.p5"] }
+      ],
+      "say": [
+        { "text": "Votes count for much less as AI owners and government ally and democratic control of AI is lost.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "Low-income households lose most voice; AI owners gain dominant influence.", "refs": ["social_contract.say.who.p4", "social_contract.say.who.p6"] }
+      ],
+      "progress": [
+        { "text": "Progress is not shared: AI's benefits come on the owner's terms and its wealth goes to owners and allies.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Low-income households are priced out most.", "refs": ["social_contract.progress.who.p4"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise breaks for the typical household and every gap widens, because one owner controls both the technology that replaces work and, through its alliance with government, the rules.", "refs": ["social_contract.effort.typical", "social_contract.say.typical", "economy.power.p2"] }
+    ],
+    "inference_notes": [
+      { "text": "The essay defines the quadrant in one sentence and gives feudal and colonial analogues; nearly every claim about the AI-era economy and households here is our inference.", "refs": ["source.reading.p3"] },
+      { "text": "Cited material covers the analogues' appropriation of gains, the alliance between technology and political elites, and the Dhaka figure.", "refs": ["economy.growth.p1", "premise.summary.p3", "economy.international.p1"] },
+      { "text": "Group rankings, flat prices and the fiscal and finance judgements are assumed and low-confidence.", "refs": ["economy.prices.p2", "economy.public_finances.p2", "economy.finance.p1"] }
+    ]
+  }
+}

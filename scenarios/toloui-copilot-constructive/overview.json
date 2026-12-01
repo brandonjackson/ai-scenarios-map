@@ -1,0 +1,543 @@
+{
+  "id": "toloui-copilot-constructive",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "toloui-titans-swarms-2025", "file": "fulltext.txt", "sha256": "30568a7b8c77a72c85098b49e0e19da0066098d51fa6ffd800b5b8945298afb0" }],
+  "baseline": "the time of writing (2025), in the United States",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of Ramin Toloui's essay 'Titans, Swarms, or Human Renaissance?' (Digitalist Papers Vol. 2, web page, December 2025), skipping the endnotes. There is one version.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are the essay's section headings with the paragraph number inside that section; pull-quotes are not counted, and where a quoted sentence is repeated as a pull-quote both places are listed. The text before the first heading is called 'Introduction'. The four historical sub-sections are marked '(history)'.", "basis": "record" },
+          { "id": "source.reading.p3", "text": "The essay names a 'constructive form' and 'positive version' of Copilot Empire as a goal but never describes it. We read it as Copilot Empire with the author's recommended guardrails in place: tax reform, augmenting innovation and training, modernised antitrust, and safety and democratic governance. Its contents are therefore our reading of the recommendations; the unguarded quadrant is a separate overview (toloui-copilot).", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "Copilot Empire is one quadrant of a 2x2 matrix built from two attributes: winner-take-all versus fast-follower market dynamics, and labour-replacing versus labour-augmenting technology.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 3", "quote": "The first attribute is the extent to which a technology displays winner-take-all versus fast-follower dynamics.", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 6", "quote": "The second attribute is the extent to which a technology exhibits labor-replacing versus labor-augmenting characteristics.", "kind": "framing" } ] },
+          { "id": "source.set.p2", "text": "It is the winner-take-all, labour-augmenting quadrant. Its siblings are Titan's Dominion, Disruption Swarm and Promethean Fire.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 11", "quote": "monopolistic forces are strong alongside a technology that is labor-augmenting in character, is labeled the Copilot Empire", "kind": "scenario" } ] },
+          { "id": "source.set.p3", "text": "The author distinguishes a constructive form of Copilot Empire, which pro-competition policy promotes.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 3, heading", "quote": "Promotes Promethean Fire or the constructive form of Copilot Empire", "kind": "scenario" } ] }
+        ],
+        "values": { "siblings": { "value": "Titan's Dominion, Disruption Swarm, Promethean Fire, and the unguarded Copilot Empire", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2", "source.set.p3"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author presents the positive version of Copilot Empire as one of two desirable end states that policy should steer toward.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Five Major Policy Implications, para. 2", "quote": "specifically, the positive versions of the Promethean Fire and Copilot Empire quadrants", "kind": "commentary" } ] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The author gives no likelihood: which quadrant arrives is open and depends on choices, not on the technology alone.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 16", "quote": "The bottom line is that the jury is out on which quadrant a transformative AI future will occupy.", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 16", "quote": "the answer is not deterministically ordained by the characteristics of the technology alone", "kind": "framing" } ] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The policies discussed are US federal ones, set within an AI race between the United States and China.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Complicating Factors, para. 3", "quote": "the race to achieve transformative AI and harvest its benefits is not only among companies but among countries, particularly the United States and China", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, para. 2", "quote": "Programs initiated under the CHIPS and Science Act of 2022 to bolster onshore fabrication", "kind": "commentary" } ] },
+          { "id": "source.geography.p2", "text": "The constructive form is defined by US federal policies, so we place it in the United States.", "basis": "inferred", "reasoning": "Every recommended measure is a US federal one.", "rests_on": ["source.geography.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "inferred", "rests_on": ["source.geography.p2"] },
+          "place": { "value": "United States, within a US-China AI race", "basis": "inferred", "rests_on": ["source.geography.p1", "source.geography.p2"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The essay dates nothing in the AI quadrants. It speaks of consolidation 'in the years ahead' and a shrinking labour force 'in the decades ahead'.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 5", "quote": "One possibility is that the current intense competition gives way to consolidation in the years ahead", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 15", "quote": "meaning that the labor force will be shrinking in the decades ahead", "kind": "framing" } ] },
+          { "id": "timeline.horizon.p2", "text": "The quadrants are end states compared side by side, with no path described between today and any of them.", "basis": "inferred", "reasoning": "The matrix defines regimes by two attributes and illustrates each with a past era; it never narrates how the AI economy reaches one.", "rests_on": ["source.set.p1", "timeline.horizon.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "comparison", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "the era of transformative AI, undated (years to decades ahead)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "The route into the quadrant: today's competition consolidates if frontier costs keep rising, as US railways did.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 5", "quote": "This pattern would be reminiscent of the railways buildout in the United States in the 19th century, which was initially highly competitive but then consolidated.", "kind": "framing" } ] },
+          { "id": "timeline.events.p2", "text": "The policy design is 'guardrails and triggers': basic rules first, with further interventions prepared in advance and escalated if the market warrants.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 3, para. 1", "quote": "while preparing an advance roadmap of further interventions to be deployed if the evolution of the technology and market structure warrant escalation", "kind": "commentary" } ] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Copilot Empire is the quadrant where a few firms control AI but the technology mainly augments human work.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Copilot Empire (history), para. 1", "quote": "Economic history has many more examples of concentrated control of technologies that augmented human labor.", "kind": "scenario" } ] },
+          { "id": "premise.summary.p2", "text": "In the analogue, monopoly excesses produced antitrust law and regulation, and organised labour pressed workers' interests; these institutions later shaped the AT&T-to-Google era.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Copilot Empire (history), para. 4", "quote": "The excesses of the monopolies produced landmark antitrust legislation, jurisprudence, and regulatory innovation", "kind": "scenario" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Copilot Empire (history), para. 4", "quote": "a rising organized-labor movement pressed the interests of workers in this era of rapid change", "kind": "scenario" } ] },
+          { "id": "premise.summary.p3", "text": "The quadrant's challenge is harnessing AI's productive power while reining in monopoly abuses.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Five Major Policy Implications, para. 1", "quote": "in Copilot Empire, it is harnessing the productive power of AI while reining in potential monopolistic abuses", "kind": "scenario" } ] },
+          { "id": "premise.summary.p4", "text": "In this world a few giant firms still run the frontier models, but interoperability, portability and antitrust triggers keep them contestable; payroll taxes fall and capital taxes rise; public money backs worker-augmenting AI and training. AI raises most workers' productivity and the gains spread widely.", "basis": "inferred", "reasoning": "Combines the quadrant definition with the author's recommendations, which he says promote its constructive form.", "rests_on": ["premise.summary.p1", "source.set.p3", "premise.policy.p1", "premise.policy.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Transformative AI in the essay aims to surpass human intelligence in many fields.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "Introduction, para. 8", "quote": "Transformative AI aims to surpass human intelligence across multiple fields.", "kind": "framing" } ] },
+          { "id": "premise.capabilities.p2", "text": "Even advanced AI may lack human attributes such as empathy, physical presence, judgment and leadership, leaving room for human-AI complementarity.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 11; pull-quote in the same section", "quote": "like empathy, personal connection, physical presence, judgment, imagination, and leadership", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 11", "quote": "This points to the potential for complementarities between human and transformative AI capabilities in the workplace.", "kind": "framing" } ] },
+          { "id": "premise.capabilities.p3", "text": "We read AI here as able to do most cognitive tasks but with little physical capability; augmentation comes from complementary human attributes and from policy that rewards it.", "basis": "inferred", "reasoning": "The essay's transformative AI is highly capable; physical presence is among the attributes it may lack and robotics is never discussed, so we assume little physical capability.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The author proposes data-sharing rules, regulatory sandboxes and extension programmes to spread AI to small firms.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, para. 3", "quote": "to promote diffusion of safe and reliable AI models to small enterprises", "kind": "commentary" } ] },
+          { "id": "premise.adoption.p2", "text": "Adoption is gradual but wide: augmentation needs reorganisation and training, which policy supports, and switching rules let firms of all sizes buy AI on fair terms.", "basis": "inferred", "reasoning": "Augmentation is slower to implement than replacement; diffusion policies and interoperability widen uptake.", "rests_on": ["premise.adoption.p1", "premise.policy.p1", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "inferred", "rests_on": ["premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "If scaling laws hold and efficiency gains stall, frontier costs could put AI out of reach of all but a few giant corporations.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 5; pull-quote in the same section", "quote": "putting it out of reach of all but a few giant corporations", "kind": "framing" } ] },
+          { "id": "premise.provision.p2", "text": "Supply is constrained by energy and semiconductors.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, para. 2", "quote": "The most important physical bottlenecks for AI deployment are energy and semiconductors.", "kind": "commentary" } ] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1", "premise.summary.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Competition guardrails: interoperable APIs, data portability, bans on exclusivity, and cloud non-discrimination rules, with tougher interventions in reserve.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 3, para. 2", "quote": "standards-based interoperability requirements, such as well-documented, stable, and nondiscriminatory application programming interfaces (APIs) accessible to third parties", "kind": "commentary" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 3, para. 2", "quote": "requiring AI providers to enable customers to move their AI interaction data between providers in machine-readable formats", "kind": "commentary" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 3, para. 3", "quote": "an even more intrusive set of regulatory interventions may be needed to prevent rent extraction and stifled innovation", "kind": "commentary" } ] },
+          { "id": "premise.policy.p2", "text": "Tax reform: cut payroll taxes, paid for by higher taxes on capital or on super-normal AI rents, and revive a public option for health insurance.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 1, para. 2", "quote": "This could include the reduction of Social Security and Medicare payroll taxes at the federal level, paid for by an earmarked stream of revenues from higher taxes on capital.", "kind": "commentary" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 1, para. 2", "quote": "Or they could focus on the largest concentrations of super-normal AI-related profits and rents, if winner-take-all dynamics dominate.", "kind": "commentary" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 1, para. 2", "quote": "debates on proposals such as the public option for medical insurance should be revived", "kind": "commentary" } ] },
+          { "id": "premise.policy.p3", "text": "Augmentation and training: R&D grants and procurement favouring worker-augmenting AI, federal support for training and apprenticeships, and a voluntary labour-enhancing AI certification.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 2, para. 1", "quote": "government procurement must demand AI solutions that build in-house expertise by empowering public servants with AI copilots", "kind": "commentary" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 2, para. 2", "quote": "Federal grants to defray the costs of company training programs and collaborative AI adoption recognize that the human capital produced is a public good.", "kind": "commentary" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 2, para. 3", "quote": "creating a reputational incentive for labor-augmenting AI deployment", "kind": "commentary" } ] },
+          { "id": "premise.policy.p4", "text": "Governance: disclosure of AI use in consequential decisions, with human review and appeal, plus safety reporting and evaluations.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 4, para. 2", "quote": "clear and plain-language disclosure of when and how AI is used in consequential decisions", "kind": "commentary" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 4, para. 2", "quote": "along with a meaningful human-review backstop and specified appeal mechanisms", "kind": "commentary" } ] },
+          { "id": "premise.policy.p5", "text": "This version depends on these policies being enacted; without them it is the unguarded Copilot Empire.", "basis": "inferred", "reasoning": "The constructive form is defined by the author's recommendations.", "rests_on": ["source.reading.p3", "source.set.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "on", "basis": "inferred", "rests_on": ["premise.policy.p5"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "In the analogue, concentrated technologies were massively catalytic for the economy; overall living standards and employment rose.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Copilot Empire (history), para. 3", "quote": "These innovations proved to be massively catalytic", "kind": "scenario" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Copilot Empire (history), para. 6", "quote": "Overall living standards and employment have risen during this period.", "kind": "scenario" } ] },
+          { "id": "economy.growth.p2", "text": "Output and productivity rise strongly; contestability rules keep the platforms innovating and stop rents choking downstream use.", "basis": "inferred", "reasoning": "Augmenting AI raises output; guardrails aim to prevent 'rent extraction and stifled innovation'. Size is our judgement.", "rests_on": ["economy.growth.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "The author argues today's tax code makes hiring costly and pushes firms to replace workers with AI for small gains.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 1, para. 1", "quote": "incentivizes large-scale capital investment in AI to replace workers for even small efficiency gains", "kind": "commentary" } ] },
+          { "id": "economy.labour.p2", "text": "Early evidence: AI lifts less-experienced workers most in some sectors, but young workers' employment has fallen in AI-exposed jobs.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 10", "quote": "In some sectors it is less-experienced workers whose productivity increased the most", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 9", "quote": "employment for young workers has declined in AI-exposed occupations, especially in jobs where AI automates tasks", "kind": "framing" } ] },
+          { "id": "economy.labour.p3", "text": "A shrinking working-age population could offset any labour-saving bias.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 15", "quote": "meaning that the labor force will be shrinking in the decades ahead", "kind": "framing" } ] },
+          { "id": "economy.labour.p4", "text": "Employment rises moderately and unemployment falls slightly: lower payroll taxes make hiring cheaper, procurement and certification reward augmentation, and training eases moves into new roles. Hours are unchanged.", "basis": "inferred", "reasoning": "Removing the tax bias toward replacement plus augmenting technology raises labour demand; the essay says nothing on hours.", "rests_on": ["economy.labour.p1", "premise.policy.p2", "premise.policy.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "unemployment": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["source.set.p2", "premise.summary.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "In the unguarded analogue, high-skilled wages surged while lower-skilled wages stagnated or fell.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Copilot Empire (history), para. 6", "quote": "Wages for high-skilled workers have surged, while wages for lower-skilled workers have stagnated or fallen.", "kind": "sibling" } ] },
+          { "id": "economy.wages.p2", "text": "Typical real wages rise moderately. The skill gap stays roughly where it is, because payroll-tax cuts and training lift lower earners while AI tools favour the skilled; labour's share holds as rents are taxed and contested.", "basis": "inferred", "reasoning": "Policy offsets the analogue's polarisation; we assume the offset is roughly complete, which the essay does not claim.", "rests_on": ["economy.wages.p1", "premise.policy.p2", "premise.policy.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Winner-take-all markets let the leading firm capture most of the market.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ A Typology for Technological Revolutions, para. 4", "quote": "A winner-take-all technology is one in which the leading firm tends to capture most or all of the market.", "kind": "framing" } ] },
+          { "id": "economy.gains.p2", "text": "Gains spread broadly: platforms still earn large profits, but switching rules cap their prices, taxes on capital fund lower payroll taxes, and augmentation lifts pay.", "basis": "inferred", "reasoning": "Each guardrail moves surplus from providers to customers or workers.", "rests_on": ["economy.gains.p1", "premise.policy.p1", "premise.policy.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "broad", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "workers and consumers broadly, with platform owners still earning large returns", "basis": "inferred", "rests_on": ["economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "The author wants antitrust agencies to expand teams with expertise in cloud economics and AI systems.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 3, para. 3", "quote": "agencies like the Department of Justice and Federal Trade Commission should continue to expand their teams focusing on technology and AI competition issues", "kind": "commentary" } ] },
+          { "id": "economy.power.p2", "text": "The state keeps and strengthens its capacity to act on the platforms; there is no capture, as in the analogue where antitrust reined in monopolies.", "basis": "inferred", "reasoning": "Expanded agency capacity and pre-set triggers counter the platforms' political weight.", "rests_on": ["economy.power.p1", "premise.policy.p1", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Electricity demand from AI will be enormous; the author asks for safeguards so higher utility prices do not fall on households.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, para. 2", "quote": "electricity demands for the training of frontier models and for inference in the application of AI tools will be enormous in the coming years", "kind": "commentary" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, para. 2", "quote": "with safeguards to avoid shifting higher utility prices onto households and small businesses", "kind": "commentary" } ] },
+          { "id": "economy.prices.p2", "text": "The typical basket gets moderately cheaper: productivity lowers costs and switching rules force platforms to pass more of the gain through; utility safeguards shield household power bills. Frontier compute, chips and energy stay scarce.", "basis": "inferred", "reasoning": "Lower switching costs raise competition on price; we assume the safeguards work.", "rests_on": ["economy.growth.p2", "premise.policy.p1", "economy.prices.p1", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "frontier compute, semiconductors and energy", "basis": "cited", "rests_on": ["premise.provision.p1", "premise.provision.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The author describes tax reform as a flexible lever: less adjustment if AI proves augmenting.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 1, para. 3", "quote": "Should the technology take on a more labor-augmenting character, less adjustment in rates would be needed.", "kind": "commentary" } ] },
+          { "id": "economy.public_finances.p2", "text": "The tax mix shifts from labour to capital and AI rents, roughly revenue-neutral; spending rises slightly for training, R&D and a public health option; growth keeps the overall position steady.", "basis": "inferred", "reasoning": "The payroll cut is paid for by an earmarked capital tax; new programmes add modest spending. We assume growth covers it.", "rests_on": ["premise.policy.p2", "premise.policy.p3", "economy.public_finances.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "tax-more", "basis": "cited", "rests_on": ["premise.policy.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Frontier models need hundreds of millions to train and hundreds of billions in infrastructure.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 2", "quote": "initial training for a new model running into the hundreds of millions of dollars", "kind": "framing" } ] },
+          { "id": "economy.finance.p2", "text": "Markets are stable: the leading firms recover their investment, though with lower margins than unguarded monopolies, and predictable 'triggers' reduce regulatory surprise.", "basis": "inferred", "reasoning": "Concentration makes fixed costs recoverable; advance rules lower policy risk. We assume no crisis.", "rests_on": ["economy.finance.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Leadership in AI promises dynamism, military superiority and centrality as a global partner; the author wants chip supply chains built with allies.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Complicating Factors, para. 3", "quote": "Leadership in transformative AI offers the promise of economic dynamism, military superiority, and centrality as a global partner to other nations.", "kind": "framing" },
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 5, para. 2", "quote": "paired with partnerships with allies for upstream critical materials", "kind": "commentary" } ] },
+          { "id": "economy.international.p2", "text": "The US hosts leading platforms and gains from them; interoperability rules make it easier for foreign firms and users to switch, softening dependence.", "basis": "inferred", "reasoning": "We assume the dominant firms are American; switching rules apply to all customers.", "rests_on": ["economy.international.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through jobs and take-home pay (lower payroll taxes, augmenting work), then prices, health insurance options and training.", "basis": "inferred", "reasoning": "These are the channels the policies act through.", "rests_on": ["economy.labour.p4", "economy.wages.p2", "economy.prices.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "jobs and take-home pay; prices; health insurance and training; taxes", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stays central and pays better. Hiring is cheaper, training and apprenticeships open routes into AI-augmented jobs, and firms are steered toward augmenting rather than replacing workers.", "basis": "inferred", "reasoning": "Payroll-tax cuts, training support and augmentation incentives.", "rests_on": ["economy.labour.p4", "economy.wages.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Driven by removing the tax bias toward replacement, public support for augmentation and training, and contested platform rents.", "basis": "inferred", "reasoning": "Points to the labour, wage and policy passages.", "rests_on": ["economy.labour.p1", "economy.labour.p4", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Gain most: cheaper hiring, apprenticeships and tools that lift the less experienced reverse the early decline in entry-level hiring.", "basis": "inferred", "reasoning": "Policies target exactly the entry-level channel the early evidence flags; we assume they succeed.", "rests_on": ["economy.labour.p2", "premise.policy.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Gain moderately from augmentation.", "basis": "inferred", "reasoning": "AI tools raise their productivity and pay.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Gain slightly: lower payroll taxes raise take-home pay and hiring, though AI changes their work little.", "basis": "inferred", "reasoning": "Tax effect on labour costs; AI lacks physical presence.", "rests_on": ["premise.policy.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Gain moderately: payroll-tax cuts matter most at low wages and training opens better jobs.", "basis": "inferred", "reasoning": "Payroll taxes are a larger share of low earners' tax; we add that fact.", "rests_on": ["premise.policy.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Gain least: returns to retraining are shorter for them, though a shrinking workforce keeps them in demand.", "basis": "inferred", "reasoning": "Shorter remaining careers limit training payoffs; we add that assumption.", "rests_on": ["premise.policy.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain moderately; higher capital taxes and contested rents cap their share.", "basis": "inferred", "reasoning": "Tax and competition policy.", "rests_on": ["premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4", "social_contract.effort.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials get easier to afford: prices fall moderately, take-home pay rises, a public health option lowers insurance costs, and utility safeguards protect power bills.", "basis": "inferred", "reasoning": "Combines price, wage and policy effects; we assume the public option and safeguards are enacted and work.", "rests_on": ["economy.prices.p2", "economy.wages.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Driven by competitive pass-through enforced by switching rules, wage growth and health insurance reform.", "basis": "inferred", "reasoning": "Points to prices, wages and tax policy.", "rests_on": ["economy.prices.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Better off from jobs, pay and cheaper insurance.", "basis": "inferred", "reasoning": "General effects.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Slightly better; essentials are a smaller share of their budgets.", "basis": "inferred", "reasoning": "Budget shares.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Better off: a public option with employer buy-in helps where job-based cover is thin.", "basis": "inferred", "reasoning": "We assume in-person workers more often lack good employer cover.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain most: cheaper goods, higher take-home pay and shielded power bills matter most to them.", "basis": "inferred", "reasoning": "Essentials take the largest budget share at low incomes.", "rests_on": ["social_contract.essentials.what.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Slightly better: retirees already have Medicare, so the public option adds less, and care stays labour-intensive.", "basis": "inferred", "reasoning": "We add Medicare coverage of retirees and labour-intensive care.", "rests_on": ["premise.policy.p2", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Little change.", "basis": "inferred", "reasoning": "Small budget share.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net strengthens modestly: health cover is less tied to a job, training is publicly supported, and the tax system can be dialled up toward wage subsidies or transfers if replacement grows.", "basis": "inferred", "reasoning": "Public option, training grants and the author's 'proactive but flexible' tax lever.", "rests_on": ["premise.policy.p2", "premise.policy.p3", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.what.p2", "text": "If replacement and concentration grow, the author would add larger income supports, up to transfers not linked to work.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 1, para. 3", "quote": "or even non-employment-linked transfers to share the fruits of AI-generated abundance", "kind": "commentary" } ] } ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Driven by tax reform that funds labour-side support from capital, and by low displacement in an augmenting world.", "basis": "inferred", "reasoning": "Points to policy and labour.", "rests_on": ["premise.policy.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Slightly better: training support and portable health cover.", "basis": "inferred", "reasoning": "Policy reach.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Little change; they rarely draw on it.", "basis": "inferred", "reasoning": "Low need.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Slightly better from a public health option.", "basis": "inferred", "reasoning": "Health cover less tied to employer.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain most: health cover, training and a tax lever ready for wage subsidies.", "basis": "inferred", "reasoning": "Policies are aimed at them.", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Little change; payroll-tax cuts are replaced by earmarked capital revenue, so Social Security and Medicare funding holds.", "basis": "inferred", "reasoning": "The author ties the cut to an earmarked replacement stream.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Pay more tax to fund it.", "basis": "inferred", "reasoning": "Higher taxes on capital.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Time is roughly unchanged: paid hours stay the same, and AI copilots take some routine tasks off workers' plates.", "basis": "inferred", "reasoning": "The essay says nothing on hours; augmentation shifts task mix rather than hours.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Driven by augmentation that changes task content rather than hours.", "basis": "inferred", "reasoning": "Points to the labour passage.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Slightly better: copilots handle routine work.", "basis": "inferred", "reasoning": "They use AI tools most.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "AI touches their work little.", "rests_on": ["premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Voice holds: antitrust agencies have the capacity to act on the platforms, and people subject to AI decisions get disclosure, human review and appeal.", "basis": "inferred", "reasoning": "Expanded competition enforcement and governance rules counter the platforms' political weight.", "rests_on": ["economy.power.p2", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Driven by state capacity against concentrated AI owners and by democratic governance rules for AI decisions.", "basis": "inferred", "reasoning": "Points to power and policy.", "rests_on": ["economy.power.p1", "premise.policy.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Slightly more voice: human review and appeal protect those most often subject to automated decisions in benefits and services.", "basis": "inferred", "reasoning": "We assume low-income households face the most consequential automated decisions.", "rests_on": ["premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Little change.", "basis": "inferred", "reasoning": "No group-specific mechanism.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Platform owners' influence is checked by antitrust triggers.", "basis": "inferred", "reasoning": "Competition policy limits their leverage.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" } ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.who.p4", "social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Progress is widely shared: AI raises living standards, switching rules let users reach competing services, and taxes on AI rents fund lower taxes on work.", "basis": "inferred", "reasoning": "Guardrails redirect platform rents toward users and workers.", "rests_on": ["economy.gains.p2", "premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Driven by augmentation plus competition and tax policy that spread the gains.", "basis": "inferred", "reasoning": "Points to growth and gains.", "rests_on": ["economy.growth.p2", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Large gain from training, jobs and AI tools.", "basis": "inferred", "reasoning": "Combined effort and access gains.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Large gain through pay and use of AI.", "basis": "inferred", "reasoning": "Augmentation.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Moderate gain as consumers of cheaper AI-enabled services.", "basis": "inferred", "reasoning": "Price effects.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Moderate gain from cheaper services and tax shifts in their favour.", "basis": "inferred", "reasoning": "Price and tax effects.", "rests_on": ["economy.prices.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Moderate gain as users of AI-enabled services.", "basis": "inferred", "reasoning": "Price effects.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Moderate gain; their share is capped by tax and competition.", "basis": "inferred", "reasoning": "Policy caps rents.", "rests_on": ["premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" } ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "It needs the policies to be enacted and to work; the author concedes even guardrails may not stop high concentration or bottleneck control.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 3, para. 3", "quote": "It is possible that even with these guardrails, economic forces will push the frontier AI ecosystem toward high concentration or bottleneck control over critical inputs.", "kind": "commentary" } ] },
+          { "id": "conditions.conditions.p2", "text": "If firms find replacement the easiest return on AI, the quadrant tips toward Titan's Dominion; tax reform aims to blunt that incentive.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 8", "quote": "there is a risk that corporate CEOs view worker replacement as the most straightforward way to realize financial returns on AI investments", "kind": "framing" } ] },
+          { "id": "conditions.conditions.p3", "text": "Without the guardrails it reverts to the unguarded Copilot Empire, with polarised wages and platform influence over politics; if open models erode the leaders, it moves toward Promethean Fire.", "basis": "inferred", "reasoning": "Removing the policies removes the mechanisms that spread gains in this version.", "rests_on": ["premise.policy.p5", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Misalignment is a stated risk in every quadrant.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Complicating Factors, para. 2; pull-quote in the same section", "quote": "Technologists warn that the complexity and opacity of AI systems mean there is a meaningful risk", "kind": "framing" } ] },
+          { "id": "other.other.p2", "text": "The author proposes reporting of large training runs, independent pre-deployment evaluations and incident reporting, aiming at responsible use in Copilot Empire.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Priority 4, para. 2", "quote": "Pre-deployment guardrails for AI models should emphasize arm’s-length, independent evaluations and red-teaming for dangerous capabilities", "kind": "commentary" } ] },
+          { "id": "other.other.p3", "text": "With few frontier firms, safety oversight has a small number of targets, which makes these rules easier to apply.", "basis": "inferred", "reasoning": "Concentrated supply means fewer firms to monitor.", "rests_on": ["premise.provision.p1", "other.other.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The essay's only AI-era figures are the cost of frontier training and infrastructure.", "basis": "cited", "evidence": [
+            { "source": "toloui-titans-swarms-2025", "file": "fulltext.txt", "locator": "§ Which Quadrant Is Our AI Future?, para. 2", "quote": "the underlying computational infrastructure to train and serve models running into the hundreds of billions of dollars", "kind": "framing" } ] }
+        ],
+        "values": { "figures": [
+          { "label": "Initial training cost of a new frontier model", "value": "hundreds of millions", "unit": "US dollars", "year": 2025, "locator": "§ Which Quadrant Is Our AI Future?, para. 2", "basis": "cited" },
+          { "label": "Computational infrastructure to train and serve models", "value": "hundreds of billions", "unit": "US dollars", "year": 2025, "locator": "§ Which Quadrant Is Our AI Future?, para. 2", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "This is the constructive form of Toloui's Copilot Empire: a few firms control AI, AI mainly augments work, and policy reins in monopoly abuses.", "refs": ["source.set.p3", "premise.summary.p1", "premise.summary.p3"] },
+      { "text": "The author names it as a desirable end state but never describes it, so we read it as Copilot Empire with his recommendations in place.", "refs": ["source.framing.p1", "source.reading.p3"] },
+      { "text": "Those are interoperability and portability rules with antitrust triggers, payroll-tax cuts paid for by taxes on capital, support for augmenting AI and training, and disclosure and human review of AI decisions.", "refs": ["premise.policy.p1", "premise.policy.p2", "premise.policy.p3", "premise.policy.p4"] },
+      { "text": "We infer a world where platforms stay large but contestable and AI's gains spread widely.", "refs": ["premise.summary.p4", "economy.gains.p2"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "In the analogue, concentrated technologies were massively catalytic and living standards rose.", "refs": ["economy.growth.p1"] },
+        { "text": "We judge output and productivity rise strongly, with contestability keeping rents from choking downstream use.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "The author argues today's tax code pushes firms to replace workers with AI for small gains.", "refs": ["economy.labour.p1"] },
+        { "text": "With that bias removed and augmentation rewarded, we infer employment rises moderately.", "refs": ["economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "The unguarded analogue polarised wages by skill.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer typical real wages rise moderately with the skill gap and labour's share roughly unchanged, a low-confidence judgement that the policies fully offset polarisation.", "refs": ["economy.wages.p2"] }
+      ],
+      "gains": [
+        { "text": "Platforms still earn large profits, but switching rules cap prices and capital taxes fund lower taxes on work, so gains spread broadly.", "refs": ["economy.gains.p2", "economy.gains.distribution"] }
+      ],
+      "power": [
+        { "text": "The author wants antitrust agencies to build AI expertise.", "refs": ["economy.power.p1"] },
+        { "text": "We infer the state keeps the capacity to act on the platforms, with no capture.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "AI's electricity demand will be enormous, and the author asks for safeguards on household utility prices.", "refs": ["economy.prices.p1"] },
+        { "text": "We infer the basket gets moderately cheaper as switching rules force pass-through.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "The tax mix shifts from labour toward capital and AI rents.", "refs": ["premise.policy.p2", "economy.public_finances.fiscal_response"] },
+        { "text": "We infer this is roughly revenue-neutral, with modest new spending on training and health cover and a steady fiscal position.", "refs": ["economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "AI leadership promises dynamism and centrality as a global partner, and the author wants chip supply chains built with allies.", "refs": ["economy.international.p1"] },
+        { "text": "We infer the US gains from hosting the leaders, while switching rules soften others' dependence.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through jobs and take-home pay, then prices, health insurance options and training.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stays central and pays better, with cheaper hiring and support for training and augmenting AI.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Entrants gain most if apprenticeships and cheaper hiring reverse the early fall in entry-level jobs; older workers gain least.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p5"] }
+      ],
+      "essentials": [
+        { "text": "Essentials get easier to afford through lower prices, higher take-home pay, a public health option and protected power bills.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Low-income households gain most; retirees, already covered by Medicare, gain least.", "refs": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "The author would scale income supports up to transfers if replacement grew.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "In this augmenting world we infer a modest strengthening, through portable health cover and training, which helps low-income households most.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "Time is roughly unchanged, with AI copilots easing routine work mainly for professionals.", "refs": ["social_contract.time.what.p1", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "Voice holds, as antitrust capacity checks the platforms and AI decisions come with disclosure, human review and appeal.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "Low-income households gain most from review and appeal.", "refs": ["social_contract.say.who.p4"] }
+      ],
+      "progress": [
+        { "text": "Progress is widely shared as switching rules and rent taxes spread AI's gains.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "Entrants gain most and older people least.", "refs": ["social_contract.progress.who.p1", "social_contract.progress.who.p5"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise holds or improves and most gaps narrow, because each policy moves surplus from platform owners toward workers and users.", "refs": ["social_contract.effort.gap", "social_contract.progress.gap", "economy.gains.p2"] }
+    ],
+    "inference_notes": [
+      { "text": "The policies are cited from the author's recommendations, but the essay never describes the constructive world itself; its economy and household outcomes are our inference.", "refs": ["source.reading.p3", "premise.policy.p5"] },
+      { "text": "We assume the policies are enacted and work; the author concedes guardrails may not stop concentration.", "refs": ["conditions.conditions.p1"] },
+      { "text": "Group rankings, the unchanged wage gap and the time judgements are assumed and low-confidence.", "refs": ["economy.wages.p2", "social_contract.time.what.p1"] }
+    ]
+  }
+}
