@@ -1,0 +1,681 @@
+{
+  "id": "sit-awareness",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "situational-awareness-2024", "file": "fulltext.txt", "sha256": "4e12454bc14a29b92c8543fbb76adb3d998610032c7b0a18bd1d51c38651d432" }],
+  "baseline": "the time of writing (mid-2024), US economy",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "buildout-trades", "name": "Construction, energy and fab workers in the AI buildout", "splits": "in-person" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the June 2024 PDF essay series (fulltext.txt, the 'Updated June 6, 2024' version): introduction, chapters I to V in full for scenario content. Technical passages on algorithmic progress, lab security and superalignment were read for their scenario claims; the compute appendix was skipped. There is only one version.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are the printed page numbers from the running header (p. 12). Passages repeated between the contents summary and a chapter opening are cited with both pages.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A single scenario: the author's one most likely path for the rest of the decade. Alternatives (a data wall, a stall) are mentioned only as risks, not developed.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 159", "quote": "believe is the single most likely scenario for the rest of the decade", "kind": "commentary" }] }
+        ],
+        "values": { "siblings": { "value": "none", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "Presented as a forecast by an insider who trusts trendlines: the author calls his central claim descriptive, not normative.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 143", "quote": "my main claim is not normative, but descriptive", "kind": "commentary" }] },
+          { "id": "source.framing.p2", "text": "It also carries a strong prescription ('AGI Realism'): America must lead, lock down the labs and build the clusters at home.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 158", "quote": "America must lead. The torch of liberty will not survive Xi getting AGI first.", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "forecast", "basis": "cited", "rests_on": ["source.framing.p1", "source.set.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The author states it is his single most likely scenario, while warning of large error bars and that parts will be wrong.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 159", "quote": "believe is the single most likely scenario for the rest of the decade", "kind": "commentary" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 158", "quote": "Almost certainly I’ve gotten important parts of the story wrong", "kind": "commentary" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 41", "quote": "To be clear—the error bars are large.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The story is centred on the United States and its national interest, in a race with China.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 87", "quote": "The national interest demands that these are built in America (or close democratic allies).", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "If we’re lucky, we’ll be in an all-out race with the CCP; if we’re unlucky, an all-out war.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States, in a race with China and alongside democratic allies", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The path runs from 2024 to superintelligence by 2030.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 154", "quote": "by 2030, we will have summoned superintelligence, in all its power and might", "kind": "scenario" }] },
+          { "id": "timeline.horizon.p2", "text": "The 2030s are only sketched: robotics, an industrial explosion and a world transformed by the end of that decade, which the author says is hard to predict.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 156", "quote": "the world will have been utterly, unrecognizably transformed", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 72", "quote": "How all of this plays out over the 2030s is hard to predict", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "2024 to about 2030, with the 2030s sketched", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.events.p1", "timeline.events.p5"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "2025/26: models outpace college graduates; big tech reaches $100B+ annual AI revenue.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "By 2025/26, these machines will outpace college", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 143", "quote": "AI will drive $100B+ annual revenues for big tech companies", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Around 2026/27 Washington grows alarmed.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 144", "quote": "Somewhere around 26/27 or so, the mood in Washington will become somber.", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "2027: AGI, able to do an AI researcher's job; total AI investment passes $1T a year.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 41", "quote": "We are on course for AGI by 2027.", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 76", "quote": "total AI investment could be north of $1T annually by 2027", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p4", "text": "2027/28: drop-in remote workers begin widely automating software engineering and other cognitive jobs; the government Project is underway by late 2026 to 2028.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 144", "quote": "by 2027/28, we’ll have models trained on the $100B+ cluster; full-fledged AI agents/drop-in remote workers will start to widely automate software", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 146", "quote": "But by late 26/27/28 it will be underway.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p5", "text": "2028/29: intelligence explosion; 2030: superintelligence and a trillion-dollar training cluster.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 154", "quote": "telligence explosion will be underway; by 2030, we will have", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 76", "quote": "training clusters, requiring power equivalent to >20% of US electricity production", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p6", "text": "2030s: robotics solved within a few years, an industrial explosion, and a century of technological progress compressed into the decade.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 72", "quote": "while it’s plausible that robots might cause a few years of delay", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 69", "quote": "what I expect the 2030s to look like across science and technology", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p7", "text": "Household effects, by our reading, arrive in two waves: a buildout boom in energy and construction through the late 2020s, then automation of cognitive jobs from 2027/28, and of physical work in the 2030s once robotics is solved.", "basis": "inferred", "reasoning": "Orders the cited investment path, the 2027/28 start of cognitive automation, and robotics following superintelligence by a few years.", "rests_on": ["timeline.events.p3", "timeline.events.p4", "timeline.events.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "Scaling continues: AGI arrives around 2027, and hundreds of millions of automated researchers produce superintelligence by 2030.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "pp. 4, 46", "quote": "compressing a decade of algorithmic progress (5+ OOMs) into 1 year", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "By the end of the decade, they will be smarter than you or I; we will have superintelligence, in the true sense of the word.", "kind": "scenario" }
+          ] },
+          { "id": "premise.summary.p2", "text": "Trillions of dollars go into chips, datacentres and power, raising US electricity production by tens of percent.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "By the end of the decade, American electricity production will have grown tens of percent", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "The national security state takes over: the leading labs merge into a government 'Project' funded by Congress, racing China for a decisive military and economic edge. After the peril passes, civilian uses flourish and growth explodes in the 2030s.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 142", "quote": "the leading labs will (“voluntarily”) merge; Congress will appropriate trillions for chips and power", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 149", "quote": "Even in worlds with The Project, a private, pluralistic, market-based, flourishing ecosystem of civilian", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "By 2027 AI becomes a drop-in remote worker, onboarded like a new hire.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 9", "quote": "from chatbots to agents, from a tool to something that looks more like drop-in remote worker replacements", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 37", "quote": "An agent that joins your company, is onboarded like a new human hire", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "AGI can automate essentially all jobs that can be done remotely.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 41", "quote": "able to automate basically all cognitive jobs (think: all jobs that could be done remotely)", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "It runs at vast scale and speed: perhaps 100 million human-equivalents at 10x+ human speed.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 47", "quote": "million human-equivalents, and soon after at 10x+ human speed", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p4", "text": "Superintelligence then automates all cognitive work and solves robotics; factories end up run by robots.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 68", "quote": "enabling automation of any and all cognitive work", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 68", "quote": "soon being fully run by swarms of robots", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.summary.p1", "premise.capabilities.p4"] },
+          "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p4", "timeline.events.p6"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is expected to be discontinuous (a 'sonic boom'): drop-in workers need no workflow redesign.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 38", "quote": "just, well, drop them in to automate all the jobs that could be done remotely", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Regulation and social resistance may slow rollout in medicine, law, childcare and robot factories, holding down measured GDP.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 41", "quote": "in medical or legal professions, could easily be slowed by", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 69", "quote": "thrown into the gears of rapidly expanding robo-factories as society resists the pace of change", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "abrupt", "basis": "cited", "rests_on": ["premise.adoption.p1", "timeline.events.p4"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Leading labs merge into a single government-run national project; open-source models lag a couple of years behind.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 142", "quote": "the leading labs will (“voluntarily”) merge; Congress will appropriate trillions for chips and power", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 148", "quote": "models that lag a couple years behind being open sourced, helping the benefits of the technology diffuse broadly", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "Supply is constrained above all by power, then by chip packaging and memory.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 83", "quote": "Probably the single biggest constraint on the supply-side will be power.", "kind": "scenario" }] }
+        ],
+        "values": { "concentration": { "value": "near-monopoly", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Inside the story the government acts massively: the Project, trillions in appropriations, invasive security on labs and researchers.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 142", "quote": "the leading labs will (“voluntarily”) merge; Congress will appropriate trillions for chips and power", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 150", "quote": "This will involve invasive restrictions on AI labs and on the core team of AGI researchers", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The author recommends deregulating energy permitting, locking down lab security, a democratic alliance and an Atoms-for-Peace style benefit-sharing offer.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 85", "quote": "Permitting, utility regulation, FERC regulation of transmission lines, and NEPA environmental review", "kind": "commentary" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 153", "quote": "We should offer to share the peaceful benefits of superintelligence with a broader group of countries", "kind": "commentary" }
+          ] },
+          { "id": "premise.policy.p3", "text": "The capability path happens without new policy, and there is no labour-market, welfare or tax policy anywhere in the story.", "basis": "inferred", "reasoning": "The source drives capability from trendlines alone; a search of its policy content finds only security, energy, industrial and foreign policy, so domestic social policy is absent.", "rests_on": ["premise.summary.p1", "premise.policy.p1", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "mixed", "basis": "inferred", "rests_on": ["premise.policy.p1", "premise.policy.p3"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Through 2030 growth is investment-led: AI spending reaches about 3% of GDP at $1T a year.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 82", "quote": "At $1T/year, AI investment would be about 3% of GDP.", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "Early on, explosive progress is confined to AI research; the rest of the economy (haircuts) carries on.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 61", "quote": "People may well still be getting haircuts normally during this time", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Once superintelligence can automate all labour, growth shifts regime, plausibly to tens of percent a year.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 69", "quote": "combined with the ability to automate all human labor", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 129", "quote": "It is plausible growth rates could go into the 10s of percent a year", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p4", "text": "Frictions such as rules keeping doctors and lawyers human, or keeping human nannies, slow measured GDP.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 69", "quote": "all of which would slow the growth of the overall GDP statistics", "kind": "scenario" }] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "transformative", "when": "the 2030s; moderate investment-led rise before 2030", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "transformative", "when": "from 2027/28 in cognitive work; across the economy in the 2030s", "basis": "cited", "rests_on": ["premise.capabilities.p2", "economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI replaces rather than assists: from 2027/28 drop-in workers automate software and other cognitive jobs; in the 2030s robots take factory work.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 144", "quote": "by 2027/28, we’ll have models trained on the $100B+ cluster; full-fledged AI agents/drop-in remote workers will start to widely automate software", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 129", "quote": "As we solve robotics, labor will become fully automated", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "The buildout needs physical work: the economy goes on a wartime footing to make GPUs, power plants and fabs.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 154", "quote": "American economy on wartime footing to make hundreds of", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "We infer that total employment falls substantially from the late 2020s, first in remote-capable office work, later in physical work; in-person services survive longest where rules or preference keep humans.", "basis": "inferred", "reasoning": "Replacement of all remote-capable jobs plus later full automation removes most labour demand. Assumed: displaced workers are not reabsorbed at scale, which the source never discusses.", "rests_on": ["economy.labour.p1", "premise.capabilities.p2", "economy.growth.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.labour.p4", "text": "Before then, demand for construction, electrical, gas and fab labour rises sharply.", "basis": "inferred", "reasoning": "Building 100GW-scale power, datacentres and dozens of fabs is labour-intensive physical work. Assumed: it is done mainly by US workers before robots arrive.", "rests_on": ["economy.labour.p2", "premise.summary.p2", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.labour.p5", "text": "Hours move both ways: longer in the mobilised buildout and the Project, fewer for displaced office workers.", "basis": "inferred", "reasoning": "Wartime footing raises hours where labour is scarce; replacement cuts paid hours where AI substitutes. Assumed: no policy shares out work.", "rests_on": ["economy.labour.p2", "economy.labour.p3", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "when": "from 2027/28, deepening in the 2030s", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "rises", "size": "large", "when": "from 2027/28, deepening in the 2030s", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "hours": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1", "premise.capabilities.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The author sizes AI's market as the white-collar wage bill: tens of trillions of dollars a year that drop-in workers could replace.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 82", "quote": "workers are paid tens of trillions of dollars in wages annually", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Typical pay is pulled two ways: office pay falls as AI substitutes, while buildout trades are bid up until robotics arrives.", "basis": "inferred", "reasoning": "Substitution lowers the value of cognitive labour; the power and fab buildout raises demand for scarce physical skills. Assumed: these roughly offset for the median worker before 2030.", "rests_on": ["economy.wages.p1", "economy.labour.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p3", "text": "Unusually, wage gaps between high and low earners may narrow at first, because the best-paid remote-capable work is automated before manual and in-person work.", "basis": "inferred", "reasoning": "The automation frontier runs through high-wage cognitive jobs first; physical work waits for robotics. Assumed: a small elite of AI researchers is too few to offset this.", "rests_on": ["premise.capabilities.p2", "economy.growth.p2", "timeline.events.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p4", "text": "Labour's share of income falls steeply, since revenue that once paid salaries flows to the owners of compute.", "basis": "inferred", "reasoning": "If AI revenue comes from replacing the wage bill and labour is later fully automated, income shifts from labour to capital.", "rests_on": ["economy.wages.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "mixed", "size": "moderate", "when": "late 2020s; falling once robotics arrives in the 2030s", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "falls", "size": "moderate", "when": "late 2020s, before robotics", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.wages.p4"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "AI becomes big tech's main revenue driver and equity values soar, with a first $10T company.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 81", "quote": "Stock markets would follow; we might see our first", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 144", "quote": "we’ll have $10T companies and the AI mania will be", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Between countries, the leader's GDP trounces laggards' within a decade.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 129", "quote": "decade, the GDP of those with the lead would trounce those", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "Gains concentrate in a few AI firms folded into the Project, chip and energy suppliers, and equity holders; the US and its allies capture the national share.", "basis": "inferred", "reasoning": "Two or three leading players, merged with the state, own the compute that replaces wages; scarce inputs (power, chips) earn rents.", "rests_on": ["economy.gains.p1", "premise.provision.p1", "premise.provision.p2", "economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "inferred", "rests_on": ["economy.gains.p3"] },
+          "main_winners": { "value": "Leading AI labs and big tech (merged into the Project), chip and power suppliers, equity holders, the US and allied democracies", "basis": "inferred", "rests_on": ["economy.gains.p3", "economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Whoever controls superintelligence could overthrow governments; in a private-lab world CEOs could stage a coup.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 70", "quote": "Whoever controls superintelligence will quite possibly have enough power to", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 147", "quote": "it’s quite plausible individual CEOs would have the power to literally coup the US government", "kind": "commentary" }
+          ] },
+          { "id": "economy.power.p2", "text": "In the story the state absorbs the labs rather than the reverse, but the Project is run by a small circle the author knows personally.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 142", "quote": "the leading labs will (“voluntarily”) merge; Congress will appropriate trillions for chips and power", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 159", "quote": "I probably either personally know or am one degree of", "kind": "commentary" }
+          ] },
+          { "id": "economy.power.p3", "text": "The result is a fusion of lab leadership with the national security state: the state keeps capacity, but power concentrates in a few hundred people behind security clearances.", "basis": "inferred", "reasoning": "Merging labs into a secret defence project puts AI owners and officials in one chain of command; secrecy limits outside scrutiny.", "rests_on": ["economy.power.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "AI power demand would equal 100% of current US electricity production by 2030 on the author's trend.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 80", "quote": "~2030 ~$8T ~100s of millions 100% 4x current capacity", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "Household electricity and gas prices likely rise in the late 2020s as datacentres outbid homes for power.", "basis": "inferred", "reasoning": "Power is the binding constraint and demand grows faster than generation. Assumed: the gas and deregulation push does not fully keep pace, and utilities pass costs on.", "rests_on": ["economy.prices.p1", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.prices.p3", "text": "Cognitive services get much cheaper from 2027; in the 2030s robot factories make goods cheap.", "basis": "inferred", "reasoning": "Replacement of labour by AI and robots at far lower cost lowers prices where competition passes savings on. Assumed: civilian markets stay competitive.", "rests_on": ["premise.capabilities.p2", "premise.capabilities.p4", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.prices.p2", "economy.prices.p3"] },
+          "scarce": { "value": "Electricity and generating capacity, chips (packaging, memory), datacentre land and permits; AI equities bid up", "basis": "inferred", "rests_on": ["economy.prices.p1", "premise.provision.p2", "economy.gains.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Congress appropriates trillions for chips and power; the author cites wartime borrowing as the reference class.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 142", "quote": "the leading labs will (“voluntarily”) merge; Congress will appropriate trillions for chips and power", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 83", "quote": "US borrowed over 60% of GDP", "kind": "commentary" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "The US arsenal is wholly replaced in the early 2030s, adding defence spending.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 146", "quote": "will probably be obsolete. It will not just be a matter of modernization, but a wholesale replacement.", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p3", "text": "Spending rises steeply and is largely borrowed in the late 2020s; revenue rises with profits and GDP, but income tax bases erode as wages shrink. The position is strained until the growth explosion.", "basis": "inferred", "reasoning": "Trillions in appropriations plus rearmament outrun revenue in a mobilisation; taxes on labour fall as labour's share falls. Assumed: the US finances this as in wartime, by borrowing, and later growth lifts revenue.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.wages.p4", "economy.growth.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_response": { "value": "borrow", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "The boom is investment-led, with investment outpacing revenue on bets that each next tenfold scaleup pays off.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 81", "quote": "rializing, investment will continue to skyrocket (and outpace", "kind": "scenario" }] },
+          { "id": "economy.finance.p2", "text": "Markets are volatile: a mania with $10T firms and huge debt-financed capex, exposed to any stall in returns or a war scare.", "basis": "inferred", "reasoning": "Investment running ahead of revenue makes valuations depend on continued scaling; the source's own risks (data wall, conflict) would reprice them abruptly.", "rests_on": ["economy.finance.p1", "economy.gains.p1", "conditions.conditions.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The US must build clusters at home rather than in the Middle East, and rely on Japan and South Korea for fabs.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 85", "quote": "We’re going to drive the AGI datacenters to the Middle East", "kind": "commentary" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 87", "quote": "betting more heavily on democratic allies like Japan and South Korea for fab projects", "kind": "commentary" }
+          ] },
+          { "id": "economy.international.p2", "text": "Once winning, the US offers China and others non-interference and the peaceful benefits of superintelligence in exchange for nonproliferation.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 139", "quote": "interference in their affairs, and sharing the peaceful benefits of superintelligence", "kind": "scenario" }] },
+          { "id": "economy.international.p3", "text": "Gaps between leading and other countries widen sharply; poorer countries' access depends on the US-led benefit-sharing offer.", "basis": "inferred", "reasoning": "Leaders' GDP 'trounces' laggards' and capability is held by an alliance; others gain only what is shared.", "rests_on": ["economy.gains.p2", "economy.international.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this mainly through jobs (office automation, then robots), energy prices and the buildout boom, asset prices for those who hold equities, and a loss of voice as decisions move into a secret national security project.", "basis": "inferred", "reasoning": "These are the channels the scenario's mechanisms touch; it describes no transfer or tax channel.", "rests_on": ["economy.labour.p3", "economy.prices.p2", "economy.gains.p1", "economy.power.p3", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "Jobs and wages first; then energy prices, asset prices and voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "AI 'will be taking your job before you know it'; work stops being a reliable route up for remote-capable workers from 2027/28.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 41", "quote": "it’ll be taking your job before you know it", "kind": "scenario" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Skills and credentials in office work lose their payoff, while hands-on trades briefly gain; in the 2030s robots erode that too.", "basis": "inferred", "reasoning": "Follows the replacement order: cognitive jobs first, physical after robotics.", "rests_on": ["economy.labour.p3", "economy.labour.p4", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Drop-in remote workers substitute directly for hires, and revenue comes from replacing the wage bill; the buildout raises demand for physical skills.", "basis": "inferred", "reasoning": "Combines the replacement mode with the wage-bill sizing and the mobilisation.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Graduate-level first jobs vanish early: the agent is 'onboarded like a new human hire'. Those choosing trades find openings in the buildout.", "basis": "inferred", "reasoning": "Drop-in agents substitute for new hires first.", "rests_on": ["premise.capabilities.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit hardest: expertise in remote-capable work stops paying, apart from a few hundred AI researchers drawn into the Project.", "basis": "inferred", "reasoning": "All remote-capable jobs are automatable.", "rests_on": ["premise.capabilities.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Care, personal service and trades keep their work longer (haircuts, nannies), until robotics in the 2030s.", "basis": "inferred", "reasoning": "Physical work waits on robotics; some roles are kept human by rule or preference.", "rests_on": ["economy.growth.p2", "economy.growth.p4", "timeline.events.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Little direct change at first; later exposed as robots reach routine physical jobs.", "basis": "inferred", "reasoning": "Low-wage work is mostly physical or in-person and is automated later. Assumed: benefits do not change.", "rests_on": ["economy.labour.p3", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older office workers face displacement late in careers with little time to retrain.", "basis": "inferred", "reasoning": "Cognitive automation reaches them; no retraining policy is described. Assumed: retraining is hard late in a career.", "rests_on": ["premise.capabilities.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Returns shift to capital; ownership, not effort, decides who gains.", "basis": "inferred", "reasoning": "Labour's share falls as compute replaces wages.", "rests_on": ["economy.wages.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[buildout-trades] Best placed: wartime-style demand for electricians, drillers, builders and fab technicians raises pay and hours through about 2030.", "basis": "inferred", "reasoning": "The mobilisation needs scarce physical skills before robots can do it.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Trades boom through the late 2020s; office jobs go from 2027/28; physical jobs follow in the 2030s.", "basis": "inferred", "reasoning": "Maps the two-wave timing onto work.", "rests_on": ["timeline.events.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "when": "from 2027/28", "basis": "inferred", "rests_on": ["social_contract.effort.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "when": "from 2027/28", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "buildout-trades", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "gap": { "value": "reorders", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.who.p7", "economy.wages.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "when": "the 2030s", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "when": "the 2030s", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "buildout-trades": { "direction": "rises", "size": "moderate", "when": "late 2020s", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The source says nothing about household costs. We infer power bills rise in the late 2020s as AI absorbs generating capacity, while AI-provided services cheapen; goods cheapen in the 2030s.", "basis": "inferred", "reasoning": "Combines the electricity squeeze with falling costs of automated services and robot-made goods.", "rests_on": ["economy.prices.p2", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Power is the binding constraint and AI demand approaches total current US output; automation lowers service and goods costs; incomes fall for displaced workers.", "basis": "inferred", "reasoning": "Affordability is cost against income: costs move both ways, incomes fall for the automated.", "rests_on": ["premise.provision.p2", "economy.prices.p1", "economy.prices.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Without starting salaries, rent and bills are harder to meet; cheap AI services help a little.", "basis": "inferred", "reasoning": "Income loss outweighs cheaper services. Assumed: housing costs do not fall.", "rests_on": ["social_contract.effort.who.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Falling incomes squeeze housing costs set by past salaries, though savings cushion them.", "basis": "inferred", "reasoning": "Income shock against fixed commitments. Assumed: mortgages and rents stay at pre-shock levels.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Incomes hold for now; higher power bills bite.", "basis": "inferred", "reasoning": "Work persists while energy costs rise.", "rests_on": ["social_contract.effort.who.p3", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Hit hardest: energy is a large share of their budgets and no new support is described.", "basis": "inferred", "reasoning": "Energy price rises weigh most where energy's budget share is highest. Assumed: power bills rise and benefits are not uprated.", "rests_on": ["economy.prices.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Fixed incomes face higher energy costs; those with equities are cushioned.", "basis": "inferred", "reasoning": "Energy prices up; asset values up.", "rests_on": ["economy.prices.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected; asset gains far exceed costs.", "basis": "inferred", "reasoning": "Equity gains dwarf price changes.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.essentials.who.p7", "text": "[buildout-trades] Rising pay outpaces higher bills.", "basis": "inferred", "reasoning": "Wages bid up by the buildout.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Energy pressure peaks in the late 2020s; abundance from robot factories, if it reaches households, comes in the 2030s.", "basis": "inferred", "reasoning": "Power demand peaks with the 2028–2030 clusters; robots arrive after superintelligence.", "rests_on": ["economy.prices.p1", "timeline.events.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "when": "late 2020s", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "buildout-trades", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "buildout-trades": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net is absent from the story. We infer it faces a wave of permanent office job losses just as the state's attention and borrowing go to the Project and rearmament.", "basis": "inferred", "reasoning": "Large, lasting unemployment meets a budget prioritising national security. Assumed: existing programmes are not expanded, since none is described.", "rests_on": ["economy.labour.p3", "economy.public_finances.p3", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Unemployment rises as labour's share and the income-tax base fall, while spending pressure from the Project grows; later growth could fund much more.", "basis": "inferred", "reasoning": "Fiscal squeeze in the window, capacity in the 2030s.", "rests_on": ["economy.labour.p3", "economy.wages.p4", "economy.public_finances.p3", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little insurance history; schemes built for job-losers do little for those who never start.", "basis": "inferred", "reasoning": "Contributory benefits need work records. Assumed: US unemployment insurance rules stay as now.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Hit hardest: short-term insurance replaces a small share of high pay for losses that prove permanent.", "basis": "inferred", "reasoning": "Insurance designed for temporary, capped losses. Assumed: current benefit design.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Mostly still employed in the window; exposed later.", "basis": "inferred", "reasoning": "Physical work automated after robotics.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Existing benefits continue but compete with defence for funds.", "basis": "inferred", "reasoning": "Spending pressure from mobilisation. Assumed: no cuts or expansions.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Pensions with equity holdings gain from the market boom; public pensions unchanged.", "basis": "inferred", "reasoning": "Asset prices soar. Assumed: retirement savings hold equities.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Need no safety net.", "basis": "inferred", "reasoning": "Asset wealth.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[buildout-trades] Employed through the boom; exposed when robots arrive.", "basis": "inferred", "reasoning": "Boom then robotics.", "rests_on": ["social_contract.effort.who.p7", "timeline.events.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Strain builds from 2027/28; whether 2030s growth is turned into support is left open.", "basis": "inferred", "reasoning": "Job losses precede the growth explosion; the source does not describe redistribution.", "rests_on": ["timeline.events.p7", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "when": "from 2027/28", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "when": "from 2027/28", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "buildout-trades": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Life speeds up and grows tense: the acceleration feels dizzying each year and the world 'will start going insane'.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 144", "quote": "Each year, the acceleration will feel dizzying.", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 72", "quote": "And the world will start going insane.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Paid hours split: long hours in the mobilisation, enforced idleness for displaced office workers.", "basis": "inferred", "reasoning": "From the mixed hours finding; involuntary free time is not time for what matters.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Wartime footing raises hours where labour is short; replacement removes paid work elsewhere; a national security mood crowds out ordinary life.", "basis": "inferred", "reasoning": "Hours and climate follow mobilisation and automation.", "rests_on": ["economy.labour.p2", "economy.labour.p5", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] More unstructured time, little of it chosen.", "basis": "inferred", "reasoning": "Missing first jobs.", "rests_on": ["social_contract.effort.who.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Most lose work and its routines; the few in the Project work in secure sites under monitoring with reduced freedom to leave.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 150", "quote": "This will involve invasive restrictions on AI labs and on the core team of AGI researchers", "kind": "scenario" }] },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Little change in the window.", "basis": "inferred", "reasoning": "Work continues as before.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little change in the window.", "basis": "inferred", "reasoning": "Mechanisms reach them later.", "rests_on": ["social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees largely unaffected; some workers pushed into early retirement.", "basis": "inferred", "reasoning": "Displacement late in career.", "rests_on": ["social_contract.effort.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Free to choose.", "basis": "inferred", "reasoning": "Wealth removes the need to work.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p7", "text": "[buildout-trades] Worst off: overtime and travel to remote energy and datacentre sites in a mobilisation 'like fighting a war'.", "basis": "inferred", "reasoning": "Scarce skills on a wartime schedule mean long hours. Assumed: labour shortages are met with overtime.", "rests_on": ["economy.labour.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Pressure peaks during 2027–2030, the intelligence explosion and its aftermath.", "basis": "inferred", "reasoning": "The source puts the most volatile period around superintelligence.", "rests_on": ["timeline.events.p5", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+          "worst_off": { "value": "buildout-trades", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "when": "late 2020s", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6", "social_contract.time.who.p7"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "buildout-trades": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "The defining choices move into a secret defence project; the author says the fate of the world rests on a few hundred people and that AIs will soon run the world.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 160", "quote": "Soon, the AIs will be running the world, but we’re in for", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 72", "quote": "superintelligent AI systems will be running our military and economy", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "Superintelligence could hack elections and persuade electorates; whoever wields it could crush dissent. The author hopes checks and balances, Congress and Senate confirmation keep it accountable.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 70", "quote": "cunningly persuade generals and electorates", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 135", "quote": "Superintelligence will give those who wield it the power to crush opposition, dissent, and lock in their grand plan for", "kind": "commentary" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Secrecy and a national security chain of command concentrate decisions; loss of labour's economic leverage weakens ordinary citizens' bargaining power.", "basis": "inferred", "reasoning": "Power concentration in the Project plus falling labour share. Assumed: economic leverage underpins political voice.", "rests_on": ["economy.power.p3", "economy.wages.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Inherit a world whose course was set before they had a voice.", "basis": "inferred", "reasoning": "Decisions taken in 2027–2030 by a closed circle.", "rests_on": ["economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose the leverage skilled labour gave them; a small subset gains outsized influence inside the Project.", "basis": "inferred", "reasoning": "Replacement removes bargaining power; insiders run the Project.", "rests_on": ["social_contract.effort.who.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Excluded from decisions like everyone outside the circle.", "basis": "inferred", "reasoning": "Secrecy is general.", "rests_on": ["economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Excluded; no channel in the story for their interests.", "basis": "inferred", "reasoning": "No social policy described.", "rests_on": ["premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Excluded, like others.", "basis": "inferred", "reasoning": "Secrecy is general.", "rests_on": ["economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Lab owners merge with the state and keep influence; outside owners lose some to national security control.", "basis": "inferred", "reasoning": "Labs 'voluntarily' merge into the Project.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p7", "text": "[buildout-trades] Keep some leverage while their skills are scarce; their regions are courted for the buildout.", "basis": "inferred", "reasoning": "Scarce labour bargains better. Assumed: this translates into political attention.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Decisions centralise from 2026/27 as the Project forms; by 2030 AIs run much of the military and economy.", "basis": "inferred", "reasoning": "Follows the dated path of the Project and superintelligence.", "rests_on": ["timeline.events.p2", "timeline.events.p4", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.what.p1", "social_contract.say.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "buildout-trades", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.power.p3", "social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "buildout-trades": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "After the initial peril, a flourishing civilian ecosystem spreads superintelligence's products, with lagging open-source models diffusing benefits; the 2030s compress a century of progress.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 146", "quote": "The civilian applications will have their time.", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 148", "quote": "models that lag a couple years behind being open sourced, helping the benefits of the technology diffuse broadly", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 69", "quote": "what I expect the 2030s to look like across science and technology", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "Access to what AI makes possible widens, but ownership of the wealth it creates stays narrow.", "basis": "inferred", "reasoning": "Products diffuse through markets and open models; returns accrue to a few firms and equity holders. No ownership-sharing mechanism is described.", "rests_on": ["social_contract.progress.what.p1", "economy.gains.p3", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Explosive growth and cheap AI services lift access; labour's falling share and concentrated ownership keep wealth narrow.", "basis": "inferred", "reasoning": "Access follows prices; wealth follows ownership.", "rests_on": ["economy.growth.p3", "economy.prices.p3", "economy.wages.p4", "economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain access to AI tools and services but little ownership.", "basis": "inferred", "reasoning": "Few assets at the start of life.", "rests_on": ["social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain as consumers, lose the labour income that was their stake in progress.", "basis": "inferred", "reasoning": "Replacement plus cheap services.", "rests_on": ["social_contract.effort.who.p2", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain as consumers; income stake erodes later.", "basis": "inferred", "reasoning": "Cheap services; robotics later.", "rests_on": ["economy.prices.p3", "social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most in relative access if AI health, education and advice become cheap; no ownership.", "basis": "inferred", "reasoning": "Cheap services matter most to those who could not afford them. Assumed: civilian products reach them.", "rests_on": ["economy.prices.p3", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain through equity-backed savings and AI-driven health advances.", "basis": "inferred", "reasoning": "Asset boom and faster science. Assumed: savings hold equities.", "rests_on": ["economy.gains.p1", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture most of the wealth.", "basis": "inferred", "reasoning": "Concentrated gains.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p7", "text": "[buildout-trades] Gain from the boom and as consumers; displaced later by robots.", "basis": "inferred", "reasoning": "Boom wages, then automation.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Civilian benefits are held back until the initial national security peril passes, then arrive fast in the 2030s.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 146", "quote": "The civilian applications will have their time.", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "when": "the 2030s", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "social_contract.progress.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "when": "the 2030s", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "when": "the 2030s", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "when": "the 2030s", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "buildout-trades": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "Scaling must continue: progress could stall at the data wall or if unhobbling falls short, leaving expert chatbots rather than coworkers.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 41", "quote": "Progress could stall as we run out of data", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p2", "text": "It is 'this decade or bust': if the one-time scaleup fails, AGI may be a long way off.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 43", "quote": "If this scaleup doesn’t get us to AGI in the next 5-10 years", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p3", "text": "Power must be found at home; the author treats permitting and climate commitments as the main obstacles.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 85", "quote": "The power constraint can, must, and will be solved.", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p4", "text": "The good outcome needs a healthy lead for the democracies; a tight race means cutting safety corners.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 127", "quote": "Only if we preserve a healthy lead of democratic allies will we have the margin of error", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p5", "text": "Household outcomes hinge on things the source leaves open: whether displaced workers are supported, and whether 2030s growth is shared. Slower societal rollout or regulation would soften and delay job losses.", "basis": "inferred", "reasoning": "With no social policy in the story, these are the levers that would change the household picture; the source itself names rollout frictions.", "rests_on": ["premise.policy.p3", "premise.adoption.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Loss of control is a real possibility during the rapid handoff to superintelligent systems; superalignment failure could be catastrophic.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 72", "quote": "There is a real possibility that we will lose control", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "pp. 5, 105", "quote": "Managing this will be extremely tense; failure could easily be", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p2", "text": "Lab security is weak; the CCP could steal weights and secrets.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "pp. 4, 89", "quote": "they’re basically handing the key secrets for AGI to the CCP", "kind": "scenario" }] },
+          { "id": "other.other.p3", "text": "Superintelligence gives a decisive military edge; authoritarians could use it for conquest and internal control; the US arsenal is obsolete by the early 2030s.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 126", "quote": "for world conquest, and to enforce total control internally", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 146", "quote": "will probably be obsolete. It will not just be a matter of modernization, but a wholesale replacement.", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p4", "text": "Climate commitments give way to natural gas to power the clusters.", "basis": "cited", "evidence": [{ "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 85", "quote": "We’re going to drive the AGI datacenters to the Middle East", "kind": "commentary" }] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Investment and power path for AI (Table 5) and the largest training cluster.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 80", "quote": "~2028 ~$2T ~100M 20% ~100%", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 80", "quote": "~2030 ~$8T ~100s of millions 100% 4x current capacity", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 76", "quote": "training clusters, requiring power equivalent to >20% of US electricity production", "kind": "scenario" }
+          ] },
+          { "id": "figures.figures.p2", "text": "Scale of compute and growth.", "basis": "cited", "evidence": [
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 43", "quote": "I estimate that we will do ~5 OOMs in 4 years, and over ~10 this decade overall.", "kind": "scenario" },
+            { "source": "situational-awareness-2024", "file": "fulltext.txt", "locator": "p. 129", "quote": "It is plausible growth rates could go into the 10s of percent a year", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Total AI investment", "value": "~$1T+", "unit": "USD per year", "year": 2027, "locator": "p. 76", "basis": "cited" },
+            { "label": "AI investment as share of US GDP at $1T/year", "value": "~3", "unit": "% of GDP", "year": 2027, "locator": "p. 82", "basis": "cited" },
+            { "label": "Total world AI investment", "value": "~$2T", "unit": "USD per year", "year": 2028, "locator": "p. 80", "basis": "cited" },
+            { "label": "Total world AI investment", "value": "~$8T", "unit": "USD per year", "year": 2030, "locator": "p. 80", "basis": "cited" },
+            { "label": "AI power demand as share of current US electricity production", "value": "20", "unit": "%", "year": 2028, "locator": "p. 80", "basis": "cited" },
+            { "label": "AI power demand as share of current US electricity production", "value": "100", "unit": "%", "year": 2030, "locator": "p. 80", "basis": "cited" },
+            { "label": "Largest training cluster power", "value": ">20", "unit": "% of US electricity production", "year": 2030, "locator": "p. 76", "basis": "cited" },
+            { "label": "Effective compute scaleup", "value": "~5 in 4 years; ~10 this decade", "unit": "orders of magnitude", "year": "2023-2030", "locator": "p. 43", "basis": "cited" },
+            { "label": "AGI copies running", "value": "~100 million", "unit": "human-equivalents", "year": "c. 2027-2028", "locator": "p. 47", "basis": "cited" },
+            { "label": "Economic growth after robotics", "value": "10s", "unit": "% per year", "year": "2030s", "locator": "p. 129", "basis": "cited" },
+            { "label": "White-collar wage bill worldwide", "value": "tens of trillions", "unit": "USD per year", "year": 2024, "locator": "p. 82", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "Leopold Aschenbrenner's 2024 essay series sets out what he calls the single most likely path for the decade: scaling continues, AGI arrives around 2027, and automated AI research yields superintelligence by 2030.", "refs": ["source.authors_likelihood.p1", "premise.summary.p1", "timeline.events.p3", "timeline.events.p5"] },
+      { "text": "Trillions of dollars go into chips, datacentres and power, and from 2027/28 drop-in remote workers start widely automating cognitive jobs.", "refs": ["premise.summary.p2", "timeline.events.p4"] },
+      { "text": "As the race with China intensifies, the leading labs merge into a government 'Project' funded by Congress; in the 2030s robotics is solved and growth may reach tens of percent a year.", "refs": ["premise.summary.p3", "economy.growth.p3"] },
+      { "text": "The source says almost nothing about households, so nearly all of the social contract below is our inference: office workers lose most, buildout trades gain for a while, and voice shrinks for almost everyone.", "refs": ["premise.policy.p3", "social_contract.effort.worst_off", "social_contract.say.typical"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Until 2030 growth is led by investment, with AI spending near 3% of GDP at $1T a year, while most of the economy carries on as usual.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "Once superintelligence can automate all labour, the author expects a new growth regime, plausibly tens of percent a year, slowed in measured GDP by rules and resistance.", "refs": ["economy.growth.p3", "economy.growth.p4"] }
+      ],
+      "labour": [
+        { "text": "AI replaces rather than assists: drop-in remote workers automate software and other cognitive jobs from 2027/28, and robots take physical work in the 2030s.", "refs": ["economy.labour.p1", "economy.labour.mode"] },
+        { "text": "The buildout first raises demand for construction, energy and fab labour on a wartime footing.", "refs": ["economy.labour.p2", "economy.labour.p4"] },
+        { "text": "We infer that employment falls sharply from the late 2020s, since the source never describes displaced workers being reabsorbed.", "refs": ["economy.labour.p3", "economy.labour.employment"] }
+      ],
+      "wages": [
+        { "text": "The author sizes AI's market as the white-collar wage bill, tens of trillions of dollars a year.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer labour's share of income falls steeply, while wage gaps among workers may at first narrow because the best-paid remote-capable work is automated before manual work.", "refs": ["economy.wages.p4", "economy.wages.p3"] },
+        { "text": "Typical pay is pulled both ways before 2030 and falls once robots arrive.", "refs": ["economy.wages.p2", "economy.wages.median_wage"] }
+      ],
+      "gains": [
+        { "text": "AI becomes big tech's main revenue driver and equity markets soar, with $10T companies.", "refs": ["economy.gains.p1"] },
+        { "text": "We judge gains concentrated in a few labs folded into the Project, chip and power suppliers and equity holders, with the leading countries pulling far ahead.", "refs": ["economy.gains.p3", "economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "The author warns that whoever controls superintelligence could overthrow a government, and argues the state must take over the labs.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We read the result as a fusion of lab leadership and the national security state, with power concentrated in a few hundred people behind clearances.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Power is the binding constraint: on the author's trend, AI would need the equivalent of all current US electricity output by 2030.", "refs": ["premise.provision.p2", "economy.prices.p1"] },
+        { "text": "We infer household energy bills rise in the late 2020s while AI services, and later robot-made goods, get cheaper.", "refs": ["economy.prices.p2", "economy.prices.p3"] }
+      ],
+      "public_finances": [
+        { "text": "Congress appropriates trillions for chips and power, and the US arsenal is wholly replaced in the early 2030s.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "We infer this is largely borrowed, as in wartime, leaving finances strained until the growth explosion, with income-tax bases eroding as wages shrink.", "refs": ["economy.public_finances.p3"] }
+      ],
+      "international": [
+        { "text": "The clusters must be built in America rather than the Middle East, with Japan and South Korea supplying fabs.", "refs": ["economy.international.p1"] },
+        { "text": "Once winning, the US offers others the peaceful benefits of superintelligence in exchange for nonproliferation.", "refs": ["economy.international.p2"] },
+        { "text": "We infer gaps between leaders and the rest widen sharply.", "refs": ["economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this mainly through jobs, then energy prices, asset prices and voice; the story contains no tax or benefit channel.", "refs": ["economy.to_households.p1", "premise.policy.p3"] }
+      ],
+      "effort": [
+        { "text": "The author's AI 'will be taking your job before you know it'.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "We infer office skills and credentials lose their payoff from 2027/28, with mid-career professionals hit hardest and graduate entry jobs disappearing early.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.who.p2", "social_contract.effort.who.p1"] },
+        { "text": "Unusually, construction, energy and fab trades gain most for a while, reordering who is rewarded for effort, until robots arrive in the 2030s.", "refs": ["social_contract.effort.who.p7", "social_contract.effort.gap", "social_contract.effort.when.p1"] }
+      ],
+      "essentials": [
+        { "text": "The source is silent on living costs.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer power bills rise as AI absorbs generating capacity, hitting low-income households hardest, while AI services cheapen; any abundance of goods comes only in the 2030s.", "refs": ["social_contract.essentials.why.p1", "social_contract.essentials.who.p4", "social_contract.essentials.when.p1"] }
+      ],
+      "safety-net": [
+        { "text": "The safety net is absent from the story.", "refs": ["premise.policy.p3"] },
+        { "text": "We infer it faces permanent office job losses just as borrowing and attention go to the Project, leaving displaced professionals worst served; older savers with equities fare best.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.who.p2", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "The author expects a dizzying, increasingly insane pace of change, and invasive restrictions on the researchers inside the Project.", "refs": ["social_contract.time.what.p1", "social_contract.time.who.p2"] },
+        { "text": "We infer long hours for buildout trades on a wartime schedule and unwanted idleness for displaced office workers.", "refs": ["social_contract.time.what.p2", "social_contract.time.who.p7"] }
+      ],
+      "say": [
+        { "text": "Decisions move into a secret defence project; the author says AIs will soon run the military, the economy and the world, and that superintelligence could sway electorates.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer voice falls for almost everyone outside the circle, and most for professionals whose labour gave them leverage.", "refs": ["social_contract.say.why.p1", "social_contract.say.who.p2", "social_contract.say.typical"] }
+      ],
+      "progress": [
+        { "text": "After the initial peril, the author expects civilian applications to flourish and lagging open-source models to spread benefits.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.when.p1"] },
+        { "text": "We infer access widens but ownership stays narrow: owners capture most wealth, older savers gain through equities, and displaced professionals gain as consumers but lose their income stake.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.who.p6", "social_contract.progress.who.p5", "social_contract.progress.who.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "Across the promises the pattern is unusual: the scenario hits remote-capable professionals first and hardest, briefly favours physical trades, and erodes voice for nearly everyone, while long-run access to progress rises with ownership concentrated.", "refs": ["social_contract.effort.worst_off", "social_contract.say.worst_off", "social_contract.effort.best_off", "social_contract.progress.typical"] }
+    ],
+    "inference_notes": [
+      { "text": "The timeline, capabilities, investment and power figures, the Project and the growth claims are strongly cited.", "refs": ["timeline.events.p3", "figures.figures.p1", "premise.summary.p3", "economy.growth.p3"] },
+      { "text": "Employment, wages, prices, public finances and every household finding are ours, mostly marked assumed with low confidence, because the source has no social policy and barely mentions households.", "refs": ["premise.policy.p3", "economy.labour.p3", "economy.public_finances.p3"] },
+      { "text": "The author frames the essay as description yet argues hard for the policies it describes, and gives the 2030s only in outline.", "refs": ["source.framing.p1", "source.framing.p2", "timeline.horizon.p2"] }
+    ]
+  }
+}
