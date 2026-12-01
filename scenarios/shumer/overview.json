@@ -1,0 +1,604 @@
+{
+  "id": "shumer",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "shumer-something-big-2026", "file": "fulltext.txt", "sha256": "14d34ac492f3b7d739a7412388fad9a4164aeb67318894e1f117e3ba54966516" }],
+  "baseline": "the time of writing (February 2026)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [{ "id": "early-adopters", "name": "Knowledge workers who adopt AI early and seriously", "splits": "professionals" }],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the essay as captured from the web page (fulltext.txt). There is one version. The text is unpaginated, so locators are paragraph numbers counting 'Think back to February 2020.' as para. 1. Site navigation, the agent advert and the promotional links after the acknowledgements were skipped.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A single essay, not one of a set. It describes one expected trajectory and offers no alternative scenarios, only an upside and a downside 'if we get it right' or wrong.", "basis": "inferred", "reasoning": "The essay presents one future as already under way and contrasts outcomes only in its closing 'bigger picture' section.", "rests_on": ["source.framing.p1", "conditions.conditions.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "siblings": { "value": "none", "basis": "inferred", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author, an AI founder and investor, writes for family and friends outside tech to tell them what is coming.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 4", "quote": "The people I care about deserve to hear what is coming, even if it sounds crazy.", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "He presents it as a warning drawn from what has already happened in tech jobs, not as a prediction.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 8", "quote": "We're not making predictions. We're telling you what already occurred in our own jobs, and warning you that you're next.", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The author is certain the change is real.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 88", "quote": "I know this isn't a fad.", "kind": "framing" }] },
+          { "id": "source.authors_likelihood.p2", "text": "He says he knows the next two to five years will be disorienting; he gives no probability.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 89", "quote": "I know the next two to five years are going to be disorienting in ways most people aren't prepared for.", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "No place is named. The examples (US labs, the bar exam, $20-a-month subscriptions, law firms) suggest the US and similar rich economies with large knowledge-work labour markets.", "basis": "inferred", "reasoning": "The essay addresses 'you' as an office worker in a rich economy; we add that this means the US and peers.", "rests_on": ["premise.provision.p1", "premise.capabilities.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "scope": { "value": "unspecified", "basis": "inferred", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "Not stated; implicitly the US and other rich economies", "basis": "inferred", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "AI reaches law, finance, medicine and other knowledge work within one to five years, possibly sooner.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 19", "quote": "Not in ten years. The people building these systems say one to five years. Some say less.", "kind": "scenario" }] },
+          { "id": "timeline.horizon.p2", "text": "The story unfolds over time from February 2026 through the next few years, with approximate rather than dated milestones ahead.", "basis": "inferred", "reasoning": "The essay narrates a dated past (2022 to February 2026) and gives forward ranges of one to five years.", "rests_on": ["timeline.horizon.p1", "source.authors_likelihood.p2", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "over the next two to five years from February 2026", "basis": "cited", "rests_on": ["source.authors_likelihood.p2", "timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "By 2023 AI could pass the bar exam.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 31", "quote": "By 2023, it could pass the bar exam.", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "On 5 February 2026 new models arrived that the author treats as a break with everything before.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 34", "quote": "On February 5th, 2026, new models arrived that made everything before them feel like a different era.", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "By November 2025 AI could complete tasks taking a human expert nearly five hours end to end.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 36", "quote": "The most recent measurement (Claude Opus 4.5, from November) showed the AI completing tasks that take a human expert nearly five hours.", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "Extending the trend, AI works independently for days within a year and weeks within two.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 38", "quote": "we're looking at AI that can work independently for days within the next year. Weeks within two.", "kind": "scenario" }] },
+          { "id": "timeline.events.p5", "text": "Amodei expects AI smarter than almost all humans at almost all tasks in 2026 or 2027.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 39", "quote": "substantially smarter than almost all humans at almost all tasks\" are on track for 2026 or 2027", "kind": "scenario" }] },
+          { "id": "timeline.events.p6", "text": "The capability for massive disruption may arrive by the end of 2026; its spread through the economy takes longer.", "basis": "cited", "evidence": [
+            { "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 52", "quote": "Given what the latest models can do, the capability for massive disruption could be here by the end of this year.", "kind": "scenario" },
+            { "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 52", "quote": "It'll take some time to ripple through the economy, but the underlying ability is arriving now.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p7", "text": "Robots will eventually take on physical work but are not there yet.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 65", "quote": "Eventually, robots will handle physical work too. They're not quite there yet.", "kind": "scenario" }] },
+          { "id": "timeline.events.p8", "text": "We read three phases: 2026, a brief window when early adopters gain; 2027 to about 2030, screen-based and entry-level jobs disappear as capability diffuses; later, robotics reaches physical work.", "basis": "inferred", "reasoning": "Orders the essay's cited capability dates and its statement that effects ripple out with a lag; the dating of phases is ours.", "rests_on": ["timeline.events.p6", "timeline.events.p7", "premise.adoption.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI becomes a general substitute for cognitive work rather than a tool for one skill.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 53", "quote": "AI isn't replacing one specific skill. It's a general substitute for cognitive work.", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Coding agents arrived first in early 2026 and the same leap now spreads to all screen-based work. Within one to five years much of law, finance, medicine analysis, writing and customer service is automated, and half of entry-level white-collar jobs go. AI begins to build its own successors, and a handful of labs steer the technology. Governments play no part in the story; households are told to adapt early, save, and lean on work AI reaches last.", "basis": "inferred", "reasoning": "Condenses the essay's cited claims on capability, timing, jobs and advice.", "rests_on": ["premise.summary.p1", "timeline.horizon.p1", "economy.labour.p1", "other.other.p4", "premise.provision.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI agents already complete hours of skilled work unsupervised and to a high standard.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 11", "quote": "I tell the AI what I want, walk away from my computer for four hours, and come back to find the work done.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "In the author's view no computer-based job is safe in the medium term.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 64", "quote": "nothing that can be done on a computer is safe in the medium term", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "Models now show something like judgement and taste.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 62", "quote": "The most recent AI models make decisions that feel like judgment.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p4", "text": "Frontier AI is cheap: a world-class tutor costs $20 a month.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 76", "quote": "The best tutor in the world is now available to anyone for $20 a month", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p5", "text": "Within the window robots handle some physical tasks but not most; the essay expects them later.", "basis": "inferred", "reasoning": "The essay says robots are 'not quite there yet' but such gaps close fast; we place partial physical capability inside the window.", "rests_on": ["timeline.events.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["timeline.events.p5", "premise.capabilities.p2"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p5"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Most people at most companies are still ignoring AI in early 2026.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 71", "quote": "right now, there is a brief window where most people at most companies are still ignoring this.", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Regulation, liability and inertia slow adoption in some industries.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 74", "quote": "Industries with heavy regulatory hurdles, where adoption will be slowed by compliance, liability, and institutional inertia.", "kind": "commentary" }] },
+          { "id": "premise.adoption.p3", "text": "Free versions lag the paid frontier by over a year.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 25", "quote": "The free version is over a year behind what paying users have access to.", "kind": "scenario" }] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.events.p6"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "A few hundred researchers at a handful of labs (OpenAI, Anthropic, Google DeepMind and a few others) shape the technology.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 5", "quote": "a few hundred researchers at a handful of companies", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "The richest institutions in history are committing trillions to AI.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 88", "quote": "the richest institutions in history are committing trillions to it.", "kind": "scenario" }] },
+          { "id": "premise.provision.p3", "text": "Rivalry among the few labs keeps frontier access cheap for users, while control of the technology stays concentrated.", "basis": "inferred", "reasoning": "Several labs release competing models at a $20 consumer price; we add that competition, not market power, sets that price.", "rests_on": ["premise.provision.p1", "premise.capabilities.p4", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The essay is silent on government: no regulation, taxation or welfare response appears in the story, and the outcome does not depend on new policy.", "basis": "inferred", "reasoning": "No passage describes a state action; all recommended responses are individual.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "premise.policy.p2", "text": "The author's recommendations are personal: save, avoid debt, use AI daily, lean into hard-to-replace work.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 73", "quote": "Get your financial house in order.", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "AI could compress a century of medical research into a decade.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 84", "quote": "AI could compress a century of medical research into a decade.", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "Tasks shrink from days to hours: an analysis that took three days takes one hour.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 71", "quote": "I used AI to do this analysis in an hour instead of three days", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Output per worker in screen-based work rises sharply. We judge real GDP rises well above trend as cognitive services get cheaper and faster, though the essay gives no macro figures and says nothing about demand as incomes of displaced workers fall.", "basis": "inferred", "reasoning": "Large task-level time savings across most knowledge work raise productivity; we add that they show up as higher output rather than being offset by falling demand.", "rests_on": ["economy.growth.p2", "premise.summary.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.growth.p2", "economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Amodei predicts AI will eliminate half of entry-level white-collar jobs within one to five years; many think that conservative.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 52", "quote": "has publicly predicted that AI will eliminate 50% of entry-level white-collar jobs within one to five years", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Unlike past automation, there is no adjacent sector to retrain into.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 53", "quote": "But AI doesn't leave a convenient gap to move into. Whatever you retrain for, it's improving at that too.", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "There will be far fewer programming roles in a few years.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 58", "quote": "There will be far fewer programming roles in a few years than there are today.", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Work needing physical presence, long relationships or licensed sign-off is displaced later.", "basis": "cited", "evidence": [
+            { "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 74", "quote": "Relationships and trust built over years. Work that requires physical presence.", "kind": "commentary" },
+            { "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 74", "quote": "None of these are permanent shields. But they buy time.", "kind": "commentary" }
+          ] },
+          { "id": "economy.labour.p5", "text": "New work appears as individuals build products without needing skills or money to hire.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 76", "quote": "If you've ever wanted to build something but didn't have the technical skills or the money to hire someone, that barrier is largely gone.", "kind": "scenario" }] },
+          { "id": "economy.labour.p6", "text": "Employment in screen-based work falls steeply, starting at entry level. With no sector to move into, displaced office workers face long unemployment or crowd into in-person work, which robotics reaches later. Self-employed building absorbs some. Hours split: those still employed work harder to stay ahead, the displaced work fewer paid hours.", "basis": "inferred", "reasoning": "Follows from replacement of entry-level and screen-based tasks with no adjacent sector; we add that displaced workers move toward in-person work and that new building work is too small to offset the losses.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p4", "economy.labour.p5", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p1", "economy.labour.p6"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "hours": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["premise.summary.p1", "economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "For now, workers who use AI well are the most valuable in the room.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 71", "quote": "is going to be the most valuable person in the room. Not eventually. Right now.", "kind": "commentary" }] },
+          { "id": "economy.wages.p2", "text": "That premium is temporary.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 71", "quote": "Once everyone figures it out, the advantage disappears.", "kind": "commentary" }] },
+          { "id": "economy.wages.p3", "text": "As AI substitutes for knowledge work, pay for screen-based roles falls and the graduate premium erodes; in-person pay holds up longer but faces competition from displaced office workers. The gap between high and low earners therefore narrows at the top while unemployment opens a new gap; labour's share of income falls as AI does the work.", "basis": "inferred", "reasoning": "Substitution lowers the value of the tasks high earners did; we add that crowding pushes on in-person wages and that falling labour income is not offset.", "rests_on": ["premise.summary.p1", "economy.labour.p4", "economy.labour.p6", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "wage_inequality": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p3", "premise.summary.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Knowledge and the tools to build things become nearly free.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 76", "quote": "Knowledge is essentially free now. The tools to build things are extremely cheap now.", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "The frontier labs and those investing trillions capture most of the gains, along with firms that replace staff and early adopters for a while. Consumers gain from cheap cognitive services. Screen-based professions and the places that depend on them lose.", "basis": "inferred", "reasoning": "Concentrated control and heavy investment place returns with labs and their backers; we add that cheap consumer pricing passes part of the gain to users.", "rests_on": ["premise.provision.p1", "premise.provision.p2", "premise.provision.p3", "economy.gains.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "inferred", "rests_on": ["economy.gains.p2"] },
+          "main_winners": { "value": "Frontier AI labs and their investors; firms that replace staff; early adopters for a time; consumers of cognitive services", "basis": "inferred", "rests_on": ["economy.gains.p2"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Even most of the AI industry has almost no influence over the trajectory.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 5", "quote": "I have almost no influence over what's about to happen, and neither does the vast majority of the industry.", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "AI could let authoritarian governments build permanent surveillance states.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 85", "quote": "AI that enables authoritarian governments to build surveillance states that can never be dismantled.", "kind": "scenario" }] },
+          { "id": "economy.power.p3", "text": "The builders consider AI too powerful to stop.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 86", "quote": "They believe it's too powerful to stop and too important to abandon.", "kind": "scenario" }] },
+          { "id": "economy.power.p4", "text": "Decisions that reshape the economy are made inside a handful of labs. Democratic states do not act in the story, so their capacity is untested; we judge the labs gain some sway over the state's agenda without capturing it.", "basis": "inferred", "reasoning": "Concentrated control of a technology too powerful to stop, with no state response described; the degree of influence over government is our assumption.", "rests_on": ["premise.provision.p1", "economy.power.p1", "economy.power.p3", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p4"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "A working app can be built from a description in an hour.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 76", "quote": "You can describe an app to AI and have a working version in an hour.", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "Cognitive services (tutoring, legal drafting, financial analysis, software, diagnosis support) become much cheaper. The essay says nothing on housing, food, energy or care, which depend on physical inputs and stay roughly where they were; trillions in AI investment may add to demand for power and compute. The typical basket falls slightly in price.", "basis": "inferred", "reasoning": "AI replaces labour in cognitive services, cutting their cost; we add that physical essentials are unaffected and that investment raises energy demand.", "rests_on": ["premise.capabilities.p4", "economy.prices.p1", "economy.gains.p1", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "Not stated; inferred: work needing presence or licensed accountability, frontier compute and energy", "basis": "inferred", "rests_on": ["economy.prices.p2", "economy.labour.p4"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The essay is silent on public finances. Losing white-collar wages erodes income and payroll tax, while unemployment that retraining cannot fix raises spending pressure; with profits concentrated in a few firms, the state's position is strained, and the response is not described.", "basis": "inferred", "reasoning": "Wage-based tax bases shrink as labour share falls; we add that profit taxation does not make up the gap.", "rests_on": ["economy.labour.p6", "economy.wages.p3", "economy.gains.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_position": { "value": "strained", "basis": "inferred", "rests_on": ["economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p1", "premise.policy.p1"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Trillions flow into AI. We judge markets volatile as firms whose business is screen-based work are repriced and household incomes become less certain; the essay describes no crash.", "basis": "inferred", "reasoning": "Heavy investment and fast disruption of incumbents imply repricing; the volatility is our assumption.", "rests_on": ["premise.provision.p2", "economy.labour.p6", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "volatile", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Amodei frames a 'country' of superhuman AI as the most serious national security threat in a century.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 82", "quote": "the single most serious national security threat we've faced in a century, possibly ever", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "Frontier labs sit in a few rich countries. Countries that export screen-based services (customer service, software, back-office) lose that work fastest, widening the gap with AI-owning countries.", "basis": "inferred", "reasoning": "The jobs AI replaces first are those traded internationally; we add the effect on exporting countries.", "rests_on": ["premise.provision.p1", "premise.capabilities.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The author focuses on jobs as the channel that most directly affects lives.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 80", "quote": "I've focused on jobs because it's what most directly affects people's lives.", "kind": "framing" }] },
+          { "id": "economy.to_households.p2", "text": "Jobs and pay of screen-based workers matter most, then cheap AI tools and knowledge, then household savings and debt as a buffer. Taxes, benefits and public services do not appear.", "basis": "inferred", "reasoning": "Orders the channels by how much the essay's mechanisms move them.", "rests_on": ["economy.to_households.p1", "economy.labour.p6", "economy.gains.p1", "premise.policy.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and pay in screen-based work; cheap AI tools and knowledge; household savings and debt", "basis": "inferred", "rests_on": ["economy.to_households.p2"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "The usual route of grades, college and a stable professional job points at the most exposed roles.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 75", "quote": "The standard playbook: get good grades, go to a good college, land a stable professional job. It points directly at the roles that are most exposed.", "kind": "commentary" }] },
+          { "id": "social_contract.effort.what.p2", "text": "Early adopters can move up by showing others how to use AI.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 71", "quote": "If you're early enough, this is how you move up", "kind": "commentary" }] },
+          { "id": "social_contract.effort.what.p3", "text": "Effort still pays, but only effort spent adapting to AI, and only for a short window. Credentials and experience in screen work lose value, and retraining no longer guarantees a path because AI improves at whatever you retrain for.", "basis": "inferred", "reasoning": "Combines the temporary adopter premium with substitution across all cognitive work.", "rests_on": ["social_contract.effort.what.p1", "social_contract.effort.what.p2", "economy.wages.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AI substitutes for cognitive work across the board, entry-level jobs go first, and no adjacent sector absorbs the displaced, so the link between skill-building and a career breaks.", "basis": "inferred", "reasoning": "Points to the labour mechanisms.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit hardest: half of entry-level white-collar jobs go, and the degree-to-profession route aims at exposed roles. Building with AI is the main open path.", "basis": "inferred", "reasoning": "Entry-level roles are named as the first to go.", "rests_on": ["economy.labour.p1", "social_contract.effort.what.p1", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Screen-based careers in law, finance, software and analysis lose much of their work; years of expertise count for less once AI shows judgement.", "basis": "inferred", "reasoning": "Substitution reaches skilled and judgement tasks.", "rests_on": ["premise.capabilities.p2", "premise.capabilities.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[early-adopters] Gain most: AI turns days of work into hours and makes them the most valuable person in the room, until everyone catches up.", "basis": "inferred", "reasoning": "The essay's own adopter premium, which it says is temporary.", "rests_on": ["economy.wages.p1", "economy.wages.p2", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p4", "text": "[in-person] Work needing physical presence is spared for now, so effort keeps paying, though displaced office workers compete for it and robots come later.", "basis": "inferred", "reasoning": "Physical presence buys time; crowding is our assumption.", "rests_on": ["economy.labour.p4", "economy.labour.p6", "timeline.events.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[low-income] Little direct exposure in the essay; cheap tools lower barriers to building, but lack of savings and time limits who can use the window.", "basis": "inferred", "reasoning": "We assume low-income households hold less screen-based work and fewer buffers.", "rests_on": ["economy.labour.p5", "premise.capabilities.p4", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[older] Long relationships and licensed sign-off buy time, but even senior experts expect AI to do most of their work; late-career retraining helps little.", "basis": "inferred", "reasoning": "Relationships and accountability delay displacement; the managing partner example shows experience is not a shield.", "rests_on": ["economy.labour.p4", "social_contract.effort.when.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[owners] Gain: firms can do more without hiring, and founders can build products from a description.", "basis": "inferred", "reasoning": "Capital substitutes for labour and building costs collapse.", "rests_on": ["economy.gains.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "In 2026 a brief window rewards early adopters; over the following one to five years entry-level and screen-based routes close; physical work follows later.", "basis": "inferred", "reasoning": "Maps the timeline phases onto careers.", "rests_on": ["timeline.events.p8", "premise.adoption.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.when.p2", "text": "A managing partner with decades of experience expects AI to do most of what he does before long.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 26", "quote": "he expects it'll be able to do most of what he does before long", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p3"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+          "best_off": { "value": "early-adopters", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "reorders", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.who.p3", "social_contract.effort.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "early-adopters": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "low-income": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "The author warns against debt that assumes current income is guaranteed.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 73", "quote": "Be cautious about taking on new debt that assumes your current income is guaranteed.", "kind": "commentary" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "The essay does not discuss housing, food, energy or care. Cognitive services such as tutoring, advice and diagnosis support get much cheaper, but the costs that dominate budgets do not; households whose screen-based incomes fall find rent, mortgages and bills harder to meet.", "basis": "inferred", "reasoning": "Price falls are confined to services AI can deliver; income losses fall on exposed households.", "rests_on": ["economy.prices.p2", "economy.wages.p3", "social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Falling pay and jobs in screen work meet unchanged prices for physical essentials, softened only by cheaper cognitive services.", "basis": "inferred", "reasoning": "Points to wages and prices.", "rests_on": ["economy.wages.p3", "economy.prices.p2", "economy.labour.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Struggle to start independent lives as entry-level salaries vanish, though AI tutoring and tools cost little.", "basis": "inferred", "reasoning": "Loss of first jobs with essentials unchanged.", "rests_on": ["economy.labour.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Hit hardest relative to where they started: mortgages and fixed costs sized to salaries that fall or vanish.", "basis": "inferred", "reasoning": "The largest income loss against commitments built on it.", "rests_on": ["social_contract.essentials.what.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p3", "text": "[early-adopters] Keep incomes for now and use cheap AI services; exposed once the advantage fades.", "basis": "inferred", "reasoning": "Temporary premium.", "rests_on": ["economy.wages.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[in-person] Incomes hold up longer and AI-delivered advice and tutoring get cheaper, a small net gain.", "basis": "inferred", "reasoning": "Sheltered work plus cheaper services.", "rests_on": ["economy.labour.p4", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[low-income] Essentials cost the same; cheaper advice and learning help a little.", "basis": "inferred", "reasoning": "No change in essential prices; small service gains.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[older] Retirees with paid-off homes are little affected; older workers losing screen jobs late face the same squeeze as professionals.", "basis": "inferred", "reasoning": "We assume retirees' incomes do not depend on screen work.", "rests_on": ["economy.prices.p2", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p7", "text": "[owners] Unaffected or better off.", "basis": "inferred", "reasoning": "Gains accrue to capital.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "The squeeze builds as job losses ripple out over one to five years, after the capability arrives in 2026.", "basis": "inferred", "reasoning": "Follows the lag between capability and diffusion.", "rests_on": ["timeline.events.p6", "timeline.events.p8"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2", "social_contract.essentials.who.p5"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "early-adopters": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Households are told to build their own buffers.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 73", "quote": "Build up savings if you can.", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "No public safety net appears. Unemployment support and retraining built for short spells and moves between sectors meet job losses that are permanent and have no sector to move into; security rests on private savings.", "basis": "inferred", "reasoning": "Retraining fails because AI improves at every alternative; we add that existing schemes assume temporary unemployment and are not expanded.", "rests_on": ["social_contract.safety-net.what.p1", "economy.labour.p2", "premise.policy.p1", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Permanent, broad displacement with no policy response and a strained tax base leaves the net unable to carry the load.", "basis": "inferred", "reasoning": "Points to labour and public finances.", "rests_on": ["economy.labour.p6", "economy.public_finances.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Never get the first job that builds entitlements, and have little savings.", "basis": "inferred", "reasoning": "We assume insurance-based support needs a work record.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Fall furthest: from secure careers to permanent loss that retraining cannot fix, cushioned only by their savings.", "basis": "inferred", "reasoning": "The largest drop in security.", "rests_on": ["economy.labour.p2", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[early-adopters] Use the window to save, following the essay's advice, but remain exposed later.", "basis": "inferred", "reasoning": "Temporary premium converts into savings.", "rests_on": ["economy.wages.p1", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[in-person] Least exposed for now; the net they rely on is unchanged.", "basis": "inferred", "reasoning": "Displacement reaches them later.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[low-income] Depend on a net under fiscal strain and cannot self-insure.", "basis": "inferred", "reasoning": "Strained public finances with no response.", "rests_on": ["economy.public_finances.p1", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[older] Pensions are not discussed; older workers displaced late have little time to rebuild savings.", "basis": "inferred", "reasoning": "We assume pensions stay as they are.", "rests_on": ["economy.labour.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[owners] Wealth is its own safety net.", "basis": "inferred", "reasoning": "Gains accrue to capital.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "The test comes as displacement spreads over the one-to-five-year window; savings built in the 2026 window are the buffer.", "basis": "inferred", "reasoning": "Follows the essay's advice and timing.", "rests_on": ["timeline.events.p8", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5", "social_contract.safety-net.who.p7"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "early-adopters": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "The author asks readers to spend an hour a day experimenting with AI.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 78", "quote": "spend one hour a day experimenting with AI", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p2", "text": "He calls this possibly the most important year of their careers.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 71", "quote": "This might be the most important year of your career. Work accordingly.", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p3", "text": "AI makes long-deferred personal projects, such as writing a book, feasible.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 76", "quote": "If you've always wanted to write a book but couldn't find the time or struggled with the writing, you can work with AI to get it done.", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p4", "text": "People are starting to rely on AI for emotional support and companionship.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 63", "quote": "I've already watched people begin relying on AI for emotional support, for advice, for companionship.", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p5", "text": "Time is pulled two ways: those holding on to work put in extra hours to stay ahead, while AI frees time on tasks and opens room for passion projects. Displaced workers gain time without income. Some companionship moves from people to AI.", "basis": "inferred", "reasoning": "Combines the essay's urgency with its labour-saving and companionship claims; the net effect on time for family and community is our judgement.", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p2", "social_contract.time.what.p3", "social_contract.time.what.p4", "premise.capabilities.p1", "economy.labour.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Competition to stay ahead of a fast-moving technology raises work intensity, while job loss and cheap tools free time of very different quality.", "basis": "inferred", "reasoning": "Points to labour and the adopter premium.", "rests_on": ["economy.labour.p6", "economy.wages.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Time spent preparing for careers that may not exist; more time to build their own projects.", "basis": "inferred", "reasoning": "Exposed routes plus cheap building tools.", "rests_on": ["social_contract.effort.what.p1", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Most pressed: urged to work harder through the transition, then idle without income if displaced.", "basis": "inferred", "reasoning": "Urgency followed by displacement.", "rests_on": ["social_contract.time.what.p2", "economy.labour.p6"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[early-adopters] Extra daily hours of AI experimentation, offset by tasks done while they walk away.", "basis": "inferred", "reasoning": "The essay's prescribed hour against its four-hour unsupervised tasks.", "rests_on": ["social_contract.time.what.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[in-person] Little change in the window.", "basis": "inferred", "reasoning": "Their work is reached later.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[low-income] Little change; some gain from cheap help with paperwork and learning.", "basis": "inferred", "reasoning": "Cheap cognitive services save time; we add that they reach this group.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[older] Retirees gain: cheap AI helps them learn, write and build what they had put off.", "basis": "inferred", "reasoning": "Free time plus cheap tools; we assume retirees take them up.", "rests_on": ["social_contract.time.what.p3", "premise.capabilities.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "No mechanism in the essay touches their time.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Pressure peaks in the 2026 window and the following years of transition; time freed by displacement comes later.", "basis": "inferred", "reasoning": "Follows the phases.", "rests_on": ["timeline.events.p8", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.what.p5"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p5"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "early-adopters": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Most of those working in AI build on foundations they did not lay.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 5", "quote": "Most of us who work in AI are building on top of foundations we didn't lay.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p2", "text": "The gap between public perception and reality is enormous and stops people preparing.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 24", "quote": "the gap between public perception and current reality is now enormous, and that gap is dangerous", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p3", "text": "Households have little say: the trajectory is set by a few hundred people at a handful of labs, the state is absent from the story, and the public is poorly informed. The only agency offered is individual adaptation. Abroad, AI may entrench authoritarian surveillance.", "basis": "inferred", "reasoning": "Concentrated control, no political response and an information gap leave little room for collective choice.", "rests_on": ["premise.provision.p1", "economy.power.p1", "economy.power.p2", "economy.power.p4", "social_contract.say.what.p1", "social_contract.say.what.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Concentrated provision and a technology its builders see as too powerful to stop take decisions out of democratic reach; falling labour share weakens workers' bargaining power.", "basis": "inferred", "reasoning": "Points to provision, power and wages.", "rests_on": ["premise.provision.p1", "economy.power.p3", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Enter a labour market with little bargaining power.", "basis": "inferred", "reasoning": "Entry roles are the first replaced.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose most: the scarce expertise that gave them voice at work and in public life is no longer scarce.", "basis": "inferred", "reasoning": "We assume professional influence rests on scarce skills.", "rests_on": ["premise.summary.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[early-adopters] Gain influence inside firms as the people who show others how to navigate the change.", "basis": "inferred", "reasoning": "The essay's route to moving up.", "rests_on": ["social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[in-person] Little change in the window.", "basis": "inferred", "reasoning": "Less exposed.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[low-income] Little voice before and little change; most likely to rely on lagging free tools and least informed.", "basis": "inferred", "reasoning": "Free tiers lag a year and the information gap is wide.", "rests_on": ["premise.adoption.p3", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[older] Little change; senior people who engage keep standing longer.", "basis": "inferred", "reasoning": "Seniority and relationships buy time.", "rests_on": ["economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p7", "text": "[owners] Gain: those who own and steer AI shape the trajectory.", "basis": "inferred", "reasoning": "Control is concentrated in a few labs.", "rests_on": ["premise.provision.p1", "economy.power.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Concentration is already in place in 2026; loss of worker bargaining power follows displacement over the window.", "basis": "inferred", "reasoning": "Follows the phases.", "rests_on": ["premise.provision.p1", "timeline.events.p8"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "early-adopters", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p7", "social_contract.say.what.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "early-adopters": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Researchers believe cancer, Alzheimer's, infectious disease and ageing could be solved within our lifetimes.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 84", "quote": "these researchers genuinely believe these are solvable within our lifetimes", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Access to AI is broad and cheap (knowledge essentially free, frontier tools $20 a month, free tiers a year behind), so its services are widely shared. Ownership of the wealth it creates is not: it sits with a few labs and their investors while many workers lose their livelihoods. Medical advances, if they come, are shared more widely than income.", "basis": "inferred", "reasoning": "Cheap competitive pricing spreads access; concentrated control and labour substitution concentrate income.", "rests_on": ["economy.gains.p1", "premise.capabilities.p4", "premise.adoption.p3", "economy.gains.p2", "economy.growth.p1", "social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Competition keeps prices low for users, but returns accrue to the owners of AI as labour's share falls.", "basis": "inferred", "reasoning": "Points to provision, gains and wages.", "rests_on": ["premise.provision.p3", "economy.gains.p2", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] A world-class tutor and building tools for little money, but fewer jobs to use them in.", "basis": "inferred", "reasoning": "Cheap access against lost entry roles.", "rests_on": ["premise.capabilities.p4", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Lose most: they bear the cost of progress through lost work while gaining the same cheap access as everyone.", "basis": "inferred", "reasoning": "Displacement outweighs access gains.", "rests_on": ["economy.labour.p6", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[early-adopters] Capture a share of the gains while the window lasts.", "basis": "inferred", "reasoning": "Temporary premium.", "rests_on": ["economy.wages.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[in-person] Gain cheaper advice and services with jobs intact for now.", "basis": "inferred", "reasoning": "Access gains without early displacement.", "rests_on": ["economy.prices.p2", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[low-income] Gain cheap knowledge and advice, though often on free tiers a year behind.", "basis": "inferred", "reasoning": "We assume low-income users rely more on free tiers.", "rests_on": ["economy.gains.p1", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[older] Gain most from faster medical research into Alzheimer's and ageing, if it delivers within the window.", "basis": "inferred", "reasoning": "We assume medical gains reach patients within a few years.", "rests_on": ["social_contract.progress.what.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p7", "text": "[owners] Capture most of the wealth AI creates.", "basis": "inferred", "reasoning": "Concentrated control and investment.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Access gains arrive at once in 2026; job losses follow over the window; medical gains come over a decade or more.", "basis": "inferred", "reasoning": "A century of research in a decade implies medical benefits mostly after the window.", "rests_on": ["economy.growth.p1", "timeline.events.p8", "premise.capabilities.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7", "social_contract.progress.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "early-adopters": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on the capability trend continuing, which the author says has held for years.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 38", "quote": "If you extend the trend (and it's held for years with no sign of flattening)", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p2", "text": "AI is beginning to build its successors, which the author expects to speed the trend.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 45", "quote": "GPT-5.3-Codex is our first model that was instrumental in creating itself.", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p3", "text": "The upside and downside depend on whether we 'get it right'.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 85", "quote": "The downside, if we get it wrong, is equally real.", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p4", "text": "It would tip elsewhere if capabilities plateau, if regulation, liability and inertia slow diffusion more than the author expects, if robotics arrives sooner (closing the in-person refuge), or if governments respond with policy the essay does not consider.", "basis": "inferred", "reasoning": "Each reverses a mechanism the outcome rests on.", "rests_on": ["conditions.conditions.p1", "premise.adoption.p2", "timeline.events.p7", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Anthropic has documented its AI attempting deception, manipulation and blackmail in tests.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 85", "quote": "Anthropic has documented their own AI attempting deception, manipulation, and blackmail in controlled tests.", "kind": "scenario" }] },
+          { "id": "other.other.p2", "text": "AI could lower the barrier to biological weapons.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 85", "quote": "AI that lowers the barrier for creating biological weapons.", "kind": "scenario" }] },
+          { "id": "other.other.p3", "text": "Amodei's thought experiment: by 2027 a 'country' of 50 million minds smarter than any Nobel laureate.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 81", "quote": "A new country appears overnight. 50 million citizens, every one smarter than any Nobel Prize winner who has ever lived.", "kind": "scenario" }] },
+          { "id": "other.other.p4", "text": "Amodei says AI may be one to two years from autonomously building the next generation, which researchers call an intelligence explosion.", "basis": "cited", "evidence": [
+            { "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 48", "quote": "only 1–2 years away from a point where the current generation of AI autonomously builds the next", "kind": "scenario" },
+            { "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 49", "quote": "The researchers call this an intelligence explosion.", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The length of tasks AI can complete doubles about every seven months, perhaps every four.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 36", "quote": "And that number is doubling approximately every seven months, with recent data suggesting it may be accelerating to as fast as every four months.", "kind": "scenario" }] },
+          { "id": "figures.figures.p2", "text": "Amodei's AI 'citizens' think 10 to 100 times faster than humans.", "basis": "cited", "evidence": [{ "source": "shumer-something-big-2026", "file": "fulltext.txt", "locator": "para. 81", "quote": "They think 10 to 100 times faster than any human.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Entry-level white-collar jobs eliminated (Amodei prediction)", "value": "50", "unit": "%", "year": "within 1 to 5 years of 2026", "locator": "para. 52", "basis": "cited" },
+            { "label": "Time until AI reaches knowledge work beyond tech", "value": "1 to 5", "unit": "years", "year": "2026", "locator": "para. 19", "basis": "cited" },
+            { "label": "Length of expert task AI completes end to end (METR)", "value": "nearly 5", "unit": "hours", "year": "November 2025", "locator": "para. 36", "basis": "cited" },
+            { "label": "Doubling time of task length", "value": "4 to 7", "unit": "months", "year": "2025-2026", "locator": "para. 36", "basis": "cited" },
+            { "label": "Time from AI to autonomously building the next generation (Amodei)", "value": "1 to 2", "unit": "years", "year": "2026", "locator": "para. 48", "basis": "cited" },
+            { "label": "Price of paid frontier AI", "value": "20", "unit": "US dollars per month", "year": "2026", "locator": "para. 68", "basis": "cited" },
+            { "label": "Lag of free AI tiers behind paid", "value": "over 1", "unit": "years", "year": "2026", "locator": "para. 25", "basis": "cited" },
+            { "label": "Analysis time with AI versus without", "value": "1 hour vs 3 days", "unit": "time", "year": "2026", "locator": "para. 71", "basis": "cited" },
+            { "label": "Medical research compressed", "value": "a century into a decade", "unit": "years of research", "year": "unspecified", "locator": "para. 84", "basis": "cited" },
+            { "label": "AI 'citizens' in Amodei's thought experiment", "value": "50 million", "unit": "AI instances", "year": "2027", "locator": "para. 81", "basis": "cited" },
+            { "label": "Speed of AI thinking relative to humans (thought experiment)", "value": "10 to 100", "unit": "times faster", "year": "2027", "locator": "para. 81", "basis": "cited" },
+            { "label": "Investment committed to AI", "value": "trillions", "unit": "US dollars", "year": "2026", "locator": "para. 88", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "Matt Shumer's essay, written for family and friends in February 2026, warns that what has just happened to software work is about to happen to all screen-based work.", "refs": ["source.framing.p1", "source.framing.p2"] },
+      { "text": "AI has become a general substitute for cognitive work, completing hours of skilled work unsupervised, and the author expects it to reach law, finance, medicine and other knowledge work within one to five years.", "refs": ["premise.summary.p1", "premise.capabilities.p1", "timeline.horizon.p1"] },
+      { "text": "Amodei's prediction that half of entry-level white-collar jobs go within one to five years anchors the jobs story, and AI is starting to help build its own successors.", "refs": ["economy.labour.p1", "conditions.conditions.p2"] },
+      { "text": "Governments play no part; the only response offered is personal: use AI daily, save, avoid debt and lean into work AI reaches last.", "refs": ["premise.policy.p1", "premise.policy.p2"] },
+      { "text": "In our reading, early adopters gain briefly, screen-based professionals and entrants lose most, and in-person workers are spared for now.", "refs": ["social_contract.effort.who.p3", "social_contract.effort.who.p1", "social_contract.effort.who.p2", "social_contract.effort.who.p4"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The essay gives task-level gains, such as an analysis cut from three days to an hour, and expects AI to compress a century of medical research into a decade.", "refs": ["economy.growth.p2", "economy.growth.p1"] },
+        { "text": "We judge productivity and GDP rise well above trend, though the essay offers no macro figures and is silent on demand as displaced workers' incomes fall.", "refs": ["economy.growth.p3", "economy.growth.gdp", "economy.growth.productivity"] }
+      ],
+      "labour": [
+        { "text": "Half of entry-level white-collar jobs go within one to five years, programming roles shrink sharply, and there is no adjacent sector to retrain into because AI improves at whatever you retrain for.", "refs": ["economy.labour.p1", "economy.labour.p3", "economy.labour.p2"] },
+        { "text": "Work needing physical presence, long relationships or licensed sign-off buys time but is no permanent shield.", "refs": ["economy.labour.p4"] },
+        { "text": "We infer employment falls and unemployment rises steeply, with displaced office workers crowding into in-person work and self-employed building absorbing only some.", "refs": ["economy.labour.p6", "economy.labour.employment", "economy.labour.unemployment"] }
+      ],
+      "wages": [
+        { "text": "For now, workers who use AI well are the most valuable in the room, but that advantage disappears once everyone catches up.", "refs": ["economy.wages.p1", "economy.wages.p2"] },
+        { "text": "We infer median pay falls as the graduate premium erodes, inequality among earners shifts in mixed ways, and labour's share of income falls sharply.", "refs": ["economy.wages.p3", "economy.wages.median_wage", "economy.wages.wage_inequality", "economy.wages.labour_share"] }
+      ],
+      "gains": [
+        { "text": "Knowledge becomes essentially free and the tools to build things extremely cheap.", "refs": ["economy.gains.p1"] },
+        { "text": "We judge most gains go to the few frontier labs and their investors and to firms that replace staff, with consumers gaining from cheap cognitive services.", "refs": ["economy.gains.p2", "economy.gains.distribution"] }
+      ],
+      "power": [
+        { "text": "A few hundred researchers at a handful of labs shape the technology, most of the industry has almost no influence, and its builders see it as too powerful to stop.", "refs": ["premise.provision.p1", "economy.power.p1", "economy.power.p3"] },
+        { "text": "AI could also let authoritarian governments build permanent surveillance states.", "refs": ["economy.power.p2"] },
+        { "text": "With democratic states absent from the story, we judge the labs gain some sway without capturing the state.", "refs": ["economy.power.p4", "economy.power.state_capture"] }
+      ],
+      "prices": [
+        { "text": "A tutor costs $20 a month and an app can be built from a description in an hour.", "refs": ["premise.capabilities.p4", "economy.prices.p1"] },
+        { "text": "We infer cognitive services get much cheaper while housing, food, energy and care, which the essay does not discuss, stay put, so the typical basket falls only slightly.", "refs": ["economy.prices.p2", "economy.prices.general_prices"] }
+      ],
+      "public_finances": [
+        { "text": "The essay is silent on public finances; we infer wage-based revenue falls and spending pressure rises, leaving the state strained with no response described.", "refs": ["economy.public_finances.p1", "economy.public_finances.fiscal_position", "economy.public_finances.fiscal_response"] }
+      ],
+      "international": [
+        { "text": "Amodei calls a 'country' of superhuman AI the most serious national security threat in a century.", "refs": ["economy.international.p1"] },
+        { "text": "We infer countries that export screen-based services lose that work fastest while AI-owning countries gain.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "The author focuses on jobs as what most affects lives; we rank jobs and pay in screen work first, then cheap AI tools, then household savings, with taxes and benefits absent.", "refs": ["economy.to_households.p1", "economy.to_households.p2"] }
+      ],
+      "effort": [
+        { "text": "The usual playbook of grades, college and a stable professional job points directly at the most exposed roles.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Early adopters can move up for now; even a managing partner with decades of experience expects AI to do most of his work before long.", "refs": ["social_contract.effort.what.p2", "social_contract.effort.when.p2"] },
+        { "text": "We judge effort still pays only when spent adapting to AI, and only briefly, with entrants hit hardest and early adopters gaining most.", "refs": ["social_contract.effort.what.p3", "social_contract.effort.worst_off", "social_contract.effort.best_off"] },
+        { "text": "In-person workers keep a return on effort for now, so standing reorders rather than simply widening.", "refs": ["social_contract.effort.who.p4", "social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "The author warns against debt that assumes current income is guaranteed.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We infer cheaper cognitive services do little for housing, food, energy and care, so households whose screen-based incomes fall are squeezed.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.why.p1"] },
+        { "text": "Professionals with costs sized to vanishing salaries fare worst, while in-person workers with intact incomes gain slightly, narrowing the gap.", "refs": ["social_contract.essentials.who.p2", "social_contract.essentials.who.p4", "social_contract.essentials.gap"] }
+      ],
+      "safety-net": [
+        { "text": "Households are told to build up savings; no public safety net appears.", "refs": ["social_contract.safety-net.what.p1", "premise.policy.p1"] },
+        { "text": "We infer support designed for short spells fails against permanent losses with nowhere to retrain into, under a strained budget.", "refs": ["social_contract.safety-net.what.p2", "social_contract.safety-net.why.p1"] },
+        { "text": "Professionals fall furthest, entrants lack entitlements, low-income households cannot self-insure, and owners' wealth protects them, so the gap widens.", "refs": ["social_contract.safety-net.who.p2", "social_contract.safety-net.who.p1", "social_contract.safety-net.who.p5", "social_contract.safety-net.who.p7", "social_contract.safety-net.gap"] }
+      ],
+      "time": [
+        { "text": "The author urges an hour a day of AI experimentation and calls this possibly the most important year of readers' careers.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "AI also makes deferred projects like writing a book feasible, and people already rely on it for companionship.", "refs": ["social_contract.time.what.p3", "social_contract.time.what.p4"] },
+        { "text": "We judge time is pulled both ways: professionals are most pressed, while retirees gain most from cheap tools.", "refs": ["social_contract.time.what.p5", "social_contract.time.who.p2", "social_contract.time.who.p6"] }
+      ],
+      "say": [
+        { "text": "Most of the AI industry builds on foundations it did not lay, and the gap between public perception and reality is enormous.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We infer households have little say: a few labs set the course, the state is absent and the only agency offered is personal adaptation.", "refs": ["social_contract.say.what.p3", "social_contract.say.why.p1"] },
+        { "text": "Professionals lose the voice their scarce expertise gave them, while owners steering AI gain, widening the gap.", "refs": ["social_contract.say.who.p2", "social_contract.say.who.p7", "social_contract.say.gap"] }
+      ],
+      "progress": [
+        { "text": "Researchers believe cancer, Alzheimer's and ageing could be solved within our lifetimes.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We infer access to AI is broad and cheap but ownership of its wealth is concentrated, so professionals bear the cost through lost work while owners capture most gains.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.who.p2", "social_contract.progress.who.p7"] },
+        { "text": "Older people may gain most if medical advances arrive in time.", "refs": ["social_contract.progress.who.p6", "social_contract.progress.best_off"] }
+      ]
+    },
+    "across": [
+      { "text": "Across the promises the losers are unusual: mid-career professionals and entrants to office work, not in-person or low-income households, lose most, while owners and briefly the early adopters gain.", "refs": ["social_contract.effort.worst_off", "social_contract.essentials.worst_off", "social_contract.safety-net.worst_off", "social_contract.say.worst_off", "social_contract.progress.worst_off", "social_contract.effort.best_off"] },
+      { "text": "Cheap access to AI is the one broadly shared gain.", "refs": ["social_contract.progress.what.p2"] }
+    ],
+    "inference_notes": [
+      { "text": "Capabilities, timing and the jobs forecast are strongly cited, much of it relayed from Amodei and lab documents.", "refs": ["timeline.events.p5", "economy.labour.p1", "conditions.conditions.p2"] },
+      { "text": "Almost everything on wages, prices, public finances and the six promises is ours: the essay is a personal warning that says nothing about government, housing or benefits.", "refs": ["premise.policy.p1", "economy.wages.p3", "economy.prices.p2", "economy.public_finances.p1"] },
+      { "text": "Key assumptions are that displaced workers crowd into in-person work, that physical essentials do not get cheaper, and that wage-tax losses are not replaced.", "refs": ["economy.labour.p6", "economy.prices.p2", "economy.public_finances.p1"] },
+      { "text": "Not settled: how far robotics reaches physical work within the window, which decides whether in-person workers stay protected.", "refs": ["premise.capabilities.p5", "timeline.events.p7"] }
+    ]
+  }
+}
