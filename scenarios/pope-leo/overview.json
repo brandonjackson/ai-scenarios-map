@@ -1,0 +1,568 @@
+{
+  "id": "pope-leo",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "sha256": "13b3299cb4d500ddd7faa013c99a00d7e85683d94a6a22a4d004eae0bfae5a94" }],
+  "baseline": "the time of writing (January 2025)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full English text of the Note (paragraphs 1-117 and the approval and signatures). The 215 endnotes were skipped as citations only. Locators are the Note's own numbered paragraphs (para. n).", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The Note is a doctrinal and ethical document, not a narrative scenario. This overview follows the world it prescribes: AI used to complement human work and judgement, under human responsibility, with gains shared. The replacement path it warns against is used as contrast and in conditions.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The Note stands alone; it offers no named sibling scenarios. It sets a human-centred use of AI against a 'technocratic paradigm' it rejects.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 68", "quote": "we must make Artificial Intelligence a bulwark against its expansion", "kind": "commentary" }] }
+        ],
+        "values": { "siblings": { "value": "none; the rejected 'technocratic paradigm' of replacement serves as an implicit counter-case", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present ethical guidelines for how AI should be developed and used.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 6", "quote": "offers guidelines to ensure that the development and use of AI uphold human dignity", "kind": "commentary" }] },
+          { "id": "source.framing.p2", "text": "The specific questions are offered as ethical orientation in practical situations.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 49", "quote": "help provide an ethical orientation in practical situations", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors give no likelihood; they say AI's effects may not be predictable at the outset.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 110", "quote": "the effects of the various uses of AI may not always be predictable from their inception", "kind": "commentary" }] }
+        ],
+        "values": { "stated": { "value": "not-stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The Note addresses AI's impact worldwide.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 4", "quote": "Its impact is felt globally and in a wide range of areas", "kind": "framing" }] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "the world", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The Note speaks of the present and of AI's continued rapid advance, with no dates or horizon.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 4", "quote": "As AI advances rapidly toward even greater achievements", "kind": "framing" }] },
+          { "id": "timeline.horizon.p2", "text": "We treat it as a snapshot: an undated near future in which AI is used as the Note prescribes. No path between today and that world is described.", "basis": "inferred", "reasoning": "The Note prescribes how AI should be used but gives no sequence of events, so the prescribed world is a single picture rather than a path.", "rests_on": ["timeline.horizon.p1", "source.reading.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "kind": { "value": "snapshot", "basis": "inferred", "rests_on": ["timeline.horizon.p2"] },
+          "window": { "value": "an undated near future, as AI spreads through work and society after 2025", "basis": "inferred", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Already, AI is being built into economic and financial systems.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 64", "quote": "AI is being increasingly integrated into economic and financial systems", "kind": "framing" }] },
+          { "id": "timeline.events.p2", "text": "Already, AI is removing some jobs.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 68", "quote": "AI is currently eliminating the need for some jobs that were once performed by humans", "kind": "framing" }] },
+          { "id": "timeline.events.p3", "text": "As AI grows more powerful, human labour risks losing economic value. This is the risk the prescribed world must avoid.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 68", "quote": "there is an associated risk that human labor may lose its value in the economic realm", "kind": "commentary" }] }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI should assist human judgement, not replace it.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 70", "quote": "AI should assist, not replace, human judgment", "kind": "commentary" }] },
+          { "id": "premise.summary.p2", "text": "Technology should promote human work rather than increasingly replace it.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 70", "quote": "the goal should not be that technological progress increasingly replaces human work", "kind": "commentary" }] },
+          { "id": "premise.summary.p3", "text": "Ultimate responsibility for decisions made with AI stays with people.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 44", "quote": "ultimate responsibility for decisions made using AI rests with the human decision-makers", "kind": "commentary" }] },
+          { "id": "premise.summary.p4", "text": "In this world, narrow but capable AI spreads quickly through work, health, education and public life. Firms, governments and civil society direct it to complement people: it takes mundane tasks, helps diagnosis and learning, and leaves judgement, care and teaching relationships to humans. A few large companies still supply mainstream AI, so the risks of concentrated value, manipulation and surveillance remain and are checked by regulation.", "basis": "inferred", "reasoning": "Combines the Note's prescriptions with the conditions it describes as present (concentration, rapid digitisation), assuming the prescriptions are largely followed.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "premise.summary.p3", "premise.provision.p1", "premise.adoption.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI can augment or even exceed humans in specialised fields such as data analysis, image recognition and diagnosis.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 9", "quote": "These systems can augment or even supersede what humans are able to do in many fields", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "AI cannot replicate moral discernment or authentic relationships.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 32", "quote": "AI cannot currently replicate moral discernment or the ability to establish authentic relationships", "kind": "framing" }] },
+          { "id": "premise.capabilities.p3", "text": "AGI is treated as hypothetical.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 104", "quote": "a hypothetical form of AI that would match or surpass human intelligence", "kind": "framing" }] },
+          { "id": "premise.capabilities.p4", "text": "AI lacks a body and reasons computationally from data.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 31", "quote": "AI, lacking a physical body, relies on computational reasoning", "kind": "framing" }] },
+          { "id": "premise.capabilities.p5", "text": "Physical work by robots plays little part. The Note discusses only disembodied systems and never mentions robotics.", "basis": "inferred", "reasoning": "The Note's account of AI is of bodiless computational systems; nothing it says implies widespread physical automation.", "rests_on": ["premise.capabilities.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2", "premise.capabilities.p3"] },
+          "physical": { "value": "little", "basis": "inferred", "rests_on": ["premise.capabilities.p5"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Large investments go into AI across technology, energy, finance and media.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 64", "quote": "Significant investments are currently being made not only in the technology sector but also in energy, finance, and media", "kind": "framing" }] },
+          { "id": "premise.adoption.p2", "text": "Digitisation proceeds at a rapid pace.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 112", "quote": "the rapid pace of digitization risks a", "kind": "framing" }] },
+          { "id": "premise.adoption.p3", "text": "Each application is to be judged in its context, and responses made at every level of society.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 110", "quote": "it is crucial to know how to evaluate individual applications of AI in particular contexts", "kind": "commentary" }] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Power over mainstream AI is concentrated in a few powerful companies.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 53", "quote": "the concentration of the power over mainstream AI applications in the hands of a few powerful companies", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "AI's energy and water use constrains supply.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 96", "quote": "they require ever-larger datasets, increased computational power, and greater storage infrastructure", "kind": "framing" }] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "cited", "rests_on": ["premise.provision.p1"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The authors recommend regulation that keeps every legal entity accountable for AI use.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 46", "quote": "Regulatory frameworks should ensure that all legal entities remain accountable for the use of AI", "kind": "commentary" }] },
+          { "id": "premise.policy.p2", "text": "They assign responsibility at every level, from families to governments and international bodies (subsidiarity).", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 110", "quote": "governments, and international organizations should work at their proper levels", "kind": "commentary" }] },
+          { "id": "premise.policy.p3", "text": "They ask the international community to prioritise workers' dignity, employment, job security and just wages.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 70", "quote": "ought to be a high priority for the international community", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "They call for prohibiting lethal autonomous weapons.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 100", "quote": "No machine should ever choose to take the life of a human being.", "kind": "commentary" }] },
+          { "id": "premise.policy.p5", "text": "The prescribed world depends on these deliberate choices by firms, regulators and governments. The Note does not describe what governments actually do.", "basis": "inferred", "reasoning": "The Note contrasts the prescribed use of AI with a default technocratic path it says the current model favours, so reaching the prescribed world requires action.", "rests_on": ["premise.policy.p1", "premise.policy.p2", "premise.policy.p3", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "stance": { "value": "on", "basis": "inferred", "rests_on": ["premise.policy.p5"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "AI can raise expertise and productivity and create new jobs.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 66", "quote": "it has the potential to enhance expertise and productivity, create new jobs", "kind": "commentary" }] },
+          { "id": "economy.growth.p2", "text": "AI could bring innovation in agriculture, education and culture and better living standards for whole nations.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 51", "quote": "an improved level of life for entire nations and peoples", "kind": "commentary" }] },
+          { "id": "economy.growth.p3", "text": "Productivity rises moderately and output slightly above trend. Gains show up mostly in better services (diagnosis, tailored teaching, climate forecasting, sustainable farming) rather than in a growth boom.", "basis": "inferred", "reasoning": "Complementary AI raises output per worker without the labour savings of replacement; the Note's examples of benefit are service quality. Sizes are our assumption; the Note gives none.", "rests_on": ["economy.growth.p1", "economy.growth.p2", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p1", "economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI can let workers focus on more innovative tasks.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 66", "quote": "enable workers to focus on more innovative tasks", "kind": "commentary" }] },
+          { "id": "economy.labour.p2", "text": "Current approaches often make workers follow the pace of machines, deskilling them and subjecting them to automated surveillance.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 67", "quote": "can paradoxically deskill workers, subject them to automated surveillance", "kind": "commentary" }] },
+          { "id": "economy.labour.p3", "text": "Work is augmented more than replaced. Some routine jobs go, as they already are, but new jobs and redesigned roles offset them, so employment, unemployment and hours stay close to today's.", "basis": "inferred", "reasoning": "If firms follow the prescription to complement rather than replace, displacement is limited to the job losses already under way and balanced by the new jobs the Note expects; the balance is our assumption.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "economy.labour.p1", "timeline.events.p2", "economy.growth.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-augmentation", "basis": "inferred", "rests_on": ["premise.summary.p1", "economy.labour.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Replacing rather than complementing workers risks benefiting the few and impoverishing many.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 68", "quote": "disproportionate benefit for the few at the price of the impoverishment of many", "kind": "commentary" }] },
+          { "id": "economy.wages.p2", "text": "Typical real wages rise slightly with productivity, supported by the priority on job security and just wages. Wage gaps stay roughly as they are.", "basis": "inferred", "reasoning": "Complementary AI raises the value of a worker's hour; the Note's stress on just wages limits how much is withheld. That pay follows productivity is our assumption.", "rests_on": ["economy.growth.p3", "economy.labour.p3", "premise.policy.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p3", "text": "Labour's share of income still slips slightly, because AI providers capture part of the value created.", "basis": "inferred", "reasoning": "The Note's prescriptions address the use of AI at work, not the concentration of supply, so value flowing to the few providers persists.", "rests_on": ["economy.gains.p1", "premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "labour_share": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Because AI is concentrated in a few corporations, those companies may capture the value rather than the businesses using AI.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 64", "quote": "only those large companies would benefit from the value created by AI rather than the businesses that use it", "kind": "commentary" }] },
+          { "id": "economy.gains.p2", "text": "AI could create new poverty and widen the digital divide.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 52", "quote": "create new forms of poverty, widen the", "kind": "commentary" }] },
+          { "id": "economy.gains.p3", "text": "Gains are mixed: the large AI companies take a large share, while workers, patients and students gain through better tools and services. The digital divide limits gains for the poorly connected.", "basis": "inferred", "reasoning": "Concentrated supply channels value to providers; complementary use passes some to users of services; the Note's prescriptions aim at inclusion but do not remove concentration.", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.wages.p3", "economy.growth.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p3"] },
+          "main_winners": { "value": "the few large AI companies; secondarily workers, patients and students using AI as a complement", "basis": "inferred", "rests_on": ["economy.gains.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "AI could be manipulated for corporate gain or to steer public opinion.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 53", "quote": "could be manipulated for personal or corporate gain or to direct public opinion", "kind": "commentary" }] },
+          { "id": "economy.power.p2", "text": "Digital technologies have widened differences in political and social influence.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 52", "quote": "differences in access to political and social influence", "kind": "commentary" }] },
+          { "id": "economy.power.p3", "text": "AI firms hold some sway over opinion and politics, but regulators keep the capacity to demand accountability and transparency.", "basis": "inferred", "reasoning": "Concentrated providers can shape opinion; in the prescribed world the regulatory frameworks the Note asks for exist and constrain them.", "rests_on": ["economy.power.p1", "economy.power.p2", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "AI models and hardware consume vast amounts of energy and water and strain resources.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 96", "quote": "consume vast amounts of energy and water, significantly contributing to CO2 emissions", "kind": "commentary" }] },
+          { "id": "economy.prices.p2", "text": "The Note says nothing about prices. We judge the household price level roughly unchanged: cheaper information services are offset by pressure on energy and water. Human contact in care and teaching stays scarce and valued.", "basis": "inferred", "reasoning": "Resource strain pushes on energy and water costs; complementary AI does not cut labour costs in care or teaching, which stay human. Both sizes are assumed.", "rests_on": ["economy.prices.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "energy, water and human presence in care and teaching", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Surveillance must be monitored by regulators for transparency and accountability.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 93", "quote": "must be monitored by appropriate regulators to ensure transparency and public accountability", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "The Note is silent on taxes and debt. With employment roughly stable the tax base holds, while regulation and equitable access to AI in health and education add slight spending pressure.", "basis": "inferred", "reasoning": "Stable employment and wages keep revenue near today's; new regulators and access frameworks cost money. How the state funds them is not settled.", "rests_on": ["economy.labour.p3", "economy.public_finances.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "A diversity of economic and financial institutions supports stability, especially in crises.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 65", "quote": "fostering its development and stability, especially during times of crisis", "kind": "commentary" }] },
+          { "id": "economy.finance.p2", "text": "Handing finance over entirely to digital technology would reduce that diversity.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 65", "quote": "Turning over the economy and finance entirely to digital technology would reduce this variety and richness.", "kind": "commentary" }] },
+          { "id": "economy.finance.p3", "text": "Finance stays broadly stable because diverse, place-rooted institutions remain alongside AI-driven ones.", "basis": "inferred", "reasoning": "In the prescribed world finance is not turned over entirely to AI, keeping the diversity the Note links to stability.", "rests_on": ["economy.finance.p1", "economy.finance.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p3"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Autonomous weapons risk a destabilising arms race.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 99", "quote": "precipitating a destabilizing arms race", "kind": "commentary" }] },
+          { "id": "economy.international.p2", "text": "Poorer countries gain where AI improves agriculture, education and health, but the digital divide and concentration of providers in a few firms limit their share. The Note says nothing on trade, capital flows or migration.", "basis": "inferred", "reasoning": "The Note's benefits are framed for 'entire nations', while its warnings about the digital divide and concentrated value apply between countries as within them.", "rests_on": ["economy.growth.p2", "economy.gains.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "AI reaches households mainly through the quality of work (tasks, pace, surveillance), through health care and education, and through the information they rely on to take part in public life. Wages and prices matter less in this world because they change little.", "basis": "inferred", "reasoning": "The Note's own concerns are working conditions, care, education and truth; the economic aggregates move only slightly.", "rests_on": ["economy.labour.p2", "economy.wages.p2", "economy.prices.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "quality of work, health care and education, information and voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.effort.what.p1", "text": "Work is a means of growth and an essential part of social life, not only of earning a living.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 69", "quote": "an essential dimension of social life", "kind": "commentary" }] },
+            { "id": "social_contract.effort.what.p2", "text": "The current model fails to help the slow, the weak or the less talented find opportunity.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 68", "quote": "not appear to favor an investment in efforts to help the slow, the weak, or the", "kind": "commentary" }] },
+            { "id": "social_contract.effort.what.p3", "text": "Heavy AI use in education can erode students' ability to do some skills themselves.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 81", "quote": "eroding their ability to perform some skills independently", "kind": "commentary" }] },
+            { "id": "social_contract.effort.what.p4", "text": "Work stays the organising principle of life. Most people keep their jobs, shed mundane tasks and use AI to do more skilled work, so effort is rewarded slightly better than today.", "basis": "inferred", "reasoning": "Complementary AI keeps jobs and raises the productivity of skilled effort; slight wage gains follow.", "rests_on": ["economy.labour.p3", "economy.wages.p2", "social_contract.effort.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.effort.why.p1", "text": "Augmentation rather than replacement keeps demand for human judgement; the priority on job security and just wages keeps pay tied to it. Deskilling and machine-paced work are the risks that remain where firms deploy AI to cut costs.", "basis": "inferred", "reasoning": "Follows the labour and wage mechanisms above.", "rests_on": ["economy.labour.p2", "economy.labour.p3", "economy.wages.p2", "premise.policy.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.effort.who.p1", "text": "[entrants] Find jobs as before, but schooling that leans on AI may leave them with weaker independent skills, so the payoff to early effort is uncertain.", "basis": "inferred", "reasoning": "Stable employment, offset by the Note's warning on skill erosion in education.", "rests_on": ["economy.labour.p3", "social_contract.effort.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.effort.who.p2", "text": "[professionals] Gain most: AI augments analysis and diagnosis, freeing them for more innovative work while judgement stays theirs.", "basis": "inferred", "reasoning": "The Note's examples of augmentation are specialist cognitive fields.", "rests_on": ["premise.capabilities.p1", "economy.labour.p1", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+            { "id": "social_contract.effort.who.p3", "text": "[in-person] Little changed: their embodied, relational work is hard for bodiless AI to do, though some face machine-paced, monitored work.", "basis": "inferred", "reasoning": "AI lacks a body; the Note's warning on machine pacing and surveillance applies to some workplaces.", "rests_on": ["premise.capabilities.p5", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.effort.who.p4", "text": "[low-income] Gain least: the routine jobs AI is already removing fall most on them, and the model the Note criticises gives the less advantaged few openings.", "basis": "inferred", "reasoning": "Ongoing job loss in routine work plus the Note's own statement that the current model neglects the 'slow' and 'weak'.", "rests_on": ["timeline.events.p2", "social_contract.effort.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.effort.who.p5", "text": "[older] Older workers keep their roles and experience counts where human judgement is required; little change.", "basis": "inferred", "reasoning": "Human responsibility for decisions keeps value on experienced judgement.", "rests_on": ["premise.summary.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.effort.who.p6", "text": "[owners] AI providers profit from supplying tools to all workplaces; owners of adopting firms gain from productivity.", "basis": "inferred", "reasoning": "Concentrated supply captures value.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.what.p4"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.essentials.what.p1", "text": "AI could widen access to quality care, including for the isolated and marginalised.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 72", "quote": "expanding access to quality care also for those who are isolated or marginalized", "kind": "commentary" }] },
+            { "id": "social_contract.essentials.what.p2", "text": "AI could help most where educational resources are scarce.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 80", "quote": "where individualized attention is needed, or educational resources are otherwise scarce", "kind": "commentary" }] },
+            { "id": "social_contract.essentials.what.p3", "text": "Without equitable frameworks, AI health tools risk favouring those with money.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 76", "quote": "those with financial means benefit from advanced preventative tools", "kind": "commentary" }] },
+            { "id": "social_contract.essentials.what.p4", "text": "Health care and education become a little easier to reach, while AI's appetite for energy and water adds pressure on those bills. For the typical household the result is mixed and small.", "basis": "inferred", "reasoning": "Wider access to services against resource strain; the size of each is assumed.", "rests_on": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p2", "economy.prices.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.essentials.why.p1", "text": "Complementary AI extends scarce professional attention to more people, and equitable frameworks direct it to those without access. Energy and water demand from AI works the other way.", "basis": "inferred", "reasoning": "Follows the prices and gains mechanisms.", "rests_on": ["economy.prices.p2", "economy.gains.p3", "social_contract.essentials.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.essentials.who.p1", "text": "[entrants] Benefit from tailored learning support where teaching is scarce; housing and other costs unchanged.", "basis": "inferred", "reasoning": "AI's educational benefit is greatest where resources are scarce.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p2", "text": "[professionals] Already have good access to care; gain least.", "basis": "inferred", "reasoning": "The access gains go mainly to those without access.", "rests_on": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p3", "text": "[in-person] Gain some access to care and advice; energy bills press a little harder on modest pay.", "basis": "inferred", "reasoning": "Access gains against energy cost pressure.", "rests_on": ["social_contract.essentials.what.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain most if equitable frameworks hold: better access to care and learning for the marginalised, though energy costs weigh most on them.", "basis": "inferred", "reasoning": "The Note's access benefits target the isolated and marginalised.", "rests_on": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p3", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p5", "text": "[older] Gain from diagnostic help and access to care while human carers stay at the bedside.", "basis": "inferred", "reasoning": "Older people use most care; AI enhances rather than replaces carers.", "rests_on": ["social_contract.essentials.what.p1", "social_contract.safety-net.what.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected in access; energy owners gain from higher demand.", "basis": "inferred", "reasoning": "AI raises energy demand.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p4"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.safety-net.what.p1", "text": "Human lives are valuable regardless of what they produce.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 68", "quote": "human lives are intrinsically valuable, independent of their economic output", "kind": "commentary" }] },
+            { "id": "social_contract.safety-net.what.p2", "text": "Allocating resources must not penalise the most fragile.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 75", "quote": "not penalizing the most fragile", "kind": "commentary" }] },
+            { "id": "social_contract.safety-net.what.p3", "text": "Algorithmic social scoring must not deny people the chance to change.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 94", "quote": "past behavior should not be used to deny him or her the opportunity to change", "kind": "commentary" }] },
+            { "id": "social_contract.safety-net.what.p4", "text": "Replacing patients' relationships with carers by machines would worsen the loneliness of illness.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 73", "quote": "would risk worsening the loneliness that often accompanies illness", "kind": "commentary" }] },
+            { "id": "social_contract.safety-net.what.p5", "text": "The safety net is about as strong as today. Because few jobs are lost it faces little new strain, and benefit and treatment decisions stay with humans rather than efficiency scoring.", "basis": "inferred", "reasoning": "Stable employment limits claims; the Note's rules against efficiency-based rationing and social scoring protect claimants.", "rests_on": ["economy.labour.p3", "economy.public_finances.p2", "social_contract.safety-net.what.p2", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.safety-net.why.p1", "text": "Limited displacement keeps demand on the safety net steady, and keeping humans responsible for decisions blocks algorithmic exclusion. Funding is not addressed.", "basis": "inferred", "reasoning": "Follows the labour and public finance mechanisms and the human-responsibility premise.", "rests_on": ["economy.labour.p3", "economy.public_finances.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Little change; they rarely draw on the safety net.", "basis": "inferred", "reasoning": "Stable employment.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Little change.", "basis": "inferred", "reasoning": "Augmented work, low risk of claims.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Little change; jobs hard to automate keep claims low.", "basis": "inferred", "reasoning": "Embodied work persists.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain slightly: protected from social scoring and efficiency-based rationing that would otherwise fall on them.", "basis": "inferred", "reasoning": "The Note's protections target the fragile and those judged on past behaviour.", "rests_on": ["social_contract.safety-net.what.p2", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p5", "text": "[older] Gain slightly: care stays personal and treatment is not rationed on efficiency metrics.", "basis": "inferred", "reasoning": "The Note rejects efficiency-based treatment allocation and replacing carers.", "rests_on": ["social_contract.safety-net.what.p2", "social_contract.safety-net.what.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "No change in their exposure.", "rests_on": ["social_contract.safety-net.what.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p5"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.time.what.p1", "text": "AI promises to take over mundane tasks.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 67", "quote": "promises to boost productivity by taking over mundane tasks", "kind": "commentary" }] },
+            { "id": "social_contract.time.what.p2", "text": "Some people turn to AI for companionship and emotional bonds.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 63", "quote": "some people have turned to AI in search of deep human relationships, simple companionship, or even emotional bonds", "kind": "commentary" }] },
+            { "id": "social_contract.time.what.p3", "text": "Anthropomorphised AI may teach children to treat relationships transactionally.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 60", "quote": "treat human relationships in a transactional manner", "kind": "commentary" }] },
+            { "id": "social_contract.time.what.p4", "text": "Heavy AI use in education can deepen dependence on screens.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 81", "quote": "worsening their dependence on screens", "kind": "commentary" }] },
+            { "id": "social_contract.time.what.p5", "text": "Working hours change little, but work is less tedious. Outside work, AI pulls both ways: it can connect people or draw them into isolation and screen dependence. With AI used to foster genuine connection, the net effect on time for family and community is small and mixed.", "basis": "inferred", "reasoning": "Hours are stable; the Note sees AI as able to foster or hinder connection, and the prescribed world leans to fostering it.", "rests_on": ["economy.labour.p3", "social_contract.time.what.p1", "social_contract.time.what.p2", "social_contract.time.what.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.time.why.p1", "text": "Augmentation removes drudgery without cutting hours; AI companions and screens compete with human relationships for attention.", "basis": "inferred", "reasoning": "Follows the labour mechanism and the Note's account of AI in relationships.", "rests_on": ["economy.labour.p3", "social_contract.time.what.p2", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.time.who.p1", "text": "[entrants] Fare worst: children and young people are most exposed to transactional AI relationships and screen dependence.", "basis": "inferred", "reasoning": "The Note singles out children and students for these risks.", "rests_on": ["social_contract.time.what.p3", "social_contract.time.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+            { "id": "social_contract.time.who.p2", "text": "[professionals] Gain most: mundane tasks are offloaded, leaving more meaningful work.", "basis": "inferred", "reasoning": "Augmentation of cognitive work.", "rests_on": ["social_contract.time.what.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.time.who.p3", "text": "[in-person] Little change; some face machine-paced work.", "basis": "inferred", "reasoning": "Embodied work persists; machine pacing applies in some workplaces.", "rests_on": ["economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.time.who.p4", "text": "[low-income] Little change.", "basis": "inferred", "reasoning": "No mechanism in the Note acts on their time in particular.", "rests_on": ["social_contract.time.what.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.time.who.p5", "text": "[older] Mixed: isolated people may lean on AI companions, which the Note sees as a poor substitute for relationships.", "basis": "inferred", "reasoning": "Isolation and AI companionship as described in the Note.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.time.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "No mechanism.", "rests_on": ["social_contract.time.what.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.what.p5"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.say.what.p1", "text": "AI-driven misinformation can fuel polarisation and unrest.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 88", "quote": "fueling political polarization and social unrest", "kind": "commentary" }] },
+            { "id": "social_contract.say.what.p2", "text": "Powerful AI companies can manipulate consciences and the democratic process.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 53", "quote": "mechanisms for the manipulation of consciences and of the democratic process", "kind": "commentary" }] },
+            { "id": "social_contract.say.what.p3", "text": "Constant surveillance leaves little privacy.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 92", "quote": "lives are now under constant surveillance", "kind": "commentary" }] },
+            { "id": "social_contract.say.what.p4", "text": "Education about AI should above all promote critical thinking.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 82", "quote": "should aim above all at promoting critical thinking", "kind": "commentary" }] },
+            { "id": "social_contract.say.what.p5", "text": "People's say weakens slightly. Regulation, transparency and critical-thinking education contain the damage, but deepfakes are hard to stop and a few firms still shape the information people see.", "basis": "inferred", "reasoning": "The Note says mitigating false content 'proves challenging'; regulation checks but does not remove concentrated influence.", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p2", "social_contract.say.what.p4", "economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.say.why.p1", "text": "Concentrated control of AI gives a few firms influence over opinion, and generative AI makes falsehood cheap; regulators and civil society push back.", "basis": "inferred", "reasoning": "Follows the power mechanism.", "rests_on": ["economy.power.p1", "economy.power.p3", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.say.who.p1", "text": "[entrants] Young people are taught critical use of AI, but grow up in a polarised, low-trust information space.", "basis": "inferred", "reasoning": "Critical-thinking education against misinformation.", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p2", "text": "[professionals] Lose least: better placed to judge sources and use AI with discernment.", "basis": "inferred", "reasoning": "Education and resources ease discernment; assumed.", "rests_on": ["social_contract.say.what.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p3", "text": "[in-person] Lose slightly through misinformation and workplace monitoring.", "basis": "inferred", "reasoning": "Automated surveillance at work and polarising content.", "rests_on": ["economy.labour.p2", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p4", "text": "[low-income] Lose most: digital technologies already widen gaps in political influence, and surveillance and scoring weigh on them.", "basis": "inferred", "reasoning": "The Note says digital technology widens differences in influence.", "rests_on": ["economy.power.p2", "social_contract.say.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p5", "text": "[older] Lose slightly; deepfakes and fraud that misrepresent AI as a person target them.", "basis": "inferred", "reasoning": "Assumed: older people are common targets of deception, which the Note warns of generally.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.say.who.p6", "text": "[owners] Owners of the few AI companies gain influence over opinion.", "basis": "inferred", "reasoning": "Concentrated control of mainstream AI.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p5"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.power.p2", "social_contract.say.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": {
+          "passages": [
+            { "id": "social_contract.progress.what.p1", "text": "AI could bring important innovations in agriculture, education and culture.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 51", "quote": "introduce important innovations in agriculture, education and culture", "kind": "commentary" }] },
+            { "id": "social_contract.progress.what.p2", "text": "AI could help organisations identify those in need and counter discrimination.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 51", "quote": "AI could also help organizations identify those in need and counter discrimination and marginalization", "kind": "commentary" }] },
+            { "id": "social_contract.progress.what.p3", "text": "Including the vulnerable is the true measure of how AI is used.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 116", "quote": "the vulnerable, and those most in need, will be the true measure of our humanity", "kind": "commentary" }] },
+            { "id": "social_contract.progress.what.p4", "text": "Access to AI's benefits in health, education and advice widens, so most households share in progress a little. Ownership of the wealth it creates stays with a few large companies.", "basis": "inferred", "reasoning": "The prescribed world spreads access but leaves supply concentrated.", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p3", "economy.gains.p1", "economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+          ]
+        },
+        "why": {
+          "passages": [
+            { "id": "social_contract.progress.why.p1", "text": "Complementary use spreads AI's benefits through services and work, and equitable frameworks target the marginalised; concentrated supply keeps ownership of the gains narrow.", "basis": "inferred", "reasoning": "Follows the gains mechanism.", "rests_on": ["economy.gains.p3", "economy.wages.p3", "social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "who": {
+          "passages": [
+            { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain slightly from AI learning tools.", "basis": "inferred", "reasoning": "Tailored educational support.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain slightly as users of augmenting tools at work.", "basis": "inferred", "reasoning": "Augmentation in specialist fields.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain least: share mainly as consumers of services.", "basis": "inferred", "reasoning": "Bodiless AI does little for embodied work.", "rests_on": ["premise.capabilities.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain slightly if AI identifies need and widens access as prescribed, though the digital divide limits reach.", "basis": "inferred", "reasoning": "Targeted access against the digital divide.", "rests_on": ["social_contract.progress.what.p2", "economy.gains.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.progress.who.p5", "text": "[older] Gain slightly through diagnosis and care.", "basis": "inferred", "reasoning": "Health applications.", "rests_on": ["social_contract.essentials.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+            { "id": "social_contract.progress.who.p6", "text": "[owners] Gain most: the few AI companies capture much of the value.", "basis": "inferred", "reasoning": "Concentrated supply.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+          ]
+        },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p4"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "worst_off_change": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome requires that AI be used to complement rather than replace workers; otherwise the few gain at the cost of many.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 68", "quote": "If AI is used to replace human workers rather than complement them", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p2", "text": "It requires that humans keep control, which may weaken as AI learns more independently.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 45", "quote": "the ability to maintain control over them to ensure that such applications serve human purposes may effectively diminish", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p3", "text": "If firms deploy AI mainly to cut costs, this world tips into the 'technocratic paradigm' the Note warns of: displacement, deskilling, falling value of labour, and gains to a few. If AGI arrives, the Note's assumption that AI only assists would no longer hold.", "basis": "inferred", "reasoning": "The Note's warnings describe the alternative path; AGI would remove the capability limits the prescription relies on.", "rests_on": ["conditions.conditions.p1", "timeline.events.p3", "economy.labour.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Lethal autonomous weapons raise existential and humanitarian risks.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 101", "quote": "poses an “existential risk” by having the potential to act in ways that could threaten the survival of entire regions", "kind": "commentary" }] },
+          { "id": "other.other.p2", "text": "AI can help forecast climate extremes, support sustainable agriculture and optimise energy use.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 95", "quote": "AI can support sustainable agriculture, optimize energy usage", "kind": "commentary" }] },
+          { "id": "other.other.p3", "text": "Some turn to AI for meaning; the Note warns this is idolatry.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 105", "quote": "the presumption of substituting God for an artifact of human making is idolatry", "kind": "commentary" }] },
+          { "id": "other.other.p4", "text": "Misuse by people with malicious intent is a more immediate concern than theoretical risks.", "basis": "cited", "evidence": [{ "source": "vatican-antiqua-et-nova-2025", "file": "fulltext.txt", "locator": "para. 102", "quote": "the more immediate and pressing concern lies in how individuals with malicious intentions might misuse this technology", "kind": "commentary" }] }
+        ]
+      }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The Note gives no figures that bear on the economy or households.", "basis": "undetermined", "reason": "The source is a doctrinal note with no quantitative content beyond historical dates." }
+        ],
+        "values": { "figures": [] }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "Antiqua et Nova is a Vatican doctrinal note, not a narrative scenario; this overview follows the world it prescribes, where AI assists human judgement rather than replacing it.", "refs": ["source.framing.p1", "source.reading.p2", "premise.summary.p1"] },
+      { "text": "The Note holds that technology should promote human work, and that people stay responsible for decisions made with AI.", "refs": ["premise.summary.p2", "premise.summary.p3"] },
+      { "text": "In that world, capable but narrow AI spreads fast through work, health and education, supplied by a few large companies and checked by regulation.", "refs": ["premise.summary.p4"] },
+      { "text": "Aggregate economic change is small; the main effects on households run through the quality of work, access to care and learning, and the information ecosystem.", "refs": ["economy.growth.p3", "economy.to_households.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The Note says AI can raise expertise and productivity, create new jobs and improve living standards for whole nations.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We judge productivity rises moderately and output slightly, with gains showing up mainly as better services rather than a boom.", "refs": ["economy.growth.p3", "economy.growth.gdp", "economy.growth.productivity"] }
+      ],
+      "labour": [
+        { "text": "The Note says AI can free workers for more innovative tasks, but current approaches often deskill workers and subject them to automated surveillance.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "With AI used to complement, we judge employment, unemployment and hours stay close to today's, with routine job losses offset by new roles.", "refs": ["economy.labour.p3", "economy.labour.employment", "economy.labour.mode"] }
+      ],
+      "wages": [
+        { "text": "The Note warns that replacing workers risks benefit for the few and impoverishment of many.", "refs": ["economy.wages.p1"] },
+        { "text": "In the prescribed world we judge typical real wages rise slightly and wage gaps hold, while labour's share slips slightly as AI providers capture value.", "refs": ["economy.wages.p2", "economy.wages.p3", "economy.wages.median_wage", "economy.wages.labour_share"] }
+      ],
+      "gains": [
+        { "text": "The Note warns that only the few large AI companies may benefit from the value AI creates, and that AI could widen the digital divide.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "We judge gains are mixed: providers take a large share, while workers, patients and students gain through better tools and services.", "refs": ["economy.gains.p3", "economy.gains.distribution"] }
+      ],
+      "power": [
+        { "text": "The Note warns that AI could be manipulated for corporate gain or to steer public opinion, and that digital technology has widened gaps in political influence.", "refs": ["economy.power.p1", "economy.power.p2"] },
+        { "text": "We judge AI firms hold some sway, but regulators keep the capacity to enforce accountability.", "refs": ["economy.power.p3", "economy.power.state_capture"] }
+      ],
+      "prices": [
+        { "text": "The Note says AI consumes vast amounts of energy and water.", "refs": ["economy.prices.p1"] },
+        { "text": "We judge the household price level roughly unchanged, with energy, water and human presence in care and teaching the scarce goods.", "refs": ["economy.prices.p2", "economy.prices.general_prices", "economy.prices.scarce"] }
+      ],
+      "public_finances": [
+        { "text": "The Note asks for regulators to monitor surveillance for transparency and accountability.", "refs": ["economy.public_finances.p1"] },
+        { "text": "It is silent on taxes; we judge revenue holds with stable employment while regulation adds slight spending pressure, with no clear fiscal response.", "refs": ["economy.public_finances.p2", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "The Note warns that autonomous weapons risk a destabilising arms race.", "refs": ["economy.international.p1"] },
+        { "text": "We judge poorer countries gain through agriculture, education and health, limited by the digital divide; trade and migration are not discussed.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "AI reaches households mainly through the quality of work, health care and education, and information and voice, more than through wages or prices.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "The Note treats work as an essential dimension of social life and criticises a model that neglects the slow, the weak and the less talented.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2"] },
+        { "text": "It warns that heavy AI use in education can erode students' independent skills.", "refs": ["social_contract.effort.what.p3"] },
+        { "text": "We judge effort is rewarded slightly better overall, with professionals gaining most from augmentation and low-income households gaining least as routine jobs go.", "refs": ["social_contract.effort.what.p4", "social_contract.effort.who.p2", "social_contract.effort.who.p4"] }
+      ],
+      "essentials": [
+        { "text": "The Note sees AI widening access to care for the isolated and marginalised and helping where teaching is scarce, but warns of a 'medicine for the rich'.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p2", "social_contract.essentials.what.p3"] },
+        { "text": "We judge the typical effect small and mixed, as wider access to services meets pressure on energy and water; low-income households gain most if equitable frameworks hold.", "refs": ["social_contract.essentials.what.p4", "social_contract.essentials.who.p4"] }
+      ],
+      "safety-net": [
+        { "text": "The Note holds that lives are valuable regardless of output, that resources must not penalise the most fragile, and that social scoring must not deny people the chance to change.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2", "social_contract.safety-net.what.p3"] },
+        { "text": "We judge the safety net holds as today, with little new strain, and low-income and older people gain slightly from protection against algorithmic rationing.", "refs": ["social_contract.safety-net.what.p5", "social_contract.safety-net.who.p4", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "The Note says AI promises to take over mundane tasks, but warns of AI companionship, transactional habits in children and screen dependence.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2", "social_contract.time.what.p3", "social_contract.time.what.p4"] },
+        { "text": "We judge hours change little and the net effect on time for relationships is small and mixed, with young people faring worst and professionals best.", "refs": ["social_contract.time.what.p5", "social_contract.time.who.p1", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "The Note warns that AI misinformation fuels polarisation, that powerful companies can manipulate the democratic process, and that surveillance leaves little privacy.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2", "social_contract.say.what.p3"] },
+        { "text": "We judge people's say weakens slightly despite regulation and critical-thinking education, with low-income households losing most.", "refs": ["social_contract.say.what.p5", "social_contract.say.who.p4"] }
+      ],
+      "progress": [
+        { "text": "The Note sees AI bringing innovation in agriculture, education and culture and helping identify those in need, and makes inclusion of the vulnerable the measure of its use.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2", "social_contract.progress.what.p3"] },
+        { "text": "We judge most households share slightly in access while ownership of the gains stays with a few companies; in-person workers gain least.", "refs": ["social_contract.progress.what.p4", "social_contract.progress.who.p3", "social_contract.progress.who.p6"] }
+      ]
+    },
+    "across": [
+      { "text": "Across the promises, change is small: the prescribed use of AI protects work and care, while the risks that remain run through voice and the concentration of AI's gains.", "refs": ["social_contract.effort.what.p4", "social_contract.safety-net.what.p5", "social_contract.say.what.p5", "social_contract.progress.what.p4"] }
+    ],
+    "inference_notes": [
+      { "text": "The Note's principles, warnings and present-day observations are strongly cited, but it is a doctrinal note with no timeline, no figures and no account of what governments do.", "refs": ["source.reading.p2", "timeline.horizon.p2", "figures.figures.p1"] },
+      { "text": "Nearly all economic and household values are our inferences, assuming the Note's prescriptions are largely followed while the concentration of AI supply persists.", "refs": ["premise.summary.p4", "economy.wages.p3"] },
+      { "text": "If AI is used to replace rather than complement workers, the outcome would tip into the technocratic path the Note warns against.", "refs": ["conditions.conditions.p1", "conditions.conditions.p3"] }
+    ]
+  }
+}
