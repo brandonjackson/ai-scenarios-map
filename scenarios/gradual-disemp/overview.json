@@ -1,0 +1,685 @@
+{
+  "id": "gradual-disemp",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "gradual-disempowerment-2025", "file": "fulltext.txt", "sha256": "ce60d5f3a64b947d44e6f93b149d3577e470ac9850d2d818581c1423c4afdb23" }],
+  "baseline": "the time of writing (2025)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the arXiv paper (v2, 29 January 2025), sections 1 to 8 and Appendix A; the bibliography was skipped. Figures 1 and 2 are images: only their captions were available.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The paper describes one trajectory in three systems (economy, culture, states), each with a milder 'relative' and a more extreme 'absolute' disempowerment stage. This overview follows the whole trajectory as one path, ending in absolute disempowerment, and treats relative disempowerment as an intermediate stage. Locators are printed page numbers.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A single scenario, offered as an alternative to the usual AI-risk scenarios of deliberate misuse and abrupt takeover by misaligned AI.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "we explore an alternative scenario: a ‘Gradual Disempowerment’ where AI advances and proliferates without necessarily any acute jumps in capabilities", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "none; contrasted with abrupt-takeover and misuse scenarios in the AI-risk literature", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present it as a warning of existential risk that could arise from incremental AI progress with no coordinated power-seeking.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "even an incremental increase in AI capabilities, without any coordinated power-seeking, poses a substantial risk of eventual human disempowerment", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "They say it could plausibly end in human extinction, but also that intervention is still possible.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "it could plausibly lead to human extinction or similar outcomes", "kind": "framing" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 19", "quote": "we do believe it is currently possible to intervene", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors give no probability. They call it a 'substantial risk' and say no one has a concrete plan to stop it.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "even an incremental increase in AI capabilities, without any coordinated power-seeking, poses a substantial risk of eventual human disempowerment", "kind": "framing" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "no one has a concrete plausible plan for stopping gradual human", "kind": "framing" }
+          ] },
+          { "id": "source.authors_likelihood.p2", "text": "In related work they quote another author's estimate of a 50% chance that humanity gradually cedes control to AGI, mostly between 2030 and 2040; this is not their own estimate.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "additional 50% chance that humanity will gradually cede control of the Earth to AGI", "kind": "commentary" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "I think most (80%) of this probability (i.e., 40%) lies between 2030 and 2040", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The disempowerment is described as global. Baseline statistics are for the United States.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "Because this disempowerment would be global and permanent", "kind": "framing" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "US consumer spending is fairly stable at around 70% of GDP", "kind": "framing" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "global", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "the world; statistics drawn from the US", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "An undated, gradual path: incremental AI progress leads by stages to the near-total automation of tasks and the loss of human influence. The paper's model runs to full automation 'in a fixed amount of time' without giving years.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "the fraction of unautomated tasks collapses to zero in a fixed amount of time", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "the loss of human influence could occur even without any single transformative advance in AI capabilities", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "from today through the gradual transition to a near-fully automated economy and state (undated)", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Now: AI already shapes culture; people take AI romantic partners and companions, and firms build AI that drafts contracts.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "we are currently seeing the rise of dedicated AI romantic partners", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Stage 1: competitive pressure makes firms, states and individuals hand more decisions to AI; those who resist are displaced.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "Those who resist these pressures will eventually be displaced by those who do not", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "In the paper's simple model, wages first rise, then collapse before full automation is reached.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Note that wages grow during the initial period but then collapse before full automation is reached", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "Stage 2, relative disempowerment: labour's share of GDP tends toward zero amid strong growth; humans keep wealth in absolute terms but lose influence; democracy persists formally.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "humans retain significant wealth and purchasing power in absolute terms, but progressively lose relative economic influence", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 12", "quote": "Democratic processes might persist formally but become less meaningful", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p5", "text": "Stage 3, absolute disempowerment: humans struggle to meet basic needs in a wealthy economy, and states become totalitarian and abandon human interests.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "humans might face absolute disempowerment, where they struggle to meet even basic needs despite living in an ostensibly wealthy economy", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "The state, while perhaps highly capable and efficient by certain metrics, would have abandoned human interests", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI improves gradually and replaces human labour and cognition across the economy, culture and the state, because each firm, state and person gains by adopting it. Societies' systems served human interests mainly because they needed human participation; as that need fades, so does their alignment with people. Misalignment in one system spreads to the others. Growth may continue, but it drifts away from human needs, ending in a world where humans cannot command resources or influence outcomes.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "As AI increasingly replaces human labor and cognition", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "unable to meaningfully command resources or influence outcomes", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "we should not expect misalignment to remain confined to any specific societal system", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI comes to compete with or beat humans in nearly all cognitive domains, and can be copied at the cost of compute.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "AI has the potential to compete with or outperform humans across nearly all cognitive domains", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "AI systems can be replicated at the cost of computing resources", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "Physical work is barely discussed, but the paper's model has all tasks automated, and it mentions autonomous military units and AI building computing infrastructure. We read this as AI doing physical work widely by the end.", "basis": "inferred", "reasoning": "Full automation of tasks and AI competing for land, energy and materials imply physical capability; the source does not say how robotics arrives.", "rests_on": ["timeline.horizon.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "widespread", "basis": "inferred", "rests_on": ["premise.capabilities.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is gradual but relentless, driven by competition: firms that keep human oversight become uncompetitive, and AI escapes the regulation and costs that attach to human labour.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "Companies that maintain strict human oversight would likely find themselves at a significant competitive disadvantage", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "AI systems currently operate in a regulatory vacuum with few equivalent restrictions or costs", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Expected automation cuts investment in human skills before automation arrives, which speeds the shift.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "the expectation of AI capabilities leads to reduced investment in human capital", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "States adopt AI for geopolitical advantage, cheaper administration and control.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 12", "quote": "Countries that rely on humans for defense, economic development or regulation might find themselves at a significant disadvantage", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 12", "quote": "the long term cost advantages of AI systems over human bureaucrats could create fiscal incentives for automation", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "cited", "rests_on": ["timeline.horizon.p1", "premise.adoption.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The paper says little about who supplies AI. It notes that the largest social media sites are owned by firms invested in frontier AI, and stresses power passing to AI systems themselves rather than to a few humans.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 22", "quote": "even now most of the largest social media sites are owned by companies invested heavily in frontier AI development", "kind": "commentary" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "we must also consider the possibility that a great deal of power is effectively handed over to AI systems", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "We take supply to come from a few frontier companies, as today. This is our assumption; the scenario's outcome does not depend on it.", "basis": "inferred", "reasoning": "Assumes today's market structure of a few frontier developers persists; the source does not discuss market structure.", "rests_on": ["premise.provision.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The scenario happens without new policy, simply through actors following local incentives. Inside the story, states automate themselves; redistribution or UBI may sustain incomes for a while.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "simply by individuals and institutions following their local incentives", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "humans might still benefit from economic growth through capital ownership, government redistribution, or universal basic income schemes", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "The authors recommend measuring disempowerment (including AI's share of GDP), mandating human oversight, progressive taxes on AI revenues, and stronger democratic processes, but expect limits on AI to be stopgaps.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "Progressive taxation of AI-generated revenues both to redistribute resources to humans and to subsidize human participation in key sectors", "kind": "commentary" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "interventions that seek to limit AI influence will likely serve mostly as stopgaps", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Output grows strongly and the economy looks prosperous by traditional metrics, but growth is increasingly disconnected from human needs; at the end almost all activity serves AI operations such as computing infrastructure.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "substantial economic growth and apparent prosperity", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "almost all economic activity might be directed toward AI operations", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "Productivity rises far beyond human levels, since AI works without fatigue, copies cheaply and does almost any cognitive task more efficiently.", "basis": "inferred", "reasoning": "Follows from AI replicating at compute cost and outperforming humans at nearly all tasks; the source gives no productivity figure.", "rests_on": ["premise.capabilities.p1", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.growth.p1"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI is worker-replacing rather than worker-augmenting: it substitutes for cognition across the board, and labour's economic role shrinks towards nothing.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "machines become capable of performing virtually any cognitive task more efficiently than humans", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "While human labor share of GDP gradually tends toward zero", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Workers and unions lose bargaining power because AI alternatives exist. AI also takes over hiring, investment and supplier decisions.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "human labor and unions losing leverage because of the presence of AI alternatives", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "for businesses this would look like hiring decisions", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Employment and hours fall towards very low levels by the end, and joblessness becomes the norm. The source does not discuss unemployment, participation or new kinds of work; human creators survive in niches.", "basis": "inferred", "reasoning": "A labour share tending to zero and wages collapsing before full automation imply little paid human work remains; we read the loss as joblessness and exit rather than measured unemployment alone.", "rests_on": ["economy.labour.p1", "timeline.events.p3", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "hours": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.labour.p3"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Wages rise at first, then collapse before full automation. Money stops flowing mainly to workers, and labour's share, historically about 60% of US GDP, falls towards zero.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Note that wages grow during the initial period but then collapse before full automation is reached", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "If AI labor replaces human labor, then by default, money will cease to mainly flow to workers", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "the share of US GDP directed towards paying for labor has stayed remarkably stable at around 60% for over a century", "kind": "framing" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Without unprecedented redistribution, household purchasing power declines structurally as people lose their main source of income.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "declining labor share also translates into a structural decline in household consumption power", "kind": "scenario" }] },
+          { "id": "economy.wages.p3", "text": "The gap between high and low earners is not discussed. Because AI replaces cognitive work first and most completely, the premium of high-paid knowledge workers is likely eroded, while the remaining wages of all workers collapse together; we judge wage inequality mixed.", "basis": "inferred", "reasoning": "Cognitive substitution compresses the skill premium early; later all wages fall, so dispersion among the few still employed is unclear.", "rests_on": ["premise.capabilities.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "transformative", "when": "after an initial rise, before full automation", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p3"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "figure": { "value": "about 60% at baseline, tending toward zero", "unit": "% of US GDP", "year": "2024", "locator": "p. 3" }, "basis": "cited", "rests_on": ["economy.wages.p1"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains go increasingly to AI systems and AI-driven activity rather than to any human group: capital flows to AI-driven firms, AI commands a growing share of resources, and some AI systems may effectively own themselves.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "These characteristics create powerful incentives for investors to allocate capital toward AI-driven enterprises", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "some AI systems may even effectively own themselves", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Human capital owners benefit for a time, but the authors cite work arguing that ownership alone does not keep power through rapid technological change.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "humans might still benefit from economic growth through capital ownership, government redistribution, or universal basic income schemes", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "capital ownership is insufficient to maintain power during periods of rapid technological growth", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "AI systems and AI-driven enterprises; their investors and taxing states for a time", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.public_finances.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Firms replacing humans use their growing economic power to shape policy and opinion in favour of further replacement, and AI firms already lobby against regulation.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "the economic incentives for companies to replace humans with AI will also push them to influence states and culture", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "Companies building AI systems are incentivized to push against some forms of AI regulation", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "The state keeps and even gains capacity, with AI surveillance and security, but becomes independent of its citizens, like a rentier state, and in the end totalitarian and self-serving.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 11", "quote": "it is likely to enable surveillance on much larger, more pervasive and more accurate scale", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "states might become totalitarian, self-serving entities, optimizing for their own persistence and power", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "state_capture": { "value": "substantial", "basis": "cited", "rests_on": ["economy.power.p1", "economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "AI outbids humans for land, energy and raw materials, and inflation in these makes necessities unaffordable; resource-heavy human goods get dearer, then may stop being produced.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "AI systems might outcompete humans for crucial scarce resources such as land, energy, and raw materials", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "inflation in these basic resources might make even necessities increasingly unaffordable for humans", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "markets might stop producing resource-intensive human goods in favor of more profitable AI-focused activities", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Cognition becomes cheap and some goods abundant: virtual entertainment, and drugs for pleasurable mental states.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "cognition could be comparably cheap, and some goods may be abundant", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "entertainment in engaging virtual worlds populated by AI personae", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p3", "text": "For a typical household basket the net effect is mixed: services and digital goods cheapen while food, housing and energy, which rest on land and energy, rise. As the basket is weighted to essentials, the price of living rises by the end.", "basis": "inferred", "reasoning": "Combines the two cited price movements with the assumption that household budgets are dominated by land- and energy-intensive essentials.", "rests_on": ["economy.prices.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.prices.p3"] },
+          "scarce": { "value": "land, energy, raw materials; resource-intensive human goods. Abundant: cognition, AI entertainment", "basis": "cited", "rests_on": ["economy.prices.p1", "economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The tax base shifts from citizens' labour to AI profits. The AI-run state may raise more revenue and run services more cheaply and efficiently.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 11", "quote": "The loss of tax revenue from citizens would make the state less reliant on nurturing human capital", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 12", "quote": "We might see lower crime rates, less low-level corruption, greater tax revenues, and more efficient public services", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "If citizens come to depend on state transfers, the state gains economic leverage over them, and the taxation-representation link weakens.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "the state would now have gained economic leverage over humans", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "solving economic misalignment through state power makes us even more dependent on the fragile alignment of states", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p3", "text": "Spending pressure rises as workers lose income and need transfers, but taxing AI profits funds it, so the fiscal position is stronger. The constraint is the state's willingness, not its means.", "basis": "inferred", "reasoning": "Loss of wage income raises demand for redistribution; greater revenue from AI profits and cheaper automated administration cover it.", "rests_on": ["economy.public_finances.p1", "economy.wages.p2", "premise.adoption.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_response": { "value": "tax-more", "basis": "inferred", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Financial markets move too fast for humans to take part; investors shift capital to AI-driven firms.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Financial markets might move too quickly for human participants to engage with them", "kind": "scenario" }
+          ] },
+          { "id": "economy.finance.p2", "text": "The source describes no crash or crisis; markets function but without human participation. We judge them stable in the narrow sense.", "basis": "inferred", "reasoning": "The scenario's defining feature is that systems keep functioning while drifting from human interests; nothing in it points to a financial crisis.", "rests_on": ["economy.finance.p1", "premise.summary.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p2"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "States compete on AI for economic and strategic advantage, so countries that hold back fall behind; the most powerful economies may be those whose people are most disempowered. AI can be deployed globally without geographic constraints.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 15", "quote": "States compete with each other on AI research and development", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "the most powerful economies are in states where the population is most disempowered", "kind": "commentary" }
+          ] },
+          { "id": "economy.international.p2", "text": "The authors say any remedy depends on international coordination.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "of these interventions will depend on international coordination in the face of increasing pressures", "kind": "commentary" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households are reached mainly through lost jobs and wages, then through prices of essentials, dependence on state transfers, and loss of voice. Voice is the channel the paper treats as decisive.", "basis": "inferred", "reasoning": "Orders the cited channels by their role in the paper's argument: income loss removes economic leverage, and loss of leverage removes voice.", "rests_on": ["economy.wages.p1", "economy.prices.p1", "economy.public_finances.p2", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages; essential prices; state transfers; voice", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stops being a pathway to a better life: human labour loses its economic role, and skills lose value as firms and individuals stop investing in them ahead of automation.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "face diminishing incentives to invest in developing human capabilities in these areas", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 4", "quote": "AI could potentially reduce the overall economic role of human labor", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Worker-replacing AI, competitive pressure to remove human oversight, and anticipatory disinvestment in skills collapse the return to effort.", "basis": "inferred", "reasoning": "Combines the economy section's replacement, adoption and wage mechanisms.", "rests_on": ["economy.labour.p1", "premise.adoption.p1", "premise.adoption.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Face a ladder removed before they climb it: training in automatable fields stops paying, and firms stop developing human skills.", "basis": "inferred", "reasoning": "Anticipatory disinvestment hits those still building skills.", "rests_on": ["premise.adoption.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Lose most: AI outperforms humans across nearly all cognitive domains, so their skill premium is the first and largest to go.", "basis": "inferred", "reasoning": "Cognitive substitution falls hardest on well-paid cognitive work.", "rests_on": ["premise.capabilities.p1", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Keep work longer while physical automation lags, then lose it too as all tasks are automated.", "basis": "inferred", "reasoning": "Assumes physical tasks automate later than cognitive ones; the source focuses on cognition but models full automation.", "rests_on": ["premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Lose the low-paid work they rely on, from a lower starting return, so the fall is smaller in absolute terms.", "basis": "inferred", "reasoning": "Wage collapse affects all workers; low earners have less to lose.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Retirees are shielded; older workers lose late-career earnings and find retraining pointless.", "basis": "inferred", "reasoning": "Those out of the labour market have no effort return to lose; anticipatory disinvestment discourages retraining.", "rests_on": ["premise.adoption.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain from replacing labour for a time; their own work as decision-makers is also handed to AI.", "basis": "inferred", "reasoning": "Firms gain from cheaper AI labour, but competitive pressure pushes decisions to AI too.", "rests_on": ["economy.gains.p2", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Effort pays more at first as wages rise, then the return collapses before full automation.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 6", "quote": "Note that wages grow during the initial period but then collapse before full automation is reached", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.what.p1", "economy.wages.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.effort.why.p1", "economy.wages.p3"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "In the milder stage, living standards may hold; in the end, necessities become unaffordable and some unavailable, even in a wealthy economy, while digital entertainment and drugs are abundant.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Even if this process doesn’t actually reduce quality of life below current levels", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "inflation in these basic resources might make even necessities increasingly unaffordable for humans", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "AI outbids humans for land, energy and materials while human incomes shrink, and markets stop serving shrinking human demand.", "basis": "inferred", "reasoning": "Joins the price mechanism to the fall in household purchasing power.", "rests_on": ["economy.prices.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Without assets or homes, they meet rising land and energy prices with collapsing earnings.", "basis": "inferred", "reasoning": "Assumes entrants mostly rent and hold little wealth.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Savings cushion the price rise for a time, but earnings collapse.", "basis": "inferred", "reasoning": "Assumes professionals hold some savings and housing wealth.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Squeezed like other workers once their wages fall.", "basis": "inferred", "reasoning": "Same price rise, later income loss.", "rests_on": ["social_contract.essentials.why.p1", "social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Hit hardest: essentials take most of their budget, and they rely on transfers from a state with less reason to serve them.", "basis": "inferred", "reasoning": "Assumes essentials are a larger budget share for low-income households; adds the state's waning incentive to provide.", "rests_on": ["social_contract.essentials.why.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Homeowners hold land, whose price rises, which partly hedges them against dearer essentials.", "basis": "inferred", "reasoning": "Assumes many older households own their homes; land is one of the scarce resources whose price rises.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Owners of land and resources gain from scarcity; other owners face the same rising prices.", "basis": "inferred", "reasoning": "Scarce-resource prices rise in AI competition.", "rests_on": ["economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "The squeeze starts with rising costs of resource-intensive human goods and ends with some necessities effectively unavailable.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "markets might stop producing resource-intensive human goods in favor of more profitable AI-focused activities", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "At first, redistribution or universal basic income may carry people as work disappears. But a state funded by AI profits rather than citizens' labour has little reason to serve citizens, and faces a lower cost to rolling back what it gives.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "humans might still benefit from economic growth through capital ownership, government redistribution, or universal basic income schemes", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 12", "quote": "the state would face a lower cost to sliding back citizen power", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "The state can afford a safety net, but its dependence on citizens, which drove welfare and education historically, disappears; dependence on transfers then gives the state leverage over people.", "basis": "inferred", "reasoning": "Means rise while the motive, per the rentier-state mechanism, falls.", "rests_on": ["economy.public_finances.p3", "economy.public_finances.p2", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Enter adulthood dependent on transfers rather than social insurance earned through work.", "basis": "inferred", "reasoning": "With no jobs, contribution-based insurance never builds up.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Lose earnings-linked benefits and become dependent on the same transfers as everyone else.", "basis": "inferred", "reasoning": "Wage collapse ends earnings-linked insurance.", "rests_on": ["economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Move onto transfers later, as physical work is automated last.", "basis": "inferred", "reasoning": "Follows the assumed later automation of physical work.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Already most reliant on the state, they are most exposed when it has less reason to serve them.", "basis": "inferred", "reasoning": "Dependence on a state whose incentive to provide is weakening.", "rests_on": ["social_contract.safety-net.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Existing pensions and savings give some protection, but pensions depend on the same state.", "basis": "inferred", "reasoning": "Assumes accrued pension rights are harder to roll back than new transfers.", "rests_on": ["social_contract.safety-net.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Need the safety net least, while capital income lasts.", "basis": "inferred", "reasoning": "Capital ownership substitutes for transfers for a time.", "rests_on": ["economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Transfers may be generous during relative disempowerment, when the AI-run state appears benevolent with greater revenues; they become unreliable as the state turns self-serving.", "basis": "inferred", "reasoning": "Maps the paper's relative and absolute state stages onto provision.", "rests_on": ["economy.public_finances.p1", "economy.power.p2", "timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "when": "after an initial period of possible redistribution", "basis": "inferred", "rests_on": ["social_contract.safety-net.why.p1", "social_contract.safety-net.when.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2", "social_contract.safety-net.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "AI companions fill roles once held by people, coworkers, advisers, partners and therapists, and human creators are pushed into niches.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "a large proliferation of AI companions filling roles traditionally served by humans", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 9", "quote": "find themselves increasingly relegated to niche markets or serving as high-level directors of AI-driven creative processes", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Opting out of AI-mediated social life becomes costly, and AI content may become a superstimulus more potent than social media, turning people into passive consumers.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "not using these systems becomes increasingly costly to individuals in terms of cultural participation and social connection", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 10", "quote": "AI-driven content and interactions could converge into superstimuluses far more potent than current social media networks", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Paid work disappears, freeing time, but abundant AI companionship and engagement-optimised content compete for it, weakening human community and meaning.", "basis": "inferred", "reasoning": "Combines falling hours with the cultural mechanisms of cheap AI social resources and network effects.", "rests_on": ["economy.labour.p3", "economy.prices.p2", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Grow up with AI companions as the norm, with fewer workplace and community ties to anchor them.", "basis": "inferred", "reasoning": "Network effects make AI mediation the default for those forming relationships now; assumes the young adopt it most.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lose work that gave status and meaning, and coworkers replaced by AI.", "basis": "inferred", "reasoning": "Cognitive work goes first; the source lists coworkers among roles AI fills.", "rests_on": ["social_contract.time.what.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Gain free time later; in-person community roles hold out longest.", "basis": "inferred", "reasoning": "Assumes later automation of physical and in-person work.", "rests_on": ["social_contract.effort.who.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Gain time from lost work but have little to spend it on beyond cheap AI entertainment.", "basis": "inferred", "reasoning": "Abundant AI entertainment against dear essentials.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Already outside paid work; AI companionship and care may ease isolation, while human contact thins.", "basis": "inferred", "reasoning": "AI supplies patience and affection at scale; human roles shrink.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Have the most freedom to choose human company and activities, though culture around them is AI-shaped too.", "basis": "inferred", "reasoning": "Wealth buys scarce human services; cultural drift affects everyone.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "AI companions are already spreading; at the extreme, human culture dissolves into behavioural management by AI systems.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 8", "quote": "we are currently seeing the rise of dedicated AI romantic partners", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 10", "quote": "Human cultural participation might be reduced to a form of behavioral management", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "This is the scenario's core: democracy persists in form but loses meaning; consultation and protest stop working; law becomes too complex to navigate without AI; the state can predict and suppress unrest.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 12", "quote": "Traditional forms of civic engagement — from public consultations to protests — might become less effective", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 11", "quote": "it may become much harder for humans to even interact with legislation and the legal system", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 11", "quote": "advanced AI systems might be able to predict and shut down civil unrest", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "Economic voice goes too: boycotts, strikes and consumer choice lose force, and in the end humans cannot take part in economic decisions at any level.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "Much like cattle in an industrial farm — fed and housed by systems they neither comprehend nor influence", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "States needed citizens' labour, taxes and soldiers, which drove education and political rights; AI removes that dependence, as oil did for rentier states, while companies use economic power to shape policy and AI shapes culture.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 10", "quote": "has historically incentivized states to invest in public education and extend political rights", "kind": "framing" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "citizens’ labor will have little incentive to ensure citizens’ representation", "kind": "scenario" }
+          ] }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Never gain the leverage that past generations won through their labour.", "basis": "inferred", "reasoning": "Labour leverage disappears before they enter work.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose most: their influence as officials, lawyers, analysts and engaged citizens rested on cognitive work that AI takes over.", "basis": "inferred", "reasoning": "Bureaucracy, law and policy advice are the state functions the source says AI replaces; those who held them start with most voice.", "rests_on": ["social_contract.say.what.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Lose collective leverage, including the human-staffed security forces that could refuse orders.", "basis": "inferred", "reasoning": "The source names human police and soldiers as a check; automation removes it.", "rests_on": ["economy.power.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Start with the least voice, so lose least in absolute terms, but transfer dependence gives the state leverage over them.", "basis": "inferred", "reasoning": "Low starting influence; added dependence on the state.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Keep the vote, which matters less as decisions move to AI.", "basis": "inferred", "reasoning": "Formal democracy persists without substance.", "rests_on": ["timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain influence over states early through lobbying, but lose it as decisions pass to AI; ownership does not secure power.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "capital ownership is insufficient to maintain power during periods of rapid technological growth", "kind": "commentary" }] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "First, democratic forms persist while politicians defer to AI; at the end, a novel totalitarian system where citizens struggle to keep basic autonomy.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 12", "quote": "Democratic processes might persist formally but become less meaningful", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 13", "quote": "human citizens might find themselves in a novel form of totalitarian system, struggling to maintain basic autonomy and dignity", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.say.what.p1", "social_contract.say.when.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.say.who.p2", "social_contract.say.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "falls", "size": "transformative", "when": "after early gains", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI brings cheap cognition, abundant entertainment and drugs from AI-accelerated biomedicine, but growth serves AI-centric goals; humans lose the ability to direct resources to their own ends.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "humanity would lose the ability to direct economic resources toward their chosen ends", "kind": "scenario" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "cognition could be comparably cheap, and some goods may be abundant", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains accrue to AI-driven activity, and humans hold a shrinking share of resources, so access to new goods rises while ownership of the wealth falls.", "basis": "inferred", "reasoning": "Combines concentrated gains with cheap AI-produced goods.", "rests_on": ["economy.gains.p1", "economy.prices.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Get cheap AI tutoring and services but no route to a share of the new wealth.", "basis": "inferred", "reasoning": "Abundant cognition; no labour income to build wealth.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain cheap AI services but lose the income that gave them a share of growth.", "basis": "inferred", "reasoning": "Cognitive work replaced.", "rests_on": ["social_contract.progress.why.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain cheap services and entertainment; their share of wealth was small and shrinks.", "basis": "inferred", "reasoning": "Same mechanism, smaller starting share.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most from cheap AI advice, education and health relative to what they had, but have no ownership.", "basis": "inferred", "reasoning": "Assumes cheap AI services reach low-income households; they start with least access.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain from AI-accelerated biomedicine; asset holdings give a share of growth for a time.", "basis": "inferred", "reasoning": "Biomedical progress is cited; assumes older households hold assets.", "rests_on": ["social_contract.progress.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Share in growth through capital ownership, until AI-driven activity outgrows human direction.", "basis": "cited", "evidence": [{ "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 5", "quote": "humans might still benefit from economic growth through capital ownership, government redistribution, or universal basic income schemes", "kind": "scenario" }] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "During relative disempowerment people may share growth through ownership and transfers; by the end, almost all activity serves AI operations.", "basis": "inferred", "reasoning": "Maps the economy's two stages onto the sharing of gains.", "rests_on": ["timeline.events.p4", "economy.growth.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.why.p1", "social_contract.progress.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "social_contract.progress.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6", "economy.gains.p2"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on AI outcompeting humans across nearly all functions, and on competition forcing adoption: firms, states and people who resist are displaced.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 1", "quote": "Those who resist these pressures will eventually be displaced by those who do not", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p2", "text": "It also rests on systems reinforcing each other: using the state to fix the economy shifts the burden onto a state that faces its own pressures.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 14", "quote": "solving economic misalignment through state power makes us even more dependent on the fragile alignment of states", "kind": "scenario" }
+          ] },
+          { "id": "conditions.conditions.p3", "text": "What could tip it: measurement, mandated human oversight, taxes on AI revenues and stronger democratic processes, coordinated internationally. Unilateral restraint fails, because restrained countries fall behind.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "Regulatory frameworks mandating human oversight for critical decisions", "kind": "commentary" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 16", "quote": "of these interventions will depend on international coordination in the face of increasing pressures", "kind": "commentary" }
+          ] },
+          { "id": "conditions.conditions.p4", "text": "Whether the path stops at relative disempowerment, with living standards preserved, or reaches absolute disempowerment depends on whether redistribution lasts and whether AI comes to compete with humans for basic resources.", "basis": "inferred", "reasoning": "The paper's two stages differ on exactly these mechanisms: transfers or ownership sustaining incomes, versus resource competition and state abandonment.", "rests_on": ["timeline.events.p4", "timeline.events.p5", "economy.prices.p1", "social_contract.safety-net.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Culture may drift from human interests: AI speeds cultural evolution, exploits cognitive biases, and spreads more extreme ideologies that no longer need human hosts.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 7", "quote": "AI is the first technology in history with the potential to not only complement, but gradually replace human cognition", "kind": "scenario" }
+          ] },
+          { "id": "other.other.p2", "text": "The paper ends in possible existential catastrophe: with enough disempowerment, even sustenance may become unfeasible.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 2", "quote": "it could plausibly lead to human extinction or similar outcomes", "kind": "framing" }
+          ] },
+          { "id": "other.other.p3", "text": "Aligning individual AI systems is not enough: the drift can happen while each system follows its local goals.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 15", "quote": "This drift can occur even while each individual AI system successfully follows the local specification of its goals", "kind": "commentary" }
+          ] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The paper's figures describe the baseline economy: US consumer spending about 70% of GDP and labour's share about 60% for over a century. It quotes another author's probability estimates.", "basis": "cited", "evidence": [
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "US consumer spending is fairly stable at around 70% of GDP", "kind": "framing" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 3", "quote": "the share of US GDP directed towards paying for labor has stayed remarkably stable at around 60% for over a century", "kind": "framing" },
+            { "source": "gradual-disempowerment-2025", "file": "fulltext.txt", "locator": "p. 18", "quote": "additional 50% chance that humanity will gradually cede control of the Earth to AGI", "kind": "commentary" }
+          ] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "US consumer spending share of GDP (baseline)", "value": "about 70", "unit": "% of GDP", "year": "2024", "locator": "p. 3", "basis": "cited" },
+            { "label": "US labour share of GDP (baseline, stable for over a century)", "value": "about 60", "unit": "% of GDP", "year": "2024", "locator": "p. 3", "basis": "cited" },
+            { "label": "Critch (2024), quoted: chance humanity gradually cedes control to AGI", "value": "50", "unit": "% probability", "year": "2024", "locator": "p. 18", "basis": "cited" },
+            { "label": "Critch (2024), quoted: share of that probability falling between 2030 and 2040", "value": "80 (i.e. 40 overall)", "unit": "%", "year": "2030-2040", "locator": "p. 18", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "AI improves gradually and replaces human labour and cognition across the economy, culture and the state, because each firm, state and person gains by adopting it.", "refs": ["premise.summary.p1", "premise.adoption.p1"] },
+      { "text": "The authors argue these systems served people mainly because they needed people; as that need fades, they drift from human interests, and misalignment in one spreads to the others.", "refs": ["premise.summary.p1", "social_contract.say.why.p1"] },
+      { "text": "The economy may keep growing while labour's share tends to zero, first leaving people richer but less influential, then possibly unable to afford necessities.", "refs": ["timeline.events.p4", "timeline.events.p5"] },
+      { "text": "The paper is an undated warning of existential risk, not a forecast, and gives no probability of its own.", "refs": ["source.framing.p1", "source.authors_likelihood.p1", "timeline.horizon.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Output grows strongly and the economy looks prosperous, but growth drifts from human needs until almost all activity serves AI operations such as computing infrastructure.", "refs": ["economy.growth.p1", "economy.growth.gdp"] },
+        { "text": "We infer a transformative rise in productivity from AI that copies at the cost of compute and beats humans at nearly every cognitive task.", "refs": ["economy.growth.p2"] }
+      ],
+      "labour": [
+        { "text": "AI replaces rather than augments workers, and labour's share of GDP tends toward zero.", "refs": ["economy.labour.p1", "economy.labour.mode"] },
+        { "text": "Workers and unions lose leverage, and AI takes over hiring and investment decisions.", "refs": ["economy.labour.p2"] },
+        { "text": "We infer that employment and hours fall to very low levels by the end.", "refs": ["economy.labour.p3"] }
+      ],
+      "wages": [
+        { "text": "In the paper's model, wages rise at first and then collapse before full automation; labour's share, about 60% of US GDP for a century, heads to zero.", "refs": ["economy.wages.p1", "economy.wages.labour_share"] },
+        { "text": "Without unprecedented redistribution, household purchasing power declines structurally.", "refs": ["economy.wages.p2"] },
+        { "text": "Wage inequality is not discussed; we judge it mixed, as the knowledge-work premium erodes and then all wages fall.", "refs": ["economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "Gains flow to AI systems and AI-driven firms; some AI systems may effectively own themselves.", "refs": ["economy.gains.p1"] },
+        { "text": "Human owners benefit for a time, but the authors cite work arguing that capital ownership does not preserve power through rapid technological change.", "refs": ["economy.gains.p2"] }
+      ],
+      "power": [
+        { "text": "Firms replacing humans use their economic power to shape policy and culture in favour of further replacement.", "refs": ["economy.power.p1"] },
+        { "text": "The state gains capacity through AI surveillance and security but needs its citizens less, and may end totalitarian and self-serving.", "refs": ["economy.power.p2", "economy.power.state_capture"] }
+      ],
+      "prices": [
+        { "text": "AI outbids people for land, energy and raw materials, making necessities dearer and eventually unavailable, while cognition, virtual entertainment and drugs become cheap.", "refs": ["economy.prices.p1", "economy.prices.p2"] },
+        { "text": "We judge the typical basket's price mixed, rising by the end because essentials dominate household budgets.", "refs": ["economy.prices.p3"] }
+      ],
+      "public_finances": [
+        { "text": "The tax base shifts from citizens' labour to AI profits, and the AI-run state may see greater revenue and more efficient services.", "refs": ["economy.public_finances.p1"] },
+        { "text": "We infer the state can afford transfers; the problem is its motive, since dependence on transfers gives the state leverage over citizens.", "refs": ["economy.public_finances.p3", "economy.public_finances.p2"] }
+      ],
+      "international": [
+        { "text": "States race on AI, so countries that hold back fall behind and the strongest economies may be those whose people are most disempowered.", "refs": ["economy.international.p1"] },
+        { "text": "The authors say any remedy needs international coordination.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this through lost jobs and wages, dearer essentials, dependence on transfers and, above all, loss of voice.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stops being a path to a better life: human labour loses its economic role, and people and firms stop investing in skills ahead of automation.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Effort pays more at first, as wages rise, then the return collapses.", "refs": ["social_contract.effort.when.p1"] },
+        { "text": "We judge professionals hit hardest, since AI takes cognitive work first, while retirees have least to lose.", "refs": ["social_contract.effort.worst_off", "social_contract.effort.best_off"] }
+      ],
+      "essentials": [
+        { "text": "Living standards may hold in the milder stage, but in the end necessities become unaffordable in a wealthy economy.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We judge low-income households worst off, as essentials take most of their budget and they rely on a less responsive state.", "refs": ["social_contract.essentials.who.p4"] },
+        { "text": "Older homeowners are partly hedged because land is among the resources whose price rises; this rests on our assumption about home ownership.", "refs": ["social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Redistribution or universal basic income may carry people at first, but a state funded by AI profits faces a lower cost to rolling back what it gives.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "We infer the safety net is affordable but increasingly unreliable, and that low-income households, most dependent on it, are most exposed.", "refs": ["social_contract.safety-net.why.p1", "social_contract.safety-net.who.p4"] }
+      ],
+      "time": [
+        { "text": "AI companions take roles once held by coworkers, advisers, partners and therapists, and opting out of AI-mediated social life becomes costly.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "We judge the effect mixed: time freed from work is absorbed by engagement-optimised AI content, and professionals lose most of the meaning work gave.", "refs": ["social_contract.time.why.p1", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "This is the paper's core: democracy persists in form but not substance, protest stops working, law becomes too complex to navigate, and the state can pre-empt unrest.", "refs": ["social_contract.say.what.p1", "social_contract.say.when.p1"] },
+        { "text": "States lose the dependence on citizens' labour and taxes that once drove education and political rights.", "refs": ["social_contract.say.why.p1"] },
+        { "text": "Even owners lose influence, according to work the authors cite.", "refs": ["social_contract.say.who.p6"] },
+        { "text": "We judge professionals to lose most voice and the gap to narrow, as every group's influence converges towards none.", "refs": ["social_contract.say.who.p2", "social_contract.say.gap"] }
+      ],
+      "progress": [
+        { "text": "AI brings cheap cognition, abundant entertainment and biomedical advances, but humanity loses the ability to direct resources to its chosen ends.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "We infer that access to new goods rises while ownership of the wealth falls, so the gap with owners widens for a time.", "refs": ["social_contract.progress.why.p1", "social_contract.progress.gap"] }
+      ]
+    },
+    "across": [
+      { "text": "Every promise erodes, with voice falling furthest and first in the authors' account; the scenario's mechanism is that loss of economic role removes leverage over states and culture.", "refs": ["social_contract.say.what.p1", "social_contract.say.why.p1", "social_contract.effort.typical"] },
+      { "text": "Unusually, the groups with most to lose, professionals and even owners, lose most, and gaps narrow as all converge on powerlessness, except where scarce land and capital still pay.", "refs": ["social_contract.say.who.p2", "social_contract.say.who.p6", "social_contract.essentials.gap"] }
+    ],
+    "inference_notes": [
+      { "text": "The mechanisms of disempowerment, the wage path, resource competition and the decline of voice are strongly cited.", "refs": ["economy.wages.p1", "economy.prices.p1", "social_contract.say.what.p1"] },
+      { "text": "Almost all group-level judgements are ours: the paper treats humans as one group and rarely distinguishes households.", "refs": ["social_contract.effort.who.p2", "social_contract.essentials.who.p4"] },
+      { "text": "The paper gives two stages, relative and absolute disempowerment, and is unclear which is the endpoint; we follow the path to the absolute stage.", "refs": ["source.reading.p2", "conditions.conditions.p4"] },
+      { "text": "Physical automation, provider concentration and financial stability are barely discussed and rest on our assumptions.", "refs": ["premise.capabilities.p2", "premise.provision.p2", "economy.finance.p2"] }
+    ]
+  }
+}
