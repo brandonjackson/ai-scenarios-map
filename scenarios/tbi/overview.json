@@ -1,0 +1,681 @@
+{
+  "id": "tbi",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "sha256": "5f0697d3a0568533e8233f1a6e538b43e5ce4b0e8f93256e05618a9f82dd89a8" }],
+  "baseline": "the UK economy without AI-enabled growth (the report's no-AI counterfactual), from the time of writing (2024)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "admin-sales", "name": "Administrative, clerical and sales workers", "splits": "professionals" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full report text (pp. 1-80): executive summary, the four labour-demand scenarios, the labour-supply and workplace sections, the thirteen recommendations and conclusion. Endnotes skimmed. The technical annex the report cites is not in the text, and figures are not reproduced as data.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "This overview follows the 'tailwind' scenario, which the authors call most likely and their best guess. The other three scenarios (jet stream, whirlwind, breeze) are cited only as contrasts. The report's labour-supply and workplace analyses sit outside the four scenarios and are cited as commentary where they bear on households.", "basis": "record" },
+          { "id": "source.reading.p3", "text": "Locators are the report's printed page numbers.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "The report models the labour-demand effect of AI through four illustrative scenarios.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 28", "quote": "we explore the potential impact of AI on the labour market through four illustrative scenarios", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "Jet stream is the most optimistic; whirlwind matches its pace and productivity but with harsher labour-market effects; breeze has smaller, later gains.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 33", "quote": "In our most optimistic scenario", "kind": "sibling" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 36", "quote": "the productivity gains from AI and the pace of rollout mimic the rapid rate seen in the jet-stream scenario", "kind": "sibling" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 38", "quote": "the gains from AI are much more limited and take longer to materialise", "kind": "sibling" }] },
+          { "id": "source.set.p3", "text": "The scenarios vary adoption speed, the productivity gains realised, whether firms shed or keep workers, and how fast AI creates new demand for labour.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 28", "quote": "including how quickly AI is adopted by firms, the extent of productivity benefits that are realised whether firms choose to shed labour or retain their workforce", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "Jet stream (fastest, most optimistic), whirlwind (fast adoption, 10-year lag before new tasks), breeze (costly, slow, partial adoption); built by varying adoption pace, AI cost, share of time savings shed as jobs and the new-task lag.", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p2", "source.set.p3"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The scenarios rest on a task-level model: a fine-tuned GPT-4 rated time savings for O*NET tasks, aggregated to UK occupations and fed into macroeconomic scenarios.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 19", "quote": "used these to fine-tune a version of GPT-4 to give answers that closely matched both our own expert assessments", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "The analysis is a policy report: it ends in recommendations for government to maximise the benefits of AI for workers.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "we propose four key areas which government activity should focus on to maximise the benefits of AI in the workforce", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "model-result", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors view tailwind as the most likely scenario.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 29", "quote": "In our first scenario, which we view as most likely", "kind": "scenario" }] },
+          { "id": "source.authors_likelihood.p2", "text": "They call it their best guess given current knowledge.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "The tailwind scenario represents our best guess as to the likely impact of AI given our current state of knowledge", "kind": "scenario" }] },
+          { "id": "source.authors_likelihood.p3", "text": "They judge the disruptive whirlwind scenario not particularly likely, and stress large uncertainty over all figures.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "we do not consider this scenario particularly likely", "kind": "sibling" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 4", "quote": "While there is a great deal of uncertainty over all these figures", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The analysis is of the United Kingdom.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "But in this report we focus on the UK.", "kind": "framing" }] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United Kingdom", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "The scenarios run from the present to 2050, with results reported by 2030, 2035 and 2050.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 5", "quote": "AI could raise UK national income by between 5 per cent and 14 per cent by 2050", "kind": "framing" }] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "2024 to 2050", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.events.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "10% of UK firms use AI effectively by the early 2030s and 90% by 2050.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 29", "quote": "with 10 per cent of UK firms making effective use of the technology by the early 2030s and 90 per cent by 2050", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Large firms lead: 10% deploy AI effectively by 2030 and 90% by the early 2040s.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 30", "quote": "scenario sees 10 per cent of large firms deploy AI effectively by 2030 and 90 per cent by the early 2040s", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "Small firms lag by a few years; their 90% rollout of bespoke software and costly hardware waits until the late 2050s.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 30", "quote": "albeit lagging behind larger firms by a few years", "kind": "scenario" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "and 90 per cent rollout of these tools would not be realised until the late 2050s", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "GDP is less than 0.5% higher by 2030, about 2% by 2035 and 11% by 2050.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "AI would raise GDP by less than 0.5 per cent by 2030, around 2 per cent by 2035 and a substantial 11 per cent by 2050", "kind": "scenario" }] },
+          { "id": "timeline.events.p5", "text": "Rollout and job displacement are fastest around 2040.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "As the pace of rollout is at its fastest around 2040, this is the time when the peak impact occurs", "kind": "scenario" }] },
+          { "id": "timeline.events.p6", "text": "Unemployment is about 30,000 higher by 2030 and 340,000 higher at its 2040 peak, then quickly falls back.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "unemployment rising by around 30,000 by 2030 and 340,000 at its peak in 2040 before quickly subsiding", "kind": "scenario" }] },
+          { "id": "timeline.events.p7", "text": "The boost to annual growth peaks at about 0.7 percentage points in the late 2030s.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 32", "quote": "with a peak impact of around 0.7 percentage points per year during the late 2030s", "kind": "scenario" }] },
+          { "id": "timeline.events.p8", "text": "The authors see the current parliament as the window to prepare.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "the current government has an important window during this parliament", "kind": "commentary" }] },
+          { "id": "timeline.events.p9", "text": "Phases: little visible change to about 2030; rising adoption, displacement and growth through the 2030s; peak disruption around 2040; reabsorption by about 2045; a larger, more productive economy by 2050.", "basis": "inferred", "reasoning": "Orders the dated adoption, GDP and unemployment points into phases; the 2045 end of the unemployment rise follows from the 2040 peak unwinding over five years.", "rests_on": ["timeline.events.p1", "timeline.events.p4", "timeline.events.p5", "timeline.events.p6", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI spreads quickly but deliberately through UK firms, helped by permissive government policy, with large firms first and small firms a few years behind.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 29", "quote": "This relatively quick uptake is partly enabled by permissive government policy", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Most firms keep exposed workers to expand output or make new products.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "firms retain most workers that are exposed to AI to either expand output or develop new products and services made possible by AI", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "Those who are displaced are reabsorbed relatively quickly, so labour-market disruption is small.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "Moreover, these displaced workers are expected to be reabsorbed into the labour force relatively quickly.", "kind": "scenario" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "In this scenario there is relatively little labour-market disruption", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "By 2050 national income is about 11% higher than without AI.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 5", "quote": "most likely scenario pointing to a substantial 11 per cent boost", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "About half of private-sector tasks can be assisted by AI, but very few can be fully replaced.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 21", "quote": "that around half of all tasks could be assisted by AI in some capacity but very few could be fully replaced", "kind": "framing" }] },
+          { "id": "premise.capabilities.p2", "text": "The analysis covers today's narrow AI and deliberately excludes general and superhuman AI.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 12", "quote": "we exclude these more advanced versions of AI because their disruptive potential is so great", "kind": "framing" }] },
+          { "id": "premise.capabilities.p3", "text": "Full and effective adoption would save almost a quarter of private-sector working time (23.8%).", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 3", "quote": "full and effective adoption of AI by UK firms could save almost a quarter of private-sector workforce time", "kind": "framing" }] },
+          { "id": "premise.capabilities.p4", "text": "Most savings come from software, not robotics or costly equipment.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 22", "quote": "most time is saved through AI-enabled software rather than more costly robotics or other high-cost equipment", "kind": "framing" }] },
+          { "id": "premise.capabilities.p5", "text": "In tailwind AI is cheap: on average about 70% cheaper than the labour it replaces.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 32", "quote": "resulting in average cost savings of around 70 per cent compared with the equivalent cost of labour", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p6", "text": "AI cannot cost-effectively automate complex physical work.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 25", "quote": "These trends reflect the relatively limited ability of AI to automate complex physical tasks in a cost-effective way.", "kind": "framing" }] }
+        ],
+        "values": {
+          "cognitive": { "value": "broad-assistance", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2"] },
+          "physical": { "value": "some-tasks", "basis": "cited", "rests_on": ["premise.capabilities.p4", "premise.capabilities.p6"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is a little faster than the internet's, because digital infrastructure already exists.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 29", "quote": "This pace of adoption is a little faster than the last general-purpose technology", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Firms with more than 500 employees lead adoption.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 30", "quote": "Larger firms (those with more than 500 employees) lead the way in adopting AI in this scenario", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "Small firms wait for bespoke software and costly hardware to be 'platformised' by specialist providers.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "relate to bespoke AI software and high-cost AI enabled equipment as it takes time for these technologies", "kind": "scenario" }] },
+          { "id": "premise.adoption.p4", "text": "Regulation could speed adoption, slow it, or trigger a backlash.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 45", "quote": "Regulatory decisions could accelerate the rollout of AI, inhibit its adoption or even lead to a backlash against the technology", "kind": "commentary" }] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1", "timeline.events.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Small firms need AI developed at scale by other companies and sold as a service, as with cloud computing.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 5", "quote": "For small firms to access these novel technologies, the technology will need to be developed at scale by other companies", "kind": "framing" }] },
+          { "id": "premise.provision.p2", "text": "The cheapest tools are free general-purpose large language models from big technology firms.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 19", "quote": "which primarily work by allowing users to access powerful LLMs to answer their prompts", "kind": "framing" }] },
+          { "id": "premise.provision.p3", "text": "Supply is likely concentrated in a few large model and platform providers, though the scenario never discusses market power.", "basis": "inferred", "reasoning": "A cloud-like, platformised market built on a handful of frontier LLMs implies few providers. Assumed: that the AI market resembles cloud computing in concentration; the source draws the analogy only for delivery.", "rests_on": ["premise.provision.p1", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "premise.provision.p4", "text": "The authors recommend a free, open-source AI training assistant for all employers.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 58", "quote": "Develop an open-sourced AI assistant that draws on a broad range of", "kind": "commentary" }] }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p3"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Inside the story, government policy permits quick but considered deployment to avoid a backlash.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 29", "quote": "designed to enable AI tools to be deployed quickly but in a considered way to manage the risk of unfettered adoption creating a backlash against the technology", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "By contrast, in breeze policy fails and regulation hinders uptake.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 38", "quote": "policy fails to provide a boost, with regulatory barriers hindering uptake", "kind": "sibling" }] },
+          { "id": "premise.policy.p3", "text": "Recommended (not in the scenario): don't hold AI back.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "Any policies designed to hold back the tide will likely be ineffective and damaging in the long term.", "kind": "commentary" }] },
+          { "id": "premise.policy.p4", "text": "Recommended: upgrade labour-market infrastructure for faster churn, including an AI system predicting each worker's displacement risk a year ahead and auto-enrolled LIFESPAN savings funds for spells out of work.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "Upgrade labour-market infrastructure to cope with the higher rate of churn and more dynamic pace of change that AI is likely to create", "kind": "commentary" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 63", "quote": "uses AI to predict the risk of displacement at least one year in advance", "kind": "commentary" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 64", "quote": "Auto-enrol workers in a new, voluntary LIFESPAN fund that mitigates unemployment shocks and finances re-employment efforts", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Time and cost savings raise productivity by 8%; extra business investment adds a further 3% to GDP.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 32", "quote": "a significant boost to productivity, which increases by 8 per cent", "kind": "scenario" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 32", "quote": "Higher productivity also spurs greater business investment, leading to a higher capital stock and a further 3 per cent boost to GDP.", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "GDP is about 11% larger by mid-century.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 32", "quote": "around 11 per cent larger by the middle of the century", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "This compares with UK growth averaging 1.2% a year since 2007.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 33", "quote": "significant boost to the meagre 1.2 per cent growth rate the UK has averaged since 2007", "kind": "scenario" }] },
+          { "id": "economy.growth.p4", "text": "Separately from the scenarios, AI-enabled schooling could add about 6% to GDP over 60 years.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 5", "quote": "adding around 6 per cent cumulatively to GDP over the next 60 years", "kind": "commentary" }] },
+          { "id": "economy.growth.p5", "text": "Gains show up first in large firms and in office-based services such as finance, administration and sales, and later in small firms.", "basis": "inferred", "reasoning": "Where time savings are largest and adoption earliest, output per worker rises first.", "rests_on": ["premise.adoption.p2", "timeline.events.p3", "economy.labour.p5", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "figure": { "value": 11, "unit": "% above no-AI baseline", "year": 2050, "locator": "p. 32" }, "basis": "cited", "rests_on": ["economy.growth.p2"] },
+          "productivity": { "direction": "rises", "size": "moderate", "figure": { "value": 8, "unit": "% productivity boost", "year": 2050, "locator": "p. 32" }, "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Only a quarter of time savings become job cuts: nearly 1.5 million jobs lost to AI, spread over the rollout.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "Only one-quarter of time savings result in labour shedding", "kind": "scenario" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "This implies that nearly 1.5 million workers lose their jobs as a result of AI", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "Even at the peak of about 100,000 extra redundancies a year, redundancy risk rises by barely a fifth above its baseline of 450,000 a year.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "with close to 100,000 additional redundancies occurring each year in this period", "kind": "scenario" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "the risk of redundancy increases by scarcely one-fifth above its baseline level", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "Higher incomes raise demand for labour, and AI creates new products and tasks within five years of adoption, pulling displaced workers back.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "which leads to higher economic growth and higher demand for labour", "kind": "scenario" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 31", "quote": "we assume this would occur within five years in this scenario", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Churn rises: workers change jobs, occupations and industries more often.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 18", "quote": "with workers forced to change jobs more frequently and potentially move to different occupations and industries", "kind": "framing" }] },
+          { "id": "economy.labour.p5", "text": "Administrative and sales jobs are most exposed (46% and 33% of time) and are disrupted first, because off-the-shelf tools arrive earliest.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 25", "quote": "we see the largest potential time savings for those in administrative and sales occupations (46 per cent and 33.4 per cent, respectively)", "kind": "framing" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 43", "quote": "Disruption is therefore likely to be most quickly felt by those in administrative and sales professions", "kind": "framing" }] },
+          { "id": "economy.labour.p6", "text": "Exposure rises with education, reversing past automation, which hit lower- and middle-skilled jobs.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 26", "quote": "with highly educated workers much more exposed to AI than those with lower or no qualifications", "kind": "framing" }] },
+          { "id": "economy.labour.p7", "text": "Most exposure is in roles where AI complements workers, such as professionals and managers.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 62", "quote": "the majority of exposure is in high-complementarity roles such as professionals and managers", "kind": "commentary" }] },
+          { "id": "economy.labour.p8", "text": "16-to-19-year-olds are least exposed; older workers slightly less exposed than middle-aged ones but may find adapting harder.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 26", "quote": "Those aged 16 to 19 are least exposed to AI", "kind": "framing" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 26", "quote": "given concerns that these workers may find it more difficult to adapt to new technologies", "kind": "framing" }] },
+          { "id": "economy.labour.p9", "text": "Outside the scenario, AI job matching could add about 130,000 people to work.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 50", "quote": "could raise employment by 0.4 per cent, equivalent to around 130,000 more people in work", "kind": "commentary" }] },
+          { "id": "economy.labour.p10", "text": "Working hours are broadly unchanged: firms convert time savings into more output, not shorter weeks.", "basis": "inferred", "reasoning": "Firms keep most workers to expand output; the source raises a shorter week only for a more radical future. Assumed: no change in hours norms.", "rests_on": ["premise.summary.p2", "social_contract.time.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "mixed", "size": "slight", "when": "dips into 2040, back to baseline by about 2045", "basis": "cited", "rests_on": ["economy.labour.p1", "economy.labour.p3", "timeline.events.p6"] },
+          "unemployment": { "direction": "rises", "size": "slight", "when": "peaks in 2040, unwound by about 2045", "figure": { "value": 340000, "unit": "additional unemployed at peak", "year": 2040, "locator": "p. 44" }, "basis": "cited", "rests_on": ["timeline.events.p6"] },
+          "hours": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p10"] },
+          "mode": { "value": "mostly-augmentation", "basis": "cited", "rests_on": ["premise.capabilities.p1", "premise.summary.p2", "economy.labour.p7"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Workers made more productive by AI tend to be paid more.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 27", "quote": "if AI makes workers more productive, they will tend to be paid more", "kind": "framing" }] },
+          { "id": "economy.wages.p2", "text": "AI replaces expensive labour with cheaper capital.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 22", "quote": "expensive labour can be replaced with cheaper forms of capital without the need for costly investments in hardware", "kind": "framing" }] },
+          { "id": "economy.wages.p3", "text": "Generative AI lifts novice and low-skilled workers' productivity most.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 57", "quote": "novice and low-skilled customer-service agents can use generative AI to achieve a 34 per cent productivity boost", "kind": "commentary" }] },
+          { "id": "economy.wages.p4", "text": "Workers fear losing bargaining power and facing more intense, scrutinised work.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 14", "quote": "fearing job losses, loss of wage-bargaining power, increased intensity and stress, and additional management scrutiny", "kind": "framing" }] },
+          { "id": "economy.wages.p5", "text": "Median real pay rises moderately, tracking part of the 8% productivity gain and helped by lower prices.", "basis": "inferred", "reasoning": "Productivity-linked pay plus falling prices for some goods raise real wages; since a quarter of savings are banked as job cuts, not all gains reach pay. Assumed: pay tracks productivity partially.", "rests_on": ["economy.wages.p1", "economy.growth.p1", "economy.prices.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.wages.p6", "text": "Labour's share of income falls slightly as cheap AI substitutes for some paid work time.", "basis": "inferred", "reasoning": "AI at 70% below labour cost lets firms bank part of the savings as profit. Assumed: wages capture less than the full productivity gain.", "rests_on": ["economy.wages.p2", "premise.capabilities.p5", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p7", "text": "The pay gap moves both ways: lower-skilled workers catch up within jobs, while exposed mid-paid admin and sales jobs are squeezed.", "basis": "inferred", "reasoning": "Catch-up from AI assistance narrows gaps inside occupations; displacement concentrated in admin and sales hollows the middle; highly exposed graduates are mostly complemented.", "rests_on": ["economy.wages.p3", "economy.labour.p5", "economy.labour.p6", "economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p5"] },
+          "wage_inequality": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p7"] },
+          "labour_share": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p6"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "The authors warn that only the largest, best-funded firms may tap AI's potential.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 59", "quote": "to avoid the risk that only the largest firms with the deepest financial reserves can tap its potential", "kind": "commentary" }] },
+          { "id": "economy.gains.p2", "text": "Banking and finance are highly exposed (nearly 30% of time).", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 25", "quote": "Workers in banking and finance are particularly exposed to time savings from AI with an estimated potential for nearly 30 per cent time savings", "kind": "framing" }] },
+          { "id": "economy.gains.p3", "text": "Regional differences are small, with somewhat more impact in London, the South East and East of England.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 25", "quote": "regional variation in AI exposure is relatively limited", "kind": "framing" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 25", "quote": "the impact of AI is estimated to be more significant in areas of the UK where service sectors are most dominant, predominantly London, the South East and East of England", "kind": "framing" }] },
+          { "id": "economy.gains.p4", "text": "Gains are split: adopting firms keep part of the savings, retained workers get productivity-linked pay, and consumers get lower prices. Large firms and service-heavy regions gain first.", "basis": "inferred", "reasoning": "Follows the scenario's channels: firms bank some savings as job cuts, pay follows productivity, and cost savings lower prices.", "rests_on": ["economy.labour.p1", "economy.wages.p1", "economy.prices.p1", "premise.adoption.p2", "economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p4"] },
+          "main_winners": { "value": "Large adopting firms and their retained workers in finance and office services; consumers through lower prices", "basis": "inferred", "rests_on": ["economy.gains.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Workplace regulators lack resources to enforce existing law on AI.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 74", "quote": "rather a lack of resources for compliance and enforcement of existing legislation", "kind": "commentary" }] },
+          { "id": "economy.power.p2", "text": "The state keeps its capacity to act and steers adoption; AI providers do not shape the state. The source says nothing on provider influence.", "basis": "inferred", "reasoning": "The scenario casts government as setting permissive but considered policy, and narrow AI with dispersed adoption gives providers no special leverage. Assumed: no lobbying or capture beyond what the source describes.", "rests_on": ["premise.policy.p1", "premise.capabilities.p2", "economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "none", "basis": "inferred", "rests_on": ["economy.power.p2"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Where AI is cheap and cuts costs, some goods and services get cheaper.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 27", "quote": "significant cost savings it should mean that the price of some goods", "kind": "framing" }] },
+          { "id": "economy.prices.p2", "text": "Office-based services (finance, admin-heavy products) get cheaper; trades, construction and care, least touched by AI, become relatively dearer. Housing and energy are not discussed.", "basis": "inferred", "reasoning": "Cost savings follow exposure; low-exposure, labour-intensive services keep their costs while wages elsewhere rise (Baumol). Assumed: the cost-disease mechanism; the source names neither.", "rests_on": ["economy.prices.p1", "economy.labour.p5", "economy.gains.p2", "premise.capabilities.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p1", "economy.prices.p2"] },
+          "scarce": { "value": "Skilled in-person labour (trades, construction, care); the source names no scarce resource", "basis": "inferred", "rests_on": ["economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "UK unemployment benefits are among the OECD's lowest and tightly rationed, and the fiscal squeeze means this is unlikely to change soon.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 64", "quote": "The UK has the third-lowest level of unemployment benefit", "kind": "commentary" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 64", "quote": "Given the tight fiscal situation in the UK, this is unlikely to change soon.", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "AI in health could mean fewer lost workdays, longer careers and lower welfare costs.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 6", "quote": "leading to fewer lost workdays, longer and more productive careers, and lower welfare costs", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p3", "text": "The proposed LIFESPAN fund is paid for by employee and matching employer contributions, not taxes.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 65", "quote": "the employee contributes a minimum of one per cent of pre-tax gross salary which the employer matches", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p4", "text": "Revenue grows with an 11% larger economy; benefit costs rise briefly around 2040, then fall. The fiscal position ends stronger without a deliberate fiscal response.", "basis": "inferred", "reasoning": "A larger tax base with only a small, temporary rise in unemployment improves public finances. Assumed: tax rates and the benefit system stay as they are.", "rests_on": ["economy.growth.p2", "timeline.events.p6", "economy.public_finances.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "spending_pressure": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_response": { "value": "none-needed", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets stay stable: adoption is steady and gains real. The source does not discuss finance; a hype cycle appears only in breeze.", "basis": "inferred", "reasoning": "A smooth S-curve with cost savings realised gives little reason for a bust. Assumed: valuations track the realised gains.", "rests_on": ["timeline.events.p1", "economy.growth.p1", "source.set.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Countries that transform faster threaten to leave unreformed economies behind.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 15", "quote": "other countries are poised to surge ahead via technological transformation, leaving any unreformed economies less and less competitive", "kind": "framing" }] },
+          { "id": "economy.international.p2", "text": "Developed, services-based economies feel the effects soonest.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 13", "quote": "Developed economies, white-collar workers and the services sector are most likely to feel the effects of this change in the short term", "kind": "framing" }] },
+          { "id": "economy.international.p3", "text": "In tailwind the UK keeps pace, adopting slightly faster than it did the internet; trade, capital flows and migration are not discussed.", "basis": "inferred", "reasoning": "Quick, policy-supported adoption avoids the falling-behind risk the authors name.", "rests_on": ["economy.international.p1", "premise.adoption.p1", "premise.policy.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through jobs (more churn, short spells of displacement, quick reabsorption) and pay (productivity-linked rises), then through the quality of work, AI-enabled public services (schools, health, job matching) and slightly lower prices.", "basis": "inferred", "reasoning": "The scenario's mechanisms are labour-demand ones; prices, taxes and assets get little attention, and public-service effects sit in the commentary.", "rests_on": ["economy.labour.p3", "economy.labour.p4", "economy.wages.p5", "economy.prices.p1", "economy.growth.p4", "economy.labour.p9"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "Jobs and churn; wages; workplace experience; AI-enabled public services; prices", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stays central and mostly pays more, but careers become less settled: more people change job or occupation, and some are made redundant before new kinds of work open up.", "basis": "inferred", "reasoning": "Productivity-linked pay and quick reabsorption keep work rewarding; higher churn means more transitions.", "rests_on": ["economy.wages.p5", "economy.labour.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.what.p2", "text": "Surveyed workers see AI as a route to upskilling, security and advancement.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 52", "quote": "workers tend to look at AI as an opportunity to upskill and improve job security and advancement", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Firms mostly augment rather than replace; higher pay and new tasks re-employ the displaced within about five years; exposure is highest for educated and admin workers, and AI helps the least skilled catch up.", "basis": "inferred", "reasoning": "Combines the scenario's augmentation, reabsorption and exposure mechanisms.", "rests_on": ["economy.labour.mode", "economy.labour.p3", "economy.labour.p5", "economy.labour.p6", "economy.wages.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Least exposed while young; schooling improved by AI raises the value of their effort over time, though entry-level office work thins.", "basis": "inferred", "reasoning": "Low exposure for 16-19s plus education gains; fewer routine admin roles reduces one entry route. Assumed: entry-level roles skew to admin.", "rests_on": ["economy.labour.p8", "economy.growth.p4", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Heavily exposed but mostly complemented; productivity and pay rise, with disruption arriving later as bespoke tools spread.", "basis": "inferred", "reasoning": "High-complementarity exposure and later bespoke rollout.", "rests_on": ["economy.labour.p7", "economy.labour.p6", "economy.wages.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[admin-sales] Most exposed and disrupted first; the most redundancies and forced moves into new occupations.", "basis": "inferred", "reasoning": "Highest time savings and earliest tools mean the largest share of the quarter of savings shed as jobs.", "rests_on": ["economy.labour.p5", "economy.labour.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.effort.who.p4", "text": "[in-person] Least exposed; their skills look AI-immune, so jobs are secure and demand rises with a richer economy.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 67", "quote": "skills that are seemingly AI-immune (bespoke physical trades and personal services)", "kind": "commentary" }] },
+          { "id": "social_contract.effort.who.p5", "text": "[low-income] Lower-skilled workers gain most from AI assistance within their jobs, and better job matching shortens spells out of work.", "basis": "inferred", "reasoning": "Catch-up evidence and job-matching gains apply most to these workers. Assumed: those gains occur inside the scenario.", "rests_on": ["economy.wages.p3", "economy.labour.p9"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[older] Slightly less exposed, but those displaced may struggle to adapt and re-enter work.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 26", "quote": "Older people are projected to be slightly less exposed to AI than middle-aged workers.", "kind": "framing" }] },
+          { "id": "social_contract.effort.who.p7", "text": "[owners] Adopting firms bank part of the savings as fewer staff and grow output.", "basis": "inferred", "reasoning": "A quarter of time savings become job cuts.", "rests_on": ["economy.labour.p1", "economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Little changes before 2030. Admin and sales disruption builds through the 2030s and peaks around 2040, professionals later; by the mid-2040s new tasks have reabsorbed the displaced.", "basis": "inferred", "reasoning": "Follows the dated adoption and unemployment path and the order in which tool types arrive.", "rests_on": ["timeline.events.p9", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "admin-sales", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "when": "through the 2030s to about 2045", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["economy.labour.p6", "economy.wages.p3", "social_contract.effort.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "admin-sales": { "direction": "falls", "size": "moderate", "when": "through the 2030s to about 2045", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "older": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6", "economy.labour.p8"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] }
+          }
+        }
+      },
+
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials get a little easier to afford for most: real pay rises and some goods and services get cheaper. The source says nothing about housing, energy or food.", "basis": "inferred", "reasoning": "Rising real wages against slightly lower prices; no mechanism for essentials specifically.", "rests_on": ["economy.wages.p5", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.what.p2", "text": "Households pushed out of work risk temporary poverty, debt and housing insecurity, because savings are thin.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 64", "quote": "such as temporary poverty, unsustainable credit use and housing insecurity", "kind": "commentary" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 64", "quote": "UK households have low savings rates and underinvest in emergency funds", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Affordability follows wages and prices; for the displaced it follows the thin benefit system and household savings.", "basis": "inferred", "reasoning": "Points to the wage, price and public-finance mechanisms.", "rests_on": ["economy.wages.p5", "economy.prices.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Little direct change; slightly lower prices help, rising pay comes later.", "basis": "inferred", "reasoning": "Low exposure and general price effects.", "rests_on": ["economy.labour.p8", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Higher pay and cheaper office-made services ease the cost of living.", "basis": "inferred", "reasoning": "Complemented pay plus price falls in AI-exposed services.", "rests_on": ["social_contract.effort.who.p2", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[admin-sales] Those made redundant face income gaps on low benefits and little savings until re-employed.", "basis": "inferred", "reasoning": "Displacement concentrated here meets the thin safety net.", "rests_on": ["social_contract.effort.who.p3", "social_contract.essentials.what.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[in-person] Secure jobs and rising demand, though the services they use from each other (trades, care) stay costly.", "basis": "inferred", "reasoning": "Low exposure; Baumol-style relative price rise in their own sectors.", "rests_on": ["social_contract.effort.who.p4", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[low-income] Benefit-reliant households see little income change; slightly cheaper goods help at the margin.", "basis": "inferred", "reasoning": "Benefits are unchanged in the scenario; price falls are small.", "rests_on": ["economy.public_finances.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[older] Retirees on fixed incomes gain a little from lower prices; AI-enabled health care may ease care costs.", "basis": "inferred", "reasoning": "Price falls and health-system efficiency. Assumed: savings pass through to users.", "rests_on": ["economy.prices.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p7", "text": "[owners] Essentials remain comfortably affordable; costs fall in their firms.", "basis": "inferred", "reasoning": "Rising profits from banked savings.", "rests_on": ["social_contract.effort.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Price and pay gains build with adoption from the 2030s; income shocks for the displaced cluster around the 2040 peak.", "basis": "inferred", "reasoning": "Tracks the adoption and displacement timing.", "rests_on": ["timeline.events.p9"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "admin-sales", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1", "social_contract.essentials.who.p5"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "admin-sales": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The existing safety net, thin and tightly rationed, must carry more job transitions. Because displacement is gradual and short-lived, it copes, but those who fall through get little support.", "basis": "inferred", "reasoning": "Unchanged benefits meet a modest rise in redundancies that unwinds within five years. Assumed: none of the recommended reforms is enacted inside the scenario.", "rests_on": ["economy.public_finances.p1", "economy.labour.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.what.p2", "text": "Many workers, often white-collar, underestimate their risk of displacement, while adjustment support works best before job loss.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 62", "quote": "workers, often white-collar ones, underestimate their risk of AI displacement", "kind": "survey" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 62", "quote": "programmes are most successful when they begin in advance of expected displacements", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "More churn and up to 340,000 extra unemployed raise demand on benefits; a growing tax base and AI-enabled health care ease the pressure.", "basis": "inferred", "reasoning": "Labour-market and fiscal mechanisms combined.", "rests_on": ["economy.labour.p4", "timeline.events.p6", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Rarely eligible for much support, but also least exposed to displacement.", "basis": "inferred", "reasoning": "Low exposure; strict eligibility tends to exclude short work histories. Assumed: eligibility rules bite on the young.", "rests_on": ["economy.labour.p8", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Underestimate risk and, when displaced later, find benefits replace little of their previous income.", "basis": "inferred", "reasoning": "Low replacement rates hit higher earners' incomes hardest in proportion.", "rests_on": ["social_contract.safety-net.what.p2", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[admin-sales] The most likely to need the safety net, and the most exposed to its gaps during their spells out of work.", "basis": "inferred", "reasoning": "Concentrated displacement meets low benefits.", "rests_on": ["social_contract.effort.who.p3", "economy.public_finances.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[in-person] Little extra need; AI safety tools may reduce workplace injury.", "basis": "inferred", "reasoning": "Low exposure; workplace-safety uses of AI.", "rests_on": ["social_contract.effort.who.p4", "other.other.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[low-income] Assistive technology and better job matching help disabled and long-term unemployed people back to work.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 49", "quote": "AI-enabled prosthetics and other assistive technologies can support those with disabilities or short-term health conditions to re-enter the workplace", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.who.p6", "text": "[older] Pensions unaffected; displaced older workers face a harder return and may leave work early.", "basis": "inferred", "reasoning": "Adaptation difficulty for older workers. Assumed: some exit to retirement.", "rests_on": ["economy.labour.p8"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[owners] Little reliance on the safety net; employers would co-fund LIFESPAN only if it were enacted.", "basis": "inferred", "reasoning": "Owners rarely draw benefits; LIFESPAN is a recommendation, not part of the scenario.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Pressure is minimal before 2030, rises through the 2030s, peaks around 2040 and eases by the mid-2040s.", "basis": "inferred", "reasoning": "Follows the unemployment path.", "rests_on": ["timeline.events.p6", "timeline.events.p9"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "admin-sales", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "when": "around the 2040 peak", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "admin-sales": { "direction": "falls", "size": "slight", "when": "around the 2040 peak", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Working hours stay much the same. Work itself changes: fewer mundane tasks and more engaging ones, but also more monitoring and, for some, a more stressful day.", "basis": "inferred", "reasoning": "Hours unchanged; the workplace evidence points both ways.", "rests_on": ["economy.labour.p10", "social_contract.time.what.p2", "social_contract.time.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.what.p2", "text": "Blue-collar workers spend less time and effort on manual tasks and report greater satisfaction.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 52", "quote": "Blue-collar workers were also able to spend less time and effort on manual tasks, leading to increased job satisfaction.", "kind": "survey" }] },
+          { "id": "social_contract.time.what.p3", "text": "A shorter working week appears only in a more radical future, not in this scenario.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 76", "quote": "rapidly accelerating productivity growth could enable a shortened working week", "kind": "commentary" }] },
+          { "id": "social_contract.time.what.p4", "text": "Some early adopters fear extra scrutiny and pressure to work at unrealistic intensity.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 7", "quote": "with extra scrutiny of work leading to a more stressful working day", "kind": "survey" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 70", "quote": "concerns that workers will face pressure to perform to unrealistic levels of intensity", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Firms use time savings to expand output rather than cut hours, while AI monitoring tools raise oversight.", "basis": "inferred", "reasoning": "Retention for output growth absorbs freed time; supervisory uses of AI add scrutiny.", "rests_on": ["premise.summary.p2", "economy.labour.p10", "social_contract.time.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Enter AI-assisted workplaces; little change in hours.", "basis": "inferred", "reasoning": "No hours change and low exposure.", "rests_on": ["economy.labour.p10", "economy.labour.p8"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Managers use AI to clear overwhelming backlogs, easing workload pressure.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 52", "quote": "managers tended to turn to AI tools to help cope with an overwhelming backlog of work", "kind": "survey" }] },
+          { "id": "social_contract.time.who.p3", "text": "[admin-sales] Customer-facing staff monitored by AI fear the data will set pay and performance targets.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 52", "quote": "which led to fears of this data being used to determine pay and performance", "kind": "survey" }] },
+          { "id": "social_contract.time.who.p4", "text": "[in-person] Less drudgery but more surveillance, such as drones on construction sites limiting breaks.", "basis": "inferred", "reasoning": "Survey evidence of both satisfaction and monitoring among manual workers.", "rests_on": ["social_contract.time.what.p2", "social_contract.time.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[low-income] Shorter unemployment spells from better job matching; otherwise little change.", "basis": "inferred", "reasoning": "Job-matching gains. Assumed: they occur within the scenario.", "rests_on": ["economy.labour.p9"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[older] Healthier, longer working lives, if AI-enabled health care delivers.", "basis": "inferred", "reasoning": "Health gains extend careers. Assumed: health effects occur within the scenario.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[owners] Gain managerial capacity and oversight tools.", "basis": "inferred", "reasoning": "AI raises supervisory capacity.", "rests_on": ["social_contract.time.what.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Changes to daily work spread with adoption, mostly in the 2030s for large firms and later for small ones.", "basis": "inferred", "reasoning": "Follows adoption timing.", "rests_on": ["timeline.events.p2", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "worst_off_change": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "cited", "rests_on": ["social_contract.time.who.p2"] },
+            "admin-sales": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "in-person": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Democratic voice is untouched in this scenario: government stays in charge of the pace of AI. At work, voice weakens slightly as automated decisions and monitoring spread faster than regulators can police them.", "basis": "inferred", "reasoning": "The state steers adoption; regulators are under-resourced and human checks on automated decisions are weak. Assumed: no change to democratic institutions, which the source does not discuss.", "rests_on": ["economy.power.p2", "economy.power.p1", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.what.p2", "text": "Human reviewers often fail to correct large errors in automated recommendations.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 73", "quote": "human monitors were less likely to adjust recommendations containing large errors", "kind": "commentary" }] },
+          { "id": "social_contract.say.what.p3", "text": "Blue-collar workers want help preparing for change rather than efforts to stop it.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 62", "quote": "blue-collar workers favoured help to prepare for change over attempts to prevent it", "kind": "survey" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Workplace voice depends on bargaining power and on enforcement of data and equality law; both are under some pressure.", "basis": "inferred", "reasoning": "Workers fear losing bargaining power; regulators lack enforcement resources.", "rests_on": ["economy.wages.p4", "economy.power.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Increasingly screened by automated hiring tools.", "basis": "inferred", "reasoning": "AI recruitment spreads; entrants face more hiring rounds. Assumed: entrants meet more automated screening.", "rests_on": ["social_contract.say.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Little change in voice; complemented roles keep bargaining strength.", "basis": "inferred", "reasoning": "High complementarity sustains their value to employers.", "rests_on": ["economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[admin-sales] Bargaining power weakens as AI can do much of their work.", "basis": "inferred", "reasoning": "High substitutability lowers leverage.", "rests_on": ["economy.labour.p5", "economy.wages.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.say.who.p4", "text": "[in-person] More monitored at work, but skills stay scarce, preserving leverage.", "basis": "inferred", "reasoning": "Surveillance tools versus low exposure.", "rests_on": ["social_contract.time.who.p4", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[low-income] AI hiring tools may screen out people needing accommodations or with mental-health conditions.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 51", "quote": "There is also a risk that AI tools could screen out candidates who require accommodations for different abilities", "kind": "commentary" }] },
+          { "id": "social_contract.say.who.p6", "text": "[older] Tech-averse older workers risk being left behind in AI-mediated workplaces.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 67", "quote": "to encourage tech-averse groups (particularly older workers) to", "kind": "commentary" }] },
+          { "id": "social_contract.say.who.p7", "text": "[owners] Gain oversight and decision tools over their workforces.", "basis": "inferred", "reasoning": "AI raises managerial capacity.", "rests_on": ["social_contract.time.who.p7"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Pressure on workplace voice grows with adoption through the 2030s.", "basis": "inferred", "reasoning": "Follows adoption timing.", "rests_on": ["timeline.events.p9"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "admin-sales": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's gains are fairly widely shared: an 11% larger economy reaches households through pay, prices and better public services, though firms keep part of the savings.", "basis": "inferred", "reasoning": "Mixed distribution of gains plus public-service applications.", "rests_on": ["economy.growth.p2", "economy.gains.p4", "economy.to_households.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.what.p2", "text": "AI in schools helps lower-performing pupils most.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 46", "quote": "the benefits from AI tend to be bigger for lower-performing students", "kind": "commentary" }] },
+          { "id": "social_contract.progress.what.p3", "text": "AI diagnostics identify people at risk of disease earlier.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 48", "quote": "AI-enabled diagnostics can help identify those at higher risk of disease", "kind": "commentary" }] },
+          { "id": "social_contract.progress.what.p4", "text": "Sharing the gains depends on AI itself reaching all firms and workers.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 52", "quote": "Maximising these opportunities relies on equitable distribution of AI itself.", "kind": "commentary" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Productivity-linked pay and lower prices spread gains; large firms adopting first concentrates early gains; AI in education and health spreads access.", "basis": "inferred", "reasoning": "Combines the gains, wage, price and adoption mechanisms.", "rests_on": ["economy.gains.p4", "economy.wages.p5", "premise.adoption.p2", "social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain most from AI-improved schooling, which lifts lower performers most.", "basis": "inferred", "reasoning": "Education gains accrue to cohorts still in school.", "rests_on": ["social_contract.progress.what.p2", "economy.growth.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Share in productivity gains through higher pay.", "basis": "inferred", "reasoning": "Complemented roles see pay track productivity.", "rests_on": ["social_contract.effort.who.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p3", "text": "[admin-sales] Share as consumers, but many lose jobs before gaining from new ones.", "basis": "inferred", "reasoning": "Displacement precedes re-employment by about five years.", "rests_on": ["social_contract.effort.who.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[in-person] Gain from cheaper goods and rising demand for their work, with fewer productivity gains in their own jobs.", "basis": "inferred", "reasoning": "Low exposure means fewer direct productivity gains.", "rests_on": ["premise.capabilities.p6", "economy.prices.p1", "social_contract.effort.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[low-income] Gain from assistive technology, health tools and AI that lifts lower performers.", "basis": "inferred", "reasoning": "Health, assistive and catch-up mechanisms target this group.", "rests_on": ["social_contract.safety-net.who.p5", "economy.wages.p3", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[older] Gain from better diagnosis and care but miss AI-improved schooling, which takes generations to reach the whole workforce.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 47", "quote": "It will be a multi-generational process for the whole workforce", "kind": "commentary" }] },
+          { "id": "social_contract.progress.who.p7", "text": "[owners] Capture a sizeable share via banked savings and earlier adoption by large firms.", "basis": "inferred", "reasoning": "Large firms lead; a quarter of savings become job cuts.", "rests_on": ["premise.adoption.p2", "economy.labour.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Gains are small before 2030, build through the 2030s and are large by 2050; education gains take decades longer.", "basis": "inferred", "reasoning": "GDP path plus the slow education channel.", "rests_on": ["timeline.events.p4", "economy.growth.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "admin-sales", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+          "best_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.what.p2", "economy.wages.p3"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "admin-sales": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "Tailwind rests on all theoretical gains becoming economically viable, platformisation reaching small firms within about 20 years, and AI creating new products and jobs quickly.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "all the theoretical gains from AI become economically viable to implement in practice", "kind": "scenario" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "AI generates new products and services that require workers to produce in relatively short order", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p2", "text": "If new tasks lag ten years (whirlwind), 3 million jobs go and unemployment rises by 1.5 million around 2040.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 37", "quote": "Unemployment is more than 1 million higher by 2035 with a peak impact of 1.5 million around 2040", "kind": "sibling" }] },
+          { "id": "conditions.conditions.p3", "text": "If AI proves costly and platformisation fails (breeze), adoption barely passes 50% by 2050 and GDP gains only 5%.", "basis": "cited", "evidence": [
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 39", "quote": "adoption only just breaching 50 per cent by 2050", "kind": "sibling" },
+            { "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 40", "quote": "leaves GDP around 5 per cent higher by the middle of the century", "kind": "sibling" }] },
+          { "id": "conditions.conditions.p4", "text": "If AI is cheaper and adopted faster (jet stream), GDP is nearly 14% higher by 2050.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 35", "quote": "GDP nearly 14 per cent higher by the middle of the century", "kind": "sibling" }] },
+          { "id": "conditions.conditions.p5", "text": "The authors flag the risk that AI boosts GDP by replacing workers without creating new tasks until much later.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 44", "quote": "if AI creates a significant GDP boost, it does so by replacing workers in their current roles without generating new tasks", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p6", "text": "The scenario also assumes no general AI arrives before 2050 and that regulation neither stalls adoption nor provokes a backlash.", "basis": "inferred", "reasoning": "The analysis excludes AGI and names regulatory backlash as a tipping factor.", "rests_on": ["premise.capabilities.p2", "premise.adoption.p4", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "AI speeds medical research and the discovery of cheaper treatments.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 48", "quote": "AI could help accelerate the pace of medical research, leading to faster discovery of novel treatments at lower cost.", "kind": "commentary" }] },
+          { "id": "other.other.p2", "text": "Badly designed AI recruitment can deepen the biases it aims to remove.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 51", "quote": "failure to anticipate negative effects may exacerbate the very biases that they are trying to overcome", "kind": "commentary" }] },
+          { "id": "other.other.p3", "text": "AI can make dangerous physical work safer.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 53", "quote": "AI tools can improve workplace health and safety, especially for roles that are exposed to danger, such as physical labour", "kind": "commentary" }] },
+          { "id": "other.other.p4", "text": "Women face disruption earlier than men, because they dominate admin and sales jobs.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 43", "quote": "women are on average likely to experience labour-market disruption earlier than men", "kind": "framing" }] },
+          { "id": "other.other.p5", "text": "The authors expect public mood towards AI to turn sceptical soon.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 78", "quote": "the mood towards AI will take a more sceptical turn", "kind": "commentary" }] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Full AI implementation could save up to 22.9% of all UK workforce time.", "basis": "cited", "evidence": [{ "source": "tony-blair-institute-ai-labour-market-2024", "file": "fulltext.txt", "locator": "p. 21", "quote": "aggregate time savings across the whole economy worth up to 22.9 per cent", "kind": "framing" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Potential time saving, whole UK workforce", "value": 22.9, "unit": "% of working time", "year": 2024, "locator": "p. 21", "basis": "cited" },
+            { "label": "Potential time saving, private sector", "value": 23.8, "unit": "% of working time", "year": 2024, "locator": "p. 21", "basis": "cited" },
+            { "label": "Potential time saving, administrative occupations", "value": 46, "unit": "% of working time", "year": 2024, "locator": "p. 25", "basis": "cited" },
+            { "label": "Potential time saving, sales occupations", "value": 33.4, "unit": "% of working time", "year": 2024, "locator": "p. 25", "basis": "cited" },
+            { "label": "Potential time saving, banking and finance", "value": "nearly 30", "unit": "% of working time", "year": 2024, "locator": "p. 25", "basis": "cited" },
+            { "label": "Potential time saving, construction", "value": 16, "unit": "% of working time", "year": 2024, "locator": "p. 25", "basis": "cited" },
+            { "label": "Peak exposure by age (30-34)", "value": 25.2, "unit": "% of working time", "year": 2024, "locator": "p. 26", "basis": "cited" },
+            { "label": "UK firms making effective use of AI", "value": "10 (early 2030s) to 90 (2050)", "unit": "% of firms", "year": 2050, "locator": "p. 29", "basis": "cited" },
+            { "label": "Average AI cost saving vs equivalent labour", "value": 70, "unit": "%", "year": 2050, "locator": "p. 32", "basis": "cited" },
+            { "label": "Productivity boost", "value": 8, "unit": "%", "year": 2050, "locator": "p. 32", "basis": "cited" },
+            { "label": "Extra GDP from capital deepening", "value": 3, "unit": "%", "year": 2050, "locator": "p. 32", "basis": "cited" },
+            { "label": "GDP above no-AI baseline", "value": "under 0.5", "unit": "%", "year": 2030, "locator": "p. 44", "basis": "cited" },
+            { "label": "GDP above no-AI baseline", "value": 2, "unit": "%", "year": 2035, "locator": "p. 44", "basis": "cited" },
+            { "label": "GDP above no-AI baseline", "value": 11, "unit": "%", "year": 2050, "locator": "p. 44", "basis": "cited" },
+            { "label": "GDP boost in today's terms", "value": "more than 300", "unit": "GBP billion a year", "year": 2050, "locator": "p. 5", "basis": "cited" },
+            { "label": "Peak boost to annual growth (late 2030s)", "value": 0.7, "unit": "percentage points", "year": 2038, "locator": "p. 32", "basis": "cited" },
+            { "label": "UK average growth since 2007", "value": 1.2, "unit": "% a year", "year": 2024, "locator": "p. 33", "basis": "cited" },
+            { "label": "Share of time savings shed as jobs", "value": 25, "unit": "%", "year": 2050, "locator": "p. 31", "basis": "cited" },
+            { "label": "Cumulative jobs displaced by AI", "value": "nearly 1.5 million", "unit": "jobs", "year": 2050, "locator": "p. 31", "basis": "cited" },
+            { "label": "Peak extra redundancies (around 2040)", "value": "close to 100,000", "unit": "per year", "year": 2040, "locator": "p. 31", "basis": "cited" },
+            { "label": "Baseline redundancies, past decade average", "value": 450000, "unit": "per year", "year": 2024, "locator": "p. 31", "basis": "cited" },
+            { "label": "Private-sector workers", "value": "nearly 25 million", "unit": "workers", "year": 2024, "locator": "p. 31", "basis": "cited" },
+            { "label": "Lag before new task creation", "value": 5, "unit": "years", "year": 2050, "locator": "p. 31", "basis": "cited" },
+            { "label": "Extra unemployment", "value": 30000, "unit": "people", "year": 2030, "locator": "p. 44", "basis": "cited" },
+            { "label": "Peak extra unemployment", "value": 340000, "unit": "people", "year": 2040, "locator": "p. 44", "basis": "cited" },
+            { "label": "AI-enabled education: attainment gain", "value": 6, "unit": "%", "year": 2084, "locator": "p. 46", "basis": "cited" },
+            { "label": "AI-enabled education: long-run GDP gain", "value": 6, "unit": "%", "year": 2084, "locator": "p. 46", "basis": "cited" },
+            { "label": "AI job matching: extra people in work", "value": 130000, "unit": "people", "year": 2050, "locator": "p. 50", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "In the Tony Blair Institute's central 'tailwind' scenario, which the authors judge most likely, AI spreads quickly but deliberately through UK firms, helped by permissive policy: 10% use it effectively by the early 2030s and 90% by 2050.", "refs": ["source.authors_likelihood.p1", "premise.summary.p1", "timeline.events.p1"] },
+      { "text": "Most firms keep exposed workers to grow output; only a quarter of time savings become job cuts, nearly 1.5 million over the period.", "refs": ["premise.summary.p2", "economy.labour.p1"] },
+      { "text": "New products and tasks appear within five years, so unemployment peaks only 340,000 higher in 2040 and then falls back.", "refs": ["economy.labour.p3", "timeline.events.p6"] },
+      { "text": "GDP ends about 11% above a no-AI path by 2050.", "refs": ["economy.growth.p2"] },
+      { "text": "For households this is a world of more job changes, modestly rising real pay and slightly fairer opportunity, with admin and sales workers bearing most of the disruption.", "refs": ["economy.labour.p4", "economy.wages.p5", "social_contract.effort.gap", "social_contract.effort.worst_off"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Productivity rises 8% and extra investment adds a further 3% to GDP, for an economy about 11% larger by mid-century; the boost to growth peaks at 0.7 points a year in the late 2030s.", "refs": ["economy.growth.p1", "economy.growth.p2", "timeline.events.p7"] },
+        { "text": "Separately, AI in schools could add about 6% to GDP over 60 years.", "refs": ["economy.growth.p4"] },
+        { "text": "Gains show up first in large firms and office-based services.", "refs": ["economy.growth.p5"] }
+      ],
+      "labour": [
+        { "text": "About half of tasks can be assisted but few fully replaced, and administrative and sales work is most exposed and disrupted first.", "refs": ["premise.capabilities.p1", "economy.labour.p5"] },
+        { "text": "Peak extra redundancies of about 100,000 a year raise redundancy risk by barely a fifth, and higher demand plus new tasks reabsorb the displaced.", "refs": ["economy.labour.p2", "economy.labour.p3"] },
+        { "text": "Exposure rises with education, reversing past automation, and churn between jobs and occupations increases.", "refs": ["economy.labour.p6", "economy.labour.p4"] },
+        { "text": "We assume working hours stay broadly the same.", "refs": ["economy.labour.p10"] }
+      ],
+      "wages": [
+        { "text": "The source says more productive workers tend to be paid more, and that AI lifts low-skilled workers' productivity most.", "refs": ["economy.wages.p1", "economy.wages.p3"] },
+        { "text": "We infer median real pay rises moderately while labour's share slips slightly, because cheap AI lets firms bank part of the savings.", "refs": ["economy.wages.p5", "economy.wages.p6"] },
+        { "text": "Pay gaps move both ways: catch-up within jobs, a squeeze on mid-paid admin and sales roles.", "refs": ["economy.wages.p7"] }
+      ],
+      "gains": [
+        { "text": "Exposure is highest in banking and finance and somewhat higher in London and the South East, though regional differences are small.", "refs": ["economy.gains.p2", "economy.gains.p3"] },
+        { "text": "We judge gains mixed: firms keep part of the savings, retained workers get higher pay and consumers lower prices, with large firms gaining first.", "refs": ["economy.gains.p4"] }
+      ],
+      "power": [
+        { "text": "Workplace regulators lack resources to enforce existing law on AI.", "refs": ["economy.power.p1"] },
+        { "text": "We infer the state keeps control of the pace of adoption, with no sign of capture by AI providers.", "refs": ["economy.power.p2"] }
+      ],
+      "prices": [
+        { "text": "Cost savings make some goods and services cheaper.", "refs": ["economy.prices.p1"] },
+        { "text": "We infer office-made services cheapen most while trades and care, least touched by AI, become relatively dearer; housing and energy are not discussed.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "The UK's unemployment benefits are among the OECD's lowest, and the authors expect tight finances to keep them so.", "refs": ["economy.public_finances.p1"] },
+        { "text": "We infer a larger tax base and only a brief rise in unemployment leave the public finances stronger without any deliberate response.", "refs": ["economy.public_finances.p4"] }
+      ],
+      "international": [
+        { "text": "The authors warn that unreformed economies will fall behind faster-moving countries, and that developed service economies feel AI first.", "refs": ["economy.international.p1", "economy.international.p2"] },
+        { "text": "In tailwind we infer the UK keeps pace; trade and migration are not discussed.", "refs": ["economy.international.p3"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world mainly through jobs and churn, then pay, the quality of work, AI-enabled public services and slightly lower prices.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stays central and mostly pays more, but careers are less settled as more people change jobs or occupations.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Admin and sales workers take most of the redundancies and forced moves, mainly through the 2030s.", "refs": ["social_contract.effort.who.p3", "social_contract.effort.when.p1"] },
+        { "text": "The authors see trades and personal services as AI-immune, so in-person workers' jobs are the most secure.", "refs": ["social_contract.effort.who.p4"] },
+        { "text": "Because exposure rises with education and AI lifts the least skilled, we judge the gap narrows.", "refs": ["social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "We infer essentials get a little more affordable for most as real pay rises and some prices fall; the source does not discuss housing, energy or food.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "The authors warn that workers between jobs risk temporary poverty, debt and housing insecurity, because household savings are thin.", "refs": ["social_contract.essentials.what.p2"] },
+        { "text": "Displaced admin and sales workers are most exposed to those gaps.", "refs": ["social_contract.essentials.who.p3"] }
+      ],
+      "safety-net": [
+        { "text": "We infer the existing thin safety net copes, because displacement is gradual and short-lived, but offers little to those who fall through.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "Many white-collar workers underestimate their risk, though support works best before job loss.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "Assistive technology helps disabled people back to work.", "refs": ["social_contract.safety-net.who.p5"] },
+        { "text": "Pressure peaks around 2040 and eases by the mid-2040s.", "refs": ["social_contract.safety-net.when.p1"] }
+      ],
+      "time": [
+        { "text": "Working hours stay much the same; a shorter week belongs to a more radical future the authors mention only as a possibility.", "refs": ["economy.labour.p10", "social_contract.time.what.p3"] },
+        { "text": "Surveyed workers report less drudgery and more satisfaction, but also extra scrutiny and pressure for intensity.", "refs": ["social_contract.time.what.p2", "social_contract.time.what.p4"] },
+        { "text": "Managers use AI to clear backlogs, while monitored manual and customer-facing staff feel the downside most.", "refs": ["social_contract.time.who.p2", "social_contract.time.who.p3", "social_contract.time.who.p4"] }
+      ],
+      "say": [
+        { "text": "We infer democratic voice is unchanged while workplace voice weakens slightly, as automated decisions and monitoring outpace under-resourced regulators.", "refs": ["social_contract.say.what.p1"] },
+        { "text": "Human reviewers often fail to correct automated errors, and AI hiring tools may screen out people needing accommodations.", "refs": ["social_contract.say.what.p2", "social_contract.say.who.p5"] },
+        { "text": "Blue-collar workers want help preparing for change rather than efforts to stop it.", "refs": ["social_contract.say.what.p3"] }
+      ],
+      "progress": [
+        { "text": "We infer gains are fairly widely shared through pay, prices and public services, though firms keep part of the savings.", "refs": ["social_contract.progress.what.p1"] },
+        { "text": "AI in schools helps lower-performing pupils most, and AI diagnostics catch disease earlier.", "refs": ["social_contract.progress.what.p2", "social_contract.progress.what.p3"] },
+        { "text": "Entrants gain most; older people miss the schooling gains, which take generations to reach the whole workforce.", "refs": ["social_contract.progress.who.p1", "social_contract.progress.who.p6"] }
+      ]
+    },
+    "across": [
+      { "text": "Across the promises the pattern is mild and broadly positive: effort, essentials and progress improve slightly for most, while safety net, time and say barely move.", "refs": ["social_contract.effort.typical", "social_contract.essentials.typical", "social_contract.progress.typical", "social_contract.safety-net.typical", "social_contract.time.typical", "social_contract.say.typical"] },
+      { "text": "The losers are not the usual ones: office-based admin and sales workers, not manual workers, bear most of the disruption, and gaps tend to narrow.", "refs": ["social_contract.effort.worst_off", "social_contract.effort.best_off", "social_contract.effort.gap"] }
+    ],
+    "inference_notes": [
+      { "text": "Adoption, GDP, displacement and unemployment paths are strongly cited from the tailwind model.", "refs": ["timeline.events.p1", "timeline.events.p4", "timeline.events.p6", "economy.labour.p1"] },
+      { "text": "Wages, prices, public finances and finance are mostly our inference, since the model reports output and jobs only.", "refs": ["economy.wages.p5", "economy.prices.p2", "economy.public_finances.p4", "economy.finance.p1"] },
+      { "text": "Education, health and job-matching gains come from separate analyses outside the four scenarios; we treat them as present in this world, which is assumed.", "refs": ["economy.growth.p4", "economy.labour.p9", "social_contract.progress.who.p5"] },
+      { "text": "The household picture rests heavily on exposure by occupation and survey evidence rather than modelled outcomes for groups.", "refs": ["economy.labour.p5", "social_contract.time.what.p4"] }
+    ]
+  }
+}
