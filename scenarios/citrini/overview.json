@@ -1,0 +1,780 @@
+{
+  "id": "citrini",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "sha256": "bf886c493cf28409eba2691596d29a25a7517080223554e3cefdb9272c8fe405" }],
+  "baseline": "the US economy at the time of writing (February 2026), before the scenario's layoffs and crash",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full text of the Citrini Research essay (fulltext.txt, captured from the web page). There is one version. Reader comments after the essay were ignored. Alap Shah's two companion essays, listed as related, were not read; they are separately authored parts of the same exercise.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The text is unpaginated. Locators are paragraph numbers counted from the first paragraph of the Preface ('What if our AI bullishness…' is para. 1), counting each non-blank line of body text, including the quoted news headlines, and skipping section headings.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A single scenario. It came out of a joint exercise with Alap Shah, who wrote two further parts separately.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 2", "quote": "Our friend Alap Shah posed the question, and together we brainstormed the answer.", "kind": "framing" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 2", "quote": "We wrote this part, and he’s written two others you can find here.", "kind": "framing" }
+          ] }
+        ],
+        "values": { "siblings": { "value": "None in this source; companion essays by Alap Shah were written separately as other parts of the same exercise.", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present it as a scenario, not a prediction, written as a fictional macro memo from June 2028 looking back on the crisis.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 2", "quote": "What follows is a scenario, not a prediction.", "kind": "framing" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 4", "quote": "This is the CitriniResearch Macro Memo from June 2028, detailing the progression and fallout of the Global Intelligence Crisis.", "kind": "framing" }
+          ] },
+          { "id": "source.framing.p2", "text": "Its purpose is a warning: to prepare investors and society for a left-tail risk while there is still time to act.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 3", "quote": "more prepared for potential left tail risks as AI makes the economy increasingly weird", "kind": "framing" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 168", "quote": "As a society, we still have time to be proactive.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "framing": { "value": "warning", "basis": "cited", "rests_on": ["source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call it a left-tail risk and say some of its scenarios will not happen, while being certain machine intelligence keeps accelerating.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 167", "quote": "We are certain some of these scenarios won’t materialize. We’re equally certain that machine intelligence will continue to accelerate.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.framing.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The United States, with spillovers to India, Taiwan and Korea.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 66", "quote": "White-collar workers represented 50% of employment and drove roughly 75% of discretionary consumer spending.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 85", "quote": "Economies that were purely convex to this trend, like Taiwan and Korea, outperformed massively.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "A dated path from the agentic-coding jump of late 2025 to a memo dated June 30th, 2028, when unemployment reaches 10.2%.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 20", "quote": "In late 2025, agentic coding tools took a step function jump in capability.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 5", "quote": "The unemployment rate printed 10.2% this morning, a 0.3% upside surprise.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "February 2026 to June 2028", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Early to late 2026: layoffs begin, margins and stocks rise; the S&P 500 nears 8000 in October 2026 and software firms are repriced.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 8", "quote": "The initial wave of layoffs due to human obsolescence began in early 2026", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 65", "quote": "Through 2026, markets treated negative AI impact as a sector story.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p2", "text": "Late 2026 to early 2027: job openings fall 15%; consumer AI agents become default and attack intermediaries and card fees.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 75", "quote": "Job openings fell below 5.5 million, a 15% decline YoY.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 35", "quote": "By early 2027, LLM usage had become default.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p3", "text": "Q2 2027: recession, with two quarters of negative real GDP growth. Q3 2027: jobless claims hit 487,000 and software loans default.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 101", "quote": "By Q2 2027, the economy was in recession.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 107", "quote": "Software-backed loans began defaulting in Q3 2027.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p4", "text": "November 2027: a market crash as private-credit losses reach life insurers; the Fed holds an emergency meeting.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 18", "quote": "The November 2027 crash only served to accelerate all of the negative feedback loops already in place.", "kind": "scenario" }
+          ] },
+          { "id": "timeline.events.p5", "text": "Q1 to June 2028: federal receipts 12% below projections; home prices fall in tech metros; the S&P is 38% off its high; Congress debates transfers before a presidential election. A mortgage crack is feared for late 2028.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 5", "quote": "bringing the cumulative drawdown in the S&P to 38% from its October 2026 highs", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 142", "quote": "we’d expect the current drawdown in equities to ultimately rival that of the GFC (57% peak-to-trough)", "kind": "scenario" }
+          ] }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI agents become able to do most white-collar work cheaply. Firms cut staff and pour the savings into more AI, which enables further cuts, while consumer agents strip out the fees of intermediaries. Because displaced white-collar workers drive most consumer spending, demand collapses even as productivity booms. Losses spread from software firms to private credit, life insurers and prime mortgages. By mid-2028 unemployment is 10.2% and Washington is still arguing over a response.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 33", "quote": "Every dollar saved on headcount flowed into AI capability that made the next round of job cuts possible.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 192", "quote": "Labor displacement, mortgage concerns, private market turmoil. Each reinforces the other.", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI is a general intelligence that writes essentially all code, runs weeks-long R&D tasks and is smarter than almost all humans at almost all things, while getting cheaper.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 72", "quote": "The highest performing of them are substantially smarter than almost all humans at almost all things. And they keep getting cheaper.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 70", "quote": "AI is now a general intelligence that improves at the very tasks humans would redeploy to.", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p2", "text": "An agent does a $180,000 product manager's work for $200 a month.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 141", "quote": "a Claude agent can do the work of a $180,000 product manager for $200/month", "kind": "scenario" }
+          ] },
+          { "id": "premise.capabilities.p3", "text": "Physical automation is partial: blue-collar openings stay stable, but autonomous delivery and self-driving vehicles start replacing gig drivers by 2028.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 77", "quote": "White-collar openings were collapsing while blue-collar openings remained relatively stable (construction, healthcare, trades).", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 92", "quote": "As autonomous delivery and self-driving vehicles work their way through the gig economy that absorbed the first wave of displaced workers.", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "some-tasks", "basis": "cited", "rests_on": ["premise.capabilities.p3"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is fast and forced: threatened incumbents become the most aggressive adopters because they cannot afford to resist, and consumer agents are default by early 2027.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 31", "quote": "the incumbents didn’t resist because they couldn’t afford to", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 37", "quote": "By March 2027, the median individual in the United States was consuming 400,000 tokens per day", "kind": "scenario" }
+          ] },
+          { "id": "premise.adoption.p2", "text": "Falling demand does not slow adoption, because AI spending substitutes for payroll inside shrinking budgets.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 84", "quote": "A company that had been spending $100M a year on employees and $5M on AI now spent $70M on employees and $20M on AI.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Named providers are frontier labs (Claude, OpenAI) and hyperscalers, but an open-source Chinese model sparks agentic shopping and distilled models run on phones.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 36", "quote": "Qwen’s open-source agentic shopper was the catalyst for AI handling consumer decisions.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 85", "quote": "The hyperscalers were still spending $150-200 billion per quarter on data center capex.", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p2", "text": "Supply is constrained by power-generation hardware, with turbine capacity sold out for years.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 78", "quote": "all of GE Vernova’s turbine capacity was now sold out until 2040", "kind": "scenario" }
+          ] },
+          { "id": "premise.provision.p3", "text": "Control is held by a few compute owners and labs: the gains accrue almost entirely to them, even though open models compete at the consumer edge.", "basis": "inferred", "reasoning": "The source says gains accrue to owners of compute and lab shareholders and that hyperscalers fund the build-out; frontier capability therefore sits with a few firms, while open models commoditise consumer agents.", "rests_on": ["premise.provision.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "concentration": { "value": "few-providers", "basis": "inferred", "rests_on": ["premise.provision.p3"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The crisis unfolds without new policy. Rate cuts can treat the financial engine but not the labour displacement, and by June 2028 proposals are only being considered.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 140", "quote": "the traditional policy toolkit (rate cuts, QE) can address the financial engine but cannot address the real economy engine", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 144", "quote": "And both of these have been exacerbated by an insufficient policy response from a government that seems, quite frankly, confused.", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p2", "text": "Inside the story, Congress debates a Transition Economy Act (direct transfers funded by deficits and a tax on inference compute) and a Shared AI Prosperity Act (a public claim on AI returns).", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 152", "quote": "a framework for direct transfers to displaced workers funded by a combination of deficit spending and a proposed tax on AI inference compute", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 153", "quote": "would establish a public claim on the returns of the intelligence infrastructure itself", "kind": "scenario" }
+          ] },
+          { "id": "premise.policy.p3", "text": "The authors recommend only that investors and society act early and build new frameworks; they propose no specific policy.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 165", "quote": "So we have to make new frameworks. Whether we build them in time is the only question that matters.", "kind": "commentary" }
+          ] }
+        ],
+        "values": { "stance": { "value": "off", "basis": "cited", "rests_on": ["premise.policy.p1"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "Productivity booms: output per hour rises at rates not seen since the 1950s and nominal GDP grows strongly through 2026.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 9", "quote": "Real output per hour rose at rates not seen since the 1950s", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 9", "quote": "Nominal GDP repeatedly printed mid-to-high single-digit annualized growth.", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p2", "text": "But much of the output is 'Ghost GDP' that never circulates, and the human consumer economy, 70% of GDP, withers into recession by Q2 2027.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 11", "quote": "output that shows up in the national accounts but never circulates through the real economy", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 101", "quote": "two consecutive quarters of negative real GDP growth", "kind": "scenario" }
+          ] },
+          { "id": "economy.growth.p3", "text": "Against trend, real GDP rises in 2026 and then falls in a recession, ending the window around or below trend while productivity stays high.", "basis": "inferred", "reasoning": "Combines the 2026 boom with the 2027 recession; the net level against trend by June 2028 is not given, so the direction is mixed and the size our judgement.", "rests_on": ["economy.growth.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "AI mostly replaces white-collar work: for every new role it creates it makes dozens obsolete, and new roles pay a fraction of the old.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 73", "quote": "For every new role AI created, though, it rendered dozens obsolete. The new roles paid a fraction of what the old ones did.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p2", "text": "Job losses concentrate in the upper deciles; white-collar openings collapse while blue-collar openings hold up.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 99", "quote": "In this cycle, the job losses have been concentrated in the upper deciles of the income distribution.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 96", "quote": "the overwhelming majority of new filings were from white-collar professionals", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p3", "text": "Displaced workers downshift into service and gig jobs, which autonomous vehicles then begin to remove. Unemployment reaches 10.2% by June 2028 with no natural floor.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 90", "quote": "Many took lower-paying service sector and gig economy jobs, which increased labor supply in those segments and compressed wages there too.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 87", "quote": "There was no natural floor to the labor market.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p4", "text": "Those still employed work harder to keep their jobs.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 93", "quote": "They were working twice as hard (mostly with the help of AI) just to not get fired, hopes of promotion or raises were gone.", "kind": "scenario" }
+          ] },
+          { "id": "economy.labour.p5", "text": "Total hours are mixed: those in work put in more effort, while the unemployed and downshifted work fewer or more precarious hours.", "basis": "inferred", "reasoning": "Unemployment more than doubles from about 4% (an assumed baseline rate, not in the source) while the employed intensify work; net hours fall for the economy but rise for those still employed.", "rests_on": ["economy.labour.p3", "economy.labour.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.labour.p3"] },
+          "unemployment": { "direction": "rises", "size": "large", "figure": { "value": "10.2", "unit": "% unemployment rate", "year": 2028, "locator": "para. 5" }, "basis": "cited", "rests_on": ["timeline.horizon.p1", "economy.labour.p3"] },
+          "hours": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p5"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p1"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Real wage growth collapses and is negative for both white- and blue-collar workers; overqualified entrants compress service wages.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 77", "quote": "Real wage growth in both cohorts, however, had been negative for the majority of the year and kept declining.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 91", "quote": "Sector-specific disruption metastasized into economy-wide wage compression.", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p2", "text": "Displaced professionals take pay cuts of 50% or more, as with a product manager who goes from $180,000 to $45,000 driving for Uber.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 100", "quote": "or took 50% pay cuts to move into available roles", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 91", "quote": "Her earnings dropped to $45,000.", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p3", "text": "Labour's share of GDP falls from 56% in 2024 to 46%, the sharpest decline on record.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 147", "quote": "In the four years since AI began its exponential improvement, that has dropped to 46%.", "kind": "scenario" }
+          ] },
+          { "id": "economy.wages.p4", "text": "The pay gap between high and low earners narrows: the cuts fall hardest on upper-decile earners, who move down into lower-paid work, while the bottom loses less.", "basis": "inferred", "reasoning": "Follows the scenario's mechanism: displacement is concentrated in the upper deciles and the 'intelligence premium' unwinds, so the earnings distribution compresses from the top even as capital income pulls away.", "rests_on": ["economy.labour.p2", "economy.wages.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.wages.p1"] },
+          "wage_inequality": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p4"] },
+          "labour_share": { "direction": "falls", "size": "large", "figure": { "value": "46", "unit": "% of GDP", "year": 2028, "locator": "para. 147" }, "basis": "cited", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Gains flow to capital and compute: owners of compute, lab founders and shareholders, and the AI-infrastructure complex.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 146", "quote": "Productivity is surging, but the gains are flowing to capital and compute, not labor.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 10", "quote": "The owners of compute saw their wealth explode as labor costs vanished. Meanwhile, real wage growth collapsed.", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p2", "text": "Losers are businesses built on friction: SaaS, travel booking, insurers, real-estate brokers, delivery apps and card issuers.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 17", "quote": "By the end of 2027, it threatened every business model predicated on intermediation.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 64", "quote": "Their moats were made of friction. And friction was going to zero.", "kind": "scenario" }
+          ] },
+          { "id": "economy.gains.p3", "text": "Consumers gain from lower fees: agents re-shop insurance, compress brokers' commissions and pass delivery fees to drivers.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 45", "quote": "Agents that re-shop your coverage annually dismantled the 15-20% of premiums that insurers earned from passive renewals.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 47", "quote": "The median buy-side commission in major metros had compressed from 2.5-3% to under 1%", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1"] },
+          "main_winners": { "value": "Owners of compute, AI lab founders and shareholders, chip and data-centre suppliers, Taiwan and Korea", "basis": "cited", "rests_on": ["economy.gains.p1", "source.geography.p1"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Lab founders accumulate Gilded-Age wealth, and industry lobbyists flood the media against taxing AI; critics warn of regulatory capture.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 153", "quote": "Private sector lobbyists have flooded the media with warnings about the slippery slope.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 154", "quote": "The left warns that a tax drafted with the help of incumbents becomes regulatory capture by another name.", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p2", "text": "The state keeps its capacity to act (it can print its currency and is drafting bills) but is slowed by partisan division and moves at the pace of ideology.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 159", "quote": "The policy response is moving at the pace of ideology, not reality.", "kind": "scenario" }
+          ] },
+          { "id": "economy.power.p3", "text": "AI owners shape the state somewhat, through lobbying and the framing of the debate, but have not captured it: radical proposals remain on the table.", "basis": "inferred", "reasoning": "Lobbying blocks or slows taxes on AI, but the administration still entertains transfers and a public stake, so influence is real but partial.", "rests_on": ["economy.power.p1", "economy.power.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Agents push down prices of intermediated services and card fees, and the economy risks a deflationary spiral.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 19", "quote": "lack of a comprehensive plan is now threatening to accelerate a deflationary spiral", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 59", "quote": "Most settled on using stablecoins via Solana or Ethereum L2s", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p2", "text": "Asset prices fall: the S&P is 38% off its high and home values fall 8-11% a year in tech metros. Bond yields fall.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 129", "quote": "This month the Zillow Home Value Index fell 11% year-over-year in San Francisco, 9% in Seattle and 8% in Austin.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 79", "quote": "The 10-year yield began a descent from 4.3% to 3.2% over the following four months.", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p3", "text": "Human intelligence becomes abundant; compute and power-generation capacity are what stay scarce.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 162", "quote": "Machine intelligence is now a competent and rapidly improving substitute for human intelligence across a growing range of tasks.", "kind": "scenario" }
+          ] },
+          { "id": "economy.prices.p4", "text": "The typical household basket gets slightly cheaper: services and fees fall and demand is weak, though energy and in-person services are not shown to fall.", "basis": "inferred", "reasoning": "Deflationary pressure from agent-led price cuts and collapsing demand; we assume (the source does not say) that essentials like food, energy and care fall less than intermediated services.", "rests_on": ["economy.prices.p1", "economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p4"] },
+          "scarce": { "value": "Compute and power-generation capacity are scarce; human cognitive labour becomes abundant; homes and shares lose value", "basis": "cited", "rests_on": ["economy.prices.p3", "premise.provision.p2", "economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "The tax base is a tax on human time, so receipts fall: by Q1 2028 they are 12% below CBO projections.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 145", "quote": "The federal government’s revenue base is essentially a tax on human time.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 146", "quote": "Through Q1 of this year, federal receipts were running 12% below CBO baseline projections.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p2", "text": "Spending pressure is structural, not cyclical: transfers must rise just as taxes fall.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 150", "quote": "The government needs to transfer more money to households at precisely the moment it is collecting less money from them in taxes.", "kind": "scenario" }
+          ] },
+          { "id": "economy.public_finances.p3", "text": "The federal government will not default, but income-tax-dependent states see their bonds price in default risk. No fiscal package has passed.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 151", "quote": "The U.S. won’t default.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 151", "quote": "general obligation munis issued by states dependent on income tax (majority blue states) began to price in some default risk", "kind": "scenario" }
+          ] }
+        ],
+        "values": {
+          "revenue": { "direction": "falls", "size": "moderate", "figure": { "value": "-12", "unit": "% vs CBO baseline, federal receipts", "year": 2028, "locator": "para. 146" }, "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "strained", "basis": "cited", "rests_on": ["economy.public_finances.p3", "economy.public_finances.p1"] },
+          "fiscal_response": { "value": "unclear", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "PE-backed software loans default from Q3 2027; Zendesk's $5 billion facility is marked to 58 cents.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 109", "quote": "$5B DIRECT LENDING FACILITY MARKED TO 58 CENTS", "kind": "scenario" }
+          ] },
+          { "id": "economy.finance.p2", "text": "The losses land on life insurers that hold household annuity savings; regulators tighten capital rules, Athene is put on negative outlook and a crash follows in November 2027.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 120", "quote": "structured as annuities invested in the same PE-backed software and technology paper that was now defaulting", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 121", "quote": "they began downgrading the risk-based capital treatment of these assets", "kind": "scenario" }
+          ] },
+          { "id": "economy.finance.p3", "text": "Prime mortgages come into question: 780-FICO borrowers in tech ZIP codes fall behind, though delinquencies stay well below 2008 levels.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 129", "quote": "Fannie Mae flagged higher early-stage delinquency from jumbo-heavy ZIP codes", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 138", "quote": "Delinquencies have risen but remain well below 2008 levels.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "stability": { "value": "crisis", "basis": "cited", "rests_on": ["economy.finance.p2", "timeline.events.p4"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Chip and hardware exporters Taiwan and Korea outperform. India's $200 billion IT-services export model collapses: the rupee falls 18% and the IMF opens talks.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 86", "quote": "The rupee fell 18% against the dollar in four months", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 86", "quote": "The country’s IT services sector exported over $200 billion annually", "kind": "scenario" }
+          ] },
+          { "id": "economy.international.p2", "text": "Rivalry with China is used as an argument against taxing compute.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 154", "quote": "The right calls transfers and redistribution Marxism and warns that taxing compute hands the lead to China.", "kind": "scenario" }
+          ] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Jobs and pay are the main channel; then household balance sheets (homes, 401(k)s, annuities, debt), then a lagging transfer system. Lower prices from agents are a minor offset.", "basis": "inferred", "reasoning": "Ranks the channels by the weight the scenario's mechanisms give them: displacement drives the spiral, finance accelerates it, and policy lags.", "rests_on": ["economy.labour.p3", "economy.finance.p2", "economy.finance.p3", "economy.public_finances.p2", "economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs and wages; housing, retirement and insurance assets; household debt; transfers that lag; cheaper agent-negotiated services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Skills and credentials stop paying off: a senior product manager loses a $180,000 job and after six months of searching drives for Uber.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 91", "quote": "Title, health insurance, 401k, $180,000 a year.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 91", "quote": "After six months of searching, she started driving for Uber.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.what.p2", "text": "Those who keep jobs work harder with no prospect of promotion or raises; retraining offers no escape because AI already does the new tasks.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 70", "quote": "Displaced coders cannot simply move to “AI management” because AI is already capable of that.", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "AI substitutes for cognitive work and each round of savings funds more AI, so the premium on human intelligence unwinds and displaced workers crowd lower-paid jobs.", "basis": "inferred", "reasoning": "Direct consequence of the replacement-mode labour market and the reinvestment loop.", "rests_on": ["economy.labour.p1", "economy.labour.p3", "economy.wages.p1", "premise.adoption.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Postings collapse in software, finance and consulting, the usual graduate routes, so white-collar first jobs largely vanish; entry into trades holds up better.", "basis": "inferred", "reasoning": "We assume entrants depend most on new openings, which fell 15% and collapsed in white-collar fields; the source says nothing specific about the young.", "rests_on": ["economy.labour.p2", "timeline.events.p2", "premise.capabilities.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Hit hardest: layoffs concentrate here, displaced workers take 50% or larger pay cuts, and survivors work twice as hard without hope of promotion.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 100", "quote": "When these workers lost their jobs, or took 50% pay cuts to move into available roles", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Openings stay stable, but real wages fall as overqualified white-collar workers flood service and gig work, and self-driving vehicles begin to replace drivers.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 91", "quote": "Overqualified labor flooding the service and gig economy pushed down wages for existing workers who were already struggling.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Pay in low-wage service work is compressed by new competition; jobs are scarcer but their relative fall is smaller than at the top.", "basis": "inferred", "reasoning": "Derived from wage compression in service and gig work plus the concentration of losses in upper deciles.", "rests_on": ["economy.labour.p3", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older white-collar workers are displaced like others but are least likely to rebuild a career; some exit work early.", "basis": "inferred", "reasoning": "We assume older displaced workers find re-entry hardest and draw on retirement savings; the source does not discuss age.", "rests_on": ["economy.labour.p2", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Returns to owning compute replace returns to effort; margins and wealth rise even as their customers' demand weakens.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 10", "quote": "The owners of compute saw their wealth explode as labor costs vanished.", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Software layoffs from early 2026 spread to all white-collar employers by 2027; claims peak in Q3 2027; by 2028 the gig jobs that absorbed the first wave are being automated.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 34", "quote": "applied to every company with a white-collar cost structure", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 96", "quote": "Initial claims surged to 487,000, the highest since April 2020.", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["economy.wages.p1", "economy.labour.p3"] },
+          "worst_off": { "value": "professionals", "basis": "cited", "rests_on": ["social_contract.effort.who.p2", "economy.labour.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.what.p1"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3", "social_contract.effort.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["economy.wages.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Agents cut what households pay for insurance, brokers, travel and delivery, and home prices fall in tech metros.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 45", "quote": "Agents that re-shop your coverage annually dismantled the 15-20% of premiums that insurers earned from passive renewals.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.essentials.what.p2", "text": "But incomes fall faster: prime households keep paying the mortgage only by stopping discretionary spending, draining savings and deferring home repairs, and lose employer health insurance with their jobs.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 136", "quote": "They could still make the mortgage payment, but only by stopping all discretionary spending, draining savings, and deferring any home maintenance or improvement.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 135", "quote": "these prime households saw their debt-to-income ratios double", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Falling wages and jobs outweigh agent-driven price cuts, and fixed mortgage debt does not fall with income; power demand from data centres may add pressure on energy.", "basis": "inferred", "reasoning": "Affordability is income against costs; incomes fall moderately to sharply while the basket falls slightly. The energy point is assumed from sold-out turbine capacity; the source does not mention household power bills.", "rests_on": ["economy.wages.p1", "economy.prices.p4", "economy.finance.p3", "premise.provision.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Lower incomes and scarce first jobs squeeze rent and living costs, though falling home prices in tech metros ease entry for any who can still buy.", "basis": "inferred", "reasoning": "Assumes entrants rent and gain little from agent savings; derived from falling home prices.", "rests_on": ["social_contract.effort.who.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Hardest hit: mortgages written on pre-AI incomes now take double the share of income; savings, 401(k)s and credit cards are drained to stay current.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 135", "quote": "HELOC draws, 401(k) withdrawals, and credit card debt spiking while mortgage payments remained current", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Lower real pay erodes affordability; delivery workers briefly keep more of each fee before autonomous vehicles arrive.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 56", "quote": "When they ended up as delivery drivers, at least half their earnings weren’t going to Uber and DoorDash.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Slightly worse: compressed wages against a basket that falls only a little; agents help with fees and subscriptions.", "basis": "inferred", "reasoning": "Derived from service-wage compression and agent price cuts; assumes essentials like food and rent fall little.", "rests_on": ["economy.wages.p1", "economy.prices.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Retirees with paid-off homes and fixed incomes gain a little from falling prices and cheaper insurance and services, if their annuities hold.", "basis": "inferred", "reasoning": "Assumes many older households own outright and live on non-wage income, so they get the price cuts without the wage loss.", "rests_on": ["economy.prices.p4", "economy.gains.p3", "economy.finance.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected; essentials stay well within reach.", "basis": "inferred", "reasoning": "Their wealth grows with compute returns.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Agent price cuts arrive from late 2026; household balance-sheet stress shows in 2027 and spreads into mortgage delinquencies and falling home prices by mid-2028.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 44", "quote": "By Q4 2026, our agents could assemble a complete itinerary", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 137", "quote": "We’re now in the most acute stage.", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "cited", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.essentials.who.p2", "social_contract.essentials.what.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2", "social_contract.essentials.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3", "economy.wages.p1"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "Unemployment support assumes people will be re-employed, but many will not be, at least not at their old pay; no new support has passed by June 2028.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 149", "quote": "Automatic stabilizers were built for temporary job losses, not structural displacement.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 149", "quote": "The system is paying benefits that assume workers will be reabsorbed.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Private safety nets crack too: annuity savings sit in insurers exposed to defaulting loans, and households raid 401(k)s and home equity.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 120", "quote": "The locked-up capital that couldn’t run was life insurance policyholder money, and the rules are a bit different there.", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Revenue built on wages falls just as structural claims rise, states dependent on income tax come under strain, and politics stalls the fix.", "basis": "inferred", "reasoning": "Combines the fiscal squeeze with the stalled legislative response.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p2", "economy.public_finances.p3", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] With little work history they qualify for little unemployment insurance, and the proposed transfers target displaced workers, not new entrants.", "basis": "inferred", "reasoning": "Assumes US unemployment insurance requires past earnings (not in the source); the Transition Economy Act targets the displaced.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Benefits replace a small part of lost high pay; employer health insurance and 401(k) contributions go with the job, and savings are drawn down.", "basis": "inferred", "reasoning": "The source ties health insurance and a 401k to the lost job and reports withdrawals; we assume benefit caps make replacement rates low for high earners.", "rests_on": ["social_contract.effort.what.p1", "social_contract.essentials.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Existing support continues; their jobs are less exposed, so they rely on it less, until vehicle automation hits drivers.", "basis": "inferred", "reasoning": "Derived from stable blue-collar openings and later AV displacement.", "rests_on": ["premise.capabilities.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Federal benefits keep paying, since the US will not default, but states that rely on income tax face strain that could squeeze services.", "basis": "inferred", "reasoning": "Federal capacity holds while state finances weaken; assumes state services matter more to low-income households.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Retirement savings are exposed: annuities in insurers holding bad private credit and falling home and share values.", "basis": "inferred", "reasoning": "We assume annuity holders and retirees are mostly older; the source says Main Street annuity savings were invested in defaulting paper.", "rests_on": ["economy.finance.p2", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Need no safety net; their exposure is through falling asset prices outside AI.", "basis": "inferred", "reasoning": "Derived from compute owners' gains and the broad market drawdown.", "rests_on": ["economy.gains.p1", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Claims surge in Q3 2027; insurer stress comes in November 2027; by Q1 2028 receipts fall short and bills are still debated.", "basis": "inferred", "reasoning": "Orders the cited dates of claims, insurer downgrades and fiscal shortfall.", "rests_on": ["timeline.events.p3", "timeline.events.p4", "timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Those in work work twice as hard out of fear, and save rather than spend.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 93", "quote": "Savings rates ticked higher and spending softened.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.what.p2", "text": "Agents take over tedious chores like shopping, renewals, tax prep and bookings, running in the background.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 37", "quote": "They ran in the background according to the user’s preferences.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 46", "quote": "was disrupted, as the agents found nothing tedious", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Job insecurity intensifies work for the employed, while unemployment and gig work give others time without income or meaning; agents save everyone small amounts of time.", "basis": "inferred", "reasoning": "Derived from the labour-market split; the effect of idleness on meaning is assumed, not discussed by the source.", "rests_on": ["economy.labour.p4", "economy.labour.p3", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] More unstructured time without a first job; those hired face intense pressure.", "basis": "inferred", "reasoning": "Follows from scarce openings and intensified work.", "rests_on": ["social_contract.effort.who.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Worst hit: survivors work twice as hard; the displaced lose status and routine and move to long gig shifts.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 93", "quote": "They were working twice as hard (mostly with the help of AI) just to not get fired, hopes of promotion or raises were gone.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] More competition for shifts pushes towards longer or more fragmented hours across many apps.", "basis": "inferred", "reasoning": "Assumes gig workers make up lost pay with more hours; the source notes multi-app dashboards across twenty or thirty platforms.", "rests_on": ["economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Little change: agents save some admin time; pay pressure may lengthen hours.", "basis": "inferred", "reasoning": "Small offsetting effects from agents and wage compression.", "rests_on": ["social_contract.time.what.p2", "economy.wages.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees gain a little: agents handle insurance, bills and bookings for them.", "basis": "inferred", "reasoning": "Assumes retirees are outside the intensified labour market and benefit from background agents.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Gain freedom as AI does the work.", "basis": "inferred", "reasoning": "Derived from their rising returns without labour.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Agents become background helpers by early 2027; by February 2027 the employed are spending, and working, like they might be next.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 93", "quote": "By February 2027, it was clear that still employed professionals were spending like they might be next.", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "cited", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.time.who.p6", "social_contract.time.who.p3"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Trust in government's ability to rescue dwindles; policy moves at the pace of ideology as partisan fights deepen before the 2028 election.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 19", "quote": "public faith in the ability of the government to stage any sort of rescue has dwindled", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 154", "quote": "The divide is only magnifying in the run up to this year’s presidential election.", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.what.p2", "text": "People turn to protest: Occupy Silicon Valley blockades AI labs for three weeks, and the social fabric frays.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 156", "quote": "demonstrators blockaded the entrances to Anthropic and OpenAI’s San Francisco offices for three weeks straight", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 155", "quote": "the social fabric is fraying faster than the legislative process can move", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Institutions adapt slower than AI changes the economy, while AI wealth funds lobbying against taxes and transfers, so votes and protest have yet to produce results.", "basis": "inferred", "reasoning": "Links the speed mismatch the source describes to the lobbying and partial capture in the power section.", "rests_on": ["economy.power.p3", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Likely part of a growing protest movement; their concerns are not at the centre of the bills debated.", "basis": "inferred", "reasoning": "Assumes young people join protests; bills target displaced workers.", "rests_on": ["social_contract.say.what.p2", "premise.policy.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] The displaced are the political centre of the crisis and the target of proposed transfers, yet nothing has passed; many feel betrayed.", "basis": "inferred", "reasoning": "The Transition Economy Act is aimed at displaced workers but is stalled.", "rests_on": ["premise.policy.p2", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Largely absent from the debate, which centres on white-collar displacement and AI taxes.", "basis": "inferred", "reasoning": "Inferred from what the proposals cover.", "rests_on": ["premise.policy.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Voice weakens as residents of income-tax states face a partisan fight over who is bailed out.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 151", "quote": "the debate over who gets bailed out has fallen along partisan lines", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.say.who.p5", "text": "[older] Not discussed; their influence is probably steady, as fiscal hawks and doves argue over deficits.", "basis": "inferred", "reasoning": "Assumes older voters' turnout keeps their influence; the source is silent.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain influence through wealth and lobbying, though public hatred of the labs grows.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 157", "quote": "Their founders and early investors have accumulated wealth at a pace that makes the Gilded Age look tame.", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Through 2026 the problem is treated as sectoral; the administration recognises the structural crisis early, but by mid-2028 bills are stuck and protests grow.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 152", "quote": "The administration, to its credit, recognized the structural nature of the crisis early", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 156", "quote": "Their numbers are growing, and the demonstrations have drawn more media coverage than the unemployment data that prompted them.", "kind": "scenario" }
+          ] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "cited", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "The productivity boom's gains go almost entirely to compute owners and lab shareholders, magnifying inequality to unprecedented levels.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 157", "quote": "has magnified US inequality to unprecedented levels", "kind": "scenario" }
+          ] },
+          { "id": "social_contract.progress.what.p2", "text": "Everyone gets AI agents that do financial advice, tax prep and routine legal work, but household wealth in homes, pensions and shares falls.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 46", "quote": "Financial advice. Tax prep. Routine legal work.", "kind": "scenario" },
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 36", "quote": "Distilled models meant these agents could run on phones and laptops, not just cloud instances", "kind": "scenario" }
+          ] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Output no longer routes through wages, and a public claim on AI returns is only proposed, so ownership decides who shares in progress; cheap open models spread access to AI services.", "basis": "inferred", "reasoning": "Labour share falls ten points while capital and compute take the gains; access spreads because agents run locally and are cheap.", "rests_on": ["economy.wages.p3", "economy.gains.p1", "premise.policy.p2", "premise.provision.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Get AI tools but little wealth or career from them; few assets to lose.", "basis": "inferred", "reasoning": "Assumes entrants hold few assets.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Lose most: income, home equity in tech metros and 401(k)s fall together, while the AI that replaced them earns for others.", "basis": "inferred", "reasoning": "Combines their income loss with falling home and share prices in their areas.", "rests_on": ["social_contract.effort.who.p2", "economy.prices.p2", "economy.finance.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain cheap agents and briefly keep more of delivery fees, but share little of the wealth.", "basis": "inferred", "reasoning": "From agent access and the delivery-fee pass-through.", "rests_on": ["social_contract.essentials.who.p3", "social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain most, relatively: services they could not afford, such as advice, tax prep and legal help, become nearly free via agents, and they had little wealth to lose.", "basis": "inferred", "reasoning": "Assumes low-income households previously went without these services and hold few financial assets.", "rests_on": ["social_contract.progress.what.p2", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Retirement wealth in annuities, shares and homes falls; some benefit from AI services.", "basis": "inferred", "reasoning": "Assumes retirees hold most of their wealth in these assets.", "rests_on": ["social_contract.safety-net.who.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture almost all the gains; lab founders' wealth grows faster than in the Gilded Age.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 146", "quote": "Productivity is surging, but the gains are flowing to capital and compute, not labor.", "kind": "scenario" }
+          ] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Labour's share falls from 56% to 46% over the four years to 2028; asset losses spread to households from late 2027.", "basis": "inferred", "reasoning": "Orders the cited labour-share figure and the timing of the crash and home-price falls.", "rests_on": ["economy.wages.p3", "timeline.events.p4", "timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "cited", "rests_on": ["social_contract.progress.what.p1", "economy.wages.p3"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.progress.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "The spiral needs AI to keep getting better and cheaper at white-collar work, and firms to keep turning payroll savings into AI spending.", "basis": "cited", "evidence": [
+          { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 82", "quote": "Companies laid off workers, then used the savings to buy more AI capability, which let them lay off more workers.", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p2", "text": "It also rests on white-collar earners driving most spending and most mortgage credit, so their losses hit demand and finance disproportionately.", "basis": "cited", "evidence": [
+          { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 100", "quote": "A 2% decline in white-collar employment translated to something like a 3-4% hit to discretionary consumer spending.", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p3", "text": "Timely policy could tip it towards a new equilibrium: the authors say repricing is not collapse and society still has time to act.", "basis": "cited", "evidence": [
+          { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 163", "quote": "But repricing is not the same as collapse.", "kind": "commentary" },
+          { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 164", "quote": "The economy can find a new equilibrium.", "kind": "commentary" }
+        ] },
+        { "id": "conditions.conditions.p4", "text": "Things worsen if the mortgage market cracks in late 2028; equities would then fall as far as in the GFC.", "basis": "cited", "evidence": [
+          { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 142", "quote": "If these fears manifest, the mortgage market cracks in the back half of this year.", "kind": "scenario" }
+        ] },
+        { "id": "conditions.conditions.p5", "text": "Transfers funded by a compute tax or a public stake in AI would replace lost wage income and slow the demand spiral; strong new job creation would break the loop.", "basis": "inferred", "reasoning": "The loop runs through lost household income; any channel that restores it removes the demand mechanism the source identifies.", "rests_on": ["premise.policy.p2", "conditions.conditions.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Payments move to stablecoins as agents route around card interchange, hurting card issuers.", "basis": "cited", "evidence": [
+          { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 63", "quote": "American Express (AXP US) was hit hardest", "kind": "scenario" }
+        ] },
+        { "id": "other.other.p2", "text": "Opaque offshore reinsurance chains mean nobody can tell in real time who bears losses.", "basis": "cited", "evidence": [
+          { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 125", "quote": "the question of who actually bore the loss was genuinely unanswerable in real time", "kind": "scenario" }
+        ] },
+        { "id": "other.other.p3", "text": "Safety, loss of control, health and environment are not discussed.", "basis": "undetermined", "reason": "The source is a financial memo and is silent on these." }
+      ] }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The figures below are the scenario's own fictional data for 2026 to 2028, plus pre-scenario statistics it cites.", "basis": "cited", "evidence": [
+            { "source": "citrini-intelligence-crisis-2026", "file": "fulltext.txt", "locator": "para. 5", "quote": "The unemployment rate printed 10.2% this morning, a 0.3% upside surprise.", "kind": "scenario" }
+          ] }
+        ],
+        "values": { "figures": [
+          { "label": "US unemployment rate", "value": 10.2, "unit": "%", "year": 2028, "locator": "para. 5", "basis": "cited" },
+          { "label": "S&P 500 drawdown from October 2026 high", "value": 38, "unit": "%", "year": 2028, "locator": "para. 5", "basis": "cited" },
+          { "label": "Human-centric consumer economy share of GDP", "value": 70, "unit": "% of GDP", "year": 2026, "locator": "para. 13", "basis": "cited" },
+          { "label": "US residential mortgage market", "value": 13, "unit": "$ trillion", "year": 2028, "locator": "para. 130", "basis": "cited" },
+          { "label": "White-collar share of employment / of discretionary spending", "value": "50 / 75", "unit": "%", "year": 2027, "locator": "para. 66", "basis": "cited" },
+          { "label": "Job openings (15% fall year on year)", "value": "below 5.5", "unit": "million", "year": 2026, "locator": "para. 75", "basis": "cited" },
+          { "label": "10-year Treasury yield fall", "value": "4.3 to 3.2", "unit": "%", "year": 2027, "locator": "para. 79", "basis": "cited" },
+          { "label": "Example firm spending on employees / AI, before and after", "value": "$100M/$5M to $70M/$20M", "unit": "$ per year", "year": 2027, "locator": "para. 84", "basis": "cited" },
+          { "label": "Hyperscaler data-centre capex", "value": "150-200", "unit": "$ billion per quarter", "year": 2027, "locator": "para. 85", "basis": "cited" },
+          { "label": "India IT services exports", "value": "over 200", "unit": "$ billion per year", "year": 2026, "locator": "para. 86", "basis": "cited" },
+          { "label": "Rupee fall against the dollar in four months", "value": 18, "unit": "%", "year": 2027, "locator": "para. 86", "basis": "cited" },
+          { "label": "Median tokens consumed per person per day", "value": 400000, "unit": "tokens", "year": 2027, "locator": "para. 37", "basis": "cited" },
+          { "label": "Insurer premiums earned from passive renewals", "value": "15-20", "unit": "% of premiums", "year": 2027, "locator": "para. 45", "basis": "cited" },
+          { "label": "Median buy-side real-estate commission", "value": "2.5-3 to under 1", "unit": "%", "year": 2027, "locator": "para. 47", "basis": "cited" },
+          { "label": "Initial jobless claims", "value": 487000, "unit": "claims per week", "year": 2027, "locator": "para. 96", "basis": "cited" },
+          { "label": "Share of consumer spending by top 10% / top 20% of earners", "value": "over 50 / about 65", "unit": "%", "year": 2027, "locator": "para. 99", "basis": "cited" },
+          { "label": "Discretionary spending hit from a 2% fall in white-collar employment", "value": "3-4", "unit": "%", "year": 2027, "locator": "para. 100", "basis": "cited" },
+          { "label": "Displaced product manager's earnings, before and after", "value": "180,000 to 45,000", "unit": "$ per year", "year": 2027, "locator": "para. 91", "basis": "cited" },
+          { "label": "Private credit outstanding", "value": "over 2.5", "unit": "$ trillion", "year": 2026, "locator": "para. 102", "basis": "cited" },
+          { "label": "Zendesk direct-lending facility mark", "value": 58, "unit": "cents on the dollar", "year": 2027, "locator": "para. 109", "basis": "cited" },
+          { "label": "Home value fall year on year: San Francisco / Seattle / Austin", "value": "11 / 9 / 8", "unit": "%", "year": 2028, "locator": "para. 129", "basis": "cited" },
+          { "label": "Federal receipts against CBO baseline, Q1", "value": -12, "unit": "%", "year": 2028, "locator": "para. 146", "basis": "cited" },
+          { "label": "Labour share of GDP (56% in 2024)", "value": 46, "unit": "% of GDP", "year": 2028, "locator": "para. 147", "basis": "cited" },
+          { "label": "Cost of an agent doing a product manager's work", "value": 200, "unit": "$ per month", "year": 2028, "locator": "para. 141", "basis": "cited" },
+          { "label": "Feared equity drawdown if mortgages crack (S&P ~3500)", "value": 57, "unit": "% peak to trough", "year": 2028, "locator": "para. 142", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "Written as a June 2028 investment memo looking back, this is a warning about a left-tail risk, not a forecast.", "refs": ["source.framing.p1", "source.framing.p2"] },
+      { "text": "AI agents become able to do most white-collar work for a fraction of the cost, and firms keep turning payroll savings into more AI.", "refs": ["premise.capabilities.p1", "premise.adoption.p2"] },
+      { "text": "Because white-collar earners drive most US spending and mortgage credit, their displacement tips the economy into recession by Q2 2027, despite booming productivity.", "refs": ["premise.summary.p1", "economy.growth.p2", "conditions.conditions.p2"] },
+      { "text": "Losses then spread through private credit, life insurers and prime mortgages; by June 2028 unemployment is 10.2%, shares are 38% off their peak and Congress is still debating a response.", "refs": ["timeline.events.p4", "timeline.events.p5", "premise.policy.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Output per hour rises at rates not seen since the 1950s, but much of it is 'Ghost GDP' that never reaches households.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "Real GDP booms in 2026 and then contracts, so by mid-2028 it is probably near or below trend.", "refs": ["economy.growth.p3"] }
+      ],
+      "labour": [
+        { "text": "AI mostly replaces work: each new role it creates makes dozens obsolete, and losses are concentrated among upper-decile white-collar workers.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "The displaced crowd into service and gig jobs, which self-driving vehicles then start to remove; unemployment reaches 10.2%.", "refs": ["economy.labour.p3", "economy.labour.unemployment"] },
+        { "text": "Those still in work work twice as hard to avoid being fired.", "refs": ["economy.labour.p4"] }
+      ],
+      "wages": [
+        { "text": "Real wages fall for white- and blue-collar workers alike, and labour's share of GDP drops from 56% to 46%.", "refs": ["economy.wages.p1", "economy.wages.p3"] },
+        { "text": "Displaced professionals take pay cuts of half or more.", "refs": ["economy.wages.p2"] },
+        { "text": "Because the cuts fall hardest at the top, we judge that the pay gap between high and low earners narrows even as capital pulls away.", "refs": ["economy.wages.p4"] }
+      ],
+      "gains": [
+        { "text": "The gains go to capital and compute: owners of compute, lab founders and shareholders, and chip and data-centre suppliers.", "refs": ["economy.gains.p1"] },
+        { "text": "Businesses built on human friction, from SaaS to brokers, insurers and card issuers, lose; consumers gain lower fees.", "refs": ["economy.gains.p2", "economy.gains.p3"] }
+      ],
+      "power": [
+        { "text": "AI wealth funds lobbying against taxing compute, and critics warn of regulatory capture.", "refs": ["economy.power.p1"] },
+        { "text": "The state keeps the capacity to act but moves at the pace of ideology; we judge AI owners have some, not decisive, sway.", "refs": ["economy.power.p2", "economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Agents push down fees and service prices, and the economy risks a deflationary spiral; shares, home values in tech metros and bond yields all fall.", "refs": ["economy.prices.p1", "economy.prices.p2"] },
+        { "text": "We judge the typical basket gets slightly cheaper, with compute and power-generation capacity the new scarcities.", "refs": ["economy.prices.p4", "economy.prices.scarce"] }
+      ],
+      "public_finances": [
+        { "text": "A tax base built on wages erodes: federal receipts run 12% below projections while demands for transfers rise structurally.", "refs": ["economy.public_finances.p1", "economy.public_finances.p2"] },
+        { "text": "Washington will not default, but bonds of states that rely on income tax price in default risk, and no package has passed.", "refs": ["economy.public_finances.p3"] }
+      ],
+      "international": [
+        { "text": "Taiwan and Korea outperform as suppliers of the build-out.", "refs": ["source.geography.p1"] },
+        { "text": "India's IT-services export model collapses, the rupee falls 18% and the IMF opens talks.", "refs": ["economy.international.p1"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this mainly through jobs and pay, then through homes, retirement savings and debt, with transfers lagging and cheaper agent-negotiated services a small offset.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Skills and credentials stop paying: a $180,000 product manager ends up driving for Uber, and retraining offers no escape because AI already does the new tasks.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.what.p2"] },
+        { "text": "Professionals are hit hardest, while trades and in-person work keep openings but lose pay to overqualified newcomers.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p3"] },
+        { "text": "We infer that graduate entry routes largely close and that older displaced workers struggle most to rebuild careers.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p5"] },
+        { "text": "Because the premium on human intelligence unwinds from the top, we judge the gap between working groups narrows.", "refs": ["social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "Agents cut what households pay for insurance, brokers and delivery, but prime mortgage holders keep up payments only by draining savings and cutting all other spending.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.what.p2"] },
+        { "text": "We judge affordability falls for the typical household because incomes fall faster than prices.", "refs": ["social_contract.essentials.why.p1"] },
+        { "text": "Indebted professionals in tech metros are worst off; retirees on fixed incomes may gain slightly from falling prices.", "refs": ["social_contract.essentials.who.p2", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "Unemployment support assumes workers will be re-employed, which many will not be, and no new support has passed.", "refs": ["social_contract.safety-net.what.p1"] },
+        { "text": "Private safety nets crack too, as annuity savings sit in insurers holding defaulting loans.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "We judge professionals lose most, as benefits replace little of high pay and employer health cover goes with the job, while retirees' savings are exposed.", "refs": ["social_contract.safety-net.who.p2", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "The employed work twice as hard out of fear, while agents take tedious chores off everyone's hands.", "refs": ["social_contract.time.who.p2", "social_contract.time.what.p2"] },
+        { "text": "We judge time is mixed overall: more pressure for those in work, empty time without income for the displaced, and small gains for retirees.", "refs": ["social_contract.time.why.p1", "social_contract.time.who.p5"] }
+      ],
+      "say": [
+        { "text": "Faith in government rescue dwindles, partisan division deepens before the 2028 election, and protesters blockade AI labs.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "Lab founders gain Gilded-Age wealth and influence.", "refs": ["social_contract.say.who.p6"] },
+        { "text": "We judge the displaced professionals, the centre of the debate, lose most as bills meant for them stall.", "refs": ["social_contract.say.who.p2", "social_contract.say.why.p1"] }
+      ],
+      "progress": [
+        { "text": "The productivity gains go almost entirely to compute owners and lab shareholders, magnifying inequality to unprecedented levels.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.who.p6"] },
+        { "text": "Agents that do advice, tax prep and legal work reach everyone, even on phones.", "refs": ["social_contract.progress.what.p2"] },
+        { "text": "We judge low-income households gain most relatively, from newly affordable services, while professionals lose income, home equity and pensions together.", "refs": ["social_contract.progress.who.p4", "social_contract.progress.who.p2"] }
+      ]
+    },
+    "across": [
+      { "text": "The pattern is unusual: the crisis hits the top of the earnings distribution hardest, so professionals are worst off on every promise, while wealth concentrates in the hands of AI owners.", "refs": ["economy.labour.p2", "social_contract.effort.worst_off", "social_contract.progress.gap"] }
+    ],
+    "inference_notes": [
+      { "text": "The economy, finance and public-finance mechanics are richly cited with the scenario's own figures.", "refs": ["figures.figures.p1", "economy.finance.p2", "economy.public_finances.p1"] },
+      { "text": "Age groups, entrants, time use and say are barely discussed, so those answers are mostly our assumptions at low confidence.", "refs": ["social_contract.effort.who.p1", "social_contract.effort.who.p5", "social_contract.time.why.p1", "social_contract.say.who.p5"] },
+      { "text": "The net level of GDP against trend and the general price level are not stated and are our judgements.", "refs": ["economy.growth.p3", "economy.prices.p4"] }
+    ]
+  }
+}
