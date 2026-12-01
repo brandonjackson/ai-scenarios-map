@@ -1,0 +1,614 @@
+{
+  "id": "moores-law",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "moores-law-for-everything-2021", "file": "fulltext.txt", "sha256": "4f7ba06c2e3aff9992610a1bbc364600c5507c096532fd9cda1f6990d72ecdbb" }],
+  "baseline": "the United States at the time of writing (2021), before AI 'joins the workforce' and with no American Equity Fund",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the whole essay (48 body paragraphs plus acknowledgements). There is one version only; nothing was unreadable.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "Locators are paragraph numbers: para. 1 is 'My work at OpenAI…'; the byline and the 'Part' headings are not counted.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A single essay with one scenario: a forecast of AI-driven change paired with one policy plan. It has no siblings.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 9", "quote": "What follows is a description of what’s coming and a plan for how to navigate this new landscape.", "kind": "scenario" }] }
+        ],
+        "values": { "siblings": { "value": "none", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The author presents a policy plan for a coming technological shift, offered as a starting point for debate.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 9", "quote": "What follows is a description of what’s coming and a plan for how to navigate this new landscape.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 26", "quote": "What follows is an idea in the spirit of a conversation starter.", "kind": "commentary" }] },
+          { "id": "source.framing.p2", "text": "It also warns that without new policy most people will be worse off.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 1", "quote": "If public policy doesn’t adapt accordingly, most people will end up worse off than they are today.", "kind": "scenario" }] }
+        ],
+        "values": { "framing": { "value": "prescription", "basis": "cited", "rests_on": ["source.framing.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The technology is presented as certain and sooner than expected; the good outcome is conditional on policy.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 1", "quote": "the magnitude of the socioeconomic change that is coming sooner than most people believe", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 4", "quote": "This technological revolution is unstoppable.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 7", "quote": "If we get both of these right, we can improve the standard of living for people more than we ever have before.", "kind": "scenario" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The policy and the numbers are for the United States.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 27", "quote": "We could do something called the American Equity Fund.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 34", "quote": "There is about $50 trillion worth of value, as measured by market capitalization, in US companies alone.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "Capabilities arrive in stages over five years, a decade and the decades after; the Fund's payout is estimated for a decade from 2021.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 3", "quote": "In the next five years, computer programs that can think will read legal documents and give medical advice.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 38", "quote": "a decade from now each of the 250 million adults in America would get about $13,500 every year", "kind": "scenario" }] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "over the next decade from 2021 (to about 2031), with 'the decades after' beyond", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "approximate", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Within five years (to about 2026): AI reads legal documents and gives medical advice.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 3", "quote": "In the next five years, computer programs that can think will read legal documents and give medical advice.", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Within a decade: AI does assembly-line work and maybe becomes companions.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 3", "quote": "In the next decade, they will do assembly-line work and maybe even become companions.", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "In the decades after: AI does almost everything, including scientific discovery.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 3", "quote": "And in the decades after that, they will do almost everything, including making new scientific discoveries", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "The Fund starts with small distributions and phases up; the full 2.5% rate applies once GDP is 50% above its level when the law passed.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 47", "quote": "The full 2.5% rate would only take hold once GDP increases by 50% from the time the law is passed.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 47", "quote": "Starting with small distributions soon will be both motivating and helpful", "kind": "scenario" }] },
+          { "id": "timeline.events.p5", "text": "The tax knocks about 15% off land and company values, recovered within a few years.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 37", "quote": "such a tax causes a drop in value of land and corporate assets of 15%", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 37", "quote": "which only will take a few years to recover!", "kind": "scenario" }] },
+          { "id": "timeline.events.p6", "text": "The full rate is reached within the decade: the $13,500 estimate applies 2.5% to doubled asset values a decade out, and the author expects AI-era growth to be extremely rapid.", "basis": "inferred", "reasoning": "The decade-out dividend is computed at the full rate, which only applies after 50% GDP growth; so the scenario implies that growth happens inside ten years.", "rests_on": ["timeline.events.p4", "economy.growth.p1", "figures.figures.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI that can think and learn takes over more and more human work, shifting power from labour to capital.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 1", "quote": "Software that can think and learn will do more and more of the work that people now do.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 1", "quote": "Even more power will shift from labor to capital.", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "Because labour drives most costs, the price of goods and services falls steeply.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 16", "quote": "AI will lower the cost of goods and services, because labor is the driving cost at many levels of the supply chain.", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "The US taxes companies and land at 2.5% a year into an American Equity Fund that pays every adult citizen a dividend in cash and shares, about $13,500 a year a decade out.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 27", "quote": "taxing companies above a certain valuation 2.5% of their market value each year, payable in shares transferred to the fund", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 28", "quote": "All citizens over 18 would get an annual distribution, in dollars and company shares, into their accounts.", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "The result is meant to be a new social contract: a floor for everyone and a ceiling for no one.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 32", "quote": "The new social contract will be a floor for everyone in exchange for a ceiling for no one", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "AI surpasses humans at expert cognitive tasks such as diagnosis and tutoring, and eventually does almost everything.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 17", "quote": "AI doctors that can diagnose health problems better than any human", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 17", "quote": "AI teachers that can diagnose and explain exactly what a student doesn’t understand", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "Robots do physical work, including building houses and building other robots.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 16", "quote": "the cost of building that house is close to the cost to rent the robots", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 16", "quote": "And if those robots are made by other robots", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "Progress accelerates as AI helps build better AI, and AI labour becomes nearly free.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 4", "quote": "as these smart machines themselves help us make smarter machines, will accelerate the revolution’s pace", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 5", "quote": "will fall toward zero once sufficiently powerful AI", "kind": "scenario" }] }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1", "timeline.events.p3"] },
+          "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p2", "timeline.events.p2"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "Adoption is unstoppable, and growth becomes extremely rapid once AI arrives. No brake on uptake is named.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 47", "quote": "But once AI starts to arrive, growth will be extremely rapid.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 48", "quote": "The changes coming are unstoppable.", "kind": "scenario" }] }
+        ],
+        "values": { "pace": { "value": "fast", "basis": "cited", "rests_on": ["premise.adoption.p1", "source.authors_likelihood.p1"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "Companies, especially those that use AI, become one of the two dominant sources of wealth.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 25", "quote": "The two dominant sources of wealth will be 1) companies, particularly ones that make use of AI, and 2) land, which has a fixed supply.", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "The essay does not say who supplies AI. Its price story needs cost savings to pass through to buyers, which implies competitive markets for goods made with AI.", "basis": "inferred", "reasoning": "Prices can only fall toward the cost of renting robots if sellers compete. We assume this competition extends to AI supply; the essay is silent on it.", "rests_on": ["premise.summary.p2", "premise.capabilities.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p2"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "A drastic change in policy is needed to share the wealth.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 6", "quote": "an equally drastic change in policy will be needed to distribute this wealth", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "The policy is to tax capital rather than labour and hand citizens ownership directly.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 25", "quote": "We should therefore focus on taxing capital rather than labor", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 25", "quote": "the best way to improve capitalism is to enable everyone to benefit from it directly as an equity owner", "kind": "scenario" }] },
+          { "id": "premise.policy.p3", "text": "Safeguards: a constitutional amendment caps the tax range; distributions cannot be borrowed against or sold; offshoring is tested by US revenue share.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 41", "quote": "A constitutional amendment delineating the allowable ranges of the tax would be a strong safeguard.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 44", "quote": "we couldn’t let people borrow against, sell, or otherwise pledge their future Fund distributions", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 39", "quote": "a simple test involving a percentage of revenue derived from America could address this concern", "kind": "scenario" }] },
+          { "id": "premise.policy.p4", "text": "Over time most other taxes might be eliminated.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 26", "quote": "Over a long period of time, perhaps most other taxes could be eliminated.", "kind": "scenario" }] }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["premise.policy.p1", "source.framing.p2"] } }
+      }
+    },
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "The AI revolution creates phenomenal wealth and extremely rapid growth.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 5", "quote": "This revolution will create phenomenal wealth.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 47", "quote": "But once AI starts to arrive, growth will be extremely rapid.", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "The Fund estimate conservatively assumes company values merely double over the decade, as on the past century's average; faster AI growth would raise it.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 34", "quote": "this will at least double over the next decade", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 38", "quote": "That dividend could be much higher if AI accelerates growth", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Gains show up mainly as falling prices and rising asset values. Productivity per worker-hour rises enormously because AI and robots do the work at near-zero labour cost.", "basis": "inferred", "reasoning": "If the price of many kinds of labour falls toward zero while output rises, output per unit of labour cost rises by orders of magnitude.", "rests_on": ["premise.capabilities.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["economy.growth.p1", "timeline.events.p6"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "People still have jobs, but many no longer create much economic value.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 24", "quote": "While people will still have jobs, many of those jobs won’t be ones that create a lot of economic value in the way we think of value today.", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "New jobs appear, as after past revolutions.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 19", "quote": "We will discover new jobs–we always do after a technological revolution", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "People are freed to spend time on relationships, care, art, nature and social good.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 24", "quote": "people will be freed up to spend more time with people they care about, care for people, appreciate art and nature, or work toward social good", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "AI mostly replaces rather than assists: expert work first, then factory work, then almost everything. Employment holds up in number but shifts to low-value roles; hours fall as the dividend and cheap goods reduce the need to work. Some transitional unemployment is likely as legal and medical work goes first.", "basis": "inferred", "reasoning": "Replacement follows from the staged takeover and the falling price of labour; hours fall because the dividend and falling prices raise non-wage income. Transitional unemployment is our assumption; the essay does not discuss it.", "rests_on": ["premise.summary.p1", "timeline.events.p1", "timeline.events.p2", "economy.labour.p1", "economy.labour.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p4"] },
+          "unemployment": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p4"] },
+          "hours": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.labour.p3", "economy.labour.p4"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["premise.summary.p1", "timeline.events.p3"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The price of many kinds of labour falls toward zero.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 5", "quote": "The price of many kinds of labor (which drives the costs of goods and services) will fall toward zero", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Typical pay falls in what it can command relative to capital income. In purchasing power the effect is softened by falling prices; we judge pay alone buys less, since without the Fund most people end up worse off.", "basis": "inferred", "reasoning": "Wages for work AI can do are pulled toward AI's near-zero cost; the essay's warning that most people end up worse off without policy implies wage income does not keep pace even with cheaper goods. The size is our guess.", "rests_on": ["economy.wages.p1", "source.framing.p2", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "economy.wages.p3", "text": "Labour's share of income falls sharply as power and wealth move to companies and land.", "basis": "inferred", "reasoning": "With labour's price falling toward zero and companies and land the dominant sources of wealth, income shifts from wages to returns on capital.", "rests_on": ["premise.summary.p1", "premise.provision.p1", "economy.wages.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "economy.wages.p4", "text": "The gap between high and low earners narrows somewhat: well-paid legal and medical work is automated first, and most remaining jobs carry low economic value.", "basis": "inferred", "reasoning": "The staged takeover hits high-paid expert work before manual work, compressing the top of the wage distribution. We assume no large new class of high-paid jobs, which the essay does not describe.", "rests_on": ["timeline.events.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p4"] },
+          "labour_share": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Land, as a finite asset, rises in value faster than its history; company values at least double.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 35", "quote": "the value of land, as one of the few truly finite assets, should increase at a faster rate", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Capitalism's price of progress is inequality; the Fund shares some of the wealth.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 22", "quote": "But the price of progress in capitalism is inequality.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 2", "quote": "in order to fairly distribute some of the coming wealth", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "The company tax must be much smaller than companies' growth rate.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 41", "quote": "the tax on companies must be much smaller than their average growth rate", "kind": "scenario" }] },
+          { "id": "economy.gains.p4", "text": "Owners of AI-using companies and land capture most gains, since a 2.5% levy below their growth rate leaves their holdings growing. Consumers gain broadly through prices, and every adult gains a slice through the Fund.", "basis": "inferred", "reasoning": "A levy smaller than growth only slows owners' accumulation; the Fund and falling prices spread part of the gain to everyone.", "rests_on": ["premise.provision.p1", "economy.gains.p1", "economy.gains.p3", "premise.summary.p3", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p4"] },
+          "main_winners": { "value": "owners of AI-using companies and of land; consumers through falling prices; adult citizens through the Fund", "basis": "inferred", "rests_on": ["economy.gains.p4"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Government must still balance shareholders' interest in rising stock prices against the environment and human rights.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 32", "quote": "We will continue to need strong leadership from our government to make sure that the desire for stock prices to go up remains balanced", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "The design guards against voters, not owners: it aims to stop people voting themselves more money.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 41", "quote": "We’d need to design the system to prevent people from consistently voting themselves more money.", "kind": "scenario" }] },
+          { "id": "economy.power.p3", "text": "The state keeps the capacity to tax and value land, but economic power shifts to capital, and shared ownership ties citizens' interests to share prices. Some influence of owners over the state is likely; the essay does not address it.", "basis": "inferred", "reasoning": "The power shift to capital is stated; owner influence over policy is our assumption, consistent with the government needing to hold that interest in balance.", "rests_on": ["premise.summary.p1", "economy.power.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "The author pictures everything, including housing, education and food, halving in price every two years for decades.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 18", "quote": "Imagine a world where, for decades, everything–housing, education, food, clothing, etc.–became half as expensive every two years.", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "Today housing, healthcare and higher education are rising; redistribution alone fails if they keep soaring.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 15", "quote": "other costs have risen significantly, most notably those for housing, healthcare, and higher education", "kind": "framing" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 15", "quote": "Redistribution of wealth alone won’t work if these costs continue to soar.", "kind": "scenario" }] },
+          { "id": "economy.prices.p3", "text": "The land tax lowers land's value relative to other assets, making it more accessible.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 36", "quote": "which is a good thing for society because it makes a fundamental resource more accessible and encourages investment instead of speculation", "kind": "scenario" }] },
+          { "id": "economy.prices.p4", "text": "Land is the one scarce input: building gets cheap, but land roughly doubles before the tax trims it, so housing costs fall less than other goods.", "basis": "inferred", "reasoning": "Robot construction drives building costs to robot rental, but the essay expects land, fixed in supply, to double; the land tax only partly offsets this.", "rests_on": ["premise.capabilities.p2", "economy.gains.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["premise.summary.p2", "economy.prices.p1"] },
+          "scarce": { "value": "land", "basis": "cited", "rests_on": ["premise.provision.p1", "economy.gains.p1"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Progressive income tax, already weak, works much worse as work creates less value.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 24", "quote": "It will work much, much worse in the future.", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p2", "text": "Rising costs in government-funded industries come under pressure as people buy their own services with the dividend.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 28", "quote": "Rising costs in government-funded industries would face real pressure as more people chose their own services in a competitive marketplace.", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p3", "text": "Capital taxes on a fast-growing base raise large new sums, though they flow to the Fund, not the general budget. The income-tax base erodes. Spending pressure eases as poverty falls and services get cheaper, so the budget is likely stronger.", "basis": "inferred", "reasoning": "The new taxes grow with asset values; reduced poverty and falling service costs lower welfare and service bills. The essay is silent on the general budget, so the fiscal position is our judgement.", "rests_on": ["premise.summary.p3", "economy.public_finances.p1", "economy.public_finances.p2", "economy.prices.p1", "social_contract.safety-net.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "spending_pressure": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p3"] },
+          "fiscal_response": { "value": "tax-more", "basis": "cited", "rests_on": ["premise.policy.p2", "premise.summary.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Economic cycles continue, so the dividend rises only on average.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 29", "quote": "on average; there will still be economic cycles", "kind": "scenario" }] },
+          { "id": "economy.finance.p2", "text": "The tax may push firms to pay out value rather than reinvest.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 39", "quote": "A larger problem with this idea is the incentive for companies to return value to shareholders instead of reinvesting it in growth.", "kind": "scenario" }] },
+          { "id": "economy.finance.p3", "text": "Markets are broadly stable: a one-off 15% repricing from the tax, recovered in a few years, then ordinary cycles on a rising trend.", "basis": "inferred", "reasoning": "The essay names only the one-off tax drop and normal cycles; no crisis appears in its story.", "rests_on": ["timeline.events.p5", "economy.finance.p1", "economy.growth.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p3"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Companies have an incentive to offshore to escape the tax, met by a test of US-derived revenue.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 39", "quote": "There would obviously be an incentive for companies to escape the American Equity Fund tax by off-shoring themselves", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "The essay says nothing about other countries. Its cost declines would spread through trade, but only US citizens get the Fund, so the ownership gap between the US and countries without such a fund likely widens.", "basis": "inferred", "reasoning": "Cheaper goods travel through trade; the dividend is national and owned by US citizens. Both are our assumptions about the wider world.", "rests_on": ["source.geography.p1", "premise.summary.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "The dividend's purchasing power grows each year as technology cuts costs.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 38", "quote": "$13,500 will have much greater purchasing power than it does now because technology will have greatly reduced the cost of goods and services", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 38", "quote": "And that effective purchasing power will go up dramatically every year.", "kind": "scenario" }] },
+          { "id": "economy.to_households.p2", "text": "Prices and the Fund dividend are the main channels; jobs matter less as their value falls, and land values reach households through housing and the land tax.", "basis": "inferred", "reasoning": "The essay's two paths to a good life are more money and lower prices; both run through the Fund and AI-driven deflation rather than wages.", "rests_on": ["economy.to_households.p1", "economy.prices.p1", "economy.labour.p1", "economy.prices.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "falling prices; the Fund dividend in cash and shares; jobs of falling value; land values and the land tax", "basis": "inferred", "rests_on": ["economy.to_households.p2"] } }
+      }
+    },
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work persists but much of it creates little economic value, so effort is no longer the main route to a better life; the dividend and cheap goods are.", "basis": "inferred", "reasoning": "Follows from jobs of low value and the two paths to a good life the essay names: more money or lower prices.", "rests_on": ["economy.labour.p1", "economy.to_households.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.what.p2", "text": "The dividend can fund education or a new business, giving more people a shot at the life they want.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 28", "quote": "for better education, healthcare, housing, starting a company, whatever", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 29", "quote": "Poverty would be greatly reduced and many more people would have a shot at the life they want.", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Labour's price falls toward zero and its share of income collapses, while the Fund adds an unearned, equal stake.", "basis": "inferred", "reasoning": "Combines the wage and labour-share mechanisms with the flat dividend.", "rests_on": ["economy.wages.p1", "economy.wages.p3", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] First jobs are in a world where AI already does expert desk work, so early careers pay little; the dividend from 18 funds study or a start-up.", "basis": "inferred", "reasoning": "Staged automation plus the age-18 dividend.", "rests_on": ["timeline.events.p1", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Legal and medical work is automated first; credentials and experience lose most of their earning power.", "basis": "inferred", "reasoning": "AI reads legal documents and gives medical advice within five years, better than any human.", "rests_on": ["timeline.events.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Assembly-line work goes within a decade; care and in-person work remain but are not highly valued.", "basis": "inferred", "reasoning": "Factory work is automated in the second stage; care is named as something people are freed to do, not as valuable work.", "rests_on": ["timeline.events.p2", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Pay from work stays low, but the dividend gives capital for education or a business: opportunity rises most.", "basis": "inferred", "reasoning": "A flat dividend is largest relative to low incomes; the essay names education and starting a company as uses.", "rests_on": ["social_contract.effort.what.p2", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Older workers face displacement late in their careers with little time to adapt; retirees are less affected.", "basis": "inferred", "reasoning": "We assume older workers retrain less readily; the essay does not discuss age.", "rests_on": ["timeline.events.p1", "timeline.events.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Ownership, not effort, becomes the main path to wealth, and owners hold most of it.", "basis": "inferred", "reasoning": "Wealth shifts to companies and land.", "rests_on": ["economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Professionals are hit within five years, manual workers within a decade, and almost all work in the decades after; the dividend grows as the Fund phases in.", "basis": "inferred", "reasoning": "Maps the essay's three capability stages and the phase-in onto the promise.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2", "social_contract.effort.who.p4", "economy.wages.p4"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Everything necessary becomes cheap and everyone can afford it.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 45", "quote": "Everything necessary will be cheap, and everyone will have enough money to be able to afford it.", "kind": "scenario" }] },
+          { "id": "social_contract.essentials.what.p2", "text": "AI doctors and teachers bring down the cost of healthcare and education, two of today's soaring costs.", "basis": "inferred", "reasoning": "Labour is the main cost in these services; AI that outperforms doctors and teachers removes it.", "rests_on": ["premise.capabilities.p1", "economy.prices.p2", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.what.p3", "text": "Housing gets cheaper to build, but land stays dear, so housing improves less than food, goods or services.", "basis": "inferred", "reasoning": "See the land mechanism in prices.", "rests_on": ["economy.prices.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "AI removes labour cost from supply chains while the Fund adds a rising income, so purchasing power climbs on both sides.", "basis": "inferred", "reasoning": "Combines the price mechanism with the dividend.", "rests_on": ["economy.prices.p1", "economy.to_households.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Cheap goods plus a dividend from 18 make independence affordable, though first homes still depend on land prices.", "basis": "inferred", "reasoning": "Dividend at 18, falling prices, dear land.", "rests_on": ["premise.summary.p3", "economy.prices.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Falling pay is offset by falling prices; most still gain buying power, but less than others in relative terms.", "basis": "inferred", "reasoning": "Wage losses against price falls and a flat dividend that is small relative to high incomes.", "rests_on": ["social_contract.effort.who.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Cheaper food, goods and care plus the dividend raise living standards well above today.", "basis": "inferred", "reasoning": "Flat dividend plus deflation on a modest income.", "rests_on": ["social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] The biggest relative gain: a dividend near or above current income, and essentials that keep halving in price.", "basis": "inferred", "reasoning": "A $13,500 flat payment is a large share of a low income; prices fall for everyone.", "rests_on": ["figures.figures.p1", "social_contract.essentials.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Cheaper healthcare helps, but homeowners must pay 2.5% of their land's value each year in dollars, a squeeze for asset-rich, cash-poor retirees.", "basis": "inferred", "reasoning": "The land tax is payable in dollars on all privately held land; we assume many retirees own homes on modest cash incomes.", "rests_on": ["premise.summary.p3", "figures.figures.p1", "social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Gain from cheap goods; landowners pay the land tax but hold an asset that roughly doubles.", "basis": "inferred", "reasoning": "Land doubles before a 15% tax hit.", "rests_on": ["economy.gains.p1", "timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Advice and diagnosis get cheaper first, manufactured goods within the decade, and housing construction as robots spread; the dividend grows as rates phase up.", "basis": "inferred", "reasoning": "Follows the capability stages and the Fund phase-in.", "rests_on": ["timeline.events.p1", "timeline.events.p2", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.essentials.what.p1", "economy.to_households.p1", "economy.prices.p1"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The Fund is a floor for every adult citizen that grows as the country does, likened to Roosevelt's safety net.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 29", "quote": "As long as the country keeps doing better, every citizen would get more money from the Fund every year", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 46", "quote": "Franklin Roosevelt was able to enact a huge social safety net that no one would have thought possible five years earlier", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Poverty is greatly reduced, and distributions cannot be pledged or sold, so the floor cannot be lost.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 29", "quote": "Poverty would be greatly reduced", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 44", "quote": "we couldn’t let people borrow against, sell, or otherwise pledge their future Fund distributions", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Because it is unconditional and permanent, the floor copes with permanent job loss. The essay is silent on existing benefits, pensions and public health cover, and favours people choosing services with cash, so targeted support could shrink.", "basis": "inferred", "reasoning": "Cash for all regardless of work covers permanent displacement; the hint that government-funded services face market pressure, and that other taxes may go, suggests a shift from services to cash. That shift is our reading.", "rests_on": ["premise.summary.p3", "economy.public_finances.p2", "premise.policy.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Capital taxes on a growing base fund a dividend that rises with the economy, replacing income tax on shrinking wages as the base of support.", "basis": "inferred", "reasoning": "Combines the Fund's design with the erosion of the income-tax base.", "rests_on": ["economy.gains.p4", "economy.public_finances.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Covered from 18 onward, whatever the job market does.", "basis": "inferred", "reasoning": "Eligibility starts at 18.", "rests_on": ["premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] The dividend replaces only a small part of a lost professional salary.", "basis": "inferred", "reasoning": "A flat $13,500 is small against a professional income; we assume such incomes stay well above it at baseline.", "rests_on": ["figures.figures.p1", "social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] A permanent floor that does not depend on keeping a job.", "basis": "inferred", "reasoning": "Unconditional dividend.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] The largest relative gain, though any cut to targeted benefits would offset part of it.", "basis": "inferred", "reasoning": "Flat dividend relative to low income; the benefit risk is our assumption.", "rests_on": ["social_contract.safety-net.what.p2", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Retirees get the dividend too; the essay says nothing about pensions or Medicare.", "basis": "inferred", "reasoning": "All citizens over 18 qualify; other support is unstated.", "rests_on": ["premise.summary.p3", "social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Receive the same dividend; they need it least.", "basis": "inferred", "reasoning": "Universal eligibility.", "rests_on": ["premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Small distributions start soon after the law passes and grow to about $13,500 a decade out, rising each year after.", "basis": "inferred", "reasoning": "Phase-in plus the decade-out estimate.", "rests_on": ["timeline.events.p4", "figures.figures.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "large", "basis": "cited", "rests_on": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4", "social_contract.safety-net.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "As AI produces most basic goods and services, people are freed to spend time with those they care about, on care, art, nature and social good.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 24", "quote": "As AI produces most of the world’s basic goods and services, people will be freed up to spend more time with people they care about", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p2", "text": "The dividend and falling prices mean fewer hours are needed to live well, though for some the free time comes from losing valued work.", "basis": "inferred", "reasoning": "Non-wage income rises while the value of jobs falls; the loss of meaning for displaced workers is our assumption.", "rests_on": ["economy.labour.p4", "economy.to_households.p1", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Falling hours follow from AI doing most production and from income that does not depend on work.", "basis": "inferred", "reasoning": "Hours and dividend mechanisms.", "rests_on": ["economy.labour.p4", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Less pressure to take any job at once; more room for study, care or creative work.", "basis": "inferred", "reasoning": "Dividend from 18.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Gain time but lose demanding work that gave status and purpose.", "basis": "inferred", "reasoning": "Early automation of expert work; the loss of meaning is assumed.", "rests_on": ["social_contract.effort.who.p2", "social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Fewer hours needed; care for others becomes a recognised use of time.", "basis": "inferred", "reasoning": "Care is named among what people are freed to do.", "rests_on": ["social_contract.time.what.p1", "social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] The dividend lets those working long hours for little cut back the most.", "basis": "inferred", "reasoning": "A flat payment is largest relative to low pay, so the hours it can replace are greatest.", "rests_on": ["social_contract.time.why.p1", "figures.figures.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Retirees already have time; cheaper care and the dividend ease the rest.", "basis": "inferred", "reasoning": "Little change in hours for those out of work.", "rests_on": ["social_contract.time.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Already free in time; little changes.", "basis": "inferred", "reasoning": "Capital income does not need hours.", "rests_on": ["economy.gains.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Free time grows as the dividend phases up and as each stage of automation arrives, most in the decades after 2031.", "basis": "inferred", "reasoning": "Follows the phase-in and the capability stages.", "rests_on": ["timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "moderate", "basis": "cited", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.time.who.p4", "social_contract.time.who.p6"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "High growth is meant to calm zero-sum politics, and shared ownership gives everyone a stake in the country.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 20", "quote": "In a high-growth world the dogfights can be far fewer, because it’s much easier for everyone to win.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 30", "quote": "they have a literal stake in seeing their country do well", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p2", "text": "The tax range is fixed by constitutional amendment, taking the size of the dividend out of ordinary politics.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 41", "quote": "A constitutional amendment delineating the allowable ranges of the tax would be a strong safeguard.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p3", "text": "Citizens gain a shared stake, but workers lose the leverage of labour as power shifts to capital, and voters lose control over the Fund's scale. The net effect on voice is mixed.", "basis": "inferred", "reasoning": "Shared ownership and less zero-sum politics against the stated power shift and the constitutional lock.", "rests_on": ["social_contract.say.what.p1", "social_contract.say.what.p2", "economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Power follows ownership: capital gains economic weight, while the Fund gives citizens a small, equal slice of it.", "basis": "inferred", "reasoning": "Power shift and Fund design.", "rests_on": ["economy.power.p3", "economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Join as part-owners at 18, but with little labour-market leverage.", "basis": "inferred", "reasoning": "Dividend at 18; low-value jobs.", "rests_on": ["premise.summary.p3", "economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Professional bodies lose weight as expert work is automated.", "basis": "inferred", "reasoning": "We assume professional influence rests on scarce expertise.", "rests_on": ["social_contract.effort.who.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Organised labour, their main collective voice, weakens as work loses value.", "basis": "inferred", "reasoning": "We assume union power depends on the value of labour.", "rests_on": ["economy.wages.p3", "economy.labour.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] A first ownership stake and less zero-sum politics give a modest gain in standing.", "basis": "inferred", "reasoning": "Ownership and growth claims.", "rests_on": ["social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Asset-holding voters keep their weight; little change.", "basis": "inferred", "reasoning": "We assume older voters' influence does not rest on work.", "rests_on": ["social_contract.say.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain weight as capital becomes the dominant source of wealth, checked only by government leadership.", "basis": "inferred", "reasoning": "Power shift to capital.", "rests_on": ["economy.power.p1", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "The author expects the Fund to be popular early, rewarding politicians who adopt it; the power shift to capital builds as automation spreads.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 45", "quote": "As this system will be enormously popular, policymakers who embrace it early will be rewarded", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p3"] },
+          "worst_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "social_contract.say.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "The AI revolution generates enough wealth for everyone to have what they need, if society manages it responsibly.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 11", "quote": "This revolution will generate enough wealth for everyone to have what they need, if we as a society manage it responsibly.", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Every adult becomes an equity owner in American companies and land value, so assets rise in tandem with the country's.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 30", "quote": "As people’s individual assets rise in tandem with the country’s, they have a literal stake in seeing their country do well.", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p3", "text": "AI doctors and teachers spread expert health and education to everyone. Each citizen's slice is small next to existing owners' holdings, so outcomes converge from below without a ceiling on the top.", "basis": "inferred", "reasoning": "Cheap expert AI reaches all; the Fund takes 2.5% a year, less than company growth, and the essay rejects a ceiling.", "rests_on": ["premise.capabilities.p1", "economy.gains.p3", "premise.summary.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Falling prices spread access, and the share-based tax spreads ownership; growth faster than the tax keeps the top rising.", "basis": "inferred", "reasoning": "Price, Fund and gains mechanisms together.", "rests_on": ["economy.prices.p1", "economy.gains.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Grow up with AI tutors and receive shares from 18, building ownership over a lifetime.", "basis": "inferred", "reasoning": "AI teachers; annual share distributions accumulate.", "rests_on": ["social_contract.progress.what.p3", "premise.summary.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Already had good access to health and education; the equal share is smaller relative to their wealth.", "basis": "inferred", "reasoning": "Flat distribution; we assume professionals start with above-average access.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain cheap expert services and a first share of corporate wealth.", "basis": "inferred", "reasoning": "Flat shares and cheap AI services.", "rests_on": ["social_contract.progress.why.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] The biggest change: from no assets to a growing portfolio, plus access to AI medicine and tutoring.", "basis": "inferred", "reasoning": "Flat ownership is a large change for those with none.", "rests_on": ["social_contract.progress.what.p2", "social_contract.progress.what.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Benefit from AI diagnosis and cheaper care where health needs are greatest.", "basis": "inferred", "reasoning": "We assume health needs rise with age.", "rests_on": ["premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Diluted by 2.5% a year but still richer, with no ceiling.", "basis": "inferred", "reasoning": "Tax below growth rate.", "rests_on": ["economy.gains.p3", "premise.summary.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "AI medical advice arrives within five years; ownership builds slowly as shares accumulate, with the largest gains in the decades after.", "basis": "inferred", "reasoning": "Capability stages and annual accumulation.", "rests_on": ["timeline.events.p1", "timeline.events.p3", "timeline.events.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.progress.what.p3", "social_contract.progress.who.p4"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "conditions": { "passages": [
+        { "id": "conditions.conditions.p1", "text": "Both the technology and the policy must go right; without the policy, most people end up worse off.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 7", "quote": "If we get both of these right, we can improve the standard of living for people more than we ever have before.", "kind": "scenario" }] },
+        { "id": "conditions.conditions.p2", "text": "Costs of housing, healthcare and education must actually fall; redistribution alone fails if they keep soaring.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 15", "quote": "Redistribution of wealth alone won’t work if these costs continue to soar.", "kind": "scenario" }] },
+        { "id": "conditions.conditions.p3", "text": "The tax must stay well below company growth, resist offshoring and staying private, and rest on reliable land valuation.", "basis": "cited", "evidence": [
+          { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 41", "quote": "It is important that the tax not be so large that it stifles growth", "kind": "scenario" },
+          { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 42", "quote": "We’d also need a robust system for quantifying the actual value of land.", "kind": "scenario" }] },
+        { "id": "conditions.conditions.p4", "text": "The outcome tips toward the essay's warning case if the Fund is not enacted, if firms shift value abroad or stop reinvesting, or if land stays scarce enough to absorb the gains from cheap building.", "basis": "inferred", "reasoning": "Each named risk removes either the dividend or the price fall, the two channels households rely on.", "rests_on": ["source.framing.p2", "economy.finance.p2", "economy.international.p1", "economy.prices.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+      ] }
+    },
+    "other": {
+      "other": { "passages": [
+        { "id": "other.other.p1", "text": "Government must balance rising share prices against the environment and human rights.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 32", "quote": "remains balanced with protecting the environment, human rights, etc.", "kind": "scenario" }] },
+        { "id": "other.other.p2", "text": "AI may become companions within a decade.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 3", "quote": "they will do assembly-line work and maybe even become companions", "kind": "scenario" }] },
+        { "id": "other.other.p3", "text": "AI safety, loss of control, geopolitics and the information ecosystem are not discussed.", "basis": "undetermined", "reason": "The essay is silent on these topics and gives no mechanism to infer from." }
+      ] }
+    },
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "A decade out, each of 250 million US adults gets about $13,500 a year from the Fund.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 38", "quote": "a decade from now each of the 250 million adults in America would get about $13,500 every year", "kind": "scenario" }] },
+          { "id": "figures.figures.p2", "text": "US company market value is about $50 trillion and private land about $30 trillion; both assumed to double in a decade.", "basis": "cited", "evidence": [
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 34", "quote": "There is about $50 trillion worth of value, as measured by market capitalization, in US companies alone.", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 35", "quote": "There is also about $30 trillion worth of privately-held land in the US", "kind": "scenario" },
+            { "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 35", "quote": "Assume that this value will roughly double, too, over the next decade", "kind": "scenario" }] },
+          { "id": "figures.figures.p3", "text": "The economy took 13 years to grow 50% to its 2019 level; the full rate waits for 50% growth after enactment.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 47", "quote": "it took 13 years for the economy to grow 50% to its 2019 level", "kind": "scenario" }] },
+          { "id": "figures.figures.p4", "text": "Private companies with revenue above $1 billion may defer the equity tax for a limited time.", "basis": "cited", "evidence": [{ "source": "moores-law-for-everything-2021", "file": "fulltext.txt", "locator": "para. 40", "quote": "For private companies that have annual revenue in excess of $1 billion", "kind": "scenario" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "Fund tax rate on company market value (paid in shares)", "value": 2.5, "unit": "% per year", "year": "at full rate", "locator": "para. 27", "basis": "cited" },
+            { "label": "Fund tax rate on privately held land value (paid in dollars)", "value": 2.5, "unit": "% per year", "year": "at full rate", "locator": "para. 27", "basis": "cited" },
+            { "label": "US company market capitalisation", "value": 50, "unit": "US$ trillion", "year": "2021", "locator": "para. 34", "basis": "cited" },
+            { "label": "Value of privately held US land (excluding improvements)", "value": 30, "unit": "US$ trillion", "year": "2021", "locator": "para. 35", "basis": "cited" },
+            { "label": "Assumed growth in company and land values over the decade", "value": "about 2x", "unit": "multiple", "year": "2021-2031", "locator": "para. 34; para. 35", "basis": "cited" },
+            { "label": "Assumed one-off fall in land and company values from the tax", "value": 15, "unit": "%", "year": "on enactment", "locator": "para. 37", "basis": "cited" },
+            { "label": "US adults receiving the dividend", "value": 250, "unit": "million", "year": "about 2031", "locator": "para. 38", "basis": "cited" },
+            { "label": "Annual Fund dividend per adult", "value": 13500, "unit": "US$ per year", "year": "about 2031", "locator": "para. 38", "basis": "cited" },
+            { "label": "GDP growth after enactment before the full 2.5% rate applies", "value": 50, "unit": "%", "year": "from enactment", "locator": "para. 47", "basis": "cited" },
+            { "label": "Years the US economy took to grow 50% to its 2019 level", "value": 13, "unit": "years", "year": "2019", "locator": "para. 47", "basis": "cited" },
+            { "label": "Revenue threshold for private companies' deferred equity tax", "value": 1, "unit": "US$ billion per year", "year": "proposal", "locator": "para. 40", "basis": "cited" },
+            { "label": "Price halving period imagined for everything", "value": 2, "unit": "years", "year": "for decades", "locator": "para. 18", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+  "brief": {
+    "summary": [
+      { "text": "AI that can think and learn takes over more and more human work, starting with legal and medical advice, then factory work, then almost everything, and power shifts from labour to capital.", "refs": ["premise.summary.p1", "timeline.events.p1", "timeline.events.p2", "timeline.events.p3"] },
+      { "text": "Because labour drives most costs, the price of goods and services falls steeply.", "refs": ["premise.summary.p2", "economy.prices.p1"] },
+      { "text": "The US taxes companies and land at 2.5% a year into an American Equity Fund that pays every adult a dividend in cash and shares, about $13,500 a year a decade out, as a floor for everyone and a ceiling for no one.", "refs": ["premise.summary.p3", "premise.summary.p4", "figures.figures.p1"] },
+      { "text": "The essay is a prescription: it warns that without this policy most people end up worse off.", "refs": ["source.framing.p1", "source.framing.p2"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "The author expects phenomenal wealth and extremely rapid growth once AI arrives, though his Fund numbers assume only that company values double in a decade.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We read the gains as showing up mostly in falling prices and rising asset values, with output per unit of labour cost rising enormously.", "refs": ["economy.growth.p3", "economy.growth.productivity"] }
+      ],
+      "labour": [
+        { "text": "People still have jobs and new ones appear, but many no longer create much economic value; people are freed for care, relationships and art.", "refs": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p3"] },
+        { "text": "We judge AI mostly replaces work, employment shifts to low-value roles, and hours fall, with some transitional unemployment.", "refs": ["economy.labour.p4", "economy.labour.hours", "economy.labour.unemployment"] }
+      ],
+      "wages": [
+        { "text": "The price of many kinds of labour falls toward zero.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer labour's share falls sharply, typical pay buys less on its own despite cheaper goods, and the wage gap narrows a little because high-paid expert work is automated first.", "refs": ["economy.wages.p3", "economy.wages.p2", "economy.wages.p4"] }
+      ],
+      "gains": [
+        { "text": "Companies, especially AI users, and land become the dominant sources of wealth, and land rises faster than its history.", "refs": ["premise.provision.p1", "economy.gains.p1"] },
+        { "text": "Because the 2.5% levy must stay well below company growth, we judge owners still capture most gains, with consumers gaining through prices and every adult through the Fund.", "refs": ["economy.gains.p3", "economy.gains.p4"] }
+      ],
+      "power": [
+        { "text": "The essay guards against voters raising the tax, through a constitutional amendment, and relies on government to balance shareholder interests against the environment and human rights.", "refs": ["economy.power.p2", "economy.power.p1"] },
+        { "text": "We judge some owner influence over the state likely as power shifts to capital.", "refs": ["economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "The author pictures everything, housing and education included, halving in price every two years.", "refs": ["economy.prices.p1"] },
+        { "text": "Land is the exception: it roughly doubles before the land tax trims it, so we expect housing to fall in cost less than other essentials.", "refs": ["economy.gains.p1", "economy.prices.p3", "economy.prices.p4"] }
+      ],
+      "public_finances": [
+        { "text": "Income tax works much worse as work loses value, and the new capital taxes go to the Fund; the author suggests most other taxes might eventually go.", "refs": ["economy.public_finances.p1", "premise.summary.p3", "premise.policy.p4"] },
+        { "text": "The general budget is not discussed; we judge it likely stronger as poverty falls and services cheapen, with low confidence.", "refs": ["economy.public_finances.p3"] }
+      ],
+      "international": [
+        { "text": "The only international issue raised is offshoring to escape the tax, met by a test of US revenue.", "refs": ["economy.international.p1"] },
+        { "text": "We assume cheaper goods spread through trade while ownership gains stay with US citizens.", "refs": ["economy.international.p2"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world mainly through falling prices and a dividend whose purchasing power rises every year; jobs matter less, and land reaches them through housing and the land tax.", "refs": ["economy.to_households.p1", "economy.to_households.p2"] }
+      ],
+      "effort": [
+        { "text": "The dividend can fund education or a new business, giving many more people a shot at the life they want.", "refs": ["social_contract.effort.what.p2"] },
+        { "text": "We judge effort itself counts for less, because jobs create little value and living standards come from the dividend and prices.", "refs": ["social_contract.effort.what.p1", "social_contract.effort.why.p1"] },
+        { "text": "Professionals lose most, as legal and medical work is automated first; low-income households gain most in opportunity, so the gap narrows.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.who.p4", "social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "The author says everything necessary will be cheap and everyone will be able to afford it.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "We expect AI doctors and teachers to cut health and education costs, while housing improves less because land stays dear.", "refs": ["social_contract.essentials.what.p2", "social_contract.essentials.what.p3"] },
+        { "text": "Low-income households gain most from a flat dividend; cash-poor older homeowners gain least because the land tax is due in dollars.", "refs": ["social_contract.essentials.who.p4", "social_contract.essentials.who.p5"] }
+      ],
+      "safety-net": [
+        { "text": "The Fund is a floor for every adult that grows with the country, poverty is greatly reduced, and distributions cannot be pledged or sold.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2"] },
+        { "text": "We judge it copes with permanent job loss, but the essay is silent on existing benefits and pensions and favours cash over government services.", "refs": ["social_contract.safety-net.what.p3"] },
+        { "text": "It helps low-income households most and replaces only a small part of a lost professional salary.", "refs": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p2"] }
+      ],
+      "time": [
+        { "text": "As AI produces most basic goods and services, people are freed to spend time with those they care about, on care, art and social good.", "refs": ["social_contract.time.what.p1"] },
+        { "text": "We infer low-income workers can cut hours most, while displaced professionals gain time but lose work that gave purpose.", "refs": ["social_contract.time.who.p4", "social_contract.time.who.p2"] }
+      ],
+      "say": [
+        { "text": "High growth is meant to calm zero-sum politics and shared ownership to give everyone a stake, while a constitutional amendment fixes the tax range.", "refs": ["social_contract.say.what.p1", "social_contract.say.what.p2"] },
+        { "text": "We judge the net effect on voice mixed: workers, especially in-person workers, lose labour's leverage as owners gain weight.", "refs": ["social_contract.say.what.p3", "social_contract.say.who.p3", "social_contract.say.who.p6"] }
+      ],
+      "progress": [
+        { "text": "The author says AI will create enough wealth for everyone to have what they need, and every adult becomes an equity owner.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "We judge AI medicine and tutoring spread widely and low-income households gain most from a first stake, while owners, diluted but uncapped, still grow richer.", "refs": ["social_contract.progress.what.p3", "social_contract.progress.who.p4", "social_contract.progress.who.p6"] }
+      ]
+    },
+    "across": [
+      { "text": "Five of six promises improve for the typical household, driven by deflation and a flat dividend; effort is the exception.", "refs": ["social_contract.effort.typical", "social_contract.essentials.typical", "social_contract.safety-net.typical", "social_contract.time.typical", "social_contract.say.typical", "social_contract.progress.typical"] },
+      { "text": "Unusually, professionals rather than low-income households are most often worst off, because expert work is automated first and a flat dividend replaces little of their pay.", "refs": ["social_contract.effort.worst_off", "social_contract.safety-net.worst_off", "social_contract.progress.worst_off"] }
+    ],
+    "inference_notes": [
+      { "text": "The capability timeline, price fall, Fund design and figures are cited; almost all household detail is ours.", "refs": ["timeline.events.p1", "premise.summary.p3", "figures.figures.p1", "social_contract.effort.who.p2"] },
+      { "text": "Assumed and low-confidence: the real median wage, the general budget, owner influence over the state, the fate of existing benefits and the land-tax squeeze on older homeowners.", "refs": ["economy.wages.p2", "economy.public_finances.p3", "economy.power.p3", "social_contract.safety-net.what.p3", "social_contract.essentials.who.p5"] },
+      { "text": "There is a tension in the source: it expects land to double while pricing housing at the cost of renting robots.", "refs": ["economy.gains.p1", "premise.capabilities.p2"] },
+      { "text": "Safety, geopolitics and the information ecosystem are not addressed.", "refs": ["other.other.p3"] }
+    ]
+  }
+}
