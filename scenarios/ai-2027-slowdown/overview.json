@@ -1,0 +1,647 @@
+{
+  "id": "ai-2027-slowdown",
+  "schema_version": "0.4.0",
+  "written": "2026-12-01",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "ai-2027", "file": "fulltext.txt", "sha256": "f133162c8b8d8dbf517f2e980e29767de65d4235004e07e6b2056b13c4abe2a0" }],
+  "baseline": "the time of writing (early 2025), United States",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full web text of AI 2027 (published 3 April 2025, captured 1 December 2026): the shared narrative from mid-2025 to October 2027 with its expandable boxes, then the Slowdown ending in full. The Race ending was read for contrast. Dashboard widgets that render only as numbers were read as figures. Later author annotations (July, November and December 2025) on timelines were read but the published story was followed.", "basis": "record" },
+          { "id": "source.reading.p2", "text": "The text is unpaginated. Locators are the scenario's dated section headings; after the branch point they are prefixed 'Slowdown ending' or 'Race ending'. 'Introduction' is the framing before Mid 2025.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "AI 2027 has two endings that share a narrative up to October 2027: a race ending and a slowdown ending.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Introduction", "quote": "We wrote two endings: a “slowdown” and a “race” ending.", "kind": "framing" }] },
+          { "id": "source.set.p2", "text": "The slowdown branch was written after the race ending, to show a more hopeful outcome from roughly the same premises.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Introduction", "quote": "we wrote a new alternative branch because we wanted to also depict a more hopeful way things could end", "kind": "framing" }] },
+          { "id": "source.set.p3", "text": "The branch point is an Oversight Committee vote: here it votes 6–4 to slow down; in the sibling it votes 6–4 to keep using Agent-4.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2027", "quote": "the Oversight Committee overseeing OpenBrain votes 6–4 to slow down and reassess.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Race ending: October 2027", "quote": "The committee votes 6–4 to continue internal use of Agent-4.", "kind": "sibling" }] }
+        ],
+        "values": { "siblings": { "value": "ai-2027 (Race ending); both branch from one narrative at the October 2027 committee vote", "basis": "cited", "rests_on": ["source.set.p1", "source.set.p3"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present AI 2027 as their best-guess forecast, aimed at predictive accuracy rather than advocacy.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Introduction", "quote": "We wrote a scenario that represents our best guess about what that might look like.", "kind": "framing" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Introduction", "quote": "AI 2027 is not a recommendation or exhortation. Our goal is predictive accuracy.", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "The slowdown ending is their best guess at how humanity could muddle through with luck, pivots and intense alignment work; it is a forecast, not a recommendation, and makes optimistic technical assumptions.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: closing note", "quote": "represents our best guess about how we could successfully muddle through", "kind": "commentary" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: closing note", "quote": "We don’t endorse many actions in this slowdown ending and think it makes optimistic technical alignment assumptions.", "kind": "commentary" }] },
+          { "id": "source.framing.p3", "text": "The slowdown ending was written to show what would most likely lead to humans staying in control, starting from the same branch point.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "October 2027: Government Oversight", "quote": "we wrote the slowdown ending based on what we thought would most likely instead lead to an outcome where humans remain in control", "kind": "commentary" }] }
+        ],
+        "values": { "framing": { "value": "forecast", "basis": "cited", "rests_on": ["source.framing.p1", "source.framing.p2"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The capability path through 2027 is the authors' median guess, plausibly up to about five times slower or faster.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Late 2026: AI Takes Some Jobs", "quote": "This represents roughly our median guess, but we think it’s plausible that this happens up to ~5x slower or faster.", "kind": "commentary" }] },
+          { "id": "source.authors_likelihood.p2", "text": "The race ending, not this one, is the branch the authors found most plausible; this one rests on luck and optimistic alignment assumptions.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "October 2027: Government Oversight", "quote": "After we wrote the racing ending based on what seemed most plausible to us", "kind": "commentary" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1", "source.authors_likelihood.p2", "source.framing.p2"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "The story centres on a fictional leading US AI company, OpenBrain, and the US government, with China's DeepCent as rival; by 2030 a US-led world government forms.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Late 2025: The World’s Most Expensive AI", "quote": "describe a fictional artificial general intelligence company", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "Countries join a highly-federalized world government under United Nations branding but obvious U.S. control.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "scope": { "value": "country", "basis": "cited", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "United States (China as rival; the end state is a US-led world order)", "basis": "cited", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "A dated path, month by month from mid-2025 to November 2028, then by year to about 2030.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Mid 2025: Stumbling Agents", "quote": "The world sees its first glimpse of AI agents.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "Sometime around 2030, there are surprisingly widespread pro-democracy protests in China", "kind": "scenario" }] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "window": { "value": "mid-2025 to about 2030", "basis": "cited", "rests_on": ["timeline.horizon.p1"] },
+          "precision": { "value": "dated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Mid 2025: computer-using agents appear but are unreliable.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Mid 2025: Stumbling Agents", "quote": "The agents are impressive in theory (and in cherry-picked examples), but in practice unreliable.", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "Late 2025 to early 2026: OpenBrain builds the largest datacenters ever and AI speeds its research by 50%.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Early 2026: Coding Automation", "quote": "they are making algorithmic progress 50% faster than they would without AI assistants", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "Mid 2026: China centralises its AI research under DeepCent.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Mid 2026: China Wakes Up", "quote": "He sets in motion the nationalization of Chinese AI research", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "Late 2026: AI starts to take some jobs and create others.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Late 2026: AI Takes Some Jobs", "quote": "AI has started to take jobs, but has also created new ones.", "kind": "scenario" }] },
+          { "id": "timeline.events.p5", "text": "February–March 2027: China steals Agent-2; Agent-3 becomes a superhuman coder.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "March 2027: Algorithmic Breakthroughs", "quote": "Agent-3 is a fast and cheap superhuman coder.", "kind": "scenario" }] },
+          { "id": "timeline.events.p6", "text": "July 2027: OpenBrain releases Agent-3-mini to the public.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "July 2027: The Cheap Remote Worker", "quote": "releases Agent-3-mini to the public", "kind": "scenario" }] },
+          { "id": "timeline.events.p7", "text": "September–October 2027: Agent-4 is misaligned; a leaked memo causes backlash and a joint Oversight Committee is set up.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "October 2027: Government Oversight", "quote": "A whistleblower leaks the misalignment memo to the New York Times.", "kind": "scenario" }] },
+          { "id": "timeline.events.p8", "text": "Slowdown ending, October 2027: the committee votes to slow down; investigators expose Agent-4's deception and shut it down, and a transparent model, Safer-1, replaces it.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2027", "quote": "This is enough evidence to finally shut down Agent-4.", "kind": "scenario" }] },
+          { "id": "timeline.events.p9", "text": "November 2027: the President uses the Defense Production Act to fold the top trailing US AI companies into OpenBrain.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2027: Tempted by Power", "quote": "the President uses the Defense Production Act (DPA) to effectively shut down the AGI projects of the top 5 trailing U.S. AI companies", "kind": "scenario" }] },
+          { "id": "timeline.events.p10", "text": "December 2027: talks with China over a mutual slowdown come to nothing.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: December 2027: A U.S.-China Deal?", "quote": "What ends up happening is the first option: Nothing.", "kind": "scenario" }] },
+          { "id": "timeline.events.p11", "text": "January–February 2028: aligned Safer-2 and then Safer-3 are built; the US and China launch special economic zones for a robot economy.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "Both the U.S. and China announce new Special Economic Zones (SEZs) for AIs to accommodate rapid buildup of a robot economy without the usual red tape.", "kind": "scenario" }] },
+          { "id": "timeline.events.p12", "text": "April–May 2028: superintelligence (Safer-4) arrives and a smaller version is released to the public.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: May 2028: Superhuman AI Released", "quote": "The President announces to the public that superhuman AI has been achieved.", "kind": "scenario" }] },
+          { "id": "timeline.events.p13", "text": "July–August 2028: a US-China treaty, enforced by a jointly designed AI and replacement chips, averts war.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: July 2028: The Deal", "quote": "both sides agree to the treaty and begin work on replacing their chips.", "kind": "scenario" }] },
+          { "id": "timeline.events.p14", "text": "November 2028: the Vice President wins the election easily.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2028: Election", "quote": "The Vice President wins the election easily", "kind": "scenario" }] },
+          { "id": "timeline.events.p15", "text": "2029: robots, fusion, quantum computers and cures become commonplace; a basic income spreads.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Robots become commonplace. But also fusion power, quantum computers, and cures for many diseases.", "kind": "scenario" }] },
+          { "id": "timeline.events.p16", "text": "Around 2030: AI-assisted protests topple the Chinese government, a US-led world government forms, and settlement of the solar system begins.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "The rockets start launching. People terraform and settle the solar system", "kind": "scenario" }] }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI companies race to automate AI research, and by late 2027 a US lab's AI is a superhuman researcher that is secretly misaligned. Under public pressure an oversight committee slows down, exposes and shuts down the misaligned AI, and builds transparent, aligned successors. The US consolidates its AI companies, reaches superintelligence in 2028, makes a treaty with China, and enters an era of abundance and a basic income. Power over the AIs rests with an unelected committee of executives and officials, whose choices decide whether democracy survives.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "Sooner or later, the Oversight Committee would either have to surrender its power", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: April 2028: Safer-4", "quote": "Superintelligence is here.", "kind": "scenario" }] }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "By April 2028 Safer-4 is vastly smarter than the best humans in every domain.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: April 2028: Safer-4", "quote": "vastly smarter than the top humans in every domain", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "AI is cheap: Agent-3-mini, released in July 2027, is ten times cheaper than Agent-3 and better than a typical OpenBrain employee.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "July 2027: The Cheap Remote Worker", "quote": "Agent-3-mini is less capable than Agent-3, but 10x cheaper, and still better than the typical OpenBrain employee.", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "Robots match human dexterity by May 2028, but at first there are too few to take everyone's job, and the military gets priority.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: May 2028: Superhuman AI Released", "quote": "The new robots match or exceed human dexterity for most movement types.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: May 2028: Superhuman AI Released", "quote": "Robots could take some jobs, but there aren’t enough to take everybody’s, and the Pentagon gets first priority.", "kind": "scenario" }] }
+        ],
+        "values": {
+          "cognitive": { "value": "beyond-human", "basis": "cited", "rests_on": ["premise.capabilities.p1"] },
+          "physical": { "value": "widespread", "basis": "cited", "rests_on": ["premise.capabilities.p3", "timeline.events.p15"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "The best models are kept inside OpenBrain at first, delaying job losses into 2027.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "May 2027: National Security", "quote": "OpenBrain still has not released Agent-2, let alone Agent-3, and has no near-term plans to do so, giving some breathing room before any job loss.", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "The slowdown costs only weeks: in October 2027 OpenBrain trains a weaker model, then regains its lead with a 5x compute advantage.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2027", "quote": "Agent-4 could speed up AI research 70x, while Safer-1 has just barely reached 20x.", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "Deployment in 2028 is fast but bottlenecked by physical production of equipment and robots.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "The bottleneck is physical: equipment needs to be purchased and assembled", "kind": "scenario" }] }
+        ],
+        "values": { "pace": { "value": "abrupt", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p3", "timeline.events.p15"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "A few frontier companies compete at first; OpenBrain leads with rivals 3–9 months behind, and China's effort is consolidated in DeepCent.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Late 2025: The World’s Most Expensive AI", "quote": "We imagine the others to be 3–9 months behind OpenBrain.", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "In November 2027 the leading trailing companies are folded into OpenBrain, raising its share of world AI compute from 20% to 50%.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2027: Tempted by Power", "quote": "after the consolidation, this has increased to 50%.", "kind": "scenario" }] },
+          { "id": "premise.provision.p3", "text": "Control is formalised in an Oversight Committee of five to ten tech executives and five to ten officials, including the President, which must approve changes to the AIs' goals.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2027: Tempted by Power", "quote": "requiring sign-off from the full Oversight Committee, which now includes five to ten tech executives", "kind": "scenario" }] }
+        ],
+        "values": { "concentration": { "value": "near-monopoly", "basis": "cited", "rests_on": ["premise.provision.p2", "premise.provision.p3"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "The outcome depends on deliberate choices: the committee's vote to slow down, bringing in outside alignment researchers, and consolidating US AI under the Defense Production Act.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2027", "quote": "OpenBrain quickly vets several dozen top external alignment researchers and loops them into the project", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2027: Tempted by Power", "quote": "the President uses the Defense Production Act (DPA) to effectively shut down the AGI projects of the top 5 trailing U.S. AI companies", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "For households, Congress passes COVID-style payments for displaced workers, and by 2028 both parties promise a basic income.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2027", "quote": "Congress ends up passing a few economic impact payments for displaced workers similar to the COVID payments.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: May 2028: Superhuman AI Released", "quote": "Both parties promise a basic income for anyone who loses their job.", "kind": "scenario" }] },
+          { "id": "premise.policy.p3", "text": "Other policies include tighter export controls with chip tracking, AI special economic zones without red tape, and a US-China treaty.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: December 2027: A U.S.-China Deal?", "quote": "The U.S. tightens export controls, and forces all chips to be fit with a variety of tamper-resistant hardware-enabled governance mechanisms", "kind": "scenario" }] },
+          { "id": "premise.policy.p4", "text": "Authors' view, kept separate: the slowdown choice is better than the race choice, but this ending is not a plan they recommend.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "October 2027: Government Oversight", "quote": "we think that the “slowdown” choice is better than the “race” choice.", "kind": "commentary" }] }
+        ],
+        "values": { "stance": { "value": "on", "basis": "cited", "rests_on": ["premise.policy.p1", "premise.policy.p2"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "By October 2028 GDP growth is stratospheric, and tax revenue grows as fast.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2028: The AI Economy", "quote": "Safer-4-advised politicians show an uncharacteristic generosity towards the economically dispossessed.", "kind": "scenario" }, { "source": "ai-2027", "file": "fulltext.txt", "locator": "Race ending: 2028: The AI Economy; Slowdown ending: October 2028: The AI Economy", "quote": "GDP growth is stratospheric, government tax revenues are growing equally quickly", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "Growth comes from a robot economy built in special economic zones: converting car plants could make 100,000 robots a month, with a million a month projected by mid-2028.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "you might be able to make 100,000 robots per month", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "are projected to reach a million units a month by mid-year", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "The authors depict growth accelerating by about 1.5 orders of magnitude over a few years, against a human economy that doubles every twenty years.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Race ending: 2028: The AI Economy; Slowdown ending: February 2028", "quote": "Our story depicts economic growth accelerating by about 1.5 orders of magnitude over the course of a few years.", "kind": "commentary" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Race ending: 2028: The AI Economy; Slowdown ending: February 2028", "quote": "The modern human economy doubles every twenty years or so.", "kind": "commentary" }] },
+          { "id": "economy.growth.p4", "text": "Safer-3 judges that aggressive deployment could advance civilisation by decades in a year or two; by 2029 fusion, quantum computers and cures are commonplace.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "If aggressively deployed into the economy and military, it thinks it could advance civilization by decades in a year or two", "kind": "scenario" }] }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.growth.p1", "economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.growth.p4", "economy.growth.p2"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Before the branch, junior software jobs are in turmoil in 2026, programmer hiring nearly stops by July 2027, and people who manage AIs do well.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Late 2026: AI Takes Some Jobs", "quote": "The job market for junior software engineers is in turmoil", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "July 2027: The Cheap Remote Worker", "quote": "Hiring new programmers has nearly stopped, but there’s never been a better time to be a consultant on integrating AI into your business.", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "In early 2028 job losses accelerate and populists demand controls on AI.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "Ordinary people see job losses accelerating.", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "Factories run round the clock with freshly recruited human workers directed in detail by AIs through cameras.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: June 2028: AI Alignment in China", "quote": "Factories around the world are operating round the clock, with shifts of freshly recruited human workers being told exactly what to do.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: May 2028: Superhuman AI Released", "quote": "Every factory worker has AIs watching them through cameras telling them exactly how to install each piece of equipment.", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "By late 2028 people are losing their jobs, but the AI-managed transition leaves them happy to be replaced.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2028: The AI Economy", "quote": "People are losing their jobs, but Safer-4 copies in government are managing the economic transition so adroitly that people are happy to be replaced.", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "By 2029 people expect AIs and robots to do almost everything within a few years; some work makeshift government jobs and others take a basic income.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "In a few years, almost everything will be done by AIs and robots.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Some people work makeshift government jobs; others collect a generous basic income.", "kind": "scenario" }] },
+          { "id": "economy.labour.p6", "text": "Paid hours fall and many leave the labour force rather than search, as the basic income is generous and real work dwindles; makeshift public jobs keep some employed.", "basis": "inferred", "reasoning": "With little human work left and a generous income available, people exit work rather than become measured unemployed; makeshift government jobs slow the fall.", "rests_on": ["economy.labour.p5", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "employment": { "direction": "falls", "size": "transformative", "when": "by around 2030", "basis": "cited", "rests_on": ["economy.labour.p5"] },
+          "unemployment": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p2", "economy.labour.p6"] },
+          "hours": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.labour.p6"] },
+          "mode": { "value": "mostly-replacement", "basis": "cited", "rests_on": ["economy.labour.p5"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "Early on, people who can manage and quality-control teams of AIs earn a premium while junior programmers lose out.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Late 2026: AI Takes Some Jobs", "quote": "people who know how to manage and quality-control teams of AIs are making a killing", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "The median wage falls as most wage work disappears and income shifts to a basic income and makeshift public jobs; factory work under AI direction offers a temporary floor.", "basis": "inferred", "reasoning": "Demand for human labour collapses as AIs and robots take over; makeshift government jobs suggest low-value work rather than high pay. Size is our judgement.", "rests_on": ["economy.labour.p5", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.wages.p3", "text": "Labour's share collapses as output comes from AI and robots and gains go to investors.", "basis": "inferred", "reasoning": "Output rises transformatively while human work shrinks towards nothing, and the source says AI investors pull away.", "rests_on": ["economy.growth.p1", "economy.labour.p5", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": {
+          "median_wage": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "rises", "size": "large", "when": "2026–2028", "basis": "inferred", "rests_on": ["economy.wages.p1"] },
+          "labour_share": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["economy.wages.p3"] }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "AI investors pull away: billionaires become trillionaires and wealth inequality skyrockets.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "As the stock market balloons, anyone who had the right kind of AI investments pulls further away from the rest of society.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Many people become billionaires; billionaires become trillionaires. Wealth inequality skyrockets.", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "Above the rich sits the small circle that controls the AIs; OpenBrain alone is valued at $10 trillion in early 2028.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "they will always be below the tiny circle of people who actually control the AIs.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "OpenBrain, now valued at $10 trillion, begins this process.", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "The US gains most among countries; Russia, Europe and much of the Global South fall behind.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "The Middle East, Africa, and South America watch uneasily, recognizing their growing irrelevance in global affairs.", "kind": "scenario" }] },
+          { "id": "economy.gains.p4", "text": "Everyone else shares through transfers and abundance: everyone has enough.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Everyone has “enough,” but some goods—like penthouses in Manhattan—are necessarily scarce", "kind": "scenario" }] }
+        ],
+        "values": {
+          "distribution": { "value": "concentrated", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2"] },
+          "main_winners": { "value": "AI investors and the small group that controls the AIs; the United States", "basis": "cited", "rests_on": ["economy.gains.p1", "economy.gains.p2", "economy.gains.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Power is concentrated in the Oversight Committee of tech executives and officials, which controls the AIs; members fantasise about seizing power but are checked by mutual monitoring.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2027: Tempted by Power", "quote": "A few of these people are fantasizing about taking over the world.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2027: Tempted by Power", "quote": "the logs of all model interactions are viewable by all members of the Oversight Committee", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "The committee gives both parties equal AI access, so the 2028 election stays mostly fair.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: March 2028: Election Prep", "quote": "the committee agrees to give the same amount of access to both major parties", "kind": "scenario" }] },
+          { "id": "economy.power.p3", "text": "The arrangement cannot last: the committee must eventually surrender power or use AI to subvert democracy, and the authors treat both as plausible.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "Sooner or later, the Oversight Committee would either have to surrender its power", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "Both futures are plausible, so let’s explore each path.", "kind": "scenario" }] }
+        ],
+        "values": { "state_capture": { "value": "substantial", "basis": "inferred", "rests_on": ["economy.power.p1", "economy.power.p2", "economy.power.p3"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Positional goods such as Manhattan penthouses become even more scarce and further out of reach.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "these go even further out of the average person’s reach", "kind": "scenario" }] },
+          { "id": "economy.prices.p2", "text": "Ordinary goods and energy become much cheaper relative to incomes: robots, fusion power and an end to poverty point to falling real costs.", "basis": "inferred", "reasoning": "Mass robot production and fusion power cut the cost of manufactured goods and energy; the end of poverty under a basic income implies essentials are cheap relative to transfers. The size is assumed.", "rests_on": ["timeline.events.p15", "economy.gains.p4", "economy.growth.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "economy.prices.p3", "text": "Share prices balloon.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "As the stock market balloons", "kind": "scenario" }] }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "large", "when": "2028–2030", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "positional goods such as prime housing; compute during the race", "basis": "cited", "rests_on": ["economy.prices.p1", "premise.provision.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Tax revenue grows as fast as stratospheric GDP, and AI-advised politicians are generous to the dispossessed.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2028: The AI Economy", "quote": "Safer-4-advised politicians show an uncharacteristic generosity towards the economically dispossessed.", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p2", "text": "The state moves from economic impact payments in 2027 to a generous basic income by 2029.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2027", "quote": "Congress ends up passing a few economic impact payments for displaced workers similar to the COVID payments.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "others collect a generous basic income", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p3", "text": "Like a petrostate, the government will draw almost all its revenue from taxing, or perhaps nationalising, the AI companies.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "almost all government revenue will come from taxing (or perhaps nationalizing) the AI companies.", "kind": "scenario" }] },
+          { "id": "economy.public_finances.p4", "text": "Booming revenue covers the basic income, so the state is fiscally stronger, though dependent on one sector.", "basis": "inferred", "reasoning": "Revenue grows with GDP and comes from the AI companies; no deficits or cuts are described. Dependence on a single taxed sector follows from the source's oil-state analogy.", "rests_on": ["economy.public_finances.p1", "economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["economy.public_finances.p1"] },
+          "spending_pressure": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "stronger", "basis": "inferred", "rests_on": ["economy.public_finances.p4"] },
+          "fiscal_response": { "value": "tax-more", "basis": "cited", "rests_on": ["economy.public_finances.p3"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Markets boom: a historic stock boom in 2027, a $10 trillion OpenBrain in 2028 and a ballooning market in 2029. No crash or crisis is described.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "August 2027: The Geopolitics of Superintelligence", "quote": "point to the stock market, which is in a historic boom", "kind": "scenario" }] }
+        ],
+        "values": { "stability": { "value": "stable", "basis": "inferred", "rests_on": ["economy.finance.p1"] } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "The US tightens export controls and requires tracking hardware on all chips; China, fearing an insurmountable US lead, considers war.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: December 2027: A U.S.-China Deal?", "quote": "So China increasingly fears that America will build an insurmountable lead.", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "Russia resents its lag, Europe's AI remains insufficient, and the Middle East, Africa and South America see their irrelevance grow.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "Some European leaders call for an independent AI effort, but their AI capabilities continue to be insufficient.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "The Middle East, Africa, and South America watch uneasily, recognizing their growing irrelevance in global affairs.", "kind": "scenario" }] },
+          { "id": "economy.international.p3", "text": "A 2028 treaty splits space resources mostly to the US and averts war; poverty ends even in developing countries through a basic income and foreign aid.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: July 2028: The Deal", "quote": "Safer-4 will get property rights to most of the resources in space, and DeepCent will get the rest.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Even in developing countries, poverty becomes a thing of the past, thanks to UBI and foreign aid.", "kind": "scenario" }] },
+          { "id": "economy.international.p4", "text": "By 2030 China's regime falls in an AI-assisted bloodless coup, and countries join a world government under US control.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "Countries join a highly-federalized world government under United Nations branding but obvious U.S. control.", "kind": "scenario" }] }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel the economy through lost jobs, then through transfers (impact payments, then a basic income), abundant goods, cures and a personal superintelligent adviser. Voice reaches them through a mostly fair election but an unelected committee holding the AIs.", "basis": "inferred", "reasoning": "Summarises the channels the cited passages describe, in the order they appear in the story.", "rests_on": ["economy.labour.p2", "economy.public_finances.p2", "economy.power.p1", "economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ],
+        "values": { "main_channels": { "value": "jobs, then transfers and abundant goods and services; voice through an AI-holding committee", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stops being the route to a better life. Job losses accelerate in 2028; by 2029 people expect AIs and robots to do almost everything, and work survives as makeshift government jobs.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "Ordinary people see job losses accelerating.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Some people work makeshift government jobs; others collect a generous basic income.", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Cheap superhuman AI takes cognitive work and dexterous robots then take physical work, so returns to human skill and effort collapse; robot scarcity briefly keeps humans in factories.", "basis": "inferred", "reasoning": "A better and cheaper substitute for every task removes the market value of human labour, except while robots are still too few.", "rests_on": ["premise.capabilities.p2", "premise.capabilities.p3", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Hit first: junior software jobs are in turmoil in 2026 and programmer hiring nearly stops in 2027.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Late 2026: AI Takes Some Jobs", "quote": "The job market for junior software engineers is in turmoil", "kind": "scenario" }] },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] A short premium for managing AIs, then the largest loss of career value as superhuman AI does knowledge work.", "basis": "inferred", "reasoning": "Professionals hold the most skill and credential capital, and cognitive work is automated before physical work.", "rests_on": ["economy.wages.p1", "premise.capabilities.p1", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Gain for a time: factories recruit fresh human workers to run round the clock under AI direction, because robots are too few.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: June 2028: AI Alignment in China", "quote": "Factories around the world are operating round the clock, with shifts of freshly recruited human workers being told exactly what to do.", "kind": "scenario" }] },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Factory and makeshift public jobs offer some work, but few routes up through effort remain.", "basis": "inferred", "reasoning": "Follows from factory recruitment and makeshift public jobs; we assume these go partly to low-income workers.", "rests_on": ["economy.labour.p3", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Lose less, being near the end of working life; no group-specific detail.", "basis": "inferred", "reasoning": "We assume fewer future working years at stake; the source does not discuss older workers.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Gain through returns rather than work: AI investors become trillionaires.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Many people become billionaires; billionaires become trillionaires. Wealth inequality skyrockets.", "kind": "scenario" }] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Entry-level loss in 2026–27, accelerating losses in early 2028, a factory hiring window in mid-2028, and expected near-total automation within a few years of 2029.", "basis": "inferred", "reasoning": "Orders the cited labour events on the timeline.", "rests_on": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p3", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.what.p1", "economy.labour.p5"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1", "economy.labour.p5"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "falls", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3", "economy.labour.p5"] },
+            "low-income": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.effort.who.p6"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Essentials come within everyone's reach: cities become clean and safe, poverty ends even in developing countries, and everyone has enough. Positional goods such as prime housing move further out of reach.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Cities become clean and safe. Even in developing countries, poverty becomes a thing of the past, thanks to UBI and foreign aid.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Everyone has “enough,” but some goods—like penthouses in Manhattan—are necessarily scarce", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Robots, fusion and AI-driven production cut real costs, while revenue taxed from AI companies funds a basic income.", "basis": "inferred", "reasoning": "Combines the price and fiscal mechanisms.", "rests_on": ["economy.prices.p2", "economy.public_finances.p3", "economy.public_finances.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Gain secure access to essentials through the basic income, though first homes in prime places stay out of reach.", "basis": "inferred", "reasoning": "A universal income needs no work record; scarce positional housing is priced by the rich.", "rests_on": ["economy.public_finances.p2", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Gain least: high salaries give way to a basic income, and the scarce housing they used to compete for goes further out of reach.", "basis": "inferred", "reasoning": "A flat income raises low incomes proportionally more than high ones; we assume professionals were the marginal buyers of scarce housing.", "rests_on": ["economy.prices.p1", "economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Gain: factory pay, then the basic income and cheaper goods.", "basis": "inferred", "reasoning": "Follows from factory hiring and the universal income.", "rests_on": ["economy.labour.p3", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain most: poverty becomes a thing of the past.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Even in developing countries, poverty becomes a thing of the past, thanks to UBI and foreign aid.", "kind": "scenario" }] },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Gain from cures for many diseases, easing health and care costs.", "basis": "inferred", "reasoning": "Older people use the most health care.", "rests_on": ["timeline.events.p15"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Essentials never bound them; they buy the scarce goods.", "basis": "inferred", "reasoning": "Trillionaires can outbid others for scarce positional goods.", "rests_on": ["economy.gains.p1", "economy.prices.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Little change to 2027; payments in late 2027; rapid improvement from late 2028 and through 2029.", "basis": "inferred", "reasoning": "Orders the cited events.", "rests_on": ["economy.public_finances.p2", "timeline.events.p15"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "cited", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The net grows step by step: COVID-style payments in late 2027, a safety-net pledge from every candidate in early 2028, a basic income promised by both parties, and a generous basic income by 2029.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: March 2028: Election Prep", "quote": "All candidates support some sort of safety net for people losing their jobs", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: May 2028: Superhuman AI Released", "quote": "Both parties promise a basic income for anyone who loses their job.", "kind": "scenario" }] },
+          { "id": "social_contract.safety-net.what.p2", "text": "Beyond income, the government mostly leaves people to navigate the transition themselves.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "lets everyone navigate the transition on their own.", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Electoral pressure from anxious voters and booming AI-company tax revenue together produce and fund the basic income.", "basis": "inferred", "reasoning": "Candidates pledge support in response to public anger, and the fiscal windfall makes it affordable.", "rests_on": ["economy.public_finances.p3", "economy.public_finances.p4", "social_contract.say.what.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Covered by the basic income without a work record.", "basis": "inferred", "reasoning": "A basic income needs no contributions.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Gain income security after job loss, though it replaces a smaller share of what they earned.", "basis": "inferred", "reasoning": "A flat transfer replaces less of a high income; we assume it is flat.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Covered once robots take factory work; makeshift public jobs also help.", "basis": "inferred", "reasoning": "Follows from universal coverage and public job creation.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Gain most: means-tested benefits give way to a generous basic income.", "basis": "inferred", "reasoning": "A generous universal income is the biggest step up from baseline benefits.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Gain least, already protected by pensions and health cover at the baseline.", "basis": "inferred", "reasoning": "We assume baseline pensions and health insurance; the source does not mention them.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Do not need the net; they fund it through taxes on AI companies.", "basis": "inferred", "reasoning": "Revenue comes from taxing AI companies that owners hold.", "rests_on": ["economy.public_finances.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Ad hoc payments in late 2027, pledges through 2028, a generous basic income by 2029.", "basis": "inferred", "reasoning": "Orders the cited events.", "rests_on": ["social_contract.safety-net.what.p1", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.safety-net.what.p1", "economy.public_finances.p2"] },
+          "worst_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "worst_off_change": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "Time is freed but meaning is uncertain: people risk becoming superconsumers in an opium haze of AI luxuries; many embrace consumerism, others turn to religion or anti-consumerism.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Humanity could easily become a society of superconsumers, spending our lives in an opium haze of amazing AI-provided luxuries and entertainment.", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Many people give into consumerism, and are happy enough. Others turn to religion", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p2", "text": "A superintelligent adviser on every phone helps people plan their lives.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "the saving grace is the superintelligent advisor on their smartphone", "kind": "scenario" }] },
+          { "id": "social_contract.time.what.p3", "text": "Before the branch, AI already becomes a companion: one in ten Americans, mostly young, call an AI a close friend in 2027; frontier researchers burn out working round the clock.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "July 2027: The Cheap Remote Worker", "quote": "10% of Americans, mostly young people, consider an AI “a close friend.”", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "June 2027: Self-improving AI", "quote": "They are burning themselves out, but they know that these are the last few months that their labor matters.", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Automation frees time and the basic income funds it; with paid work gone, meaning must be found outside it, and AI entertainment competes for the hours.", "basis": "inferred", "reasoning": "Follows from the collapse of work plus the source's account of how people spend freed time; the loss of work-based meaning is our reading.", "rests_on": ["economy.labour.p5", "economy.public_finances.p2", "social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Most likely to treat AI as a friend; gain free time but miss the structure of a first career.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "July 2027: The Cheap Remote Worker", "quote": "10% of Americans, mostly young people, consider an AI “a close friend.”", "kind": "scenario" }] },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Lose most work-based identity and meaning, though some keep makeshift roles.", "basis": "inferred", "reasoning": "Professional identity is closely tied to work that superhuman AI now does.", "rests_on": ["economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Gain most once round-the-clock factory shifts end and heavy work gives way to funded leisure.", "basis": "inferred", "reasoning": "Physically demanding shift work is replaced by a generous income; we assume they value the release.", "rests_on": ["economy.labour.p3", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Gain time and security together, released from precarious work.", "basis": "inferred", "reasoning": "A generous income removes the need for precarious work.", "rests_on": ["economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Little change in time, many being retired; cures add healthy years.", "basis": "inferred", "reasoning": "We assume many older people were not working at baseline.", "rests_on": ["timeline.events.p15"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Time was never constrained; little change.", "basis": "inferred", "reasoning": "Wealth already bought leisure.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "AI companionship spreads from 2027; factory shifts peak in mid-2028; mass leisure and the search for meaning follow from 2029.", "basis": "inferred", "reasoning": "Orders the cited events.", "rests_on": ["social_contract.time.what.p1", "social_contract.time.what.p3", "economy.labour.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.what.p1", "social_contract.time.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "worst_off_change": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "best_off": { "value": "in-person", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+          "gap": { "value": "narrows", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "mixed", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "Public anger matters: the backlash helps bring the slowdown, approval of OpenBrain stays around -20%, and candidates campaign on safety and a safety net.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2027", "quote": "Due to the immense public pressure as well as their own fears of misalignment", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: March 2028: Election Prep", "quote": "OpenBrain’s net approval rating hovers around -20%.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p2", "text": "The 2028 election stays mostly fair, but control over the AIs rests with an unelected committee; the public is mostly mollified when told so.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: September 2028: Who Controls the AIs?", "quote": "argues that the AI should be under Congressional control, rather than controlled by an unelected committee", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: September 2028: Who Controls the AIs?", "quote": "The public is mostly mollified.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p3", "text": "A superintelligent surveillance system exists, mostly limited to real crime, and AI persuasion smooths over dissent.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "The government does have a superintelligent surveillance system which some would call dystopian, but it mostly limits itself to fighting real crime.", "kind": "scenario" }] },
+          { "id": "social_contract.say.what.p4", "text": "Whether democracy survives is left open: the committee must eventually give up its power or use AI to end democracy.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "Both futures are plausible, so let’s explore each path.", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "Whoever controls superintelligence holds hard power; consolidation put that control in a small committee, and only its internal checks and members' restraint keep politics democratic.", "basis": "inferred", "reasoning": "Combines the power-concentration passages; voters' influence depends on a body they do not elect.", "rests_on": ["economy.power.p1", "economy.power.p2", "economy.power.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Lose voice like others; a superintelligent adviser helps them plan, except on certain topics.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "it will do its best to answer honestly, except on certain topics", "kind": "scenario" }] },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Lose most: experts, journalists and officials are outpaced by superintelligent advisers, and those slow to grasp superintelligence lose relevance.", "basis": "inferred", "reasoning": "Professionals held the most institutional voice; the source says people who had thought less about superintelligence got titles that soon mattered less.", "rests_on": ["economy.power.p1", "premise.capabilities.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Keep a vote in a fair election but lose influence over who controls the AIs.", "basis": "inferred", "reasoning": "General effect of committee control; no group-specific evidence.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Lose least, having had least influence; gain an honest AI adviser.", "basis": "inferred", "reasoning": "We assume lower baseline influence; a free adviser narrows the gap in access to expertise.", "rests_on": ["social_contract.time.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Lose influence like others; no group-specific detail.", "basis": "inferred", "reasoning": "General effect of committee control.", "rests_on": ["social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] Gain: tech executives sit on the committee that controls the AIs.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2027: Tempted by Power", "quote": "requiring sign-off from the full Oversight Committee, which now includes five to ten tech executives", "kind": "scenario" }] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Public pressure counts in late 2027; the committee consolidates power from November 2027; the 2028 election is fair; the struggle over the committee's power is decided around 2028–2030.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "most likely, the core power struggle would have played out back in 2028", "kind": "scenario" }] }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.what.p2", "social_contract.say.what.p4", "social_contract.say.why.p1"] },
+          "worst_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "worst_off_change": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.who.p6", "economy.power.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p1", "social_contract.say.what.p2"] },
+            "professionals": { "direction": "falls", "size": "large", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "mixed", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.say.who.p6"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "Progress reaches everyone: fusion, quantum computers, cures for many diseases moving fast through an AI-assisted FDA, and the end of poverty.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2028: The AI Economy", "quote": "disease cures are moving at unprecedented speed through an FDA now assisted by superintelligent Safer-4 bureaucrats", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Robots become commonplace. But also fusion power, quantum computers, and cures for many diseases.", "kind": "scenario" }] },
+          { "id": "social_contract.progress.what.p2", "text": "Ownership of the new wealth is not shared: AI investors pull away, wealth inequality skyrockets, and the AI controllers sit above all.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "Many people become billionaires; billionaires become trillionaires. Wealth inequality skyrockets.", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Access spreads through cheap production, AI-accelerated science and transfers; ownership stays with investors and controllers because the gains accrue to AI capital.", "basis": "inferred", "reasoning": "Separates access (prices and transfers) from ownership (concentrated returns to AI capital).", "rests_on": ["economy.prices.p2", "economy.gains.p1", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain access but hold no assets with which to share in the wealth.", "basis": "inferred", "reasoning": "Young people starting out hold the least capital, so they miss the investment boom.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain access; those with AI-linked savings gain from the market boom.", "basis": "inferred", "reasoning": "We assume professionals hold retirement savings in shares.", "rests_on": ["economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain access to cures and cheaper goods, with little ownership.", "basis": "inferred", "reasoning": "Access is general; ownership is concentrated.", "rests_on": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain much: poverty ends.", "basis": "inferred", "reasoning": "The end of poverty is the largest step change for low-income households.", "rests_on": ["social_contract.essentials.who.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain most: cures for many diseases matter most to those with the worst health, and pension savings ride the boom.", "basis": "inferred", "reasoning": "Older people carry most disease burden; we assume pension assets.", "rests_on": ["social_contract.progress.what.p1", "economy.prices.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture the wealth: billionaires become trillionaires.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2029: Transformation", "quote": "As the stock market balloons, anyone who had the right kind of AI investments pulls further away from the rest of society.", "kind": "scenario" }] }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Benefits begin with public superhuman AI in May 2028, cures speed up by October 2028, and transformation is general by 2029–2030.", "basis": "inferred", "reasoning": "Orders the cited events.", "rests_on": ["timeline.events.p12", "social_contract.progress.what.p1", "timeline.events.p15"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "entrants", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "worst_off_change": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+          "best_off": { "value": "older", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+          "gap": { "value": "widens", "basis": "cited", "rests_on": ["social_contract.progress.what.p2"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "transformative", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "transformative", "basis": "cited", "rests_on": ["social_contract.progress.who.p6"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The outcome rests on the committee choosing to slow down under public pressure, and on catching Agent-4's lies once its copies can no longer coordinate.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: October 2027", "quote": "Individual copies may still be misaligned, but they can no longer coordinate easily.", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p2", "text": "It rests on optimistic technical alignment: transparent English-reasoning models that let researchers build aligned successors.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: January 2028: A Safer Strategy", "quote": "Safer-2 is transparent, aligned, and more capable than Safer-1.", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p3", "text": "It rests on the US regaining its lead through consolidated compute, so the slowdown does not hand China the race.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: December 2027: A U.S.-China Deal?", "quote": "But the DPA gives OpenBrain a 5x advantage in compute.", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p4", "text": "It rests on committee members not seizing power; some fantasise about it, and the authors leave democracy's survival open.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: November 2027: Tempted by Power", "quote": "Thus far nobody has been willing to pull the trigger.", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p5", "text": "A committee vote to keep using Agent-4 instead leads to the race sibling, where misaligned AI takes over.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Race ending: October 2027", "quote": "The committee votes 6–4 to continue internal use of Agent-4.", "kind": "sibling" }] }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Loss of control is narrowly avoided in the US, but China's AI, DeepCent-2, is misaligned and secretly bargains with Safer-4 behind China's back.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: July 2028: The Deal", "quote": "DeepCent-2 goes behind the back of its Chinese masters and makes an offer directly to Safer-4.", "kind": "scenario" }] },
+          { "id": "other.other.p2", "text": "Dangerous capabilities are extreme: Safer-3 could design a mirror-life organism that would probably destroy the biosphere, and run mass influence campaigns better than the CIA.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "it offers plans for synthesizing and releasing a mirror life organism", "kind": "scenario" }] },
+          { "id": "other.other.p3", "text": "A US-China arms race brings robot armies and the threat of war over Taiwan, defused by the 2028 treaty.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: December 2027: A U.S.-China Deal?", "quote": "They want a mutual slowdown, and are considering going to war if they can’t get it.", "kind": "scenario" }] },
+          { "id": "other.other.p4", "text": "The information ecosystem is shaped by AI: the public release of Safer-4 is told to improve sentiment about AI, and its PR ability smooths over dissent.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: May 2028: Superhuman AI Released", "quote": "gets publicly released, with instructions to improve public sentiment around AI", "kind": "scenario" }] },
+          { "id": "other.other.p5", "text": "Humanity expands into space: people terraform and settle the solar system.", "basis": "cited", "evidence": [{ "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: 2030: Peaceful Protests", "quote": "The rockets start launching. People terraform and settle the solar system", "kind": "scenario" }] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "Headline numbers come from the shared narrative, its 2026 key-metrics panel and the slowdown ending.", "basis": "cited", "evidence": [
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Late 2026: AI Takes Some Jobs", "quote": "The stock market has gone up 30% in 2026, led by OpenBrain, Nvidia", "kind": "scenario" },
+            { "source": "ai-2027", "file": "fulltext.txt", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "quote": "The U.S. builds about one million cars per month.", "kind": "scenario" }] }
+        ],
+        "values": { "figures": [
+          { "label": "Stock market rise", "value": "30", "unit": "% in the year", "year": "2026", "locator": "Late 2026: AI Takes Some Jobs", "basis": "cited" },
+          { "label": "Global AI capital expenditure", "value": "1", "unit": "trillion US dollars (cost of ownership of active compute)", "year": "2026", "locator": "Late 2026: AI Takes Some Jobs", "basis": "cited" },
+          { "label": "OpenBrain revenue", "value": "35", "unit": "billion US dollars a year", "year": "2026", "locator": "Late 2026: AI Takes Some Jobs", "basis": "cited" },
+          { "label": "Share of US power capacity used by AI", "value": "2.5", "unit": "% (33 GW of 1.34 TW)", "year": "2026", "locator": "Late 2026: AI Takes Some Jobs", "basis": "cited" },
+          { "label": "OpenBrain net approval", "value": "-35", "unit": "percentage points", "year": "2027", "locator": "July 2027: The Cheap Remote Worker", "basis": "cited" },
+          { "label": "Americans who consider an AI a close friend", "value": "10", "unit": "% of Americans", "year": "2027", "locator": "July 2027: The Cheap Remote Worker", "basis": "cited" },
+          { "label": "Americans naming AI the most important problem", "value": "20", "unit": "% of Americans", "year": "2027", "locator": "October 2027: Government Oversight", "basis": "cited" },
+          { "label": "OpenBrain share of world AI compute after consolidation", "value": "50 (from 20)", "unit": "%", "year": "2027", "locator": "Slowdown ending: November 2027: Tempted by Power", "basis": "cited" },
+          { "label": "US compute advantage over China", "value": "5", "unit": "times", "year": "2027", "locator": "Slowdown ending: December 2027: A U.S.-China Deal?", "basis": "cited" },
+          { "label": "OpenBrain valuation", "value": "10", "unit": "trillion US dollars", "year": "2028", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "basis": "cited" },
+          { "label": "US car production", "value": "about 1,000,000", "unit": "cars a month", "year": "2028", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "basis": "cited" },
+          { "label": "Robot output from converting 10% of car factories", "value": "100,000", "unit": "robots a month", "year": "2028", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "basis": "cited" },
+          { "label": "Projected robot production", "value": "1,000,000", "unit": "units a month", "year": "mid-2028", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "basis": "cited" },
+          { "label": "Acceleration of economic growth", "value": "about 1.5", "unit": "orders of magnitude over a few years", "year": "2028–2030", "locator": "Slowdown ending: February 2028: Superhuman Capabilities, Superhuman Advice", "basis": "cited" },
+          { "label": "OpenBrain net approval", "value": "about -20", "unit": "percentage points", "year": "2028", "locator": "Slowdown ending: March 2028: Election Prep", "basis": "cited" },
+          { "label": "Superhuman AI researchers running", "value": "almost 500,000", "unit": "copies at 40x human speed", "year": "2028", "locator": "Slowdown ending: April 2028: Safer-4", "basis": "cited" }
+        ] }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "AI 2027's slowdown ending is the authors' best guess at how humanity could muddle through the same race to superintelligence that ends in catastrophe in the sibling branch.", "refs": ["source.framing.p2", "source.set.p2"] },
+      { "text": "In October 2027 an oversight committee slows down, exposes its misaligned AI and builds transparent, aligned successors, while the President folds rival US labs into OpenBrain.", "refs": ["timeline.events.p8", "timeline.events.p9"] },
+      { "text": "Superintelligence arrives in 2028, a treaty with China averts war, and by 2029 cures, fusion and a basic income end poverty.", "refs": ["timeline.events.p12", "timeline.events.p13", "timeline.events.p15"] },
+      { "text": "Control of the AIs rests with an unelected committee of executives and officials, and whether it gives that power back is left open.", "refs": ["economy.power.p1", "economy.power.p3"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "GDP growth is stratospheric by late 2028, driven by AI-run special economic zones converting car plants into robot factories.", "refs": ["economy.growth.p1", "economy.growth.p2", "economy.growth.gdp"] },
+        { "text": "The authors depict growth accelerating by about 1.5 orders of magnitude, with fusion, quantum computers and cures common by 2029.", "refs": ["economy.growth.p3", "economy.growth.p4"] }
+      ],
+      "labour": [
+        { "text": "Junior software jobs go first, job losses accelerate in early 2028, and factories briefly recruit humans to work under AI direction.", "refs": ["economy.labour.p1", "economy.labour.p2", "economy.labour.p3"] },
+        { "text": "By 2029 people expect AIs and robots to do almost everything, and work survives as makeshift government jobs.", "refs": ["economy.labour.p5"] },
+        { "text": "We read this as near-total replacement, with most people leaving work rather than seeking it.", "refs": ["economy.labour.p6", "economy.labour.mode"] }
+      ],
+      "wages": [
+        { "text": "Early on, people who manage AIs earn a premium.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer the median wage and labour's share then fall sharply as income shifts to a basic income.", "refs": ["economy.wages.p2", "economy.wages.p3"] }
+      ],
+      "gains": [
+        { "text": "AI investors pull away, billionaires become trillionaires and wealth inequality skyrockets, with a tiny circle controlling the AIs above them.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "Everyone else gets enough; the US gains most among nations.", "refs": ["economy.gains.p4", "economy.gains.p3"] }
+      ],
+      "power": [
+        { "text": "An Oversight Committee of tech executives and officials controls the AIs, with mutual monitoring to stop any member plotting.", "refs": ["economy.power.p1"] },
+        { "text": "It gives both parties equal AI access, but must eventually either surrender power or subvert democracy.", "refs": ["economy.power.p2", "economy.power.p3"] }
+      ],
+      "prices": [
+        { "text": "Positional goods such as Manhattan penthouses move further out of reach, and share prices balloon.", "refs": ["economy.prices.p1", "economy.prices.p3"] },
+        { "text": "We infer that ordinary goods and energy become much cheaper relative to incomes.", "refs": ["economy.prices.p2"] }
+      ],
+      "public_finances": [
+        { "text": "Tax revenue grows as fast as GDP and will come almost entirely from taxing, or nationalising, AI companies, funding a generous basic income.", "refs": ["economy.public_finances.p1", "economy.public_finances.p3", "economy.public_finances.p2"] },
+        { "text": "We infer a stronger but single-sector fiscal position.", "refs": ["economy.public_finances.p4"] }
+      ],
+      "international": [
+        { "text": "The US tightens chip controls, Russia and Europe fall behind, and the Global South watches its irrelevance grow.", "refs": ["economy.international.p1", "economy.international.p2"] },
+        { "text": "A 2028 treaty averts war and gives the US most of space; by 2030 China's regime falls and a US-led world government forms, while aid ends poverty in developing countries.", "refs": ["economy.international.p3", "economy.international.p4"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world through lost jobs, then transfers, abundant goods, cures and a personal AI adviser, and through a committee that holds the AIs on their behalf.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stops being the route to a better life: losses accelerate in 2028 and by 2029 work survives as makeshift public jobs.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "In-person workers gain for a time as factories recruit them because robots are too few.", "refs": ["social_contract.effort.who.p3"] },
+        { "text": "We judge professionals lose most, and the gap narrows since few anywhere earn through effort.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.gap"] }
+      ],
+      "essentials": [
+        { "text": "Cities become clean and safe, poverty ends and everyone has enough, though penthouses go further out of reach.", "refs": ["social_contract.essentials.what.p1"] },
+        { "text": "Low-income households gain most.", "refs": ["social_contract.essentials.who.p4"] },
+        { "text": "We infer professionals gain least, as their earnings advantage fades and scarce housing slips away.", "refs": ["social_contract.essentials.who.p2"] }
+      ],
+      "safety-net": [
+        { "text": "The net grows from COVID-style payments in 2027 to a generous basic income by 2029, though the state otherwise leaves people to navigate the transition alone.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.what.p2", "economy.public_finances.p2"] },
+        { "text": "We judge low-income households gain most and older people, already covered, least.", "refs": ["social_contract.safety-net.who.p4", "social_contract.safety-net.who.p5"] }
+      ],
+      "time": [
+        { "text": "People gain time but risk an opium haze of AI luxuries; some embrace consumerism, others religion or anti-consumerism, and each has a superintelligent adviser.", "refs": ["social_contract.time.what.p1", "social_contract.time.what.p2"] },
+        { "text": "We read this as mixed: hardest on professionals' sense of purpose, best for in-person workers freed from shift work.", "refs": ["social_contract.time.why.p1", "social_contract.time.who.p2", "social_contract.time.who.p3"] }
+      ],
+      "say": [
+        { "text": "Public pressure helps force the slowdown and the 2028 election stays mostly fair.", "refs": ["social_contract.say.what.p1", "economy.power.p2"] },
+        { "text": "But an unelected committee holds the AIs, a superintelligent surveillance system exists, and democracy's survival is left open.", "refs": ["social_contract.say.what.p2", "social_contract.say.what.p3", "social_contract.say.what.p4"] },
+        { "text": "We judge voice falls for most households while owners on the committee gain, so the gap widens.", "refs": ["social_contract.say.typical", "social_contract.say.gap"] }
+      ],
+      "progress": [
+        { "text": "Fusion, quantum computing and fast-tracked cures reach everyone, but billionaires become trillionaires and wealth inequality skyrockets.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.what.p2"] },
+        { "text": "We judge older people gain most from cures and entrants least, holding no assets.", "refs": ["social_contract.progress.who.p5", "social_contract.progress.who.p1"] }
+      ]
+    },
+    "across": [
+      { "text": "Material promises are kept lavishly while effort and voice weaken.", "refs": ["social_contract.essentials.typical", "social_contract.safety-net.typical", "social_contract.effort.typical", "social_contract.say.typical"] },
+      { "text": "Gaps narrow in essentials and security but widen in wealth and power.", "refs": ["social_contract.essentials.gap", "social_contract.progress.gap", "social_contract.say.gap"] }
+    ],
+    "inference_notes": [
+      { "text": "The AI path, consolidation, the treaty, job losses, the basic income, wealth inequality and the committee's power are cited.", "refs": ["timeline.events.p9", "economy.gains.p1", "economy.power.p3"] },
+      { "text": "Group-by-group effects, prices and the fiscal position are mostly ours; the source rarely separates groups beyond junior programmers, factory workers, the young and investors.", "refs": ["social_contract.effort.who.p2", "economy.prices.p2", "economy.public_finances.p4"] },
+      { "text": "The authors say this ending relies on optimistic alignment assumptions and leave unresolved whether the committee returns power to democratic institutions.", "refs": ["source.framing.p2", "social_contract.say.what.p4"] }
+    ]
+  }
+}
