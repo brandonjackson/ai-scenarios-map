@@ -1,0 +1,596 @@
+{
+  "id": "normal-tech",
+  "schema_version": "0.4.0",
+  "written": "2026-11-30",
+  "methods": ["reasoning-v1"],
+  "sources": [{ "slug": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "sha256": "0bf3616fa99a5975be98a7a502c8a1775d76ac6b0fc0955b6eb724fa2fa52be7" }],
+  "baseline": "the time of writing (2025)",
+  "measure": "real terms (purchasing power)",
+  "subgroups": [
+    { "id": "substituted-occupations", "name": "Workers in the few occupations AI substitutes (copywriters, translators, journalists, artists)", "splits": "professionals" }
+  ],
+  "sections": {
+    "source": {
+      "reading": {
+        "passages": [
+          { "id": "source.reading.p1", "text": "Read the full web text of 'AI as Normal Technology' (Narayanan and Kapoor, Knight First Amendment Institute, April 2025): introduction, Parts I to IV and Final Thoughts. Footnotes and acknowledgments were skipped. There is one version. The text is unpaginated, so locators give the part and section heading.", "basis": "record" }
+        ],
+        "values": { "read": { "value": "full", "basis": "cited", "rests_on": ["source.reading.p1"] } }
+      },
+      "set": {
+        "passages": [
+          { "id": "source.set.p1", "text": "A single worldview, set against the rival view of AI as impending superintelligence, which the authors do not develop as a scenario.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Final Thoughts", "quote": "AI as normal technology is a worldview that stands in contrast to the worldview of AI as impending superintelligence.", "kind": "framing" }] }
+        ],
+        "values": { "siblings": { "value": "None; contrasted with the 'impending superintelligence' worldview, which is not written up as a scenario", "basis": "cited", "rests_on": ["source.set.p1"] } }
+      },
+      "framing": {
+        "passages": [
+          { "id": "source.framing.p1", "text": "The authors present 'AI is normal technology' as at once a description, a prediction and a prescription.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "a description of current AI, a prediction about the foreseeable future of AI, and a prescription about how we should treat it", "kind": "framing" }] },
+          { "id": "source.framing.p2", "text": "It is an essay stating a worldview, not a model or narrative scenario.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "This essay has the unusual goal of stating a worldview rather than defending a proposition.", "kind": "framing" }] }
+        ],
+        "values": { "framing": { "value": "forecast", "basis": "cited", "rests_on": ["source.framing.p1", "source.authors_likelihood.p1"] } }
+      },
+      "authors_likelihood": {
+        "passages": [
+          { "id": "source.authors_likelihood.p1", "text": "The authors call it the median outcome, without putting a probability on it.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "we aim to describe what we view as the median outcome. We have not tried to quantify probabilities", "kind": "framing" }] }
+        ],
+        "values": { "stated": { "value": "stated", "basis": "cited", "rests_on": ["source.authors_likelihood.p1"] } }
+      },
+      "geography": {
+        "passages": [
+          { "id": "source.geography.p1", "text": "No place is named. The examples are mostly from the U.S., with the EU and China for comparison, so the account reads as one of advanced economies in general.", "basis": "inferred", "reasoning": "Read from the source's examples (FDA, U.S. state bills, EU AI Act, U.S.-China rhetoric); no geography is stated.", "rests_on": ["timeline.events.p1", "economy.power.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "source.geography.p2", "text": "Countries differ greatly in their capacity to diffuse AI, and this shapes their power and growth.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "the capacity to diffuse innovations throughout the economy varies greatly between countries and has a major effect on their overall power and economic growth", "kind": "scenario" }] }
+        ],
+        "values": {
+          "scope": { "value": "unspecified", "basis": "inferred", "rests_on": ["source.geography.p1"] },
+          "place": { "value": "Unnamed; examples mainly from the U.S., with the EU and China for contrast", "basis": "inferred", "rests_on": ["source.geography.p1"] }
+        }
+      }
+    },
+
+    "timeline": {
+      "horizon": {
+        "passages": [
+          { "id": "timeline.horizon.p1", "text": "Transformative economic and social impacts arrive slowly, over decades.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "transformative economic and societal impacts will be slow (on the timescale of decades)", "kind": "scenario" }] },
+          { "id": "timeline.horizon.p2", "text": "The end point described is a world with AI far more advanced than today.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "The world we describe in Part II is one in which AI is far more advanced than it is today.", "kind": "scenario" }] },
+          { "id": "timeline.horizon.p3", "text": "The authors deliberately do not look beyond that world.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "we do not see it as necessary or useful to envision a world further ahead than we have attempted to", "kind": "framing" }] }
+        ],
+        "values": {
+          "kind": { "value": "path", "basis": "inferred", "rests_on": ["timeline.horizon.p1", "timeline.events.p5"] },
+          "window": { "value": "over the coming decades, up to a world with AI far more advanced than in 2025", "basis": "cited", "rests_on": ["timeline.horizon.p1", "timeline.horizon.p2"] },
+          "precision": { "value": "undated", "basis": "cited", "rests_on": ["timeline.horizon.p1"] }
+        }
+      },
+      "events": {
+        "passages": [
+          { "id": "timeline.events.p1", "text": "Starting point: by August 2024, 40% of U.S. adults used generative AI, but mostly infrequently.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "quote": "in August 2024, 40% of U.S. adults used generative AI.", "kind": "scenario" }] },
+          { "id": "timeline.events.p2", "text": "As with electrification, productivity benefits take decades to materialise.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "quote": "analysis of electrification shows that the productivity benefits took decades to fully materialize", "kind": "scenario" }] },
+          { "id": "timeline.events.p3", "text": "Impacts arrive at different times in different sectors.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Economic impacts are likely to be gradual", "quote": "the impacts of powerful AI will be felt on different timescales in different sectors", "kind": "scenario" }] },
+          { "id": "timeline.events.p4", "text": "Over time a rising share of human jobs and tasks concern controlling AI.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part II: Control comes in many flavors", "quote": "we predict that an increasing percentage of human jobs and tasks will be related to AI control", "kind": "scenario" }] },
+          { "id": "timeline.events.p5", "text": "Order of change: low-consequence tasks and a few exposed occupations first; work reorganised around AI control over the following decades; safety-critical tasks last.", "basis": "inferred", "reasoning": "Combines the sectoral timing, the slow diffusion in high-consequence tasks and the rising share of control work into a sequence the source does not set out as one.", "rests_on": ["timeline.events.p3", "timeline.events.p4", "premise.adoption.p2", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "premise": {
+      "summary": {
+        "passages": [
+          { "id": "premise.summary.p1", "text": "AI remains a tool that people can and should control, like electricity or the internet.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "We view AI as a tool that we can and should remain in control of", "kind": "scenario" }] },
+          { "id": "premise.summary.p2", "text": "In the advanced-AI world, more and more of what people do at work is controlling AI.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "a greater and greater proportion of what people do in their jobs is AI control", "kind": "scenario" }] },
+          { "id": "premise.summary.p3", "text": "The downsides resemble those of earlier technologies in capitalist societies, such as inequality.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "the downsides of which will be likely to mirror those of previous technologies that are deployed in capitalistic societies, such as inequality", "kind": "scenario" }] },
+          { "id": "premise.summary.p4", "text": "In short: capabilities keep rising, but adoption and economic impact come slowly, sector by sector, over decades. Work is redefined rather than abolished, and the main dangers are systemic ones such as inequality and concentrated power, not AI takeover.", "basis": "inferred", "reasoning": "Condenses the cited premise passages.", "rests_on": ["premise.summary.p1", "premise.summary.p2", "premise.summary.p3", "premise.adoption.p1", "economy.labour.p4"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ]
+      },
+      "capabilities": {
+        "passages": [
+          { "id": "premise.capabilities.p1", "text": "Capabilities are likely to keep rising indefinitely.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part II: Human ability is not constrained by biology", "quote": "If we accept that capabilities are likely to increase indefinitely (we do)", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p2", "text": "But AI is not meaningfully more capable than humans working with AI.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part II: Control comes in many flavors", "quote": "AI systems will not be meaningfully more capable than humans acting with AI assistance", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p3", "text": "In forecasting and persuasion, AI does not meaningfully beat trained humans.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part II: Games provide misleading intuitions about the possibility of superintelligence", "quote": "We predict that AI will not be able to meaningfully outperform trained humans", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p4", "text": "A gap between capability and reliability holds back agents that automate real-world tasks.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: The External world puts a speed limit on AI innovation", "quote": "It has been a major barrier to building useful AI", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p5", "text": "More physical and cognitive tasks become automatable over time.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part II: Control comes in many flavors", "quote": "As more physical and cognitive tasks become amenable to automation", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p6", "text": "In trucking, highway driving is automated well before inspection, loading, repairs and customer work.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part II: Control comes in many flavors", "quote": "these components of the job are much harder to automate, and will come much later, than highway driving", "kind": "scenario" }] },
+          { "id": "premise.capabilities.p7", "text": "By the end of the window AI can carry out most cognitive task execution, with humans specifying and overseeing it, but it is not beyond human-with-AI ability. Robotics automates some physical tasks, such as highway driving, while most hands-on work comes much later.", "basis": "inferred", "reasoning": "If most human work becomes control and specification of AI, AI must be doing much of the task execution; the authors rule out beyond-human capability. Physical automation is described task by task.", "rests_on": ["premise.capabilities.p1", "premise.capabilities.p2", "premise.capabilities.p5", "premise.capabilities.p6", "premise.summary.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "cognitive": { "value": "most-cognitive-work", "basis": "inferred", "rests_on": ["premise.capabilities.p7"] },
+          "physical": { "value": "some-tasks", "basis": "inferred", "rests_on": ["premise.capabilities.p7"] }
+        }
+      },
+      "adoption": {
+        "passages": [
+          { "id": "premise.adoption.p1", "text": "As with past general-purpose technologies, diffusion takes decades.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "quote": "Diffusion occurs over decades, not years.", "kind": "scenario" }] },
+          { "id": "premise.adoption.p2", "text": "Diffusion stays slow in high-consequence tasks, held back by safety and regulation.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: AI diffusion in safety-critical areas is slow", "quote": "we predict that slow diffusion will continue to be the norm in high-consequence tasks", "kind": "scenario" }] },
+          { "id": "premise.adoption.p3", "text": "Use is shallow so far: generative AI accounted for only 0.5% to 3.5% of U.S. work hours.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "quote": "this only translated to 0.5%-3.5% of work hours", "kind": "scenario" }] },
+          { "id": "premise.adoption.p4", "text": "Tacit, unwritten organisational knowledge means learning has to happen sector by sector, and sometimes firm by firm.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: The External world puts a speed limit on AI innovation", "quote": "much knowledge is tacit in organizations and is not written down", "kind": "scenario" }] }
+        ],
+        "values": { "pace": { "value": "gradual", "basis": "cited", "rests_on": ["premise.adoption.p1", "premise.adoption.p2"] } }
+      },
+      "provision": {
+        "passages": [
+          { "id": "premise.provision.p1", "text": "The know-how to build capable models is already widespread.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Nonproliferation is infeasible to enforce and leads to single points of failure", "quote": "the technical knowledge that is required to build capable AI models is already widespread", "kind": "scenario" }] },
+          { "id": "premise.provision.p2", "text": "Falling hardware costs and better algorithms keep lowering barriers to entry.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Nonproliferation is infeasible to enforce and leads to single points of failure", "quote": "algorithmic improvements and reductions to hardware costs continually lower the barrier to entry", "kind": "scenario" }] },
+          { "id": "premise.provision.p3", "text": "Against this, the industry is moving away from open knowledge sharing.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Speed limits to progress in AI methods", "quote": "Recent signs point to a shift away from the culture of open knowledge sharing in the industry.", "kind": "scenario" }] },
+          { "id": "premise.provision.p4", "text": "The authors see concentration of power among deployers as a bigger danger than AI accidents.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Risks", "quote": "such concentration of power is a bigger problem than the possibility of AI accidents", "kind": "commentary" }] },
+          { "id": "premise.provision.p5", "text": "AI companies already hold bargaining power over publishers, which cannot bargain collectively.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "Many of the AI-meets-journalism deals that have been made thus far are exploitative due to the power asymmetry between AI companies and publishers", "kind": "scenario" }] },
+          { "id": "premise.provision.p6", "text": "Model supply stays broadly competitive, because knowledge is widespread and entry costs keep falling. Even so, AI companies have strong market power over some suppliers, such as publishers.", "basis": "inferred", "reasoning": "Widespread know-how and falling entry costs point to many providers; the move away from openness and the power asymmetry with publishers temper this.", "rests_on": ["premise.provision.p1", "premise.provision.p2", "premise.provision.p3", "premise.provision.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "concentration": { "value": "competitive", "basis": "inferred", "rests_on": ["premise.provision.p6"] } }
+      },
+      "policy": {
+        "passages": [
+          { "id": "premise.policy.p1", "text": "Keeping AI under control needs no drastic policy or technical breakthrough.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "this goal does not require drastic policy interventions or technical breakthroughs", "kind": "scenario" }] },
+          { "id": "premise.policy.p2", "text": "The shift of work towards AI control is driven mainly by market forces.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part II: Control comes in many flavors", "quote": "We further predict that this transformation will be primarily driven by market forces.", "kind": "scenario" }] },
+          { "id": "premise.policy.p3", "text": "Inside the story, governments rely on existing sector regulation, which already covers most high-risk uses.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Arms races are an old problem", "quote": "most high-risk sectors are heavily regulated in ways that apply regardless of whether or not AI is used", "kind": "scenario" }] },
+          { "id": "premise.policy.p4", "text": "Recommendation: the benefits of AI are not automatic and need policy action.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Policy", "quote": "achieving the benefits of AI is not guaranteed and requires action from policymakers", "kind": "commentary" }] },
+          { "id": "premise.policy.p5", "text": "Recommendation: governments should redistribute AI's benefits and compensate those who lose.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "Governments also have an important role to play in redistributing the benefits of AI to make them more equitable", "kind": "commentary" }] },
+          { "id": "premise.policy.p6", "text": "Recommendation: strengthen safety nets to ease public anxiety about AI.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "Strengthening social safety nets will help to decrease the currently high levels of public anxiety about AI in many countries.", "kind": "commentary" }] },
+          { "id": "premise.policy.p7", "text": "Recommendation: consider taxing AI companies to fund the arts and journalism.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "Governments should consider funding them through taxes on AI companies.", "kind": "commentary" }] },
+          { "id": "premise.policy.p8", "text": "Recommendation: invest in complements such as AI literacy and workforce training.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "One example is promoting AI literacy as well as workforce training in both the public and the private sectors.", "kind": "commentary" }] },
+          { "id": "premise.policy.p9", "text": "The predicted trajectory (slow diffusion, human control) needs no new policy. Redistribution, safety nets and training are recommendations, not part of the predicted median world.", "basis": "inferred", "reasoning": "The authors say control needs no drastic policy and the shift is market-driven; their redistribution proposals are framed as what governments should do.", "rests_on": ["premise.policy.p1", "premise.policy.p2", "premise.policy.p3", "premise.policy.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "stance": { "value": "off", "basis": "inferred", "rests_on": ["premise.policy.p9"] } }
+      }
+    },
+
+    "economy": {
+      "growth": {
+        "passages": [
+          { "id": "economy.growth.p1", "text": "The present labour-productivity gain from generative AI is small: 0.125 to 0.875 percentage points.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "quote": "a 0.125-0.875 percentage point increase in labor productivity", "kind": "scenario" }] },
+          { "id": "economy.growth.p2", "text": "The innovation-diffusion feedback loop unfolds over several decades, as it did for electricity, computers and the internet.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Economic impacts are likely to be gradual", "quote": "With past general-purpose technologies such as electricity, computers, and the internet, the respective feedback loops unfolded over several decades", "kind": "scenario" }] },
+          { "id": "economy.growth.p3", "text": "Output and productivity rise gradually, sector by sector, once firms redesign their work around AI. Over the window the rise is comparable to past general-purpose technologies: real but not a break in trend. Low-consequence sectors gain first; safety-critical ones last.", "basis": "inferred", "reasoning": "Follows the electrification analogy and the decades-long feedback loop. The size is our assumption: the source gives no growth figure.", "rests_on": ["economy.growth.p1", "economy.growth.p2", "timeline.events.p2", "timeline.events.p3", "premise.adoption.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ],
+        "values": {
+          "gdp": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p3"] },
+          "productivity": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.growth.p3"] }
+        }
+      },
+      "labour": {
+        "passages": [
+          { "id": "economy.labour.p1", "text": "Uplift studies show modest benefits, mostly from augmentation rather than substitution.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Benchmarks do not measure real-world utility", "quote": "this benefit is typically modest and is more about augmentation than substitution", "kind": "scenario" }] },
+          { "id": "economy.labour.p2", "text": "A few occupations, such as copywriters and translators, have seen substantial job losses.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Benchmarks do not measure real-world utility", "quote": "a small number of occupations such as copywriters and translators have seen substantial job losses", "kind": "scenario" }] },
+          { "id": "economy.labour.p3", "text": "As automation spreads, people move to tasks not yet automated, some of which do not exist today.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Economic impacts are likely to be gradual", "quote": "humans will adapt, and will focus on tasks that are not yet automated, perhaps tasks that do not exist today", "kind": "scenario" }] },
+          { "id": "economy.labour.p4", "text": "Human labour does not become superfluous.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Economic impacts are likely to be gradual", "quote": "Even if every task that humans do today might be automated one day, this does not mean that human labor will be superfluous.", "kind": "scenario" }] },
+          { "id": "economy.labour.p5", "text": "Specifying tasks becomes a bigger part of jobs, alongside controlling AI.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part II: Control comes in many flavors", "quote": "task specification is likely to become a bigger part of what human jobs entail", "kind": "scenario" }] },
+          { "id": "economy.labour.p6", "text": "In the electrification precedent, reorganised work gave workers more autonomy and required new hiring and training.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "quote": "Workers had more autonomy and flexibility as a result of the changes, which also necessitated different hiring and training practices.", "kind": "scenario" }] },
+          { "id": "economy.labour.p7", "text": "Among the systemic risks the authors expect: massive job losses in specific occupations, worse labour conditions and rising inequality.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: History suggests normal AI may introduce many kinds of systemic risks", "quote": "massive job losses in specific occupations, worsening labor conditions, increasing inequality", "kind": "scenario" }] },
+          { "id": "economy.labour.p8", "text": "Total employment holds up: jobs are redefined towards control, specification and tasks AI cannot yet do. Losses are concentrated in particular occupations rather than spread across the economy. The slow pace gives workers time to move.", "basis": "inferred", "reasoning": "Follows the source's reallocation mechanism (people shift to unautomated and new tasks) and gradual diffusion; occupation-specific losses are cited.", "rests_on": ["economy.labour.p2", "economy.labour.p3", "economy.labour.p4", "economy.labour.p5", "premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "economy.labour.p9", "text": "Unemployment rises slightly, from churn as workers leave substituted occupations. The source says nothing about hours.", "basis": "inferred", "reasoning": "Assumes some frictional unemployment from occupation-specific job losses; size is our judgement.", "rests_on": ["economy.labour.p7", "economy.labour.p8"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "employment": { "direction": "unchanged", "basis": "inferred", "rests_on": ["economy.labour.p8"] },
+          "unemployment": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.labour.p9"] },
+          "hours": { "basis": "undetermined", "reason": "The source says nothing about working hours." },
+          "mode": { "value": "mostly-augmentation", "basis": "inferred", "rests_on": ["economy.labour.p1", "economy.labour.p8"] }
+        }
+      },
+      "wages": {
+        "passages": [
+          { "id": "economy.wages.p1", "text": "The most common risk the authors name is extractive capitalist practice that magnifies inequality.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: The challenge of policy making under uncertainty", "quote": "simply—and most commonly—extractive capitalistic practices that magnify inequalities", "kind": "scenario" }] },
+          { "id": "economy.wages.p2", "text": "Typical real pay edges up as productivity rises slowly and augmented workers do more. Pay gaps widen moderately: workers in substituted occupations lose, while those who specify and oversee AI gain. Labour's share is not settled.", "basis": "inferred", "reasoning": "Augmentation-led productivity normally lifts pay slowly (assumed); inequality rising follows the cited downside of capitalist deployment and occupation-specific losses.", "rests_on": ["economy.wages.p1", "premise.summary.p3", "economy.labour.p1", "economy.labour.p7", "economy.growth.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "median_wage": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "wage_inequality": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["economy.wages.p2", "economy.wages.p1"] },
+          "labour_share": { "basis": "undetermined", "reason": "Falling value of automated tasks could cut either way; the source gives no mechanism for labour's share." }
+        }
+      },
+      "gains": {
+        "passages": [
+          { "id": "economy.gains.p1", "text": "Once a task is automated, its cost and value fall sharply relative to human labour.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Economic impacts are likely to be gradual", "quote": "Once we automate something, its cost of production, and its value, tend to drop drastically over time compared to the cost of human labor.", "kind": "scenario" }] },
+          { "id": "economy.gains.p2", "text": "The arts and journalism have been harmed by AI.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "The arts and journalism are vital spheres of life that have been harmed by AI.", "kind": "scenario" }] },
+          { "id": "economy.gains.p3", "text": "Gains go to the firms that reorganise around AI, to AI companies with bargaining power over content producers, and to consumers through cheaper automated goods. Countries better at diffusion gain more. Without redistribution, the split is uneven but not winner-takes-all.", "basis": "inferred", "reasoning": "Falling costs of automated work pass to consumers; market-driven adoption rewards adopters; publisher power asymmetry and country diffusion capacity are cited.", "rests_on": ["economy.gains.p1", "economy.gains.p2", "premise.provision.p5", "premise.provision.p6", "source.geography.p2", "economy.wages.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": {
+          "distribution": { "value": "mixed", "basis": "inferred", "rests_on": ["economy.gains.p3"] },
+          "main_winners": { "value": "Adopting firms, AI companies, consumers of automated services, and countries with strong diffusion capacity", "basis": "inferred", "rests_on": ["economy.gains.p3"] }
+        }
+      },
+      "power": {
+        "passages": [
+          { "id": "economy.power.p1", "text": "Control stays with people and organisations, not AI.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "control is primarily in the hands of people and organizations", "kind": "scenario" }] },
+          { "id": "economy.power.p2", "text": "AI amplifies existing instabilities, as people and organisations use it for their own interests.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: History suggests normal AI may introduce many kinds of systemic risks", "quote": "AI merely serving as an amplifier of existing instabilities in our society", "kind": "scenario" }] },
+          { "id": "economy.power.p3", "text": "Expected systemic risks include concentrated power, eroded trust, a polluted information ecosystem, a declining free press and democratic backsliding.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: History suggests normal AI may introduce many kinds of systemic risks", "quote": "concentration of power, erosion of social trust, pollution of the information ecosystem, decline of the free press, democratic backsliding", "kind": "scenario" }] },
+          { "id": "economy.power.p4", "text": "If governments adopt AI too slowly, basic functions drift to the private sector with less accountability.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "basic government functions are outsourced to the private sector where they are implemented with less accountability", "kind": "commentary" }] },
+          { "id": "economy.power.p5", "text": "States stay active regulators: 700 AI bills were introduced in U.S. state legislatures in 2024 alone.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Arms races are an old problem", "quote": "700 AI-related bills were introduced in state legislatures in 2024 alone", "kind": "scenario" }] },
+          { "id": "economy.power.p6", "text": "The state keeps its capacity to act, but AI firms gain some influence, through bargaining power and, where governments lag, by taking over public functions.", "basis": "inferred", "reasoning": "Active regulation shows state capacity; concentration of power and outsourcing are the cited risks. The degree is our judgement.", "rests_on": ["economy.power.p3", "economy.power.p4", "economy.power.p5", "premise.provision.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": { "state_capture": { "value": "some", "basis": "inferred", "rests_on": ["economy.power.p6"] } }
+      },
+      "prices": {
+        "passages": [
+          { "id": "economy.prices.p1", "text": "Reliable energy infrastructure supports both AI training and use.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "Improvements to energy infrastructure, such as the reliability of the grid, will promote both AI innovation and diffusion", "kind": "commentary" }] },
+          { "id": "economy.prices.p2", "text": "Automated services such as translation, drafting and advice get cheaper. Prices of goods and services that need human oversight or hands-on work change little. The typical basket gets slightly cheaper, slowly. What stays scarce is human specification and judgement, tacit organisational knowledge, and a reliable grid.", "basis": "inferred", "reasoning": "Follows the cited fall in cost of automated tasks and tacit knowledge limits. The effect on the overall basket is our assumption; the source says nothing about housing or food.", "rests_on": ["economy.gains.p1", "premise.adoption.p4", "economy.labour.p5", "economy.prices.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "general_prices": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["economy.prices.p2"] },
+          "scarce": { "value": "Human specification and judgement; tacit organisational knowledge; reliable energy infrastructure", "basis": "inferred", "rests_on": ["economy.prices.p2"] }
+        }
+      },
+      "public_finances": {
+        "passages": [
+          { "id": "economy.public_finances.p1", "text": "Complements of automation, such as training, literacy and open data, are public goods the private sector underfunds.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "The private sector will be likely to underinvest in these areas as they are public goods that everyone can benefit from.", "kind": "commentary" }] },
+          { "id": "economy.public_finances.p2", "text": "With gradual growth and stable employment, the tax base holds and revenue rises slightly. Spending pressure rises slightly, for training, complements and support for displaced workers. No fiscal crisis follows; how states pay is not said.", "basis": "inferred", "reasoning": "The source says almost nothing on public finances; this follows from the moderate growth and occupation-specific losses inferred above. Sizes are assumed.", "rests_on": ["economy.growth.p3", "economy.labour.p8", "economy.public_finances.p1", "premise.policy.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ],
+        "values": {
+          "revenue": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "spending_pressure": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_position": { "value": "unchanged", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] },
+          "fiscal_response": { "value": "unclear", "basis": "inferred", "rests_on": ["economy.public_finances.p2"] }
+        }
+      },
+      "finance": {
+        "passages": [
+          { "id": "economy.finance.p1", "text": "Benchmark results have driven hype about imminent economic transformation.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Benchmarks do not measure real-world utility", "quote": "this confusion has been a driver of much hype about imminent economic transformation", "kind": "scenario" }] },
+          { "id": "economy.finance.p2", "text": "Whether hype meeting slow diffusion causes a market correction is not addressed.", "basis": "undetermined", "reason": "The source discusses hype but says nothing about valuations, credit or financial stability." }
+        ],
+        "values": { "stability": { "basis": "undetermined", "reason": "No discussion of financial markets." } }
+      },
+      "international": {
+        "passages": [
+          { "id": "economy.international.p1", "text": "Despite U.S.-China arms-race rhetoric, regulation has not slowed in either country.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Arms races are an old problem", "quote": "it is not clear that AI regulation has slowed down in either country", "kind": "scenario" }] },
+          { "id": "economy.international.p2", "text": "Because accident harms are mostly local, there is no clear reason for arms races between countries.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Arms races are an old problem", "quote": "there is no straightforward reason to expect arms races between countries", "kind": "scenario" }] },
+          { "id": "economy.international.p3", "text": "Regulatory styles differ: the EU is precautionary, the U.S. regulates after harms appear.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Arms races are an old problem", "quote": "the EU emphasizing a precautionary approach", "kind": "scenario" }] },
+          { "id": "economy.international.p4", "text": "Countries diverge by how well their institutions diffuse AI, not by who builds the best models. Gaps between countries with strong and weak diffusion capacity are likely to widen.", "basis": "inferred", "reasoning": "Follows the cited link between diffusion capacity and national growth; the effect on poorer countries is our assumption.", "rests_on": ["source.geography.p2", "premise.adoption.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ]
+      },
+      "to_households": {
+        "passages": [
+          { "id": "economy.to_households.p1", "text": "Households feel this world mainly through jobs (tasks redefined towards controlling AI, losses in a few occupations) and through cheaper automated services. They also feel it through public services and their voice, where the information ecosystem, the free press and government use of AI are at stake. Taxes and benefits matter only if governments act on redistribution.", "basis": "inferred", "reasoning": "Ranks the channels by how much the source says about each.", "rests_on": ["economy.labour.p8", "economy.prices.p2", "economy.power.p3", "premise.policy.p9"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ],
+        "values": { "main_channels": { "value": "Jobs (task redefinition, occupation-specific losses); prices of automated services; voice and public services", "basis": "inferred", "rests_on": ["economy.to_households.p1"] } }
+      }
+    },
+
+    "social_contract": {
+      "effort": {
+        "what": { "passages": [
+          { "id": "social_contract.effort.what.p1", "text": "Work stays the organising principle of life. Jobs change content rather than disappear: more specifying, monitoring and correcting AI, less routine execution. Effort in skills AI substitutes for pays less.", "basis": "inferred", "reasoning": "Follows the cited redefinition of work and the claim that labour does not become superfluous.", "rests_on": ["economy.labour.p4", "economy.labour.p5", "timeline.events.p4", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.effort.why.p1", "text": "Augmentation dominates, workers shift to unautomated and new tasks, and diffusion is slow enough to adapt; but automated tasks lose value, hurting those whose work is substituted.", "basis": "inferred", "reasoning": "Points to the labour and gains mechanisms.", "rests_on": ["economy.labour.p1", "economy.labour.p3", "premise.adoption.p1", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.effort.who.p1", "text": "[entrants] Must learn to specify and oversee AI rather than start with routine tasks; employers need new hiring and training practices, as after electrification.", "basis": "inferred", "reasoning": "Applies the electrification precedent and task redefinition to new entrants.", "rests_on": ["economy.labour.p6", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p2", "text": "[professionals] Mostly augmented; their judgement and specification work, which benchmarks miss, gains weight.", "basis": "inferred", "reasoning": "Uplift studies show augmentation of professionals; specification grows.", "rests_on": ["economy.labour.p1", "economy.labour.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p3", "text": "[in-person] Hands-on tasks automate late; as with truckers, parts of jobs change while inspection, repair and customer work remain.", "basis": "inferred", "reasoning": "Extends the trucking example to in-person work generally.", "rests_on": ["premise.capabilities.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p4", "text": "[low-income] Little direct change in the return to work; outcomes depend on whether training reaches them.", "basis": "inferred", "reasoning": "The source names no mechanism specific to low-income workers; training is a recommendation only.", "rests_on": ["premise.policy.p8", "premise.policy.p9"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p5", "text": "[older] Decades-long diffusion lets many finish careers before their tasks change; those in exposed roles find retraining harder.", "basis": "inferred", "reasoning": "Slow diffusion protects those near retirement; retraining difficulty is assumed.", "rests_on": ["premise.adoption.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.effort.who.p6", "text": "[owners] Firms that redesign work around AI capture the productivity gains.", "basis": "inferred", "reasoning": "Market-driven adoption rewards adopters.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.effort.who.p7", "text": "[substituted-occupations] Copywriters, translators and similar workers see substantial job losses; their skills pay less.", "basis": "inferred", "reasoning": "Cited job losses plus the falling value of automated tasks.", "rests_on": ["economy.labour.p2", "economy.gains.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.effort.when.p1", "text": "Early on, modest uplift and losses in a few occupations; over following decades, jobs across sectors are redefined around AI control.", "basis": "inferred", "reasoning": "Follows the inferred order of change.", "rests_on": ["timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.what.p1"] },
+          "worst_off": { "value": "substituted-occupations", "basis": "inferred", "rests_on": ["social_contract.effort.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.labour.p2"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["economy.wages.p2"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.effort.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.effort.who.p5"] },
+            "owners": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.effort.who.p6"] },
+            "substituted-occupations": { "direction": "falls", "size": "moderate", "basis": "cited", "rests_on": ["economy.labour.p2"] }
+          }
+        }
+      },
+      "essentials": {
+        "what": { "passages": [
+          { "id": "social_contract.essentials.what.p1", "text": "Automated services, such as advice and help navigating tax and welfare rules, get cheaper and easier to reach. The source says nothing about housing, food, energy bills or care, so the cost of living changes little overall.", "basis": "inferred", "reasoning": "Cheap automated services follow from falling costs of automation; silence on core essentials means no change is assumed.", "rests_on": ["economy.prices.p2", "social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.what.p2", "text": "People already turn to chatbots to navigate complex tax and welfare rules.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "the complexity of rules in areas such as taxes and welfare means that people often turn to chatbots for guidance on navigating them", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.essentials.why.p1", "text": "Falling costs of automated tasks, against essentials that depend on land, energy and hands-on work that AI barely touches in the window.", "basis": "inferred", "reasoning": "Points to the prices mechanism.", "rests_on": ["economy.gains.p1", "economy.prices.p2", "premise.capabilities.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.essentials.who.p1", "text": "[entrants] Little change; cheaper digital services help slightly.", "basis": "inferred", "reasoning": "No specific mechanism in the source.", "rests_on": ["economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p2", "text": "[professionals] Little change; incomes edge up against a stable cost of living.", "basis": "inferred", "reasoning": "Follows the wage inference.", "rests_on": ["economy.wages.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p3", "text": "[in-person] Little change; the services they provide stay human and keep their price.", "basis": "inferred", "reasoning": "Hands-on work automates late.", "rests_on": ["premise.capabilities.p6", "economy.prices.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p4", "text": "[low-income] Gain slightly from cheap help navigating welfare and tax rules that once needed paid advice.", "basis": "inferred", "reasoning": "Cited chatbot use for welfare rules; the benefit to low-income households is assumed.", "rests_on": ["social_contract.essentials.what.p2"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p5", "text": "[older] Little change; the source says nothing on care costs.", "basis": "inferred", "reasoning": "No mechanism in the source.", "rests_on": ["social_contract.essentials.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.essentials.who.p6", "text": "[owners] Unaffected in essentials.", "basis": "inferred", "reasoning": "Essentials are a small share of owners' spending.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.essentials.who.p7", "text": "[substituted-occupations] Falling incomes make the same essentials harder to afford.", "basis": "inferred", "reasoning": "Lost work against unchanged essential prices.", "rests_on": ["economy.labour.p2", "economy.prices.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.essentials.when.p1", "text": "Savings on automated services build slowly as diffusion proceeds; no sudden change.", "basis": "inferred", "reasoning": "Follows gradual adoption.", "rests_on": ["premise.adoption.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "worst_off": { "value": "substituted-occupations", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] },
+          "best_off": { "value": "low-income", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p6"] },
+            "substituted-occupations": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.essentials.who.p7"] }
+          }
+        }
+      },
+      "safety-net": {
+        "what": { "passages": [
+          { "id": "social_contract.safety-net.what.p1", "text": "The safety net stays roughly as it is. Losses come occupation by occupation and slowly, so existing systems can cope. Those displaced get no new protection unless governments act on the authors' call to strengthen safety nets.", "basis": "inferred", "reasoning": "Gradual, concentrated job losses do not overwhelm existing systems; strengthening is only a recommendation.", "rests_on": ["economy.labour.p8", "premise.policy.p6", "premise.policy.p9"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.what.p2", "text": "Public anxiety about AI is already high in many countries.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "Strengthening social safety nets will help to decrease the currently high levels of public anxiety about AI in many countries.", "kind": "commentary" }] },
+          { "id": "social_contract.safety-net.what.p3", "text": "Governments lag in offering AI help with welfare and tax rules, out of caution.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "governments currently lag far behind in providing such services due to understandable caution about the risks involved", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.safety-net.why.p1", "text": "Slow diffusion and stable public finances keep the net funded; occupation-specific losses test it only at the margins.", "basis": "inferred", "reasoning": "Points to labour and public-finance inferences.", "rests_on": ["economy.labour.p8", "economy.public_finances.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.safety-net.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No mechanism specific to them.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p2", "text": "[professionals] Unchanged; most are augmented, not displaced.", "basis": "inferred", "reasoning": "Augmentation dominates.", "rests_on": ["economy.labour.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p3", "text": "[in-person] Unchanged.", "basis": "inferred", "reasoning": "Their work automates late.", "rests_on": ["premise.capabilities.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p4", "text": "[low-income] Unchanged; benefit systems could get easier to navigate if governments adopt AI carefully, but they lag.", "basis": "inferred", "reasoning": "Cited lag in government AI services.", "rests_on": ["social_contract.safety-net.what.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p5", "text": "[older] Unchanged; pensions are not discussed.", "basis": "inferred", "reasoning": "No mechanism in the source.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.safety-net.who.p6", "text": "[owners] Unaffected.", "basis": "inferred", "reasoning": "They rely little on the safety net.", "rests_on": ["social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" },
+          { "id": "social_contract.safety-net.who.p7", "text": "[substituted-occupations] Rely on a net built for temporary job loss while their occupation shrinks for good.", "basis": "inferred", "reasoning": "Substantial occupational losses meet an unchanged net.", "rests_on": ["economy.labour.p2", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.safety-net.when.p1", "text": "Pressure rises gradually as more occupations are touched; no point of sudden strain.", "basis": "inferred", "reasoning": "Follows gradual adoption.", "rests_on": ["premise.adoption.p1", "timeline.events.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "worst_off": { "value": "substituted-occupations", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p6"] },
+            "substituted-occupations": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.safety-net.who.p7"] }
+          }
+        }
+      },
+      "time": {
+        "what": { "passages": [
+          { "id": "social_contract.time.what.p1", "text": "No leisure dividend: work stays central and hours are not discussed. Jobs become more about monitoring and specifying AI, which may bring more autonomy, as electrification did, or worse conditions, which the authors list as a risk.", "basis": "inferred", "reasoning": "Both directions are cited; the source settles neither, so the typical change is taken as none.", "rests_on": ["economy.labour.p4", "economy.labour.p6", "economy.labour.p7"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.time.why.p1", "text": "Labour is redefined, not freed: demand for human control and specification work keeps hours roughly where they are.", "basis": "inferred", "reasoning": "Points to the labour mechanism.", "rests_on": ["economy.labour.p5", "economy.labour.p8"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.time.who.p1", "text": "[entrants] Unchanged.", "basis": "inferred", "reasoning": "No mechanism in the source.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p2", "text": "[professionals] Possibly more autonomy as routine tasks are delegated to AI.", "basis": "inferred", "reasoning": "Electrification precedent of more autonomy.", "rests_on": ["economy.labour.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p3", "text": "[in-person] Unchanged; hands-on work changes late.", "basis": "inferred", "reasoning": "Physical tasks automate later.", "rests_on": ["premise.capabilities.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p4", "text": "[low-income] Unchanged.", "basis": "inferred", "reasoning": "No mechanism in the source.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p5", "text": "[older] Unchanged.", "basis": "inferred", "reasoning": "No mechanism in the source.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p6", "text": "[owners] Unchanged.", "basis": "inferred", "reasoning": "No mechanism in the source.", "rests_on": ["social_contract.time.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.time.who.p7", "text": "[substituted-occupations] Job loss brings insecurity and searching rather than free time.", "basis": "inferred", "reasoning": "Occupational job loss with no new support.", "rests_on": ["economy.labour.p2", "social_contract.safety-net.what.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.time.when.p1", "text": "Changes to how working time is spent build up over decades as jobs are redesigned.", "basis": "inferred", "reasoning": "Follows gradual diffusion.", "rests_on": ["timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "worst_off": { "value": "substituted-occupations", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+          "gap": { "value": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.what.p1"] },
+          "by_group": {
+            "entrants": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p1"] },
+            "professionals": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p2"] },
+            "in-person": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p3"] },
+            "low-income": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p4"] },
+            "older": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p5"] },
+            "owners": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.time.who.p6"] },
+            "substituted-occupations": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.time.who.p7"] }
+          }
+        }
+      },
+      "say": {
+        "what": { "passages": [
+          { "id": "social_contract.say.what.p1", "text": "People keep control: there is no AI takeover, and democracies keep regulating. But voice erodes at the edges: a declining free press, a polluted information ecosystem, concentrated power, and public services that lose trust if AI is adopted badly.", "basis": "inferred", "reasoning": "Combines cited human control and active regulation with the cited systemic risks.", "rests_on": ["economy.power.p1", "economy.power.p3", "economy.power.p5", "social_contract.say.what.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.say.what.p2", "text": "Public-sector AI adopted too fast loses trust and legitimacy.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "Moving too quickly will lead to a loss of trust and legitimacy", "kind": "commentary" }] },
+          { "id": "social_contract.say.what.p3", "text": "Publishers cannot bargain collectively with AI companies.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "the latter’s inability to bargain collectively", "kind": "scenario" }] }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.say.why.p1", "text": "AI amplifies existing instabilities, and AI firms hold bargaining power over the press, while the state keeps its capacity to act.", "basis": "inferred", "reasoning": "Points to the power section.", "rests_on": ["economy.power.p2", "economy.power.p6", "premise.provision.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.say.who.p1", "text": "[entrants] Slightly worse off, through a weaker information ecosystem.", "basis": "inferred", "reasoning": "Information-ecosystem decline affects all citizens.", "rests_on": ["economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p2", "text": "[professionals] Little change; they keep influence through their role in controlling AI.", "basis": "inferred", "reasoning": "Control stays with people and organisations.", "rests_on": ["economy.power.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p3", "text": "[in-person] Slightly worse off, through a weaker information ecosystem.", "basis": "inferred", "reasoning": "Information-ecosystem decline affects all citizens.", "rests_on": ["economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p4", "text": "[low-income] Slightly worse off; most exposed if public services are outsourced with less accountability.", "basis": "inferred", "reasoning": "Heavy users of public services feel outsourcing most.", "rests_on": ["economy.power.p4"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p5", "text": "[older] Slightly worse off, through a weaker information ecosystem.", "basis": "inferred", "reasoning": "Information-ecosystem decline affects all citizens.", "rests_on": ["economy.power.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p6", "text": "[owners] AI firms gain influence through market power.", "basis": "inferred", "reasoning": "Bargaining power over publishers and concentration risk.", "rests_on": ["economy.power.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.say.who.p7", "text": "[substituted-occupations] Journalists and artists lose bargaining power against AI companies and cannot bargain collectively.", "basis": "inferred", "reasoning": "Cited power asymmetry and harm to arts and journalism.", "rests_on": ["social_contract.say.what.p3", "economy.gains.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.say.when.p1", "text": "Erosion is gradual and cumulative rather than a single break.", "basis": "inferred", "reasoning": "Systemic risks accumulate as AI amplifies existing instabilities.", "rests_on": ["economy.power.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.what.p1"] },
+          "worst_off": { "value": "substituted-occupations", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.say.why.p1"] },
+          "by_group": {
+            "entrants": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p1"] },
+            "professionals": { "direction": "unchanged", "basis": "inferred", "rests_on": ["social_contract.say.who.p2"] },
+            "in-person": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p3"] },
+            "low-income": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p4"] },
+            "older": { "direction": "falls", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p5"] },
+            "owners": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.say.who.p6"] },
+            "substituted-occupations": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.say.who.p7"] }
+          }
+        }
+      },
+      "progress": {
+        "what": { "passages": [
+          { "id": "social_contract.progress.what.p1", "text": "AI's benefits arrive, but slowly and not automatically. Most people get cheaper automated services and modest productivity gains. Ownership of the gains is uneven, as with past technologies in capitalist societies, unless governments redistribute.", "basis": "inferred", "reasoning": "Combines the cited inequality downside, the need for policy action, and falling costs of automated work.", "rests_on": ["premise.summary.p3", "premise.policy.p4", "economy.gains.p3", "economy.growth.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "why": { "passages": [
+          { "id": "social_contract.progress.why.p1", "text": "Gains flow to adopting firms, AI companies and consumers; inequality-magnifying practices go unchecked without the recommended redistribution.", "basis": "inferred", "reasoning": "Points to gains and wages.", "rests_on": ["economy.gains.p3", "economy.wages.p1", "premise.policy.p9"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "who": { "passages": [
+          { "id": "social_contract.progress.who.p1", "text": "[entrants] Gain slightly as consumers and from new kinds of work.", "basis": "inferred", "reasoning": "New tasks appear; consumer gains are broad.", "rests_on": ["economy.labour.p3", "economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p2", "text": "[professionals] Gain most among workers: augmented, and doing the specification and oversight work that grows in value.", "basis": "inferred", "reasoning": "Augmentation plus growing control work.", "rests_on": ["economy.labour.p1", "economy.labour.p5"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p3", "text": "[in-person] Gain slightly as consumers; their own work changes late.", "basis": "inferred", "reasoning": "Consumer gains; late physical automation.", "rests_on": ["economy.gains.p1", "premise.capabilities.p6"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p4", "text": "[low-income] Gain slightly through cheaper services; little share of ownership.", "basis": "inferred", "reasoning": "Consumer gains without ownership.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p5", "text": "[older] Gain slightly as consumers.", "basis": "inferred", "reasoning": "Consumer gains are broad.", "rests_on": ["economy.gains.p1"], "method": "reasoning-v1", "strength": "assumed", "confidence": "low" },
+          { "id": "social_contract.progress.who.p6", "text": "[owners] Capture most of the gains from adoption.", "basis": "inferred", "reasoning": "Adopters and AI firms capture gains.", "rests_on": ["economy.gains.p3"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" },
+          { "id": "social_contract.progress.who.p7", "text": "[substituted-occupations] Lose: the value of their skills falls as their tasks are automated.", "basis": "inferred", "reasoning": "Falling value of automated tasks.", "rests_on": ["economy.gains.p1", "economy.labour.p2"], "method": "reasoning-v1", "strength": "derived", "confidence": "high" }
+        ] },
+        "when": { "passages": [
+          { "id": "social_contract.progress.when.p1", "text": "Gains build up over decades, arriving first in low-consequence sectors.", "basis": "inferred", "reasoning": "Follows sectoral timing.", "rests_on": ["timeline.events.p5"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ] },
+        "values": {
+          "typical": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1"] },
+          "worst_off": { "value": "substituted-occupations", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "worst_off_change": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] },
+          "best_off": { "value": "professionals", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+          "gap": { "value": "widens", "basis": "inferred", "rests_on": ["social_contract.progress.what.p1", "economy.wages.p1"] },
+          "by_group": {
+            "entrants": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p1"] },
+            "professionals": { "direction": "rises", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p2"] },
+            "in-person": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p3"] },
+            "low-income": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p4"] },
+            "older": { "direction": "rises", "size": "slight", "basis": "inferred", "rests_on": ["social_contract.progress.who.p5"] },
+            "owners": { "direction": "rises", "size": "large", "basis": "inferred", "rests_on": ["social_contract.progress.who.p6"] },
+            "substituted-occupations": { "direction": "falls", "size": "moderate", "basis": "inferred", "rests_on": ["social_contract.progress.who.p7"] }
+          }
+        }
+      }
+    },
+
+    "conditions": {
+      "conditions": {
+        "passages": [
+          { "id": "conditions.conditions.p1", "text": "The authors offer tests of whether AI is behaving like normal technology.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Introduction", "quote": "we have tried to make predictions that can tell us whether or not AI is behaving like normal technology", "kind": "framing" }] },
+          { "id": "conditions.conditions.p2", "text": "The key metric is how fast new AI applications are adopted; rapid adoption in consequential tasks would outpace regulators.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Arms races are an old problem", "quote": "The adoption rate of new AI applications will remain a key metric to track.", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p3", "text": "A great-power conflict could push governments to accept safety costs to win the AI race.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Arms races are an old problem", "quote": "It is theoretically possible that policymakers in the context of a great-power conflict will prefer to incur safety costs locally", "kind": "scenario" }] },
+          { "id": "conditions.conditions.p4", "text": "Nonproliferation policies would raise market concentration and worsen this world's risks.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: The challenge of policy making under uncertainty", "quote": "might help to contain a superintelligence but exacerbate the risks associated with normal technology by increasing market concentration", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p5", "text": "Badly designed regulation could stall beneficial adoption.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Realizing the benefits of AI", "quote": "Regulation that is insensitive to these needs risks stymying beneficial AI adoption.", "kind": "commentary" }] },
+          { "id": "conditions.conditions.p6", "text": "How households fare depends most on policy the scenario does not assume: redistribution, safety nets and training would spread gains more widely; without them inequality and concentrated power grow. Faster-than-expected diffusion or a real capability jump would tip the world towards the superintelligence view.", "basis": "inferred", "reasoning": "The distributional outcome rests on the recommendations being taken up; the trajectory rests on slow diffusion.", "rests_on": ["premise.policy.p9", "premise.policy.p5", "conditions.conditions.p2", "source.set.p1"], "method": "reasoning-v1", "strength": "derived", "confidence": "medium" }
+        ]
+      }
+    },
+
+    "other": {
+      "other": {
+        "passages": [
+          { "id": "other.other.p1", "text": "Model-level alignment cannot stop misuse; defences must sit downstream, as with phishing filters.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: The primary defenses against misuse must be located downstream of models", "quote": "the primary defenses against misuse must thus reside elsewhere", "kind": "scenario" }] },
+          { "id": "other.other.p2", "text": "Catastrophic misalignment is the most speculative risk.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Catastrophic misalignment is a speculative risk", "quote": "catastrophic misalignment is (by far) the most speculative of the risks that we discuss", "kind": "scenario" }] },
+          { "id": "other.other.p3", "text": "Bioweapon risk is real, but best handled by existing controls on materials.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Nonproliferation is infeasible to enforce and leads to single points of failure", "quote": "The risk of bioweapons is real.", "kind": "scenario" }] },
+          { "id": "other.other.p4", "text": "In cybersecurity, AI tends to favour defenders.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part IV: Nonproliferation is infeasible to enforce and leads to single points of failure", "quote": "advances in automated vulnerability detection tend to favor defenders over attackers", "kind": "scenario" }] },
+          { "id": "other.other.p5", "text": "Military AI is explicitly left out.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part III: Arms races are an old problem", "quote": "We explicitly exclude military AI from our analysis", "kind": "framing" }] }
+        ]
+      }
+    },
+
+    "figures": {
+      "figures": {
+        "passages": [
+          { "id": "figures.figures.p1", "text": "The figures describe present adoption, used to argue diffusion is slow; generative AI reached 40% of U.S. adults in two years, against 20% in three years for PCs.", "basis": "cited", "evidence": [{ "source": "narayanan-kapoor-ai-normal-technology-2025", "file": "fulltext.txt", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "quote": "compared to 20 % within three years for PCs", "kind": "scenario" }] }
+        ],
+        "values": {
+          "figures": [
+            { "label": "U.S. adults using generative AI", "value": 40, "unit": "%", "year": 2024, "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "basis": "cited" },
+            { "label": "Share of U.S. work hours using generative AI", "value": "0.5-3.5", "unit": "%", "year": 2024, "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "basis": "cited" },
+            { "label": "Implied increase in labour productivity", "value": "0.125-0.875", "unit": "percentage points", "year": 2024, "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "basis": "cited" },
+            { "label": "U.S. adults adopting PCs within three years of mass-market release", "value": 20, "unit": "%", "year": "", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "basis": "cited" },
+            { "label": "Years electric dynamos were absent from productivity statistics", "value": "nearly 40", "unit": "years", "year": "", "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change", "basis": "cited" },
+            { "label": "AI-related bills introduced in U.S. state legislatures", "value": 700, "unit": "bills", "year": 2024, "locator": "Part III: Arms races are an old problem", "basis": "cited" }
+          ]
+        }
+      }
+    }
+  },
+
+  "brief": {
+    "summary": [
+      { "text": "The authors treat AI as a normal technology, like electricity or the internet: a tool that people can and should keep under control.", "refs": ["premise.summary.p1", "source.framing.p1"] },
+      { "text": "They call this the median outcome: capabilities keep rising, but economic impact comes slowly, over decades, because adoption and diffusion move at the speed of people, organisations and institutions.", "refs": ["source.authors_likelihood.p1", "premise.capabilities.p1", "timeline.horizon.p1", "premise.adoption.p1"] },
+      { "text": "In the advanced-AI world they describe, more and more of what people do at work is controlling and specifying AI.", "refs": ["premise.summary.p2", "economy.labour.p5"] },
+      { "text": "The downsides resemble those of past technologies in capitalist societies, chiefly inequality and concentrated power, rather than AI takeover.", "refs": ["premise.summary.p3", "economy.power.p3", "other.other.p2"] },
+      { "text": "For households, work is reshaped rather than abolished; a few occupations lose out, and gains are shared unevenly unless governments act.", "refs": ["economy.labour.p8", "social_contract.progress.what.p1"] }
+    ],
+    "economy": {
+      "growth": [
+        { "text": "Today's productivity gain from generative AI is small, at 0.125 to 0.875 percentage points, and past general-purpose technologies took several decades to pay off.", "refs": ["economy.growth.p1", "economy.growth.p2"] },
+        { "text": "We read this as output and productivity rising moderately and gradually, sector by sector, with safety-critical sectors last.", "refs": ["economy.growth.p3", "economy.growth.gdp", "economy.growth.productivity"] }
+      ],
+      "labour": [
+        { "text": "AI mostly augments workers, though a few occupations such as copywriters and translators have seen substantial job losses.", "refs": ["economy.labour.p1", "economy.labour.p2"] },
+        { "text": "People move to tasks not yet automated, including new ones, and human labour does not become superfluous; specifying and controlling AI become a larger part of jobs.", "refs": ["economy.labour.p3", "economy.labour.p4", "economy.labour.p5"] },
+        { "text": "We infer that total employment holds, with unemployment up slightly from churn; the source says nothing about hours.", "refs": ["economy.labour.p8", "economy.labour.p9", "economy.labour.employment", "economy.labour.unemployment"] }
+      ],
+      "wages": [
+        { "text": "The authors' main worry is extractive capitalist practice that magnifies inequality.", "refs": ["economy.wages.p1"] },
+        { "text": "We infer typical real pay edges up while pay gaps widen moderately; labour's share is left undetermined.", "refs": ["economy.wages.p2", "economy.wages.median_wage", "economy.wages.wage_inequality"] }
+      ],
+      "gains": [
+        { "text": "Once a task is automated its cost and value fall sharply, and the arts and journalism have already been harmed by AI.", "refs": ["economy.gains.p1", "economy.gains.p2"] },
+        { "text": "We infer gains go to adopting firms, AI companies and consumers of automated services, and to countries better at diffusion, in a mixed rather than winner-takes-all split.", "refs": ["economy.gains.p3", "economy.gains.distribution"] }
+      ],
+      "power": [
+        { "text": "Control stays with people and organisations, but AI amplifies existing instabilities, with risks of concentrated power, eroded trust and a declining free press.", "refs": ["economy.power.p1", "economy.power.p2", "economy.power.p3"] },
+        { "text": "States stay active regulators, with 700 AI bills in U.S. state legislatures in 2024 alone.", "refs": ["economy.power.p5"] },
+        { "text": "We judge that AI firms gain some influence over the state, not capture.", "refs": ["economy.power.p6", "economy.power.state_capture"] }
+      ],
+      "prices": [
+        { "text": "Automated services get cheaper, while human judgement, tacit knowledge and a reliable grid stay scarce; we infer the typical basket gets only slightly cheaper.", "refs": ["economy.prices.p2", "economy.prices.p1", "economy.prices.general_prices"] }
+      ],
+      "public_finances": [
+        { "text": "The authors note the private sector underfunds complements of automation such as training and open data.", "refs": ["economy.public_finances.p1"] },
+        { "text": "We infer revenue and spending pressure both rise slightly and the fiscal position is broadly unchanged; the source does not say how states pay.", "refs": ["economy.public_finances.p2", "economy.public_finances.fiscal_position"] }
+      ],
+      "international": [
+        { "text": "The authors see no straightforward reason for arms races between countries, and regulation has not slowed in either the U.S. or China.", "refs": ["economy.international.p2", "economy.international.p1"] },
+        { "text": "Countries' capacity to diffuse innovations shapes their growth; we infer gaps widen between strong and weak diffusers.", "refs": ["source.geography.p2", "economy.international.p4"] }
+      ]
+    },
+    "households": {
+      "channels": [
+        { "text": "Households feel this world mainly through jobs and cheaper automated services, then through voice and public services; taxes and benefits matter only if governments redistribute.", "refs": ["economy.to_households.p1"] }
+      ],
+      "effort": [
+        { "text": "Work stays central, but its content shifts towards specifying, monitoring and correcting AI.", "refs": ["social_contract.effort.what.p1"] },
+        { "text": "Copywriters, translators and similar workers have seen substantial job losses.", "refs": ["economy.labour.p2", "social_contract.effort.worst_off_change"] },
+        { "text": "We infer augmented professionals gain slightly and most others see little change, helped by a pace slow enough to adapt.", "refs": ["social_contract.effort.who.p2", "social_contract.effort.why.p1", "social_contract.effort.typical"] }
+      ],
+      "essentials": [
+        { "text": "People already use chatbots to navigate tax and welfare rules.", "refs": ["social_contract.essentials.what.p2"] },
+        { "text": "We infer cheaper automated help slightly benefits low-income households, while the source is silent on housing, food, energy and care, so the cost of living changes little.", "refs": ["social_contract.essentials.what.p1", "social_contract.essentials.who.p4", "social_contract.essentials.typical"] },
+        { "text": "Workers in substituted occupations find essentials harder to afford as their incomes fall.", "refs": ["social_contract.essentials.who.p7"] }
+      ],
+      "safety-net": [
+        { "text": "The authors recommend strengthening safety nets, noting high public anxiety about AI.", "refs": ["social_contract.safety-net.what.p2"] },
+        { "text": "We infer the net stays roughly as it is, coping because losses are slow and concentrated, but offering those whose occupation shrinks for good no new protection.", "refs": ["social_contract.safety-net.what.p1", "social_contract.safety-net.who.p7", "social_contract.safety-net.typical"] }
+      ],
+      "time": [
+        { "text": "We find no leisure dividend: work stays central and the source says nothing about hours.", "refs": ["social_contract.time.what.p1", "social_contract.time.typical"] },
+        { "text": "Reorganised work may bring more autonomy, as after electrification, or worse conditions, which the authors list as a risk.", "refs": ["economy.labour.p6", "economy.labour.p7"] }
+      ],
+      "say": [
+        { "text": "People keep control of AI and democracies keep regulating it.", "refs": ["economy.power.p1", "economy.power.p5"] },
+        { "text": "The authors warn of a polluted information ecosystem, a declining free press, and lost trust if governments adopt AI too fast.", "refs": ["economy.power.p3", "social_contract.say.what.p2"] },
+        { "text": "We infer voice falls slightly for most, and most for journalists and artists who cannot bargain collectively with AI companies.", "refs": ["social_contract.say.typical", "social_contract.say.who.p7", "social_contract.say.what.p3"] }
+      ],
+      "progress": [
+        { "text": "The authors say AI's benefits are not automatic and call for governments to redistribute them.", "refs": ["premise.policy.p4", "premise.policy.p5"] },
+        { "text": "We infer most households gain slightly as consumers, professionals gain more, owners most, and workers whose tasks are automated lose.", "refs": ["social_contract.progress.what.p1", "social_contract.progress.by_group", "social_contract.progress.who.p7"] }
+      ]
+    },
+    "across": [
+      { "text": "Across the promises, change is gradual and small for the typical household; the clear losers are the few occupations AI substitutes, and gaps widen on effort, voice and progress unless the recommended redistribution happens.", "refs": ["social_contract.effort.gap", "social_contract.say.gap", "social_contract.progress.gap", "conditions.conditions.p6"] }
+    ],
+    "inference_notes": [
+      { "text": "Strongly cited: slow diffusion, augmentation over substitution, the shift of work to AI control, and the systemic risks of inequality and concentrated power.", "refs": ["premise.adoption.p1", "economy.labour.p1", "timeline.events.p4", "economy.power.p3"] },
+      { "text": "Mostly ours and assumed: growth size, wages, prices, public finances and nearly all household detail, since the essay says little about households directly.", "refs": ["economy.growth.p3", "economy.wages.p2", "economy.public_finances.p2", "social_contract.essentials.what.p1"] },
+      { "text": "Redistribution, safety nets and training are the authors' recommendations, not part of the predicted world; financial markets, hours and labour's share are not settled.", "refs": ["premise.policy.p9", "economy.finance.p2", "economy.labour.hours", "economy.wages.labour_share"] }
+    ]
+  }
+}
